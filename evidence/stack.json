@@ -1,0 +1,25 @@
+{
+  "registryCheckedAt": "2026-12-24T21:20:38.394Z",
+  "packages": {
+    "svelte": {
+      "version": "5.63.0",
+      "published": "2026-12-20T17:11:02.663Z",
+      "integrity": "sha512-tCXMsu5zRW6DY8VEoHUhC+FQrrq9zNWW0/TijEaP4RJVYildSl2M5MwWtYyE+NPBS45/sI571jeT6OGDH5Ts5Q=="
+    },
+    "@sveltejs/kit": {
+      "version": "3.7.0",
+      "published": "2026-12-22T22:26:47.427Z",
+      "integrity": "sha512-b7RdZz/kVnJNUv1RmX1T1hCaiz9nZ0COPhIHmWS7RFTWhRJ0fV9QnqRU3pv+F65bO6fOhE8IRoBE0/8TazMdAg=="
+    },
+    "vite-plus": {
+      "version": "1.12.0",
+      "published": "2026-12-24T02:06:41.427Z",
+      "integrity": "sha512-J0WhghI4/pbrmVAfdOOXcd7GdHJR2qyClgSLVPv/xY3OIw+vSmZ+WZctJTw2o2KMQfSvsSv1eFzHuR3q8vN+RA=="
+    },
+    "typescript": {
+      "version": "7.1.2",
+      "published": "2026-12-17T21:07:07.951Z",
+      "integrity": "sha512-cdQgy9zeZD9/O33DgeCRmRCC2Krndfwy28I/iE3smiIe94nXIxVHOHTWDa/uVFOXVjsUlc6IWAgtn7cGAVIEog=="
+    }
+  }
+}

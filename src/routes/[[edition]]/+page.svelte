@@ -1,0 +1,48 @@
+<script lang="ts">
+  import { onNavigate } from "$app/navigation";
+  import { editions } from "#lib/catalog";
+  import Stage from "#lib/Stage.svelte";
+  import House from "../../../scenes/House.svelte";
+  import Driver from "../../../scenes/Driver.svelte";
+  import Ocean from "../../../scenes/Ocean.svelte";
+  import Alpine from "../../../scenes/Alpine.svelte";
+  import Agency from "../../../scenes/Agency.svelte";
+  import Perfume from "../../../scenes/Perfume.svelte";
+  import Light from "../../../scenes/Light.svelte";
+  import Savings from "../../../scenes/Savings.svelte";
+  import "#lib/base.css";
+  let switching: ViewTransition | undefined;
+  onNavigate((navigation) => {
+    switching?.skipTransition();
+    if (
+      navigation.willUnload ||
+      !document.startViewTransition ||
+      matchMedia("(prefers-reduced-motion: reduce)").matches ||
+      document.querySelector(".stage.quiet")
+    )
+      return;
+    return new Promise<void>((resolve) => {
+      switching = document.startViewTransition(async () => {
+        resolve();
+        await navigation.complete;
+      });
+      void switching.ready.catch(() => resolve());
+    });
+  });
+  let { data }: { data: { id: number } } = $props();
+  const site = $derived(editions[data.id]);
+  const Story = $derived([House, Driver, Ocean, Alpine, Agency, Perfume, Light, Savings][data.id]);
+</script>
+
+<svelte:head>
+  <title>{site.name} — {site.subject}</title>
+  <meta name="description" content={site.chapters.join(" · ")} />
+  {#if site.image}<link rel="preload" as="image" href={"/images/" + site.image + ".webp"} />{/if}
+</svelte:head>
+{#key site.slug}
+  <Stage {site}>
+    {#snippet children(progress, go)}
+      <Story {progress} {go} />
+    {/snippet}
+  </Stage>
+{/key}

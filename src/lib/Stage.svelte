@@ -1,0 +1,339 @@
+<script lang="ts">
+  import { onMount, setContext, type Snippet } from "svelte";
+  import { editions, address, number, type Cut, type Edition } from "./catalog";
+  let { site, children }: { site: Edition; children: Snippet<[number, (i: number) => void]> } =
+    $props();
+  let position = $state(0);
+  let choice = $state<Cut>();
+  const cut = $derived(choice ?? site.cut);
+  const active = $derived(Math.round(position));
+  const last = $derived(site.chapters.length - 1);
+  const next = $derived(editions[(editions.indexOf(site) + 1) % editions.length]);
+  let reduced = $state(false);
+  let quiet = $state(false);
+  function setMotion(value: boolean) {
+    quiet = value;
+    try {
+      sessionStorage.setItem("stage:quiet", String(value));
+    } catch {
+      /* Storage may be disabled. */
+    }
+  }
+  let modal: HTMLDialogElement;
+  let menu = $state(false);
+  let track: HTMLDivElement;
+  let intro = $state(true);
+  let target = 0;
+  let resting = 0;
+  let settleTimer: number;
+  let pressed = false;
+  let scrub: { id: number; x: number; width: number; start: number; moved: boolean } | undefined;
+  let dragged = false;
+  let raf = 0;
+  let prevTime = 0;
+  let hoverX = $state(0);
+  let hoverY = $state(0);
+  const pale = $derived(
+    site.slug === "pace" ||
+      site.slug === "offset" ||
+      (site.slug === "north" && active === 1) ||
+      (site.slug === "" && active === 4) ||
+      (site.slug === "vesper" && active === 4),
+  );
+  setContext("stage", {
+    get position() {
+      return position;
+    },
+    get cut() {
+      return cut;
+    },
+    get reduced() {
+      return reduced || quiet;
+    },
+    get site() {
+      return site;
+    },
+  });
+  function height() {
+    return track.offsetHeight / (last + 1);
+  }
+  function render(time: number) {
+    const dt = Math.max(1, Math.min(48, time - prevTime));
+    prevTime = time;
+    const gap = target - position;
+    if (reduced || quiet || Math.abs(gap) < 0.001) {
+      position = target;
+      raf = 0;
+    } else {
+      position += gap * (1 - Math.exp(-dt / 135));
+      raf = requestAnimationFrame(render);
+    }
+  }
+  function measure() {
+    target = Math.min(last, Math.max(0, window.scrollY / height()));
+    if (!raf) raf = requestAnimationFrame(render);
+  }
+  // Native scroll stays in charge until the gesture ends. One small wheel notch
+  // then finishes its cut instead of bouncing back to the previous chapter.
+  function settle() {
+    if (pressed || scrub || modal.open) return;
+    const distance = target - resting;
+    const step =
+      Math.abs(distance) > 0.055 && Math.abs(distance) < 0.5
+        ? resting + Math.sign(distance)
+        : Math.round(target);
+    go(step);
+  }
+  function schedule() {
+    clearTimeout(settleTimer);
+    settleTimer = window.setTimeout(settle, 235);
+  }
+  function scroll() {
+    measure();
+    if (Math.abs(target - resting) > 0.001) schedule();
+  }
+  function startScrub(e: PointerEvent & { currentTarget: HTMLButtonElement }) {
+    dragged = false;
+    e.currentTarget.setPointerCapture(e.pointerId);
+    const box = e.currentTarget.getBoundingClientRect();
+    scrub = { id: e.pointerId, x: e.clientX, width: box.width, start: target, moved: false };
+  }
+  function slide(e: PointerEvent) {
+    if (!scrub || scrub.id !== e.pointerId) return;
+    const dx = e.clientX - scrub.x;
+    if (Math.abs(dx) < 5 && !scrub.moved) return;
+    scrub.moved = true;
+    window.scrollTo({ top: (scrub.start + dx / scrub.width) * height(), behavior: "instant" });
+    measure();
+  }
+  function release(e: PointerEvent) {
+    pressed = false;
+    if (scrub?.id === e.pointerId) {
+      const was = scrub;
+      scrub = undefined;
+      dragged = was.moved;
+      if (was.moved) go(Math.round(e.type === "pointercancel" ? was.start : target));
+    } else if (Math.abs(target - resting) > 0.001) schedule();
+  }
+  function go(index: number) {
+    clearTimeout(settleTimer);
+    resting = Math.min(last, Math.max(index, 0));
+    if (modal.open) modal.close();
+    window.scrollTo({ top: resting * height(), behavior: "instant" });
+    measure();
+  }
+  function open(picker: boolean) {
+    if (!modal.open) go(Math.round(position));
+    menu = !picker;
+    if (!modal.open) modal.showModal();
+  }
+  function keyboard(e: KeyboardEvent) {
+    if (e.key === "Escape" && scrub) {
+      const original = scrub.start;
+      scrub = undefined;
+      go(Math.round(original));
+      return;
+    }
+    if (
+      modal.open ||
+      e.metaKey ||
+      e.ctrlKey ||
+      e.altKey ||
+      (e.target instanceof HTMLElement &&
+        e.target.closest("input,select,textarea,summary,[contenteditable]"))
+    )
+      return;
+    const from = Math.round(target);
+    if (e.key === "ArrowDown" || e.key === "PageDown" || e.key === "ArrowRight") go(from + 1);
+    else if (e.key === "ArrowUp" || e.key === "PageUp" || e.key === "ArrowLeft") go(from - 1);
+    else if (e.key === "Home") go(0);
+    else if (e.key === "End") go(last);
+    else if (e.key === "Escape") open(false);
+    else return;
+    e.preventDefault();
+  }
+  function point(event: PointerEvent) {
+    if (quiet || reduced || event.pointerType !== "mouse") return;
+    hoverX = event.clientX / innerWidth - 0.5;
+    hoverY = event.clientY / innerHeight - 0.5;
+  }
+  onMount(() => {
+    const pref = matchMedia("(prefers-reduced-motion: reduce)");
+    function preference() {
+      reduced = pref.matches;
+    }
+    preference();
+    try {
+      quiet = sessionStorage.getItem("stage:quiet") === "true";
+    } catch {
+      /* Respect device settings. */
+    }
+    pref.addEventListener("change", preference);
+    window.addEventListener("scroll", scroll, { passive: true });
+    let width = innerWidth;
+    function resize() {
+      if (
+        !modal.open &&
+        (width !== innerWidth || (!pressed && !scrub && Math.abs(target - resting) < 0.001))
+      )
+        go(Math.round(target));
+      width = innerWidth;
+    }
+    window.addEventListener("resize", resize);
+    measure();
+    resting = Math.round(target);
+    const timer = setTimeout(() => {
+      intro = false;
+    }, 790);
+    return () => {
+      clearTimeout(timer);
+      pref.removeEventListener("change", preference);
+      clearTimeout(settleTimer);
+      window.removeEventListener("scroll", scroll);
+      window.removeEventListener("resize", resize);
+      cancelAnimationFrame(raf);
+    };
+  });
+</script>
+
+<svelte:window
+  onpointerdown={() => (pressed = true)}
+  onpointerup={release}
+  onpointercancel={release}
+  onkeydown={keyboard}
+  onpointermove={point}
+/>
+<div class="rail" bind:this={track} aria-hidden="true">
+  {#each site.chapters as title (title)}<div></div>{/each}
+</div>
+<main
+  class={["stage", site.slug || "house", { quiet: reduced || quiet }]}
+  style:--accent={site.color}
+  style:--ink={site.ink}
+  style:--mx={hoverX}
+  style:--my={hoverY}
+>
+  {@render children(position, go)}
+  <header class={{ dark: pale }}>
+    <button class="brand" onclick={() => go(0)} aria-label={site.name + " home"}>
+      <span aria-hidden="true">{site.mark}</span>{site.name}
+    </button>
+    <div class="toplinks">
+      <button onclick={() => open(true)} class="sites"><i class="tiles"></i>All sites</button>
+      <button class="menu" onclick={() => open(false)}>Menu <i></i></button>
+    </div>
+  </header>
+  <footer class={{ dark: pale }}>
+    {#if active === last}
+      <a class="continue" href={address(next)}>Next site <span>↗</span></a>
+    {:else}
+      <button class="continue" onclick={() => go(active + 1)}>
+        <span>↓</span>{active === 0 ? "Scroll to explore" : site.chapters[active + 1]}
+      </button>
+    {/if}
+    <nav aria-label="Chapter progress">
+      <span>{number(active)}</span>
+      {#each site.chapters as label, i (label)}
+        <button
+          aria-label={label}
+          aria-current={active === i ? "step" : undefined}
+          title={label}
+          onpointerdown={startScrub}
+          onpointermove={slide}
+          onclick={(e) => {
+            if (!dragged || !e.detail) go(i);
+            dragged = false;
+          }}
+        >
+          <i style:opacity={0.32 + 0.68 * Math.max(0, 1 - Math.abs(position - i))}></i>
+        </button>
+      {/each}
+      <span>{number(last)}</span>
+    </nav>
+    <div class="stepper">
+      <button aria-label="Previous chapter" disabled={active === 0} onclick={() => go(active - 1)}>
+        ←
+      </button><button
+        aria-label={active === last ? "Back to start" : "Next chapter"}
+        onclick={() => go(active === last ? 0 : active + 1)}
+      >
+        {active === last ? "↑" : "→"}
+      </button>
+    </div>
+  </footer>
+  {#if intro && !quiet && !reduced}
+    <div class="intro" aria-hidden="true"><b>{site.mark}</b></div>
+  {/if}
+  <dialog bind:this={modal} aria-label={menu ? "Chapters" : "All websites"}>
+    <div class="dialogtop">
+      <button
+        onclick={() => {
+          menu = !menu;
+        }}
+      >
+        {menu ? "All sites" : "Chapters"} ↗
+      </button><button onclick={() => modal.close()}>Close ×</button>
+    </div>
+    {#if menu}
+      <div class="choices">
+        <div class="chapters">
+          {#each site.chapters as name, i (name)}
+            <button aria-current={i === active ? "step" : undefined} onclick={() => go(i)}>
+              <small>{number(i)}</small> {name}
+            </button>
+          {/each}
+        </div>
+        <div class="settings">
+          <label>
+            Section transition<select
+              value={cut}
+              onchange={(e) => (choice = e.currentTarget.value as Cut)}
+            >
+              {#each editions as s (s.slug)}
+                <option value={s.cut}>{s.cut}{s.cut === site.cut ? " · original" : ""}</option>
+              {/each}
+            </select>
+          </label>
+          {#if reduced}
+            <p>Reduced motion follows your device.</p>
+          {:else}
+            <label>
+              <input
+                type="checkbox"
+                checked={quiet}
+                onchange={(e) => setMotion(e.currentTarget.checked)}
+              />
+              Reduce motion
+            </label>
+          {/if}
+          <a href={address(next)}>Next site · {next.name} ↗</a>
+        </div>
+      </div>
+    {:else}
+      <h2>All sites</h2>
+      <div class="posters">
+        {#each editions as s (s.slug)}
+          <a
+            href={address(s)}
+            aria-current={s === site ? "page" : undefined}
+            onclick={(event) => {
+              if (s === site) {
+                event.preventDefault();
+                go(0);
+              } else modal.close();
+            }}
+          >
+            <div class={"cover " + s.slug}>
+              {#if s.image}
+                <img src={"/images/" + s.image + ".webp"} alt="" />
+              {:else}
+                <b>{s.mark}</b>
+              {/if}
+            </div>
+            <strong>{s.name}</strong><small>{s.subject}</small>
+          </a>
+        {/each}
+      </div>
+    {/if}
+  </dialog>
+</main>

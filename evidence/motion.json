@@ -1,0 +1,258 @@
+{
+  "browser": "159.0.8154.113",
+  "results": [
+    {
+      "width": 390,
+      "site": "/",
+      "cls": 0.002048010762999195,
+      "pending": 0,
+      "liveGL": 0,
+      "webgl": null,
+      "changed": true
+    },
+    {
+      "width": 1440,
+      "site": "/",
+      "cls": 0.006528391310871057,
+      "pending": 0,
+      "liveGL": 0,
+      "webgl": null,
+      "changed": true
+    },
+    {
+      "width": 768,
+      "site": "/",
+      "cls": 0.005329828709363937,
+      "pending": 0,
+      "liveGL": 0,
+      "webgl": null,
+      "changed": true
+    },
+    {
+      "width": 390,
+      "site": "/sector/",
+      "cls": 0.002048010762999195,
+      "pending": 0,
+      "liveGL": 0,
+      "webgl": null,
+      "changed": true
+    },
+    {
+      "width": 768,
+      "site": "/sector/",
+      "cls": 0.005329828709363937,
+      "pending": 0,
+      "liveGL": 0,
+      "webgl": null,
+      "changed": true
+    },
+    {
+      "width": 1440,
+      "site": "/sector/",
+      "cls": 0.006528391310871057,
+      "pending": 0,
+      "liveGL": 0,
+      "webgl": null,
+      "changed": true
+    },
+    {
+      "width": 390,
+      "site": "/pelagic/",
+      "cls": 0.002048010762999195,
+      "pending": 1,
+      "liveGL": 0,
+      "webgl": null,
+      "changed": true
+    },
+    {
+      "width": 390,
+      "site": "/north/",
+      "cls": 0.002048010762999195,
+      "pending": 0,
+      "liveGL": 0,
+      "webgl": null,
+      "changed": true
+    },
+    {
+      "width": 1440,
+      "site": "/pelagic/",
+      "cls": 0.006528391310871057,
+      "pending": 1,
+      "liveGL": 0,
+      "webgl": null,
+      "changed": true
+    },
+    {
+      "width": 768,
+      "site": "/pelagic/",
+      "cls": 0.005329828709363937,
+      "pending": 1,
+      "liveGL": 0,
+      "webgl": null,
+      "changed": true
+    },
+    {
+      "width": 390,
+      "site": "/offset/",
+      "cls": 0.002048010762999195,
+      "pending": 0,
+      "liveGL": 0,
+      "webgl": null,
+      "changed": true
+    },
+    {
+      "width": 768,
+      "site": "/north/",
+      "cls": 0.005329828709363937,
+      "pending": 0,
+      "liveGL": 0,
+      "webgl": null,
+      "changed": true
+    },
+    {
+      "width": 1440,
+      "site": "/north/",
+      "cls": 0.006528391310871057,
+      "pending": 0,
+      "liveGL": 0,
+      "webgl": null,
+      "changed": true
+    },
+    {
+      "width": 390,
+      "site": "/vesper/",
+      "cls": 0.002048010762999195,
+      "pending": 0,
+      "liveGL": 0,
+      "webgl": null,
+      "changed": true
+    },
+    {
+      "width": 390,
+      "site": "/flux/",
+      "cls": 0.002048010762999195,
+      "pending": 1,
+      "liveGL": 1,
+      "webgl": {
+        "coverage": 1,
+        "levels": 234,
+        "error": 0
+      },
+      "changed": true
+    },
+    {
+      "width": 768,
+      "site": "/offset/",
+      "cls": 0.005329828709363937,
+      "pending": 0,
+      "liveGL": 0,
+      "webgl": null,
+      "changed": true
+    },
+    {
+      "width": 1440,
+      "site": "/offset/",
+      "cls": 0.006528391310871057,
+      "pending": 0,
+      "liveGL": 0,
+      "webgl": null,
+      "changed": true
+    },
+    {
+      "width": 390,
+      "site": "/pace/",
+      "cls": 0.002048010762999195,
+      "pending": 0,
+      "liveGL": 0,
+      "webgl": null,
+      "changed": true
+    },
+    {
+      "width": 1440,
+      "site": "/vesper/",
+      "cls": 0.006528391310871057,
+      "pending": 0,
+      "liveGL": 0,
+      "webgl": null,
+      "changed": true
+    },
+    {
+      "width": 768,
+      "site": "/vesper/",
+      "cls": 0.005329828709363937,
+      "pending": 0,
+      "liveGL": 0,
+      "webgl": null,
+      "changed": true
+    },
+    {
+      "width": 390,
+      "site": "/",
+      "cls": 0.002048010762999195,
+      "pending": 0,
+      "liveGL": 0,
+      "webgl": null
+    },
+    {
+      "width": 1440,
+      "site": "/flux/",
+      "cls": 0.006528391310871057,
+      "pending": 1,
+      "liveGL": 1,
+      "webgl": {
+        "coverage": 1,
+        "levels": 237,
+        "error": 0
+      },
+      "changed": true
+    },
+    {
+      "width": 768,
+      "site": "/flux/",
+      "cls": 0.005329828709363937,
+      "pending": 1,
+      "liveGL": 1,
+      "webgl": {
+        "coverage": 1,
+        "levels": 234,
+        "error": 0
+      },
+      "changed": true
+    },
+    {
+      "width": 1440,
+      "site": "/pace/",
+      "cls": 0.006528391310871057,
+      "pending": 0,
+      "liveGL": 0,
+      "webgl": null,
+      "changed": true
+    },
+    {
+      "width": 768,
+      "site": "/pace/",
+      "cls": 0.005329828709363937,
+      "pending": 0,
+      "liveGL": 0,
+      "webgl": null,
+      "changed": true
+    },
+    {
+      "width": 1440,
+      "site": "/",
+      "cls": 0.006528391310871057,
+      "pending": 0,
+      "liveGL": 0,
+      "webgl": null
+    },
+    {
+      "width": 768,
+      "site": "/",
+      "cls": 0.005329828709363937,
+      "pending": 0,
+      "liveGL": 0,
+      "webgl": null
+    }
+  ],
+  "errors": []
+}

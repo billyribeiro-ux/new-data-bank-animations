@@ -1,0 +1,181 @@
+{
+  "runDate": "2026-12-24",
+  "environment": "Chrome, local static preview, emulated viewport sizes",
+  "layouts": [
+    {
+      "width": 390,
+      "height": 844,
+      "sites": 8,
+      "chapters": 40,
+      "wrongScrollIndex": 0,
+      "maxHorizontalOverflow": 0,
+      "activeControlsUnder44px": 0,
+      "outOfBoundsTextOrControls": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "sites": 8,
+      "chapters": 40,
+      "wrongScrollIndex": 0,
+      "maxHorizontalOverflow": 0,
+      "activeControlsUnder44px": 0,
+      "outOfBoundsTextOrControls": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "sites": 8,
+      "chapters": 40,
+      "wrongScrollIndex": 0,
+      "maxHorizontalOverflow": 0,
+      "activeControlsUnder44px": 0,
+      "outOfBoundsTextOrControls": []
+    }
+  ],
+  "input": "390px touch swipes and 1440px wheel, forwards and backwards, plus cut selection, chapter picker, End and Home",
+  "journeys": {
+    "report": [
+      {
+        "width": 1440,
+        "slug": "",
+        "cut": "Aperture"
+      },
+      {
+        "width": 390,
+        "slug": "",
+        "cut": "Aperture"
+      },
+      {
+        "width": 1440,
+        "slug": "sector",
+        "cut": "Overtake"
+      },
+      {
+        "width": 390,
+        "slug": "sector",
+        "cut": "Overtake"
+      },
+      {
+        "width": 1440,
+        "slug": "pelagic",
+        "cut": "Dive"
+      },
+      {
+        "width": 390,
+        "slug": "pelagic",
+        "cut": "Dive"
+      },
+      {
+        "width": 1440,
+        "slug": "north",
+        "cut": "Traverse"
+      },
+      {
+        "width": 1440,
+        "slug": "offset",
+        "cut": "Press"
+      },
+      {
+        "width": 390,
+        "slug": "north",
+        "cut": "Traverse"
+      },
+      {
+        "width": 1440,
+        "slug": "vesper",
+        "cut": "Leaves"
+      },
+      {
+        "width": 390,
+        "slug": "offset",
+        "cut": "Press"
+      },
+      {
+        "width": 1440,
+        "slug": "flux",
+        "cut": "Orbit"
+      },
+      {
+        "width": 390,
+        "slug": "vesper",
+        "cut": "Leaves"
+      },
+      {
+        "width": 1440,
+        "slug": "pace",
+        "cut": "Stack"
+      },
+      {
+        "width": 390,
+        "slug": "flux",
+        "cut": "Orbit"
+      },
+      {
+        "width": 390,
+        "slug": "pace",
+        "cut": "Stack"
+      }
+    ],
+    "errors": []
+  },
+  "downloadsInBytes": {
+    "results": [
+      ["casa-lume.txt", 197],
+      ["sector27.ics", 236],
+      ["pelagic.txt", 125],
+      ["northline.txt", 554],
+      ["offset-brief.txt", 135],
+      ["vesper-selection.txt", 154],
+      ["flux-4.png", 494330],
+      ["pace-Madeira.csv", 312]
+    ],
+    "errors": []
+  },
+  "svelteAutofixer": {
+    "src/lib/Panel.svelte": {
+      "issues": 0,
+      "suggestions": 0
+    },
+    "src/lib/Stage.svelte": {
+      "issues": 0,
+      "suggestions": 2
+    },
+    "src/routes/[[edition]]/+page.svelte": {
+      "issues": 0,
+      "suggestions": 0
+    },
+    "scenes/Agency.svelte": {
+      "issues": 0,
+      "suggestions": 0
+    },
+    "scenes/Alpine.svelte": {
+      "issues": 0,
+      "suggestions": 0
+    },
+    "scenes/Driver.svelte": {
+      "issues": 0,
+      "suggestions": 0
+    },
+    "scenes/House.svelte": {
+      "issues": 0,
+      "suggestions": 0
+    },
+    "scenes/Light.svelte": {
+      "issues": 0,
+      "suggestions": 1
+    },
+    "scenes/Ocean.svelte": {
+      "issues": 0,
+      "suggestions": 1
+    },
+    "scenes/Perfume.svelte": {
+      "issues": 0,
+      "suggestions": 0
+    },
+    "scenes/Savings.svelte": {
+      "issues": 0,
+      "suggestions": 0
+    }
+  }
+}
