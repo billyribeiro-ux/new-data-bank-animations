@@ -1,4 +1,5 @@
 <script lang="ts">
+  import "../../transitions/lettering.css";
   import { cruise, glide } from "../../transitions/stage";
   import { onMount, setContext, type Snippet } from "svelte";
   import { editions, address, number, type Cut, type Edition } from "./catalog";
@@ -6,6 +7,34 @@
     $props();
   let position = $state(0);
   let choice = $state<Cut>();
+  const lettering = [
+    "Original",
+    "Curtain",
+    "Split",
+    "Press",
+    "Hinge",
+    "Rail",
+    "Billboard",
+    "Swing",
+    "Rush",
+    "Spectrum",
+    "Echo",
+    "Focus",
+    "Lift",
+    "Iris",
+    "Squeeze",
+    "Zoom",
+    "Diagonal",
+  ];
+  let treatment = $state("Original");
+  function chooseType(value: string) {
+    treatment = value;
+    try {
+      sessionStorage.setItem("stage:lettering", value);
+    } catch {
+      /* In-memory selection only. */
+    }
+  }
   const cut = $derived(choice ?? site.cut);
   const active = $derived(Math.round(position));
   const last = $derived(site.chapters.length - 1);
@@ -195,6 +224,8 @@
     preference();
     try {
       quiet = sessionStorage.getItem("stage:quiet") === "true";
+      const savedType = sessionStorage.getItem("stage:lettering");
+      if (savedType && lettering.includes(savedType)) treatment = savedType;
     } catch {
       /* Respect device settings. */
     }
@@ -244,6 +275,7 @@
 </div>
 <main
   class={["stage", site.slug || "house", { quiet: reduced || quiet }]}
+  data-type={treatment}
   style:--accent={site.color}
   style:--ink={site.ink}
   style:--mx={hoverX}
@@ -310,7 +342,11 @@
         }}
       >
         {menu ? "All sites" : "Chapters"} ↗
-      </button><button onclick={() => modal.close()}>Close ×</button>
+      </button><a class="library-link" href="/motion/">Motion library ↗</a><button
+        onclick={() => modal.close()}
+      >
+        Close ×
+      </button>
     </div>
     {#if menu}
       <div class="choices">
@@ -330,6 +366,14 @@
               {#each editions as s (s.slug)}
                 <option value={s.cut}>{s.cut}{s.cut === site.cut ? " · original" : ""}</option>
               {/each}
+            </select>
+          </label>
+          <label>
+            Heading motion<select
+              value={treatment}
+              onchange={(e) => chooseType(e.currentTarget.value)}
+            >
+              {#each lettering as name (name)}<option value={name}>{name}</option>{/each}
             </select>
           </label>
           {#if reduced}

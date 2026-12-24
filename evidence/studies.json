@@ -1,0 +1,31 @@
+{
+  "browser": "159.0.8154.113",
+  "frames": [0.12, 0.41, 0.77, 0.12],
+  "summary": [
+    {
+      "width": 390,
+      "studies": 96,
+      "moved": 96,
+      "reversed": 96,
+      "blank": [],
+      "layoutIssues": []
+    },
+    {
+      "width": 768,
+      "studies": 96,
+      "moved": 96,
+      "reversed": 96,
+      "blank": [],
+      "layoutIssues": []
+    },
+    {
+      "width": 1440,
+      "studies": 96,
+      "moved": 96,
+      "reversed": 96,
+      "blank": [],
+      "layoutIssues": []
+    }
+  ],
+  "errors": []
+}

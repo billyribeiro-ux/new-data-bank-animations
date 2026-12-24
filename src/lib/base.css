@@ -362,6 +362,10 @@ input[type="search"] {
     gap: 7px;
   }
 }
+.library-link {
+  color: #d7fb91;
+  font-size: clamp(13px, 1.22vw, 24px);
+}
 .dialogtop {
   background: #171816;
   position: sticky;

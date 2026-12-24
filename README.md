@@ -2,6 +2,18 @@
 
 32 prerendered SvelteKit sites share 32 interchangeable scroll transitions. The eight originals have five chapters each. Every subsequent site has nine, including its own footer. The 256 chapters include interactive editing steps and result screens. Each row of the filmstrips follows a single journey.
 
+## Motion library
+
+[Open the local player](http://127.0.0.1:4480/motion/) for 96 standalone studies in 12 groups. These are counted separately from the site chapters. Scroll to scrub forward and back, press ← or → to change studies, Space to play or pause, and I to search the index. The star saves a favorite in this browser. Adjust lets you edit text in 56 studies, try palettes, save a still as PNG or copy a link to the current frame. Shared text lives in the link. Recipients need access to the same server.
+
+Explore [opposing headlines](http://127.0.0.1:4480/motion/#counterflow), [guided reading](http://127.0.0.1:4480/motion/#reading-light), [type on a curve](http://127.0.0.1:4480/motion/#sine-ribbon), [variable type](http://127.0.0.1:4480/motion/#weight-wave), [photographic lettering](http://127.0.0.1:4480/motion/#film-inside-letters), [pressure strokes](http://127.0.0.1:4480/motion/#pressure-trail) and [Voronoi cells](http://127.0.0.1:4480/motion/#voronoi-glass).
+
+In any of the sites, open **Menu → Heading motion** to combine one of 16 heading treatments with your chosen section transition. Original restores the site's typography. Reduced motion bypasses the animated headings.
+
+For reuse, look up a study in `src/lib/motion/catalog.ts`. In the browser, load the fonts as in `src/routes/motion/+page.svelte`, import `prepare` and `draw` from `#lib/motion/render`, await `prepare(study.id)` and call `draw(canvas, study, progress, phrase, palette)` with progress from 0 to 1. The optional palette defaults to the study's own colors. Run `node evidence/studies.mjs` against the local preview on port 4480 to check frame changes, reversibility and layout at three sizes.
+
+![Frames from the 96 motion studies](evidence/motion-index.jpg)
+
 ## Originals
 
 ![Casa Lume, Sector 27, Pelagic and Northline](evidence/sheet1440-3.jpg)
