@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-24",
+  "site": "Casa Lume",
+  "viewport": [1440, 900],
+  "method": "Chrome with automated inputs. Measured chapter progress from the first panel's offset on each animation frame. Wheel = 112px, keyboard = ArrowUp, simulated trackpad = 20 wheel deltas from 1 to 70px. Reversal = 140px forward then 115px back after 800ms.",
+  "baseline": "08e5ad0",
+  "samples": {
+    "before": {
+      "wheel": {
+        "middle80PercentMs": 350,
+        "timeTo99_9PercentMs": 1203,
+        "largestFrameStep": 0.10368188101991838
+      },
+      "back": {
+        "middle80PercentMs": 300,
+        "timeTo99_9PercentMs": 945,
+        "largestFrameStep": 0.1163583781617229
+      },
+      "trackpad": {
+        "middle80PercentMs": 834,
+        "timeTo99_9PercentMs": 1731,
+        "largestFrameStep": 0.03929932020493354
+      },
+      "reversal": {
+        "peakProgress": 0.9885201756719317,
+        "returnedToStart": true
+      }
+    },
+    "after": {
+      "wheel": {
+        "middle80PercentMs": 1266,
+        "timeTo99_9PercentMs": 2011,
+        "largestFrameStep": 0.010751569238444447
+      },
+      "back": {
+        "middle80PercentMs": 1267,
+        "timeTo99_9PercentMs": 1945,
+        "largestFrameStep": 0.01075198967808777
+      },
+      "trackpad": {
+        "middle80PercentMs": 1250,
+        "timeTo99_9PercentMs": 2061,
+        "largestFrameStep": 0.010751720470841386
+      },
+      "reversal": {
+        "peakProgress": 0.4720547987434108,
+        "returnedToStart": true
+      }
+    }
+  }
+}

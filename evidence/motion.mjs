@@ -71,6 +71,9 @@ async function run(width, height) {
       }
       return {
         site: location.pathname,
+        initialProgress: Math.abs(
+          Number(document.querySelector(".panel").style.getPropertyValue("--offset")),
+        ),
         cls: window.stats.cls,
         pending: window.stats.pending.size,
         liveGL: window.stats.gl.filter((gl) => !gl.isContextLost()).length,
@@ -82,9 +85,11 @@ async function run(width, height) {
     if (i === 8) break;
     const before = await page.screenshot();
     await page.keyboard.press("ArrowDown");
-    await page.waitForTimeout(165);
+    await page.waitForTimeout(825);
     const middle = await page.screenshot();
-    await page.waitForTimeout(850);
+    await page.waitForFunction(
+      () => document.querySelectorAll(".panel")[1]?.style.getPropertyValue("--offset") === "0",
+    );
     const end = await page.screenshot();
     row.changed = !before.equals(middle) && !end.equals(middle) && !before.equals(end);
   }
@@ -103,6 +108,7 @@ fs.writeFileSync(
 assert.equal(results.filter((s) => s.changed).length, 24);
 assert.equal(errors.length, 0);
 for (const s of results) {
+  assert.equal(s.initialProgress, 0);
   assert.ok(s.cls <= 0.05);
   assert.ok(s.pending <= Number(["/pelagic/", "/flux/"].includes(s.site)));
   assert.equal(s.liveGL, Number(s.site === "/flux/"));

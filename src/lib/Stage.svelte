@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { cruise, glide } from "../../transitions/stage";
   import { onMount, setContext, type Snippet } from "svelte";
   import { editions, address, number, type Cut, type Edition } from "./catalog";
   let { site, children }: { site: Edition; children: Snippet<[number, (i: number) => void]> } =
@@ -31,6 +32,8 @@
   let dragged = false;
   let raf = 0;
   let prevTime = 0;
+  let velocity = 0;
+  let limit = cruise;
   let hoverX = $state(0);
   let hoverY = $state(0);
   const pale = $derived(
@@ -58,20 +61,31 @@
     return track.offsetHeight / (last + 1);
   }
   function render(time: number) {
-    const dt = Math.max(1, Math.min(48, time - prevTime));
+    const dt = time - prevTime;
     prevTime = time;
-    const gap = target - position;
-    if (reduced || quiet || Math.abs(gap) < 0.001) {
+    if (reduced || quiet || scrub?.moved) {
       position = target;
+      velocity = 0;
       raf = 0;
-    } else {
-      position += gap * (1 - Math.exp(-dt / 135));
-      raf = requestAnimationFrame(render);
+      return;
     }
+    // When the user scrolls back during a glide, brake immediately even if
+    // the native scrollbar has already reached the next chapter.
+    const delta = target - resting;
+    const reversing =
+      Math.abs(delta) > 0.055 && Math.abs(delta) < 1 && delta * (target - position) < 0;
+    const destination = reversing ? resting + Math.sign(delta) : target;
+    const frame = glide(position, velocity, destination, dt, limit);
+    position = Math.max(0, Math.min(last, frame.position));
+    velocity = frame.velocity;
+    raf = position === destination && !velocity ? 0 : requestAnimationFrame(render);
   }
   function measure() {
     target = Math.min(last, Math.max(0, window.scrollY / height()));
-    if (!raf) raf = requestAnimationFrame(render);
+    if (!raf) {
+      prevTime = performance.now();
+      raf = requestAnimationFrame(render);
+    }
   }
   // Native scroll stays in charge until the gesture ends. One small wheel notch
   // then finishes its cut instead of bouncing back to the previous chapter.
@@ -86,11 +100,14 @@
   }
   function schedule() {
     clearTimeout(settleTimer);
-    settleTimer = window.setTimeout(settle, 235);
+    settleTimer = window.setTimeout(settle, 165);
   }
   function scroll() {
     measure();
-    if (Math.abs(target - resting) > 0.001) schedule();
+    if (Math.abs(target - resting) > 0.001) {
+      limit = cruise;
+      schedule();
+    }
   }
   function startScrub(e: PointerEvent & { currentTarget: HTMLButtonElement }) {
     dragged = false;
@@ -118,6 +135,8 @@
   function go(index: number) {
     clearTimeout(settleTimer);
     resting = Math.min(last, Math.max(index, 0));
+    // Keep long menu jumps proportional without queuing several full glides.
+    limit = cruise * Math.max(1, Math.abs(resting - position));
     if (modal.open) modal.close();
     window.scrollTo({ top: resting * height(), behavior: "instant" });
     measure();
@@ -180,12 +199,18 @@
       width = innerWidth;
     }
     window.addEventListener("resize", resize);
-    measure();
-    resting = Math.round(target);
+    // Kit restores the new route's scroll position after the component mounts.
+    // Read it at the first paint to avoid gliding from the previous site's chapter.
+    const initialFrame = requestAnimationFrame(() => {
+      measure();
+      resting = Math.round(target);
+      position = target;
+    });
     const timer = setTimeout(() => {
       intro = false;
     }, 790);
     return () => {
+      cancelAnimationFrame(initialFrame);
       clearTimeout(timer);
       pref.removeEventListener("change", preference);
       clearTimeout(settleTimer);

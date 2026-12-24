@@ -2,6 +2,27 @@ import type { Cut } from "#lib/catalog.ts";
 export const clamp = (p: number) => Math.max(0, Math.min(1, p));
 const smooth = (x: number) => x * x * (3 - 2 * x);
 
+// All rates are in chapters per second. Ease velocity toward a bounded
+// cruise speed and start braking as the destination approaches.
+export const cruise = 0.64;
+export function glide(
+  position: number,
+  velocity: number,
+  target: number,
+  elapsedMs: number,
+  limit = cruise,
+) {
+  const dt = Math.min(48, Math.max(0, elapsedMs)) / 1000;
+  const gap = target - position;
+  const desired = Math.sign(gap) * Math.min(limit, Math.abs(gap) / 0.255);
+  const next = velocity + (desired - velocity) * -Math.expm1(-dt / 0.083);
+  const step = (velocity + next) * 0.5 * dt;
+  if (Math.abs(gap) < 0.0005 || (step * gap > 0 && Math.abs(step) >= Math.abs(gap))) {
+    return { position: target, velocity: 0 };
+  }
+  return { position: position + step, velocity: next };
+}
+
 // Progress is continuous in both directions. Each incoming section covers the previous one.
 export function compose(cut: Cut, offset: number, reduced: boolean) {
   const near = Math.abs(offset);
