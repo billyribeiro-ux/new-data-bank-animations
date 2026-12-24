@@ -22,6 +22,15 @@
   }
   let modal: HTMLDialogElement;
   let menu = $state(false);
+  let query = $state("");
+  const matches = $derived(
+    editions.filter((s) =>
+      [s.name, s.subject, s.cut, "method" in s ? s.method + " " + s.family : "Originals"]
+        .join(" ")
+        .toLowerCase()
+        .includes(query.toLowerCase().trim()),
+    ),
+  );
   let track: HTMLDivElement;
   let intro = $state(true);
   let target = 0;
@@ -143,6 +152,8 @@
   }
   function open(picker: boolean) {
     if (!modal.open) go(Math.round(position));
+    query = "";
+    modal.scrollTop = 0;
     menu = !picker;
     if (!modal.open) modal.showModal();
   }
@@ -293,6 +304,8 @@
     <div class="dialogtop">
       <button
         onclick={() => {
+          modal.scrollTop = 0;
+          query = "";
           menu = !menu;
         }}
       >
@@ -335,9 +348,25 @@
         </div>
       </div>
     {:else}
-      <h2>All sites</h2>
+      <div class="index-heading">
+        <h2>All sites <sup>{matches.length}</sup></h2>
+        <input
+          aria-label="Find a website or technique"
+          type="search"
+          placeholder="Search a niche, cut or library"
+          bind:value={query}
+        />
+      </div>
+      <div class="tabs filters" aria-label="Browse by collection">
+        {#each ["", "Originals", "Editorial", "Studios", "Tools"] as group (group)}
+          <button aria-pressed={query === group} onclick={() => (query = group)}>
+            {group || "All"}
+          </button>
+        {/each}
+      </div>
+      {#if !matches.length}<p>No results. Try “3D”, “tea” or “SVG”.</p>{/if}
       <div class="posters">
-        {#each editions as s (s.slug)}
+        {#each matches as s (s.slug)}
           <a
             href={address(s)}
             aria-current={s === site ? "page" : undefined}
@@ -348,14 +377,18 @@
               } else modal.close();
             }}
           >
-            <div class={"cover " + s.slug}>
+            <div class={"cover " + s.slug} style:--tile={s.color} style:--tone={s.ink}>
               {#if s.image}
-                <img src={"/images/" + s.image + ".webp"} alt="" />
+                <img loading="lazy" src={"/images/" + s.image + ".webp"} alt="" />
+              {:else if "family" in s}
+                <img loading="lazy" src={"/images/" + s.slug + "-tile.webp"} alt="" />
               {:else}
                 <b>{s.mark}</b>
               {/if}
             </div>
-            <strong>{s.name}</strong><small>{s.subject}</small>
+            <strong>{s.name}</strong><small>{s.subject} · {s.chapters.length} scenes</small><small>
+              {"method" in s ? s.method : s.cut}
+            </small>
           </a>
         {/each}
       </div>

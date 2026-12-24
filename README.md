@@ -1,6 +1,8 @@
 # Sakae motion editions
 
-Eight original, prerendered SvelteKit sites share a reversible scroll controller. Each row below shows one journey from its first frame through its final action.
+32 prerendered SvelteKit sites share 32 interchangeable scroll transitions. The eight originals have five chapters each. Every subsequent site has nine, including its own footer. The 256 chapters include interactive editing steps and result screens. Each row of the filmstrips follows a single journey.
+
+## Originals
 
 ![Casa Lume, Sector 27, Pelagic and Northline](evidence/sheet1440-3.jpg)
 ![Offset, Vesper, Flux Lab and Pace](evidence/sheet1440-7.jpg)
@@ -16,6 +18,54 @@ Eight original, prerendered SvelteKit sites share a reversible scroll controller
 | Flux Lab  | /flux/    | Orbit              | Render a WebGL 2 sculpture as PNG    |
 | Pace      | /pace/    | Stack              | Export a savings schedule as CSV     |
 
+## Editorial
+
+![Kiri, Dar Sol, Rivet, Break](evidence/all-1440-11.jpg)
+![Oma, Loom, Yori, Grove](evidence/all-1440-15.jpg)
+
+| Site    | Path       | Niche               | Transition | Technique           | Result        |
+| ------- | ---------- | ------------------- | ---------- | ------------------- | ------------- |
+| Kiri    | /kiri/     | Charcoal dining     | Ember      | Light & shadow      | Dinner card   |
+| Dar Sol | /dune/     | Desert retreat      | Portico    | Arch masks          | Stay plan     |
+| Rivet   | /rivet/    | Performance cycling | Torque     | Wheel rotation      | Build sheet   |
+| Break   | /breakers/ | Surf film festival  | Swell      | Wave clipping       | Festival pass |
+| Oma     | /clay/     | Studio ceramics     | Kiln       | Rotating still life | Object list   |
+| Loom    | /loom/     | Fashion runway      | Pleat      | Fabric folds        | Fitting notes |
+| Yori    | /leaf/     | Tea house           | Steep      | Circular masks      | Brew card     |
+| Grove   | /grove/    | Forest conservation | Canopy     | Branch reveals      | Field kit     |
+
+## Studios
+
+![Aphelion, Plume, Jolt, Bop](evidence/all-1440-19.jpg)
+![Tint, Petal, Trace, Phosphor](evidence/all-1440-23.jpg)
+
+| Site     | Path       | Niche                  | Transition | Technique             | Result     |
+| -------- | ---------- | ---------------------- | ---------- | --------------------- | ---------- |
+| Aphelion | /orbitals/ | Astronomy lab          | Eclipse    | Three.js · 3D         | Render     |
+| Plume    | /plume/    | Generative terrain     | Strata     | Simplex noise         | Print      |
+| Jolt     | /kinetic/  | Kinetic typography     | Stamp      | GSAP · type           | Type proof |
+| Bop      | /matter/   | Physics playground     | Bounce     | Matter.js · physics   | Snapshot   |
+| Tint     | /tint/     | Colour design          | Prism      | Chroma.js · Lab       | Palette    |
+| Petal    | /petal/    | Botanical illustration | Bloom      | Polar curves          | Specimen   |
+| Trace    | /trace/    | Geometric drawing      | Weave      | Parametric paths      | Plot       |
+| Phosphor | /signal/   | Visual synthesizer     | Scan       | Canvas · interference | Capture    |
+
+## Tools
+
+![Gridline, Loopway, Parcel, Tempo](evidence/all-1440-27.jpg)
+![Relay, Five, Patch, Folio](evidence/all-1440-31.jpg)
+
+| Site     | Path        | Niche                  | Transition | Technique         | Result       |
+| -------- | ----------- | ---------------------- | ---------- | ----------------- | ------------ |
+| Gridline | /gridline/  | Energy planning        | Meter      | D3 · power curves | Forecast     |
+| Loopway  | /metro/     | Rail journeys          | Tunnel     | SVG route drawing | Ticket       |
+| Parcel   | /parcel/    | Packaging design       | Unpack     | CSS 3D folding    | Cut sheet    |
+| Tempo    | /tempo/     | Interval training      | Lap        | SVG timers        | Session      |
+| Relay    | /desk/      | Project planning       | Shuffle    | Svelte FLIP       | Sprint plan  |
+| Five     | /courts/    | Basketball tactics     | Baseline   | SVG play paths    | Play card    |
+| Patch    | /garden/    | Garden design          | Seed       | Grid choreography | Planting map |
+| Folio    | /pressroom/ | Independent publishing | Binding    | CSS page turns    | Print order  |
+
 These fictional experiences run locally in the browser. The forms create files on your device. They never place orders, reserve tickets or transfer funds.
 
 ## Run
@@ -26,13 +76,17 @@ pnpm exec svelte-kit sync
 pnpm exec vp dev
 ```
 
-Open **All sites** to switch worlds. Use a wheel, swipe or arrow keys to change chapters. Drag the timeline on a wide screen to scrub. In **Menu**, choose a different section transition or reduce motion. A system preference for reduced motion takes priority.
+Open **All sites** to switch worlds. Filter by collection or search by name, topic, transition or technique. Try “Three.js”, “SVG” or “physics”. Use a wheel, swipe or arrow keys to change chapters. Drag the timeline on a wide screen to scrub. In **Menu**, choose a different section transition or reduce motion. A system preference for reduced motion takes priority.
 
 ## Reuse
 
 - `src/lib/Stage.svelte` converts native scroll distance into floating-point chapter progress. It owns navigation, settling and keyboard input.
 - `src/lib/Panel.svelte` passes the signed distance from a chapter to `transitions/stage.ts`. A distance of zero means the chapter is centered. A positive distance means it is ahead.
-- Each file under `scenes/` contains a journey. Reuse a section by moving its Panel, styles and state together, assigning its new index and updating the chapter list in `src/lib/catalog.ts`. The route in `src/routes/[[edition]]/` pairs sites and components in catalog order.
+- The original eight journeys are separate components. The newer collections use `scenes/editions.ts` for their routes and chapter order. The route in `src/routes/[[edition]]/` selects the renderer. Add an entry and its settings together.
+- `Editorial.svelte` composes photo spreads from `editorial.ts`. The layout list, image indices, captions and choices are independent. Each choice is carried into the final download.
+- `Studio.svelte` keeps a canvas mounted between edits. `artists.ts` loads the renderer a studio needs and releases resources on exit. The 3D planet has a 2D fallback. Each studio saves a 960 × 960 PNG.
+- `Workshop.svelte` uses `plans.ts` for choices and calculations. `Board.svelte` contains the changing diagrams. All three collections end in `Closing.svelte`, with links back to each chapter.
+- `transitions/collection.ts` adds 24 reversible effects. The tests exercise both travel directions, reduced motion, bounded velocities and reversals.
 
 ## Verify
 
@@ -46,4 +100,6 @@ pnpm exec vp preview --host 127.0.0.1 --port 4480 --strictPort
 
 With Chrome installed and the preview running, run `node evidence/motion.mjs` in another terminal. It records first-transition frame changes, cumulative layout shifts and active animation callbacks and WebGL contexts across site changes. The last sample at each width returns to Casa Lume for the cleanup check.
 
-[Package registry receipts](evidence/stack.json) · [Interaction and layout checks](evidence/verification.json) · [Motion samples](evidence/motion.json)
+Run `node evidence/workflows.mjs` to test the 24 new mobile journeys. The script edits settings, checks text selections or PNG dimensions, then verifies the footer’s return link. Run `node evidence/layouts.mjs` to check the 768 layouts in reduced motion. Chrome viewport simulations do not cover hardware-specific gesture behaviour.
+
+[Downloads](evidence/workflows.json) · [All layouts](evidence/layouts.json) · [Package registry receipts](evidence/stack.json) · [Original eight checks](evidence/verification.json) · [Motion samples](evidence/motion.json)

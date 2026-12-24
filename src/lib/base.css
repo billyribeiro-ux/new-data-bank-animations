@@ -269,7 +269,104 @@ dialog[open] {
     clip-path: inset(0);
   }
 }
+.stage:has(.panel.paper:not([inert])) > :is(header, footer) {
+  color: #16161a;
+}
+.stage:has(.panel.closing:not([inert])) > :is(header, footer) {
+  color: var(--accent);
+}
+.stage:has(.closing) .chapters button {
+  font-size: clamp(23px, min(6.2vw, 5.1dvh), 62px);
+}
+.stage:has(.closing) .choices {
+  padding-top: 1vh;
+}
+.stage:has(.closing) footer nav button {
+  width: clamp(44px, 3.7vw, 72px);
+}
+@media (min-width: 850px) and (max-width: 1024px) {
+  .stage:has(.closing) footer .continue {
+    max-width: 19vw;
+    font-size: 12px;
+  }
+}
+.index-heading {
+  display: flex;
+  gap: 2vh;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 4vh;
+}
+.index-heading h2 {
+  margin: 0;
+}
+.index-heading sup {
+  font: 16px var(--mono);
+}
+input[type="search"] {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #777;
+  font-size: 16px;
+  width: min(100%, 360px);
+  cursor: text;
+}
+.cover {
+  background: var(--tone);
+  color: var(--tile);
+}
+.filters {
+  margin-bottom: 3.5vh;
+}
+.filters button {
+  font-size: clamp(12px, 1vw, 16px);
+  padding: 8px 12px;
+}
+.filters button[aria-pressed="true"] {
+  background: #dafba1;
+  color: #182419;
+}
+@media (max-width: 480px) {
+  .tabs.filters {
+    gap: 4px;
+  }
+  .tabs.filters button {
+    font-size: 12px;
+    padding: 6px;
+  }
+}
+.cover b {
+  font: clamp(52px, 8vw, 180px)/1 Arial;
+}
+.posters small {
+  margin-top: 4px;
+}
+@media (max-width: 840px) {
+  .stage:has(.closing) footer nav button {
+    display: none;
+  }
+  .stage:has(.closing) footer nav span:first-child:after {
+    content: " / ";
+  }
+}
+@media (max-width: 420px) {
+  .brand {
+    font-size: 16px;
+  }
+  .toplinks {
+    gap: 12px;
+  }
+  .sites,
+  .menu {
+    gap: 7px;
+  }
+}
 .dialogtop {
+  background: #171816;
+  position: sticky;
+  top: 0;
+  z-index: 3;
   display: flex;
   justify-content: space-between;
   align-items: center;

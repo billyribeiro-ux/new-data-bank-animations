@@ -1,3 +1,4 @@
+import { additions } from "../../scenes/editions";
 export const editions = [
   {
     slug: "",
@@ -87,6 +88,7 @@ export const editions = [
     cut: "Stack",
     chapters: ["Meet Pace", "Your destination", "The target", "Weekly rhythm", "Your plan"],
   },
+  ...additions,
 ] as const;
 export type Edition = (typeof editions)[number];
 export type Cut = Edition["cut"];

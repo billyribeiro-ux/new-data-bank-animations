@@ -1,3 +1,4 @@
+import { additionalCut } from "./collection";
 import type { Cut } from "#lib/catalog.ts";
 export const clamp = (p: number) => Math.max(0, Math.min(1, p));
 const smooth = (x: number) => x * x * (3 - 2 * x);
@@ -89,5 +90,7 @@ export function compose(cut: Cut, offset: number, reduced: boolean) {
             left * 64 +
             "px 0 0"
         : move("scale(" + (1 - 0.16 * t) + ")") + ";filter:brightness(" + (1 - 0.3 * t) + ")";
+    default:
+      return additionalCut(cut, entering, t);
   }
 }

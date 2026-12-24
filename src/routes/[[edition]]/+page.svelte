@@ -11,6 +11,10 @@
   import Light from "../../../scenes/Light.svelte";
   import Savings from "../../../scenes/Savings.svelte";
   import "#lib/base.css";
+  import Editorial from "../../../scenes/Editorial.svelte";
+  import Studio from "../../../scenes/Studio.svelte";
+  import Workshop from "../../../scenes/Workshop.svelte";
+  import Closing from "../../../scenes/Closing.svelte";
   let switching: ViewTransition | undefined;
   onNavigate((navigation) => {
     switching?.skipTransition();
@@ -42,7 +46,18 @@
 {#key site.slug}
   <Stage {site}>
     {#snippet children(progress, go)}
-      <Story {progress} {go} />
+      {#if "family" in site}
+        {#if site.family === "Editorial"}
+          <Editorial {site} {go} {progress} />
+        {:else if site.family === "Studios"}
+          <Studio {site} {go} {progress} />
+        {:else}
+          <Workshop {site} {go} {progress} />
+        {/if}
+        <Closing {site} {go} />
+      {:else}
+        <Story {progress} {go} />
+      {/if}
     {/snippet}
   </Stage>
 {/key}

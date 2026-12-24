@@ -1,0 +1,36 @@
+{
+  "browser": "159.0.8154.113",
+  "layouts": [
+    {
+      "width": 390,
+      "height": 844,
+      "sites": 32,
+      "chapters": 256,
+      "maxOverflow": 0,
+      "outsideViewport": [],
+      "undersized": [],
+      "collisions": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "sites": 32,
+      "chapters": 256,
+      "maxOverflow": 0,
+      "outsideViewport": [],
+      "undersized": [],
+      "collisions": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "sites": 32,
+      "chapters": 256,
+      "maxOverflow": 0,
+      "outsideViewport": [],
+      "undersized": [],
+      "collisions": []
+    }
+  ],
+  "errors": []
+}
