@@ -4,6 +4,11 @@ import { headlines, characters, reading, paths, variable } from "./headlines";
 import { anatomy, cinema, prepare } from "./print";
 import { drawing, spatial, particles, data } from "./shapes";
 
+import { cut, optical } from "./sections";
+import { journey, verse, matrix } from "./letters";
+import { plot, wire } from "./sculpture";
+import { field, terrain, modular } from "./fields";
+import { atlas } from "./atlas";
 export { prepare };
 const artists = [
   headlines,
@@ -18,6 +23,18 @@ const artists = [
   spatial,
   particles,
   data,
+  cut,
+  journey,
+  verse,
+  matrix,
+  optical,
+  optical,
+  plot,
+  wire,
+  field,
+  terrain,
+  modular,
+  atlas,
 ];
 export function draw(
   canvas: HTMLCanvasElement,
@@ -33,7 +50,14 @@ export function draw(
   } finally {
     c.restore();
   }
-  if (palette >= 0 && (study.group === 6 || study.group === 7)) {
+  if (
+    palette >= 0 &&
+    (study.group === 6 ||
+      study.group === 7 ||
+      study.group === 16 ||
+      study.group === 17 ||
+      study.group === 21)
+  ) {
     c.save();
     c.globalCompositeOperation = "color";
     c.globalAlpha = 0.63;

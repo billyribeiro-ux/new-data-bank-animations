@@ -15,7 +15,7 @@ async function run(width, height) {
     if (r.status() >= 400) errors.push([width, r.url()]);
   });
   await p.goto("http://127.0.0.1:4480/motion/");
-  for (let i = 0; i < 96; i++) {
+  for (let i = 0; i < 1056; i++) {
     if (i) await p.keyboard.press("ArrowRight");
     await p.waitForFunction(
       (n) => document.querySelector("canvas[data-frame]")?.dataset.frame === String(n),
@@ -104,8 +104,8 @@ fs.writeFileSync(
 );
 assert.equal(errors.length, 0);
 for (const s of summary) {
-  assert.equal(s.studies, 96);
-  assert.equal(s.moved, 96);
-  assert.equal(s.reversed, 96);
+  assert.equal(s.studies, 1056);
+  assert.equal(s.moved, 1056);
+  assert.equal(s.reversed, 1056);
   assert.equal(s.blank.length + s.layoutIssues.length, 0);
 }

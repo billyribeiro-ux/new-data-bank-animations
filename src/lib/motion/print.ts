@@ -21,11 +21,17 @@ const pairs = [
   "snow0 snow1",
   "grove0 grove3",
 ];
+function pairFor(id: number) {
+  return pairs[id < 96 ? id - 48 : Math.floor((id - 416) / 8) % pairs.length].split(" ");
+}
+export function cinemaPair(id: number) {
+  return pairFor(id).map((name) => photos.get(name)!);
+}
 export async function prepare(id: number) {
   if (id >= 32 && id < 40 && !font) font = parse(await (await fetch(file)).arrayBuffer());
-  if (id < 48 || id >= 64) return;
+  if ((id < 48 || id >= 64) && (id < 416 || id >= 576)) return;
   await Promise.all(
-    pairs[id - 48].split(" ").map(async (name) => {
+    pairFor(id).map(async (name) => {
       if (photos.has(name)) return;
       const image = new Image();
       image.src = "/images/" + name + ".webp";
@@ -166,7 +172,7 @@ export function anatomy(f: Frame) {
 }
 export function cinema(f: Frame) {
   const { c, id, slot, text, p, q, h, fg, bg, textBox, clip, box, at } = f;
-  const [one, two] = pairs[id - 48].split(" ").map((s) => photos.get(s)!);
+  const [one, two] = cinemaPair(id);
   const draw = (image: HTMLImageElement, zoom = 1, x = 0, y = 0) => {
     const scale = Math.max(1200 / image.width, h / image.height) * zoom;
     const w = scale * image.width,

@@ -1,0 +1,10 @@
+{
+  "frames": [0.11, 0.32, 0.54, 0.71, 0.87],
+  "normalizedText": "MOTION",
+  "palette": 2,
+  "sample": "42 × 24 absolute red-channel differences between successive frames",
+  "distinct": 960,
+  "duplicates": [],
+  "idle": [],
+  "errors": []
+}

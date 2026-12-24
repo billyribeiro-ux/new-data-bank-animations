@@ -55,6 +55,46 @@ try {
   console.log("Shared frame restored, favorite saved, PNG exported");
   await button("Done").click();
   await page.locator(".mast .catalogue").click();
+  const cards = page.locator(".library-grid button");
+  assert.equal(await cards.count(), 24);
+  const checkGrid = async () => {
+    await cards.last().scrollIntoViewIfNeeded();
+    await page.waitForFunction(() =>
+      Array.from(document.querySelectorAll(".library-grid img")).every(
+        (el) => el.complete && el.naturalWidth > 0,
+      ),
+    );
+    const sizes = await cards.evaluateAll(async (els) => {
+      await Promise.all(els.map((el) => el.querySelector("img").decode()));
+      const dialog = els[0].closest("dialog");
+      return [
+        dialog.scrollWidth - dialog.clientWidth,
+        els.every(
+          (el) =>
+            el.querySelector("img").naturalWidth > 0 &&
+            el.getBoundingClientRect().right <= innerWidth + 1,
+        ),
+      ];
+    });
+    assert.deepEqual(sizes, [0, true]);
+  };
+  await checkGrid();
+  await button("More →").first().click();
+  assert.match(await page.locator(".pager span").first().innerText(), /25–48/);
+  await page.getByLabel("Filter techniques").selectOption({ label: "Atlas in motion" });
+  await checkGrid();
+  await page.fill("input[type=search]", "globe");
+  assert.equal(await cards.count(), 8);
+  await cards.first().click();
+  await page.waitForSelector('canvas[data-frame="976"]');
+  await button("Mix").click();
+  await page.waitForSelector('canvas[data-frame="101"]');
+  await page.locator(".mast .catalogue").click();
+  const techniques = page.getByLabel("Filter techniques");
+  await techniques.selectOption({ label: "Same composition" });
+  assert.equal(await cards.count(), 8);
+  assert.ok((await cards.allTextContents()).every((s) => s.includes("Stripes")));
+  await techniques.selectOption({ label: "All techniques" });
   await page.fill("input[type=search]", "OpenType");
   assert.equal(await page.locator(".library-grid button").count(), 8);
   await page.locator(".library-grid button").nth(2).click();

@@ -1,4 +1,5 @@
-export const groups = [
+import { suites, editions, firstEdition } from "./editions";
+const originals = [
   {
     name: "Moving headlines",
     tool: "Canvas 2D",
@@ -84,53 +85,65 @@ export const groups = [
     copy: "RANK|YEAR|TIDE|COUNT|RPM|CHANGE|RADAR|TOTAL",
   },
 ];
-export const studies = groups.flatMap(({ name, titles, tool, copy }, group) =>
-  titles.split("|").map((title, slot) => {
-    const id = group * 8 + slot;
-    const library =
-      group === 8
-        ? [
-            "Flubber",
-            "Flubber",
-            "Perfect Freehand",
-            "Perfect Freehand",
-            "Rough.js",
-            "Rough.js",
-            "Canvas 2D",
-            "Canvas 2D",
-          ][slot]
-        : group === 10
+export const groups = [...originals, ...suites];
+export const studies = originals
+  .flatMap(({ name, titles, tool, copy }, group) =>
+    titles.split("|").map((title, slot) => {
+      const id = group * 8 + slot;
+      const library =
+        group === 8
           ? [
-              "D3 force",
-              "D3 force",
-              "D3 Delaunay",
-              "D3 Delaunay",
-              "Canvas 2D",
-              "Simplex noise",
+              "Flubber",
+              "Flubber",
+              "Perfect Freehand",
+              "Perfect Freehand",
+              "Rough.js",
+              "Rough.js",
               "Canvas 2D",
               "Canvas 2D",
             ][slot]
-          : tool;
-    return {
-      id,
-      group,
-      slot,
-      title,
-      category: name,
-      library,
-      copy: copy.split("|")[slot],
-      key: title.toLowerCase().replaceAll(" ", "-"),
-    };
-  }),
-);
+          : group === 10
+            ? [
+                "D3 force",
+                "D3 force",
+                "D3 Delaunay",
+                "D3 Delaunay",
+                "Canvas 2D",
+                "Simplex noise",
+                "Canvas 2D",
+                "Canvas 2D",
+              ][slot]
+            : tool;
+      return {
+        id,
+        group,
+        slot,
+        title,
+        category: name,
+        library,
+        copy: copy.split("|")[slot],
+        key: title.toLowerCase().replaceAll(" ", "-"),
+      };
+    }),
+  )
+  .concat(editions);
 export type Study = (typeof studies)[number];
 export function serial(i: number) {
   return String(i + 1).padStart(2, "0");
 }
 export function match(item: Study, query: string) {
-  return (item.title + " " + item.category + " " + item.library + " " + serial(item.id))
+  const data = [item.title, item.category, item.library, serial(item.id), item.key]
+    .join(" ")
+    .toLowerCase();
+  return query
     .toLowerCase()
-    .includes(query.toLowerCase().trim());
+    .trim()
+    .split(/\s+/)
+    .every((part) => {
+      if (part === "new") return item.id >= firstEdition;
+      if (part === "original") return item.id < firstEdition;
+      return data.includes(part);
+    });
 }
 export const stock = [
   ["#ff4e27", "#141310", "#ffecd9"],
@@ -147,5 +160,10 @@ export const stock = [
   ["#224032", "#d9fb79", "#f7dacf"],
 ];
 export function inks(s: Study, palette: number) {
-  return stock[palette >= 0 ? palette : (s.group * 5 + s.slot * 7) % stock.length];
+  return stock[
+    palette >= 0
+      ? palette
+      : (s.group * 5 + s.slot * 7 + (s.id >= 96 ? Math.floor((s.id - 96) / 8) * 5 : 0)) %
+        stock.length
+  ];
 }

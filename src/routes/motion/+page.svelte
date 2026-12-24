@@ -3,6 +3,7 @@
   import { goto } from "$app/navigation";
   import { page } from "$app/state";
   import { studies, groups, stock, inks, serial, match } from "#lib/motion/catalog";
+  import { limitText, firstEdition } from "#lib/motion/editions";
   import "#lib/base.css";
   import "@fontsource-variable/roboto-flex";
   import "./gallery.css";
@@ -27,16 +28,26 @@
     phrases = $state<Record<number, string>>({});
   let notice = $state("");
   const item = $derived(studies[index]);
-  const editable = $derived(index < 56);
+  const editable = $derived(limitText(item.group));
+  const max = studies.length;
+  // A stride coprime to the library size visits each study exactly once.
+  const mixed = studies.map((_, i) => studies[(firstEdition + i * 181) % max]);
+  let offset = $state(0);
+  const pageSize = 24;
   const filtered = $derived(
-    studies.filter(
+    (group === -1 && !onlySaved && !search ? mixed : studies).filter(
       (s) =>
         (!onlySaved || saved.includes(s.id)) &&
-        (group === -1 || group === s.group) &&
+        (group === -1 ||
+          group === s.group ||
+          (group === -2 && Math.floor(index / 8) === Math.floor(s.id / 8))) &&
         match(s, search),
     ),
   );
-  const max = studies.length;
+  function goPage(n: number) {
+    offset = n;
+    panel.scrollTop = 0;
+  }
   let engine: typeof import("#lib/motion/render") | undefined;
   let direction = 1,
     target = 0,
@@ -189,6 +200,7 @@
     wasPlaying = playing;
     playing = false;
     search = "";
+    offset = 0;
     settings = edit;
     group = -1;
     onlySaved = false;
@@ -233,6 +245,7 @@
     if (e.key === "ArrowRight" || e.key === "PageDown") void loadStudy(index + 1);
     else if (e.key === "ArrowLeft" || e.key === "PageUp") void loadStudy(index - 1);
     else if (e.key === " " && !(e.target instanceof HTMLButtonElement)) toggle();
+    else if (e.key.toLowerCase() === "m") void loadStudy(index + 181);
     else if (e.key.toLowerCase() === "i") open(false);
     else return;
     e.preventDefault();
@@ -270,11 +283,8 @@
     if (initial >= 0) {
       const tint = Number(options.get("palette"));
       if (options.has("palette") && Number.isInteger(tint) && stock[tint]) palette = tint;
-      if (initial < 56)
-        phrases[initial] = (options.get("text") || "").slice(
-          0,
-          studies[initial].group === 2 ? 90 : 14,
-        );
+      if (limitText(studies[initial].group))
+        phrases[initial] = (options.get("text") || "").slice(0, limitText(studies[initial].group));
       const speed = Number(options.get("rate"));
       if ([0.5, 1, 1.5, 2].includes(speed)) rate = speed;
     }
@@ -321,7 +331,11 @@
   <title>{item.title} · Sakae Motion Library</title>
   <meta
     name="description"
-    content="Scroll through 96 reversible motion studies. Edit text, compare techniques and save a frame."
+    content={
+      "Scroll through " +
+      max +
+      " reversible motion studies. Edit text, compare techniques and save a frame."
+    }
   />
 </svelte:head>
 <svelte:window onkeydown={key} />
@@ -378,6 +392,9 @@
         {saved.includes(index) ? "★" : "☆"}
       </button>
       <button class="edit" onclick={() => open(true)}>Adjust</button>
+      <button class="mix" title="Mix studies (M)" onclick={() => void loadStudy(index + 181)}>
+        Mix
+      </button>
       <button class="arrow" aria-label="Previous study" onclick={() => void loadStudy(index - 1)}>
         ←
       </button>
@@ -426,7 +443,7 @@
           <label>
             Sample text<input
               type="text"
-              maxlength={item.group === 2 ? 90 : 14}
+              maxlength={editable}
               placeholder={item.copy}
               value={phrases[index] ?? ""}
               oninput={(e) => {
@@ -486,25 +503,58 @@
           type="search"
           placeholder="Search names and libraries"
           aria-label="Search studies"
+          oninput={() => (offset = 0)}
           bind:value={search}
         />
-        <select aria-label="Filter techniques" bind:value={group}>
+        <select aria-label="Filter techniques" onchange={() => (offset = 0)} bind:value={group}>
           <option value={-1}>All techniques</option>
+          {#if index >= firstEdition}<option value={-2}>Same composition</option>{/if}
           {#each groups as g, i (g.name)}<option value={i}>{g.name}</option>{/each}
         </select>
-        <button aria-pressed={onlySaved} onclick={() => (onlySaved = !onlySaved)}>
+        <button
+          aria-pressed={onlySaved}
+          onclick={() => {
+            offset = 0;
+            onlySaved = !onlySaved;
+          }}
+        >
           ★ Saved ({saved.length})
         </button>
       </div>
+      {#snippet pages()}
+        <div class="pager">
+          <span aria-live="polite">
+            {filtered.length ? offset + 1 : 0}–{Math.min(offset + pageSize, filtered.length)} /
+            {filtered.length}
+          </span>
+          <button disabled={!offset} onclick={() => goPage(offset - pageSize)}>← Back</button>
+          <button
+            disabled={offset + pageSize >= filtered.length}
+            onclick={() => goPage(offset + pageSize)}
+          >
+            More →
+          </button>
+        </div>
+      {/snippet}
+      {@render pages()}
       <div class="library-grid">
-        {#each filtered as s (s.key)}
+        {#each filtered.slice(offset, offset + pageSize) as s (s.key)}
           <button onclick={() => select(s.id)} aria-current={s.id === index ? "page" : undefined}>
-            <img
-              src={"/motion-index/" + s.key + ".webp"}
-              loading="lazy"
-              alt=""
-              style:background={inks(s, -1)[0]}
-            />
+            <span class="thumb" style:background={inks(s, -1)[0]}>
+              <img
+                class={{ strip: s.id >= firstEdition }}
+                style:transform={
+                  s.id >= firstEdition ? "translateX(" + -12.5 * s.slot + "%)" : undefined
+                }
+                src={
+                  "/motion-index/" +
+                  (s.id < firstEdition ? s.key : "strip-" + Math.floor((s.id - firstEdition) / 8)) +
+                  ".webp"
+                }
+                loading="lazy"
+                alt=""
+              />
+            </span>
             <strong>{serial(s.id)} &nbsp; {s.title}</strong>
             <small>{s.library}</small>
           </button>
@@ -512,6 +562,7 @@
           <p>{onlySaved ? "Star a study to keep it here." : "No matching studies."}</p>
         {/each}
       </div>
+      {#if filtered.length > pageSize}{@render pages()}{/if}
     {/if}
   </dialog>
 </div>

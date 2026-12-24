@@ -287,13 +287,51 @@
   gap: 26px 12px;
 }
 .library-grid button {
+  grid-template-columns: minmax(0, 1fr);
   min-width: 0;
   display: grid;
   gap: 4px;
   text-align: left;
   align-content: start;
 }
+.library button.mix {
+  aspect-ratio: auto;
+  min-width: 54px;
+  font-size: 14px;
+  padding-inline: 12px;
+}
+.library .pager {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 14px 0 22px;
+  font: 12px var(--mono);
+}
+.library .pager span {
+  margin-right: auto;
+}
+.library .pager button {
+  border: 1px solid #19191766;
+  padding: 0 14px;
+  border-radius: 30px;
+}
+.library .pager button:disabled {
+  opacity: 0.38;
+  cursor: default;
+}
 .library-grid img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.library-grid img.strip {
+  width: 800%;
+  max-width: none;
+}
+.library-grid .thumb {
+  display: block;
+  overflow: hidden;
+  min-width: 0;
   width: 100%;
   aspect-ratio: 1.75;
   object-fit: cover;
@@ -319,6 +357,7 @@
   }
   .library .details {
     grid-column: 1;
+    min-width: 0;
   }
   .library .actions {
     grid-column: 2;
@@ -327,6 +366,9 @@
     display: block;
     font-size: inherit;
     margin-left: 2vw;
+  }
+  .library h1 {
+    font-size: clamp(28px, 3.55vw, 76px);
   }
   .library .filterbar input {
     flex: 1;
@@ -354,6 +396,7 @@
   }
   .library .details {
     grid-column: 1;
+    min-width: 0;
   }
   .library .actions {
     grid-column: 2;
@@ -376,10 +419,10 @@
   .library button.catalogue:hover {
     background: var(--red);
   }
-  .library .library-grid button:hover img {
+  .library .library-grid button:hover .thumb {
     transform: translateY(-5px);
   }
-  .library .library-grid img {
+  .library-grid .thumb {
     transition: transform 0.3s;
   }
 }

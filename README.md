@@ -4,7 +4,36 @@
 
 ## Motion library
 
-[Open the local player](http://127.0.0.1:4480/motion/) for 96 standalone studies in 12 groups. These are counted separately from the site chapters. Scroll to scrub forward and back, press ← or → to change studies, Space to play or pause, and I to search the index. The star saves a favorite in this browser. Adjust lets you edit text in 56 studies, try palettes, save a still as PNG or copy a link to the current frame. Shared text lives in the link. Recipients need access to the same server.
+[Open the local player](http://127.0.0.1:4480/motion/) for 1,056 standalone studies in 24 groups. These are counted separately from the site chapters. Scroll to scrub forward and back, press ← or → to change studies, Space to play or pause, and I to search the index. The star saves a favorite in this browser. Adjust lets you edit text in 376 studies, try palettes, save a still as PNG or copy a link to the current frame. Shared text lives in the link. Recipients need access to the same server.
+
+**Mix** or M jumps between families. Index shows 24 previews at a time. Search for `new` to see the 960 additions, or `original` for the first 96. On any new entry choose **Index → All techniques → Same composition** to compare all eight ways it moves.
+
+The expansion combines 12 families × 10 compositions × 8 motion treatments. The 960 entries share rendering code. Each has a stable link and works in both scroll directions. Changing the palette, playback speed or text does not create another entry.
+
+| Group           | First example                                                          | What moves                                                                                          |
+| --------------- | ---------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
+| Type cutting    | [Rays · Refraction](http://127.0.0.1:4480/motion/#rays-refraction)     | Headline sections shift under geometric masks                                                       |
+| Glyph journeys  | [Serpent · Vault](http://127.0.0.1:4480/motion/#serpent-vault)         | Letters rotate along sampled paths                                                                  |
+| Verse in motion | [Sonnet · Spotlight](http://127.0.0.1:4480/motion/#sonnet-spotlight)   | Attention moves from word to word                                                                   |
+| Raster type     | [Pixels · Vortex](http://127.0.0.1:4480/motion/#pixels-vortex)         | Letters dissolve into individual marks                                                              |
+| Photo gates     | [Wedges · Sweep](http://127.0.0.1:4480/motion/#wedges-sweep)           | Apertures reveal a second photograph                                                                |
+| Optical cuts    | [Fluting · Glide](http://127.0.0.1:4480/motion/#fluting-glide)         | Sections of a photo pan independently                                                               |
+| Pen plotter     | [Lissajous · Tracing](http://127.0.0.1:4480/motion/#lissajous-tracing) | Pens follow harmonic curves                                                                         |
+| Surface study   | [Trefoil · Tumble](http://127.0.0.1:4480/motion/#trefoil-tumble)       | Projected meshes rotate and deform using gl-matrix                                                  |
+| Flow fields     | [Cyclone · Stream](http://127.0.0.1:4480/motion/#cyclone-stream)       | Marks follow changing vector fields                                                                 |
+| Isolines        | [Atolls · Thermal](http://127.0.0.1:4480/motion/#atolls-thermal)       | D3 contours trace changing elevations                                                               |
+| Modular print   | [Bauhaus · Flip](http://127.0.0.1:4480/motion/#bauhaus-flip)           | Tiled symbols rotate and fold                                                                       |
+| Atlas in motion | [Globe · Flyover](http://127.0.0.1:4480/motion/#globe-flyover)         | D3 projections rotate around Natural Earth land geometry from world-atlas. Routes are illustrative. |
+
+![One example per new composition, arranged in the order above](evidence/editions.jpg)
+
+Run `node evidence/player.mjs` with the production preview on port 4480 to test the index and sharing controls. To regenerate the 120 strips of eight thumbnails, run `pnpm exec vp dev --host 127.0.0.1 --port 4491`, then `node evidence/strips.mjs` in a second terminal. This compares five frames with common text and palette settings. It detects identical sampled changes. Similar-looking movements can still differ in the sampled pixels.
+
+One full run while other browser tests were active showed two channel values outside the four-level tolerance for Cyclone · Vanes at 390 × 844. A focused check matched 100 of 100 repeats in default Chrome and another 100 with accelerated 2D canvas disabled. Reproduce this check with `node evidence/repeat.mjs`. The comparison samples a 168 × 96 rendering.
+
+[Playback checks](evidence/studies.json) · [Motion comparison](evidence/editions.json)
+
+### Original 96 studies
 
 Explore [opposing headlines](http://127.0.0.1:4480/motion/#counterflow), [guided reading](http://127.0.0.1:4480/motion/#reading-light), [type on a curve](http://127.0.0.1:4480/motion/#sine-ribbon), [variable type](http://127.0.0.1:4480/motion/#weight-wave), [photographic lettering](http://127.0.0.1:4480/motion/#film-inside-letters), [pressure strokes](http://127.0.0.1:4480/motion/#pressure-trail) and [Voronoi cells](http://127.0.0.1:4480/motion/#voronoi-glass).
 
