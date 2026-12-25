@@ -1,6 +1,5 @@
 <script lang="ts">
-  import { onMount } from "svelte";
-  import { glide } from "../../../transitions/stage";
+  import { railMotion } from "../rail";
   import { saveFile } from "../catalog";
   import { chapters, serial, link, prints, spec, sample, designs, type Site } from "./collection";
   import { shot, cut, transition, glyph, clamp } from "./motion";
@@ -70,7 +69,19 @@
     "A textile study by " + plan.by + ".",
   ]);
   const num = (i: number) => String(i + 1).padStart(2, "0");
-  let go: (n: number) => void = () => {};
+  const go = railMotion({
+    rail: () => rail,
+    pin: () => pin,
+    last,
+    paused: () => paused,
+    rate: 0.00031,
+    frame: (position, delta, tilt, reduce) => {
+      pos = position;
+      time += delta;
+      lean = tilt;
+      quiet = reduce;
+    },
+  });
   function save() {
     const cv = host.querySelector<HTMLCanvasElement>("section:not([inert]) canvas");
     if (!cv) return;
@@ -79,101 +90,6 @@
     a.download = design.slug + "-" + serial(site.id) + ".png";
     a.click();
   }
-  onMount(() => {
-    const media = matchMedia("(prefers-reduced-motion: reduce)");
-    function pref() {
-      quiet = media.matches;
-    }
-    pref();
-    media.addEventListener("change", pref);
-    let speed = 0,
-      previous = performance.now(),
-      timer = 0,
-      raf = 0;
-    const bound = (n: number) => last * clamp(n / last),
-      unit = () => Math.max(1, (rail.clientHeight - innerHeight) / last);
-    let target = pin >= 0 ? pin : bound(Math.round(scrollY / unit())),
-      origin = target;
-    pos = target;
-    go = (i) => {
-      if (pin >= 0) return;
-      clearTimeout(timer);
-      target = origin = bound(i);
-      window.scrollTo({ top: Math.round(target * unit()), behavior: "instant" });
-      if (quiet) pos = target;
-    };
-    function scroll() {
-      if (pin >= 0) return;
-      clearTimeout(timer);
-      const n = bound(scrollY / unit());
-      target = n;
-      if (Math.abs(n - Math.round(n)) < 0.002) {
-        origin = target = Math.round(n);
-        return;
-      }
-      timer = window.setTimeout(() => {
-        const d = target - origin;
-        go(Math.abs(d) > 0.048 && Math.abs(d) < 1 ? origin + Math.sign(d) : Math.round(target));
-      }, 210);
-    }
-    function key(e: KeyboardEvent) {
-      if (
-        pin >= 0 ||
-        e.altKey ||
-        e.metaKey ||
-        e.ctrlKey ||
-        e.target instanceof HTMLInputElement ||
-        e.target instanceof HTMLSelectElement
-      )
-        return;
-      const steps: Record<string, number> = {
-        ArrowUp: -1,
-        ArrowDown: 1,
-        PageDown: 1,
-        PageUp: -1,
-        ArrowLeft: -1,
-        ArrowRight: 1,
-        Home: -last,
-        End: last,
-      };
-      if (Object.hasOwn(steps, e.key)) {
-        e.preventDefault();
-        go(Math.round(target) + steps[e.key]);
-      }
-    }
-    function move(e: PointerEvent) {
-      if (!quiet && !paused && e.pointerType === "mouse")
-        lean = (e.clientX / innerWidth - 0.5) * 0.65;
-    }
-    function size() {
-      go(active);
-    }
-    function tick(now: number) {
-      const dt = Math.min(60, now - previous);
-      previous = now;
-      if (!paused && !quiet) time += dt * 0.00031;
-      if (pos !== target || speed) {
-        const v = glide(pos, speed, target, dt, Math.max(0.61, Math.abs(target - pos) * 1.1));
-        pos = quiet ? Math.round(target) : bound(v.position);
-        speed = quiet ? 0 : v.velocity;
-      }
-      raf = requestAnimationFrame(tick);
-    }
-    raf = requestAnimationFrame(tick);
-    window.addEventListener("scroll", scroll, { passive: true });
-    window.addEventListener("keydown", key);
-    window.addEventListener("resize", size);
-    window.addEventListener("pointermove", move);
-    return () => {
-      cancelAnimationFrame(raf);
-      clearTimeout(timer);
-      media.removeEventListener("change", pref);
-      window.removeEventListener("scroll", scroll);
-      window.removeEventListener("keydown", key);
-      window.removeEventListener("resize", size);
-      window.removeEventListener("pointermove", move);
-    };
-  });
   const frames = $derived(
     nums.map((i) => ({ i, tr: transition(cut(site.id, base), phase, i > base) })),
   );

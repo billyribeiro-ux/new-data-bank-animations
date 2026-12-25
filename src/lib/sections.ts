@@ -3,12 +3,14 @@ import * as atlas from "./atlas/books";
 import * as cinema from "./cinema/catalog";
 import * as relief from "./relief/catalog";
 import * as pleat from "./pleat/collection";
+import * as line from "./line/atlas";
 export const banks = [
   { name: "Pleat", key: "pleat", count: pleat.pages, size: pleat.chapters.length },
   { name: "Relief", key: "relief", count: relief.pages, size: relief.chapterNames.length },
   { name: "Kinoscope", key: "cinema", count: cinema.pages, size: cinema.chapters.length },
   { name: "Atlas", key: "atlas", count: atlas.catalog.length, size: atlas.size },
   { name: "Originals", key: "original", count: editions.length, size: 0 },
+  { name: "Nightline", key: "line", count: line.pages, size: line.labels.length },
 ].map((b) => ({
   ...b,
   sections: b.size ? b.count * b.size : editions.reduce((a, e) => a + e.chapters.length, 0),
@@ -31,6 +33,8 @@ export function source(
       const b = atlas.catalog[id];
       return { url: atlas.address(b), title: b.title, labels: atlas.labels(b) };
     }
+    case 5:
+      return { url: line.link(id), title: line.edition(id).title, labels: line.labels };
     default: {
       const e = editions[id];
       return { url: address(e), title: e.name, labels: e.chapters };
@@ -38,7 +42,9 @@ export function source(
   }
 }
 export function entry(bank: number, id: number, s: number) {
-  const e = source(bank, id);
+  return sectionFor(source(bank, id), bank, id, s);
+}
+export function sectionFor(e: ReturnType<typeof source>, bank: number, id: number, s: number) {
   if (!Number.isInteger(s) || !e.labels[s]) throw RangeError("Unknown section");
   return {
     bank,
@@ -54,7 +60,7 @@ export type Entry = ReturnType<typeof entry>;
 export function parse(text: string): Entry[] {
   const result: Entry[] = [];
   for (const key of text.split(",").slice(0, 64)) {
-    if (!/^\d-\d{1,7}-\d{1,2}$/.test(key)) continue;
+    if (!/^\d-\d{1,8}-\d{1,2}$/.test(key)) continue;
     const [bank, id, s] = key.split("-").map(Number);
     if (!banks[bank] || id >= banks[bank].count || s >= source(bank, id).labels.length) continue;
     result.push(entry(bank, id, s));

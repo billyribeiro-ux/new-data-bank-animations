@@ -131,17 +131,17 @@
     {
       "touch": false,
       "fallback": false,
-      "elapsed": [1899, 1916]
+      "elapsed": [1917, 1914]
     },
     {
       "touch": true,
       "fallback": false,
-      "elapsed": [2346, 2350]
+      "elapsed": [2309, 2348]
     },
     {
       "touch": true,
       "fallback": true,
-      "elapsed": [2357, 2439]
+      "elapsed": [2310, 2350]
     }
   ],
   "errors": []

@@ -1,8 +1,9 @@
 {
-  "method": "Enumerate each catalog section and group by displayed label within its collection. Check the nonempty production HTML file for every distinct catalog path. Pleat query configurations share 210 HTML pages. Excludes tools and indexes.",
-  "staticPages": 224410,
-  "editions": 2324200,
-  "sections": 36469936,
+  "source": "SvelteKit prerendered pages",
+  "method": "Enumerate each catalog section and group by displayed label within its collection. Check the nonempty production HTML file for every distinct catalog path. Pleat and Nightline use query configurations on 210 and 240 HTML pages respectively. Excludes tools and indexes.",
+  "staticPages": 224650,
+  "editions": 71444200,
+  "sections": 1280629936,
   "results": [
     {
       "collection": "Pleat",
@@ -1475,6 +1476,32 @@
         "Horizon": 1,
         "Training": 1,
         "In motion": 1
+      }
+    },
+    {
+      "collection": "Nightline",
+      "staticPages": 240,
+      "editions": 69120000,
+      "sections": 1244160000,
+      "byLabel": {
+        "Departure": 69120000,
+        "Line map": 69120000,
+        "Rolling stock": 69120000,
+        "Timetable": 69120000,
+        "Window seat": 69120000,
+        "First stop": 69120000,
+        "Second stop": 69120000,
+        "Third stop": 69120000,
+        "Terminus": 69120000,
+        "Assignment": 69120000,
+        "Postcard": 69120000,
+        "Transfer": 69120000,
+        "Passengers": 69120000,
+        "Journal": 69120000,
+        "Itinerary": 69120000,
+        "Boarding pass": 69120000,
+        "Travel print": 69120000,
+        "Arrivals": 69120000
       }
     }
   ]

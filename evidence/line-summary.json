@@ -1,0 +1,57 @@
+{
+  "baseline": "79290c3a40830dfdaa1ec9fa86cd558bd9cc7a75",
+  "method": "Compare the Pleat baseline with the exhaustive address audit. Check each distinct physical edition page in build exists and is nonempty. Compare every Nightline and Pleat page with prerendered HTML byte for byte. Counts exclude tools and directories. Section instances belong to editions. Motion and transition counts are control combinations.",
+  "totals": {
+    "editions": {
+      "previous": 2324200,
+      "added": 69120000,
+      "total": 71444200,
+      "multiple": 30.7393
+    },
+    "sections": {
+      "previous": 36469936,
+      "added": 1244160000,
+      "total": 1280629936,
+      "multiple": 35.1147
+    },
+    "motionSettings": {
+      "previous": 146795056,
+      "added": 5308416000,
+      "total": 5455211056,
+      "multiple": 37.1621
+    },
+    "transitionSettings": {
+      "previous": 150440,
+      "added": 4608000,
+      "total": 4758440,
+      "multiple": 31.6302
+    }
+  },
+  "physicalPages": 224650,
+  "counts": [
+    {
+      "collection": "Pleat",
+      "pages": 210
+    },
+    {
+      "collection": "Relief",
+      "pages": 180000
+    },
+    {
+      "collection": "Kinoscope",
+      "pages": 40000
+    },
+    {
+      "collection": "Atlas",
+      "pages": 4000
+    },
+    {
+      "collection": "Originals",
+      "pages": 200
+    },
+    {
+      "collection": "Nightline",
+      "pages": 240
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "browser": "159.0.8154.113",
+  "method": "Live Chrome at three simulated sizes. 36 journeys per size covering every guide, terrain, train, light and route. Check text bounds, choices, JSON, 1500 × 2000 PNG and highest lab IDs. Reduced motion for the workflow. Separate real-time wheel and simulated touch tests.",
+  "views": [
+    {
+      "width": 768,
+      "height": 1024,
+      "checks": 648,
+      "downloads": 72,
+      "examples": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "checks": 648,
+      "downloads": 72,
+      "examples": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "checks": 648,
+      "downloads": 72,
+      "examples": []
+    }
+  ],
+  "proofs": [
+    {
+      "href": "/line/veyra/?route=0&train=0&sky=0&guide=0",
+      "title": "Veyra · Waterline · Arrow · Bonfire · Photographer — Nightline"
+    },
+    {
+      "href": "/line/monta/?route=7&train=13&sky=9&guide=1",
+      "title": "Monta · Hairpin · Metro · Aurora · Architect — Nightline"
+    },
+    {
+      "href": "/line/nexo/?route=14&train=6&sky=18&guide=2",
+      "title": "Nexo · Across Town · Freight · Jade · Birdwatcher — Nightline"
+    },
+    {
+      "href": "/line/fenny/?route=1&train=19&sky=7&guide=3",
+      "title": "Fenny · Outer Loop · Rapid · Lagoon · Cartographer — Nightline"
+    },
+    {
+      "href": "/line/narva/?route=8&train=12&sky=16&guide=4",
+      "title": "Narva · Overland · Express · Frost · Reporter — Nightline"
+    },
+    {
+      "href": "/line/sora/?route=15&train=5&sky=5&guide=5",
+      "title": "Sora · Quarter Turn · Pullman · Vesper · Painter — Nightline"
+    },
+    {
+      "href": "/line/morrow/?route=2&train=18&sky=14&guide=6",
+      "title": "Morrow · Twin Arch · Local · Plum · Historian — Nightline"
+    },
+    {
+      "href": "/line/orran/?route=9&train=11&sky=3&guide=7",
+      "title": "Orran · Zigzag · Liner · Copper · Typographer — Nightline"
+    },
+    {
+      "href": "/line/kado/?route=16&train=4&sky=12&guide=8",
+      "title": "Kado · Railway Cut · Sleeper · Dawn · Walker — Nightline"
+    },
+    {
+      "href": "/line/hythe/?route=3&train=17&sky=1&guide=9",
+      "title": "Hythe · Valley Run · Observation · Polar · Gardener — Nightline"
+    },
+    {
+      "href": "/line/erda/?route=10&train=10&sky=10&guide=10",
+      "title": "Erda · Summit · Bullet · Orchid · Engineer — Nightline"
+    },
+    {
+      "href": "/line/olva/?route=17&train=3&sky=19&guide=11",
+      "title": "Olva · East Link · Railbus · Afterglow · Collector — Nightline"
+    },
+    {
+      "href": "/line/stad/?route=4&train=16&sky=8&guide=12",
+      "title": "Stad · Crescent · Day coach · Slate · Poet — Nightline"
+    },
+    {
+      "href": "/line/senn/?route=11&train=9&sky=17&guide=13",
+      "title": "Senn · Exchange · Tram · Ember · Animator — Nightline"
+    },
+    {
+      "href": "/line/roja/?route=18&train=2&sky=6&guide=14",
+      "title": "Roja · Relief Line · Twin deck · Ochre · Editor — Nightline"
+    },
+    {
+      "href": "/line/arcis/?route=5&train=15&sky=15&guide=15",
+      "title": "Arcis · High Road · Parcel · Olive · Naturalist — Nightline"
+    },
+    {
+      "href": "/line/manoa/?route=12&train=8&sky=4&guide=16",
+      "title": "Manoa · Low Road · Shuttle · Nocturne · Illustrator — Nightline"
+    },
+    {
+      "href": "/line/aphel/?route=19&train=1&sky=13&guide=17",
+      "title": "Aphel · Long Curve · Comet · Saffron · Designer — Nightline"
+    },
+    {
+      "href": "/line/anchor/?route=6&train=14&sky=2&guide=18",
+      "title": "Anchor · Diagonal · Century · Violet · Commuter — Nightline"
+    },
+    {
+      "href": "/line/aalto/?route=13&train=7&sky=11&guide=19",
+      "title": "Aalto · Causeway · Vista · Cobalt · Visitor — Nightline"
+    },
+    {
+      "href": "/line/lido/?route=0&train=0&sky=0&guide=20",
+      "title": "Lido · Waterline · Arrow · Bonfire · Astronomer — Nightline"
+    },
+    {
+      "href": "/line/wheat/?route=7&train=13&sky=9&guide=21",
+      "title": "Wheat · Hairpin · Metro · Aurora · Botanist — Nightline"
+    },
+    {
+      "href": "/line/kitt/?route=14&train=6&sky=18&guide=22",
+      "title": "Kitt · Across Town · Freight · Jade · Courier — Nightline"
+    },
+    {
+      "href": "/line/orbit/?route=1&train=19&sky=7&guide=23",
+      "title": "Orbit · Outer Loop · Rapid · Lagoon · Writer — Nightline"
+    },
+    {
+      "href": "/line/roste/?route=8&train=12&sky=16&guide=24",
+      "title": "Roste · Overland · Express · Frost · Surveyor — Nightline"
+    },
+    {
+      "href": "/line/heiva/?route=15&train=5&sky=5&guide=25",
+      "title": "Heiva · Quarter Turn · Pullman · Vesper · Conductor — Nightline"
+    },
+    {
+      "href": "/line/torra/?route=2&train=18&sky=14&guide=26",
+      "title": "Torra · Twin Arch · Local · Plum · Sculptor — Nightline"
+    },
+    {
+      "href": "/line/calda/?route=9&train=11&sky=3&guide=27",
+      "title": "Calda · Zigzag · Liner · Copper · Filmmaker — Nightline"
+    },
+    {
+      "href": "/line/azra/?route=16&train=4&sky=12&guide=28",
+      "title": "Azra · Railway Cut · Sleeper · Dawn · Teacher — Nightline"
+    },
+    {
+      "href": "/line/vicin/?route=3&train=17&sky=1&guide=29",
+      "title": "Vicin · Valley Run · Observation · Polar · Printer — Nightline"
+    },
+    {
+      "href": "/line/tynne/?route=10&train=10&sky=10&guide=30",
+      "title": "Tynne · Summit · Bullet · Orchid · Geologist — Nightline"
+    },
+    {
+      "href": "/line/clee/?route=17&train=3&sky=19&guide=31",
+      "title": "Clee · East Link · Railbus · Afterglow · Curator — Nightline"
+    },
+    {
+      "href": "/line/senri/?route=4&train=16&sky=8&guide=32",
+      "title": "Senri · Crescent · Day coach · Slate · Dancer — Nightline"
+    },
+    {
+      "href": "/line/flume/?route=11&train=9&sky=17&guide=33",
+      "title": "Flume · Exchange · Tram · Ember · Planner — Nightline"
+    },
+    {
+      "href": "/line/kestra/?route=18&train=2&sky=6&guide=34",
+      "title": "Kestra · Relief Line · Twin deck · Ochre · Tailor — Nightline"
+    },
+    {
+      "href": "/line/tufa/?route=5&train=15&sky=15&guide=35",
+      "title": "Tufa · High Road · Parcel · Olive · Traveller — Nightline"
+    }
+  ],
+  "link": "http://127.0.0.1:4480/line/lab/?m=5308415999&c=4607999&seed=0&time=0.4600&p=0.416",
+  "motion": [
+    {
+      "touch": false,
+      "elapsed": [1916, 1916]
+    },
+    {
+      "touch": true,
+      "elapsed": [2314, 2366]
+    }
+  ],
+  "errors": []
+}

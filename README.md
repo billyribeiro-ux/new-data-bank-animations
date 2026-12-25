@@ -1,15 +1,52 @@
 # Sakae motion editions
 
-[Section library](http://127.0.0.1:4480/sections/) · [Pleat](http://127.0.0.1:4480/pleat/) · [Textile lab](http://127.0.0.1:4480/pleat/lab/) · [Relief](http://127.0.0.1:4480/relief/) · [Landscape lab](http://127.0.0.1:4480/relief/lab/) · [Kinoscope](http://127.0.0.1:4480/cinema/) · [3D motion lab](http://127.0.0.1:4480/cinema/lab/) · [Atlas](http://127.0.0.1:4480/atlas/) · [Composer](http://127.0.0.1:4480/motion/composer/) · [Original sites](http://127.0.0.1:4480/#sites) · [Original motion library](http://127.0.0.1:4480/motion/)
+[Nightline](http://127.0.0.1:4480/line/) · [Rail motion lab](http://127.0.0.1:4480/line/lab/) · [Section library](http://127.0.0.1:4480/sections/) · [Pleat](http://127.0.0.1:4480/pleat/) · [Textile lab](http://127.0.0.1:4480/pleat/lab/) · [Relief](http://127.0.0.1:4480/relief/) · [Landscape lab](http://127.0.0.1:4480/relief/lab/) · [Kinoscope](http://127.0.0.1:4480/cinema/) · [3D motion lab](http://127.0.0.1:4480/cinema/lab/) · [Atlas](http://127.0.0.1:4480/atlas/) · [Composer](http://127.0.0.1:4480/motion/composer/) · [Original sites](http://127.0.0.1:4480/#sites) · [Original motion library](http://127.0.0.1:4480/motion/)
 
-| Counted item                       | Baseline at `c9b5ca6` |       Added |       Total | Multiple |
-| ---------------------------------- | --------------------: | ----------: | ----------: | -------: |
-| Website editions                   |               224,200 |   2,100,000 |   2,324,200 |   10.37× |
-| Sections including closing screens |             2,869,936 |  33,600,000 |  36,469,936 |   12.71× |
-| Playable motion settings           |            12,395,056 | 134,400,000 | 146,795,056 |   11.84× |
-| Transition settings                |                12,200 |     138,240 |     150,440 |   12.33× |
+| Counted item                       | Baseline at `79290c3` |         Added |         Total | Multiple |
+| ---------------------------------- | --------------------: | ------------: | ------------: | -------: |
+| Website editions                   |             2,324,200 |    69,120,000 |    71,444,200 |   30.74× |
+| Sections including closing screens |            36,469,936 | 1,244,160,000 | 1,280,629,936 |   35.11× |
+| Playable motion settings           |           146,795,056 | 5,308,416,000 | 5,455,211,056 |   37.16× |
+| Transition settings                |               150,440 |     4,608,000 |     4,758,440 |   31.63× |
 
-The [catalog audit](evidence/pleat-counts.json) counts addressable configurations. A site uses sections, motions and transitions, so these rows overlap. Each series shares code and layouts. The [production inventory](evidence/sections.json) distinguishes the 224,410 physical edition pages from the configurations they serve. The 224,200 earlier editions each have their own HTML file. Pleat adds 210 HTML pages, each with 10,000 combinations of ink, print and object selected by URL. Enable JavaScript for those controls, playback and individual section links. Indexes and tools are excluded.
+The [inventory](evidence/line-summary.json) counts addressable configurations. Each collection shares its player, layouts and artwork code. The totals overlap because sites use sections and motion settings. The build serves 224,650 physical edition pages. The earlier 224,200 editions each have their own HTML file. Pleat uses 210 pages with 10,000 configurations per page. Nightline uses 240 pages with 288,000 configurations per page. JavaScript selects the configuration from the URL and runs playback. The count excludes indexes and tools.
+
+## Nightline
+
+Start with [Veyra Harbour](http://127.0.0.1:4480/line/veyra/) or [the last train through Orion](http://127.0.0.1:4480/line/orion/?route=19&train=19&sky=19&guide=35). Scroll, swipe or select a stop. Choose your seat, mark a favourite station, change the transfer time and add passengers. Write a note and save the updated itinerary as JSON or take home a 1500 × 2000 PNG. All journeys are fictional. Selections live in the current visit.
+
+![Twenty rail journeys on desktop and mobile](evidence/line.jpg)
+
+### Open individual Nightline sections
+
+Each type below has 69,120,000 instances. These links use Veyra as the example. To change the destination, use the [route picker](http://127.0.0.1:4480/line/) or [section library](http://127.0.0.1:4480/sections/?bank=line&id=0&s=0).
+
+| On board                                                        | Along the line                                                | Journey planner                                                  |
+| --------------------------------------------------------------- | ------------------------------------------------------------- | ---------------------------------------------------------------- |
+| [01 Departure](http://127.0.0.1:4480/line/veyra/?section=1)     | [07 Second stop](http://127.0.0.1:4480/line/veyra/?section=7) | [13 Passengers](http://127.0.0.1:4480/line/veyra/?section=13)    |
+| [02 Line map](http://127.0.0.1:4480/line/veyra/?section=2)      | [08 Third stop](http://127.0.0.1:4480/line/veyra/?section=8)  | [14 Journal](http://127.0.0.1:4480/line/veyra/?section=14)       |
+| [03 Rolling stock](http://127.0.0.1:4480/line/veyra/?section=3) | [09 Terminus](http://127.0.0.1:4480/line/veyra/?section=9)    | [15 Itinerary](http://127.0.0.1:4480/line/veyra/?section=15)     |
+| [04 Timetable](http://127.0.0.1:4480/line/veyra/?section=4)     | [10 Assignment](http://127.0.0.1:4480/line/veyra/?section=10) | [16 Boarding pass](http://127.0.0.1:4480/line/veyra/?section=16) |
+| [05 Window seat](http://127.0.0.1:4480/line/veyra/?section=5)   | [11 Postcard](http://127.0.0.1:4480/line/veyra/?section=11)   | [17 Travel print](http://127.0.0.1:4480/line/veyra/?section=17)  |
+| [06 First stop](http://127.0.0.1:4480/line/veyra/?section=6)    | [12 Transfer](http://127.0.0.1:4480/line/veyra/?section=12)   | [18 Arrivals](http://127.0.0.1:4480/line/veyra/?section=18)      |
+
+![All eighteen individual sections](evidence/line-sections.jpg)
+
+### How to reuse the animation
+
+- `src/lib/line/atlas.ts` combines 240 cities, 20 routes, 20 trains, 20 sky treatments and 36 guides. The choice of guide changes the assignment, station order and departure schedule. The section player can use each chapter independently or preserve choices across the full trip.
+- `landscape.ts` draws the scene in Canvas 2D. It samples wheel positions from the same curve as the moving track. The sky, ridges, skyline, lights, reflections, trains and foreground signals move at different rates. See the [24 regional examples](evidence/line-art.jpg).
+- `motion.ts` combines 24 regional profiles × 20 track shapes × 20 trains × 20 light treatments × 16 camera moves × 12 atmospheric effects × 12 traffic patterns × 12 rhythms. Keep IDs in JavaScript numbers without bitwise conversion because the largest motion ID exceeds 32 bits.
+- Each cut combines one of 24 wipes, 20 exits, 20 entrances, 16 letter transforms and 30 timing options. Scrub or copy a setting in the [motion lab](http://127.0.0.1:4480/line/lab/). `src/lib/rail.ts` supplies the native scroll, braking, keyboard and reduced-motion behavior shared with Pleat.
+
+### Verification
+
+Use the [build and preview commands](#verify) with Chrome installed. The browser checks use simulated viewport sizes.
+
+- `node evidence/sections-links.mjs` checks every [section address](evidence/sections-links.json), motion ID and transition ID in the new collection. It checks the section links for the older collections too. The script uses parallel workers and may take several minutes.
+- `node evidence/sections.mjs --audit` enumerates all collections and writes the [label inventory](evidence/sections.json) and [sample links by label](evidence/sections.csv). Add `--prerendered` to read the staged pages once prerendering has finished. Run `node evidence/line-summary.mjs` after the static build and cut audit to check the final files and totals.
+- `node evidence/line.mjs` checks [journeys and downloads](evidence/line.json) at three sizes, a saved motion with the highest IDs, wheel motion and touch. `node evidence/line-playback.mjs` checks [each city's cover](evidence/line-playback.json).
+- `node evidence/line-cuts.mjs` enumerates [transition signatures](evidence/line-cuts.json) using shared transform values and checks a sample in Chrome. All 30 sampled cuts restored their inline styles. Nine returned frames had small pixel differences. The largest average channel error on return was 0.153 on a 0–255 scale, under 0.22% of the forward change. With `pnpm exec vp dev --host 127.0.0.1 --port 4494 --strictPort`, run `node evidence/line-pixels.mjs` for [pixel comparisons](evidence/line-pixels.json) or `node evidence/line-art.mjs` to regenerate the thumbnails. Numeric uniqueness and sampled pixel differences do not establish visual uniqueness across the catalog.
 
 ## Section library
 
@@ -22,8 +59,9 @@ The [catalog audit](evidence/pleat-counts.json) counts addressable configuration
 | Kinoscope  |           40,000 |                   12 |                           480,000 |
 | Relief     |          180,000 |                   13 |                         2,340,000 |
 | Pleat      |        2,100,000 |                   16 |                        33,600,000 |
+| Nightline  |       69,120,000 |                   18 |                     1,244,160,000 |
 
-Each full site and each section has its own link. Append `section=1` through the number of chapters as a query parameter. Examples include [Casa Lume, Sea passage](http://127.0.0.1:4480/?section=3), [Vesper Ice, Light](http://127.0.0.1:4480/relief/000001-vesper-ice-first-light-location-scout/?section=3) and [Pleat, Colour](http://127.0.0.1:4480/pleat/dahlia/?ink=1&print=8&piece=6&section=4). To browse multiple sections together, try [this five-collection sequence](http://127.0.0.1:4480/sections/?reel=0-0-0,1-0-2,2-0-3,3-0-2,4-0-2) and select Play.
+Each full site and each section has its own link. Append `section=1` through the number of chapters as a query parameter. Examples include [Casa Lume, Sea passage](http://127.0.0.1:4480/?section=3), [Vesper Ice, Light](http://127.0.0.1:4480/relief/000001-vesper-ice-first-light-location-scout/?section=3) and [Pleat, Colour](http://127.0.0.1:4480/pleat/dahlia/?ink=1&print=8&piece=6&section=4). To browse multiple sections together, try [this six-collection sequence](http://127.0.0.1:4480/sections/?reel=5-0-0,0-0-0,1-0-2,2-0-3,3-0-2,4-0-2) and select Play.
 
 ![All sixteen Cinder sections](evidence/sections.jpg)
 
@@ -32,13 +70,14 @@ Each full site and each section has its own link. Append `section=1` through the
 Use Node 26 at the repository root. These commands stream records from the same catalogs as the browser. The default limit is 100 rows. The CLI uses one-based edition and section numbers. Motion IDs, transition IDs and internal sequence keys are zero-based. The CSV and JSONL contain references. The iframe embeds need a running copy of the site. Set `--origin` to its HTTP or HTTPS origin for use outside localhost.
 
 ```sh
+node evidence/sections.mjs --bank line --edition 69120000 --section 18
 node evidence/sections.mjs --bank pleat --edition 1
 node evidence/sections.mjs --bank relief --section 3 --limit 200 --format csv
 node evidence/sections.mjs --bank cinema --edition 4 --section 6 --format iframe
 node evidence/sections.mjs --audit
 ```
 
-Use `original`, `atlas`, `cinema`, `relief` or `pleat` as the bank. The [per-label breakdown](evidence/sections.json) counts occurrences by the displayed chapter name within each collection. The same layout can carry different labels.
+Use `original`, `atlas`, `cinema`, `relief`, `pleat` or `line` as the bank. The [per-label breakdown](evidence/sections.json) counts occurrences by the displayed chapter name within each collection. The same layout can carry different labels.
 
 ## Pleat
 
@@ -49,18 +88,18 @@ Open [Cinder](http://127.0.0.1:4480/pleat/cinder/?ink=0&print=0&piece=0) or [Dah
 - `src/lib/pleat/collection.ts` combines 210 designs, 20 inks, 20 print patterns and 25 objects. Each of the 16 section types occurs 2,100,000 times. The individual section URLs point to those same instances and do not add to the count.
 - `silk.ts` maps a rectangular mesh to 21 surfaces and shades the cloth in WebGL 2. `renderer.ts` supplies the camera and light inputs and a simplified Canvas 2D fallback. Explore the [surface contact sheet](evidence/pleat-art.jpg).
 - `motion.ts` combines 21 forms × 20 prints × 20 deformations × 20 camera moves × 10 light positions × 10 pleat profiles × 8 rhythms. The transition controls combine 24 masks × 24 departures × 24 entrances × 10 letter motions. Use the [lab](http://127.0.0.1:4480/pleat/lab/) to scrub or share settings.
-- `Show.svelte` uses native scroll distance, controlled acceleration and braking, and a direct switch when reduced motion is enabled. `src/lib/sections.ts` maps the five catalogs to the same section picker and export format.
+- `Show.svelte` uses native scroll distance, controlled acceleration and braking, and a direct switch when reduced motion is enabled. `src/lib/sections.ts` maps the six catalogs to the same section picker and export format.
 
 ### Reproduce the checks
 
 Follow [Verify](#verify) for the build and preview. Run the following with Chrome installed. Screen sizes in the evidence are simulated.
 
 - `node evidence/sections.mjs --audit` checks every catalog path in the finished build and recounts chapter labels.
-- `node evidence/sections-links.mjs` generates and validates [all 36,469,936 individual addresses](evidence/sections-links.json) in memory. This checks URL construction and decoding. The browser tests below visit samples.
+- `node evidence/sections-links.mjs` generates and validates [all 1,280,629,936 individual addresses](evidence/sections-links.json) in memory. This checks URL construction and decoding. The browser tests below visit samples.
 - `node evidence/sections-browser.mjs` checks [selection, embeds and mixed sequences](evidence/sections-browser.json). `node evidence/sections-isolation.mjs` checks [individual links, exports and scroll isolation](evidence/sections-isolation.json).
 - `node evidence/pleat-playback.mjs` checks [live covers and graphics cleanup](evidence/pleat-playback.json) across all designs at three sizes.
 - `node evidence/pleat.mjs` runs [interactive checks](evidence/pleat.json) including the two download formats, motion links, wheel and simulated touch. `node evidence/pleat-cuts.mjs` compares [transition transforms and browser captures](evidence/pleat-cuts.json).
-- With `pnpm exec vp dev --host 127.0.0.1 --port 4493 --strictPort`, run `node evidence/pleat-counts.mjs` to check every edition, all 33,600,000 new default motion IDs and the full setting ranges. Run `node evidence/pleat-gpu.mjs` for [GPU samples](evidence/pleat-gpu.json). Run `node evidence/pleat-art.mjs` to regenerate thumbnails. Pixel differences establish movement for sampled frames. Artistic originality requires human judgment.
+- With `pnpm exec vp dev --host 127.0.0.1 --port 4493 --strictPort`, run `node evidence/pleat-counts.mjs` to check the five pre-Nightline collections, all 33,600,000 Pleat default motion IDs and the full setting ranges. Run `node evidence/pleat-gpu.mjs` for [GPU samples](evidence/pleat-gpu.json). Run `node evidence/pleat-art.mjs` to regenerate thumbnails. Pixel differences establish movement for sampled frames. Artistic originality requires human judgment.
 
 ## Relief
 

@@ -49,9 +49,9 @@
 </svelte:head>
 <main class="gallery" data-ready={ready}>
   <nav>
-    <a href="/sections/">Section library ↗</a><a href="/relief/">Relief ↗</a><a href="/#sites">
-      Originals ↗
-    </a><a href="/pleat/lab/">Motion lab ↗</a>
+    <a href="/line/">Nightline ↗</a><a href="/sections/">Section library ↗</a><a href="/relief/">
+      Relief ↗
+    </a><a href="/#sites">Originals ↗</a><a href="/pleat/lab/">Motion lab ↗</a>
   </nav>
   <div class="title">
     <h1>Pleat<i>✳</i></h1>

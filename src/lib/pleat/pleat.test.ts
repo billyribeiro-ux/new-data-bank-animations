@@ -29,8 +29,10 @@ test("catalog dimensions, names and paths", () => {
   expect(pages).toBe(2100000);
   expect(total).toBe(134400000);
   expect(cuts).toBe(138240);
-  expect(sectionCount).toBe(36469936);
-  expect(banks.map((x) => x.sections)).toEqual([33600000, 2340000, 480000, 48000, 1936]);
+  expect(sectionCount).toBe(1280629936);
+  expect(banks.map((x) => x.sections)).toEqual([
+    33600000, 2340000, 480000, 48000, 1936, 1244160000,
+  ]);
 });
 test("chapter links, defaults and transition coverage", () => {
   const used = new Uint8Array(total),

@@ -24,7 +24,7 @@ try {
       if (new Set(col.map((x) => x.name ?? x)).size !== col.length) throw Error("duplicate choice");
     }
     const param = new URLSearchParams();
-    for (const [k, bank] of banks.entries()) {
+    for (const [k, bank] of banks.slice(0, 5).entries()) {
       const paths = new Set();
       let n = 0;
       for (let id = 0; id < bank.count; id++) {

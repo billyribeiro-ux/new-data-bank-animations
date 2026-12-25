@@ -12,6 +12,7 @@ const hooks = registerHooks({
 });
 const { banks, source, entry } = await import("../src/lib/sections.ts");
 const { shot, cut } = await import("../src/lib/pleat/motion.ts");
+const line = await import("../src/lib/line/motion.ts");
 hooks.deregister();
 const { values: o } = parseArgs({
   options: {
@@ -21,6 +22,7 @@ const { values: o } = parseArgs({
     limit: { type: "string" },
     format: { type: "string", default: "jsonl" },
     audit: { type: "boolean" },
+    prerendered: { type: "boolean" },
     origin: { type: "string", default: "http://127.0.0.1:4480" },
   },
 });
@@ -65,9 +67,11 @@ function row(item) {
 }
 let rows = 0;
 const results = [];
+const examples = ["Collection,Section label,Instances,Example edition,Section number,Example URL"];
 for (const [i, b] of banks.entries()) {
   if (!o.audit && o.bank && o.bank !== b.key) continue;
-  const types = new Map(),
+  const first = new Map(),
+    types = new Map(),
     paths = new Set();
   let count = 0,
     editions = 0;
@@ -76,7 +80,10 @@ for (const [i, b] of banks.entries()) {
     if (o.audit) {
       const pathname = book.url.split("?")[0];
       if (!paths.has(pathname)) {
-        const file = "build" + pathname + "index.html";
+        const file =
+          (o.prerendered ? ".svelte-kit/output/prerendered/pages" : "build") +
+          pathname +
+          "index.html";
         const stat = fs.statSync(file);
         if (!stat.isFile() || !stat.size) throw Error(file);
         paths.add(pathname);
@@ -87,6 +94,7 @@ for (const [i, b] of banks.entries()) {
       if (o.audit) {
         const label = book.labels[j];
         if (!label) throw Error(book.url);
+        if (!types.has(label)) first.set(label, [id + 1, j + 1, origin + entry(i, id, j).url]);
         types.set(label, (types.get(label) ?? 0) + 1);
         count++;
         continue;
@@ -101,9 +109,10 @@ for (const [i, b] of banks.entries()) {
         label: item.name,
         url: origin + item.url,
       };
-      if (i === 0) {
-        data.motion = shot(id, j);
-        data.nextTransition = j === book.labels.length - 1 ? null : cut(id, j);
+      if (i === 0 || b.key === "line") {
+        const motion = b.key === "line" ? line : { shot, cut };
+        data.motion = motion.shot(id, j);
+        data.nextTransition = j === book.labels.length - 1 ? null : motion.cut(id, j);
       }
       if (!process.stdout.write(row(data) + "\n")) await once(process.stdout, "drain");
       if (++rows >= limit) break;
@@ -111,8 +120,14 @@ for (const [i, b] of banks.entries()) {
     if (!o.audit && (o.edition || rows >= limit)) break;
   }
   if (o.audit) {
-    if (count !== b.sections || editions !== b.count || paths.size !== (i === 0 ? 210 : b.count))
+    if (
+      count !== b.sections ||
+      editions !== b.count ||
+      paths.size !== (i === 0 ? 210 : b.key === "line" ? 240 : b.count)
+    )
       throw Error(b.name);
+    for (const [label, count] of types)
+      examples.push([b.name, label, count, ...first.get(label)].map(csv).join(","));
     results.push({
       collection: b.name,
       staticPages: paths.size,
@@ -124,13 +139,15 @@ for (const [i, b] of banks.entries()) {
 }
 if (o.audit) {
   const report = {
+    source: o.prerendered ? "SvelteKit prerendered pages" : "build",
     method:
-      "Enumerate each catalog section and group by displayed label within its collection. Check the nonempty production HTML file for every distinct catalog path. Pleat query configurations share 210 HTML pages. Excludes tools and indexes.",
+      "Enumerate each catalog section and group by displayed label within its collection. Check the nonempty production HTML file for every distinct catalog path. Pleat and Nightline use query configurations on 210 and 240 HTML pages respectively. Excludes tools and indexes.",
     staticPages: results.reduce((a, b) => a + b.staticPages, 0),
     editions: results.reduce((a, b) => a + b.editions, 0),
     sections: results.reduce((a, b) => a + b.sections, 0),
     results,
   };
+  fs.writeFileSync("evidence/sections.csv", examples.join("\n") + "\n");
   fs.writeFileSync("evidence/sections.json", JSON.stringify(report, null, 2) + "\n");
   console.log(report.staticPages, report.editions, report.sections);
 } else if (!rows) throw Error("No matching sections");

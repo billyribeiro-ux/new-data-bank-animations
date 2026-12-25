@@ -1,0 +1,31 @@
+{
+  "method": "Navigate to each of 240 cities at each size via internal links. Compare 64 × 64 canvas samples, title bounds and canvas removal on route changes.",
+  "browser": "159.0.8154.113",
+  "views": [
+    {
+      "width": 390,
+      "height": 844,
+      "moving": 240,
+      "detached": 240,
+      "covers": 240,
+      "edges": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "moving": 240,
+      "detached": 240,
+      "covers": 240,
+      "edges": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "moving": 240,
+      "detached": 240,
+      "covers": 240,
+      "edges": 0
+    }
+  ],
+  "errors": []
+}

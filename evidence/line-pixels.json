@@ -1,0 +1,46 @@
+{
+  "method": "Canvas 2D RGB hashes at 256 × 160 for two animation times and a repeat of the first. Each control varied on its own, all 24 × 20 region and rolling stock combinations with other controls fixed, plus 4096 distributed IDs including the maximum.",
+  "browser": "159.0.8154.113",
+  "report": {
+    "controls": [
+      {
+        "options": 24,
+        "distinct": 24
+      },
+      {
+        "options": 20,
+        "distinct": 20
+      },
+      {
+        "options": 20,
+        "distinct": 20
+      },
+      {
+        "options": 20,
+        "distinct": 20
+      },
+      {
+        "options": 16,
+        "distinct": 16
+      },
+      {
+        "options": 12,
+        "distinct": 12
+      },
+      {
+        "options": 12,
+        "distinct": 12
+      },
+      {
+        "options": 12,
+        "distinct": 12
+      }
+    ],
+    "landscapeStockPairs": 480,
+    "distributed": 4096,
+    "stationary": 0,
+    "reverse": 0,
+    "blank": 0
+  },
+  "errors": []
+}

@@ -1,0 +1,499 @@
+.night {
+  position: fixed;
+  inset: 0;
+  height: 100dvh;
+  background: #101629;
+  color: #fff5de;
+  isolation: isolate;
+  overflow: hidden;
+  --margin: 4.4vw;
+  --cond: "Barlow Condensed", sans-serif;
+}
+.night section,
+.night .vista,
+.night section:after {
+  position: absolute;
+  inset: 0;
+}
+.night section {
+  overflow: hidden;
+  background: #101629;
+  isolation: isolate;
+}
+.night .vista {
+  z-index: -2;
+}
+.night section:after {
+  content: "";
+  z-index: -1;
+  background: linear-gradient(90deg, #0c1025de, transparent 69%);
+}
+.night .poster:after {
+  background: radial-gradient(ellipse at 12% 24%, #0c102572, transparent 46%);
+}
+.night .right:after {
+  background: linear-gradient(270deg, #0c1025e8, transparent 72%);
+}
+.night .board:after {
+  background: #fff1cf;
+  right: 49%;
+  transform: skewX(-6deg);
+  left: -10%;
+}
+.night .board.right:after {
+  left: 49%;
+  right: -10%;
+}
+.night .board {
+  color: #171c35;
+}
+.night .board .vista {
+  left: 38%;
+}
+.night .board.right .vista {
+  left: 0;
+  right: 38%;
+}
+.night .detail {
+  position: absolute;
+  top: 14%;
+  height: 72%;
+  width: 39%;
+  left: 7%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 2.3dvh;
+}
+.night .poster .detail {
+  top: 16%;
+  justify-content: flex-start;
+  width: 80%;
+  left: var(--margin);
+}
+.night .right .detail {
+  left: 56%;
+}
+.night h1 {
+  font: 700 min(13dvh, calc(67vw / var(--n)))/0.92 var(--cond);
+  text-transform: uppercase;
+  white-space: nowrap;
+  letter-spacing: -0.028em;
+  margin-left: -0.028em;
+}
+.night h1 span {
+  display: inline-block;
+}
+.night .poster h1 {
+  font-size: min(21dvh, calc(95vw / var(--n)));
+}
+.night p {
+  font-size: clamp(15px, min(2vw, 2.7dvh), 26px);
+  max-width: 31ch;
+  line-height: 1.36;
+}
+.night .service,
+.night .stamp,
+.night small {
+  font: clamp(11px, 1.05vw, 16px) var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.night .service i {
+  width: 34px;
+  height: 1px;
+  background: currentColor;
+}
+.night .stamp span {
+  background: var(--glow);
+  color: #141930;
+  border-radius: 20px;
+  padding: 4px 12px;
+  font-weight: bold;
+}
+.night .board .stamp span {
+  color: #fff1cf;
+  background: #171c35;
+}
+.night svg {
+  width: 89%;
+  max-height: 16dvh;
+}
+.night .save,
+.night input[type="text"] {
+  border: none;
+  border-bottom: 1px solid;
+  background: none;
+  padding: 6px 0;
+  min-height: 44px;
+}
+.night .save {
+  color: inherit;
+  font-weight: 700;
+}
+.night input {
+  width: 85%;
+  accent-color: var(--glow);
+}
+.night input::placeholder {
+  color: #ffffffbe;
+}
+.night .pick {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.night .pick > * {
+  border-radius: 32px;
+  border: 1px solid;
+  padding: 7px 16px;
+}
+.night .pick [aria-pressed="true"] {
+  background: var(--glow);
+  color: #171c35;
+  border-color: transparent;
+}
+.night .arrivals {
+  width: 94%;
+  font: clamp(13px, 1.4vw, 21px) var(--mono);
+}
+.night .arrivals div {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid;
+  padding: 0.96dvh 0;
+}
+.night .stub {
+  width: 84%;
+  font: 16px var(--mono);
+  border-block: 1px dashed;
+  padding: 14px 0;
+}
+.night .stub div {
+  height: 4.5dvh;
+  margin-top: 12px;
+  background: repeating-linear-gradient(
+    90deg,
+    currentColor 0 1px,
+    transparent 1px 4px,
+    currentColor 4px 6px,
+    transparent 6px 8px,
+    currentColor 8px 14px,
+    transparent 14px 20px
+  );
+}
+.night .conductor,
+.night nav {
+  position: absolute;
+  left: 0;
+  right: 0;
+  padding: 0 var(--margin);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5vw;
+  font-size: 14px;
+  background: #101529;
+  color: #fff5de;
+}
+.night .conductor {
+  top: 0;
+  height: clamp(54px, 9dvh, 86px);
+}
+.night .conductor > a {
+  font: bold 27px "Space Grotesk";
+  letter-spacing: -0.065em;
+  gap: 13px;
+}
+.night .conductor > a i {
+  letter-spacing: -0.33em;
+  font-style: normal;
+  font-size: 22px;
+  color: var(--glow);
+}
+.night .conductor div {
+  display: flex;
+  gap: 2vw;
+}
+.night nav {
+  bottom: 0;
+  height: clamp(58px, 10dvh, 96px);
+}
+.night nav > button:first-child {
+  border: 1px solid;
+  border-radius: 100%;
+  font-size: 20px;
+}
+.night nav select {
+  font: 13px var(--mono);
+  background: none;
+  border: none;
+  padding: 0;
+  color: inherit;
+}
+.night nav option {
+  color: #131427;
+}
+.night nav div {
+  display: flex;
+  flex: 1;
+}
+.night nav div button {
+  min-width: 0;
+  flex: 1;
+  position: relative;
+}
+.night nav i,
+.night nav div button:before {
+  position: absolute;
+  width: 100%;
+  height: 2px;
+  background: #fff4;
+  left: 0;
+  top: 50%;
+  content: "";
+  transform-origin: 0 50%;
+}
+.night nav i {
+  background: var(--glow);
+  transform: scaleX(var(--fill));
+}
+.night nav div button:after {
+  content: "";
+  position: absolute;
+  border-radius: 100%;
+  width: 7px;
+  height: 7px;
+  right: 0;
+  top: calc(50% - 3px);
+  background: #b7b3af;
+}
+.night nav button[aria-current]:after {
+  background: var(--glow);
+  outline: 1px solid var(--glow);
+  outline-offset: 5px;
+}
+@media (max-width: 850px), (max-aspect-ratio: 4/5) {
+  .night .conductor small,
+  .night nav div {
+    display: none;
+  }
+  .night .conductor div {
+    gap: 3vw;
+  }
+  .night .conductor,
+  .night nav {
+    font-size: 13px;
+  }
+  .night .conductor > a {
+    font-size: 22px;
+  }
+  .night .conductor > a i {
+    font-size: 16px;
+  }
+  .night .conductor {
+    height: 7.5dvh;
+  }
+  .night .detail,
+  .night .poster .detail,
+  .night .right .detail {
+    left: 6%;
+    width: 88%;
+    top: 13%;
+    justify-content: flex-start;
+    gap: 1.6dvh;
+  }
+  .night h1,
+  .night .poster h1 {
+    font-size: min(12dvh, calc(146vw / var(--n)));
+  }
+  .night .poster h1 {
+    font-size: min(15dvh, calc(147vw / var(--n)));
+  }
+  .night .stamp,
+  .night .service {
+    font-size: clamp(10px, 2.7vw, 15px);
+  }
+  .night .board:after,
+  .night .board.right:after {
+    top: 44%;
+    bottom: -12%;
+    inset-inline: -6%;
+    transform: skewY(-4deg);
+  }
+  .night .board .vista,
+  .night .board.right .vista {
+    inset: 4% 0 50%;
+  }
+  .night .board .detail {
+    top: 46%;
+    height: 42%;
+    gap: 1dvh;
+    justify-content: center;
+  }
+  .night .board h1 {
+    font-size: min(7.6dvh, calc(143vw / var(--n)));
+  }
+  .night .board p {
+    font-size: clamp(14px, 2dvh, 22px);
+  }
+  .night svg {
+    height: 8dvh;
+  }
+  .night p {
+    font-size: clamp(15px, 2.2dvh, 22px);
+  }
+  .night .pick > * {
+    font-size: 14px;
+    padding: 7px 12px;
+  }
+  .night .arrivals div {
+    padding: 0.65dvh 0;
+  }
+  .night nav select {
+    max-width: 43%;
+    font-size: 12px;
+  }
+  .night .stub {
+    padding: 5px 0;
+    font-size: 14px;
+  }
+  .night .stub div {
+    height: 3dvh;
+    margin-top: 6px;
+  }
+  .night .board .stamp {
+    display: none;
+  }
+}
+@media (max-height: 550px) and (orientation: landscape) {
+  .night .conductor,
+  .night nav {
+    height: 44px;
+  }
+  .night nav div,
+  .night small,
+  .night .stamp,
+  .night .board .stamp {
+    display: none;
+  }
+  .night .detail,
+  .night .right .detail,
+  .night .poster .detail {
+    left: 5%;
+    width: 64%;
+    top: 16%;
+    height: 68%;
+    gap: 2dvh;
+    justify-content: center;
+  }
+  .night .board .detail {
+    top: 16%;
+    left: 5%;
+    height: 68%;
+    gap: 1.5dvh;
+  }
+  .night .board:after,
+  .night .board.right:after {
+    inset: 0 32% 0 -10%;
+    transform: skewX(-5deg);
+  }
+  .night .board .vista,
+  .night .board.right .vista {
+    inset: 0;
+  }
+  .night h1,
+  .night .poster h1,
+  .night .board h1 {
+    font-size: min(14dvh, calc(93vw / var(--n)));
+  }
+  .night p,
+  .night .board p {
+    font-size: 14px;
+  }
+  .night .pick > * {
+    font-size: 12px;
+    padding: 4px 10px;
+  }
+  .night .stub {
+    padding: 5px 0;
+  }
+}
+
+.night section:not(.board) .detail {
+  text-shadow: 0 2px 12px #0c1025b5;
+}
+.night .pick > *,
+.night .stamp span {
+  text-shadow: none;
+}
+.night .pick button:not([aria-pressed="true"]) {
+  background: #1015299c;
+}
+.night .poster:after {
+  background: radial-gradient(ellipse at 18% 30%, #0c10258f, transparent 52%);
+}
+@media (max-width: 850px), (max-aspect-ratio: 4/5) {
+  .night section:not(.board):after {
+    background: linear-gradient(#0c102568, #0c102592 35%, #0c102533 51%, transparent 67%);
+  }
+  .night .board .vista,
+  .night .board.right .vista {
+    top: 0;
+  }
+}
+@media (max-width: 365px) {
+  .night .conductor > a i {
+    display: none;
+  }
+  .night .conductor div {
+    gap: 2.3vw;
+  }
+  .night .conductor,
+  .night nav {
+    font-size: 12px;
+  }
+  .night nav select {
+    max-width: 40%;
+  }
+  .night .detail {
+    gap: 1.1dvh;
+  }
+  .night .pick > * {
+    font-size: 13px;
+    padding: 5px 9px;
+  }
+  .night .stamp,
+  .night .service {
+    letter-spacing: 0;
+    gap: 6px;
+  }
+}
+@media (max-height: 680px) and (orientation: portrait) {
+  .night .board h1 {
+    font-size: 6dvh;
+  }
+  .night .board .detail {
+    gap: 0.6dvh;
+  }
+  .night .arrivals div {
+    padding: 0.4dvh 0;
+  }
+}
+@media (max-height: 550px) and (orientation: landscape) {
+  .night .board .detail {
+    top: 15%;
+    height: 70%;
+    gap: 0.5dvh;
+  }
+  .night .board h1 {
+    font-size: min(10dvh, calc(92vw / var(--n)));
+  }
+  .night .arrivals div {
+    padding: 0.4dvh 0;
+  }
+}

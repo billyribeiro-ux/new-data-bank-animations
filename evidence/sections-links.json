@@ -1,5 +1,5 @@
 {
-  "method": "Generate each isolated URL with the same entry function as the library. Check exact parent URL, label and section selector round trip. Require unique parent paths for older sites, disjoint from Pleat. Decode the parent slug and query for every Pleat edition. This is address validation, not HTTP requests.",
+  "method": "Enumerate catalog parents, decode each parameterized edition and check unique static paths in the older collections. Generate every isolated URL with the section library and check its parent, name and selector. For Nightline check all 18 suffixes with the parser once and compare each generated URL to its expected string. Within each region, check every default motion in a bitset and require its region to match. Round-trip each new motion and cut ID through the control codec. This is address validation in Node. Live rendering is sampled separately.",
   "node": "v26.15.1",
   "collections": [
     {
@@ -26,7 +26,15 @@
       "name": "Originals",
       "editions": 200,
       "links": 1936
+    },
+    {
+      "name": "Nightline",
+      "editions": 69120000,
+      "links": 1244160000,
+      "uniqueDefaults": 1244160000,
+      "motionIds": 5308416000,
+      "transitionIds": 4608000
     }
   ],
-  "links": 36469936
+  "links": 1280629936
 }
