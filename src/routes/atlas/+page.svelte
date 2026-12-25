@@ -44,11 +44,9 @@
 </svelte:head>
 <main class="directory">
   <nav>
-    <a href="/#sites">← Originals</a><a href="/motion/">Motion library</a><a
-      href="/motion/composer/"
-    >
-      Composer ↗
-    </a>
+    <a href="/cinema/">Kinoscope ↗</a><a href="/#sites">← Originals</a><a href="/motion/">
+      Motion library
+    </a><a href="/motion/composer/">Composer ↗</a>
   </nav>
   <div class="banner">
     <h1>Atlas<span>✳</span></h1>

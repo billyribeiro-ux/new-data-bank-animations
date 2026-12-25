@@ -147,7 +147,7 @@
   <nav>
     <a href="/motion/">← Library</a>
     <h1>Composer</h1>
-    <a href="/atlas/">Atlas ↗</a>
+    <a href="/cinema/lab/">3D Lab ↗</a>
   </nav>
   <div class="display">
     <div class="art" bind:this={stage}><Surface {id} {word} {palette} {time} quality={2} /></div>

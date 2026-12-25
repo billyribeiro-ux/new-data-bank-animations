@@ -1,0 +1,38 @@
+{
+  "browser": "159.0.8154.113",
+  "method": "One live edition of every story at each size, with 64px canvas samples, plus touch simulation on the last route with and without WebGL 2.",
+  "views": [
+    {
+      "width": 390,
+      "height": 844,
+      "moving": 200,
+      "disposed": 200,
+      "covers": 200
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "moving": 200,
+      "disposed": 200,
+      "covers": 200
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "moving": 200,
+      "disposed": 200,
+      "covers": 200
+    }
+  ],
+  "mobile": [
+    {
+      "mode": "WebGL 2",
+      "times": [2508, 2481]
+    },
+    {
+      "mode": "Wireframe",
+      "times": [2477, 2482]
+    }
+  ],
+  "errors": []
+}

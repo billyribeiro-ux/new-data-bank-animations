@@ -1,0 +1,18 @@
+{
+  "browser": "159.0.8154.113",
+  "method": "All motion addresses sampled in model space at two points and three times with camera and lighting. Separate 128 × 80 GPU frame hashes for 2,160 sampled motions and every transition, with a reverse pass.",
+  "metrics": {
+    "routes": 40000,
+    "shots": 480000,
+    "invalid": 0,
+    "transitionIds": 2000,
+    "motionIds": 2160000,
+    "distinctParameterTraces": 2160000,
+    "distinctCutFrames": 2000,
+    "distinctMotionSamples": 2160,
+    "reverse": 0,
+    "idle": 0,
+    "error": 0
+  },
+  "errors": []
+}

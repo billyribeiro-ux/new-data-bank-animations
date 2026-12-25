@@ -1,14 +1,40 @@
 # Sakae motion editions
 
-[Browse Atlas](http://127.0.0.1:4480/atlas/) · [Open Composer](http://127.0.0.1:4480/motion/composer/) · [Original 200 sites](http://127.0.0.1:4480/#sites) · [Original motion library](http://127.0.0.1:4480/motion/)
+[Kinoscope](http://127.0.0.1:4480/cinema/) · [3D motion lab](http://127.0.0.1:4480/cinema/lab/) · [Atlas](http://127.0.0.1:4480/atlas/) · [Composer](http://127.0.0.1:4480/motion/composer/) · [Original sites](http://127.0.0.1:4480/#sites) · [Original motion library](http://127.0.0.1:4480/motion/)
 
-| Counted item                       | Baseline at `df6c21d` |   Added |   Total |
-| ---------------------------------- | --------------------: | ------: | ------: |
-| Website routes                     |                   200 |   4,000 |   4,200 |
-| Chapters including closing screens |                 1,936 |  48,000 |  49,936 |
-| Playable motion entries            |                11,056 | 224,000 | 235,056 |
+| Counted item                       | Baseline at `b3763e6` |     Added |     Total |
+| ---------------------------------- | --------------------: | --------: | --------: |
+| Website editions                   |                 4,200 |    40,000 |    44,200 |
+| Chapters including closing screens |                49,936 |   480,000 |   529,936 |
+| Playable motion settings           |               235,056 | 2,160,000 | 2,395,056 |
+| Transition settings                |                   200 |     2,000 |     2,200 |
 
-The website count excludes the three tools and directories. Motion entries count playable configurations. The chapters reuse those motions, so the two figures should never be added together.
+Five index or tool pages are excluded from the website count. A chapter uses motions and transitions from the library. These counts overlap and should never be added together.
+
+## Kinoscope
+
+Open [Afterlight](http://127.0.0.1:4480/cinema/00001-afterlight-witness-premiere/) or choose another film from the programme. Scroll, swipe or use the arrow keys. Each site has 12 scenes. Follow three images, choose an ending, plan a production, add your credit and download a poster with your choices. The 1440 × 1920 PNG is created locally. The films are fictional, the imagery is abstract and the production tools are frontend demonstrations. No booking or payment is submitted. Changes to a plan last for the current visit.
+
+The programme offers 200 original short premises and 600 story cues across ten genres. Each story has ten points of view and 20 production formats. Every combination gets its own static URL. The editions share a Svelte player, art direction and motion code. The count represents distinct configurations of that shared system.
+
+![Desktop and mobile covers](evidence/cinema.jpg)
+
+### Reusing the work
+
+- `src/lib/cinema/stories.ts` contains the treatments. `catalog.ts` maps them to story order, choices, production quantities and addresses.
+- `motion.ts` deforms a parametric mesh in three dimensions. The lab combines 20 sculptures, 20 forces, 15 camera tracks, 12 structures, six rhythms and five light paths. Settings and finishes are separate from the count.
+- `projector.ts` sends the mesh to WebGL 2. `shaders.ts` handles the ten environments, reflective surfaces and two-frame compositing. Twenty aperture fields combine with ten outgoing and ten incoming image transforms. Wireframe mode uses a projected mesh and a crossfade when WebGL 2 is unavailable.
+- `Theatre.svelte` moves between sections with bounded acceleration and braking. Reduced motion switches scenes directly. Open the lab to scrub a motion, edit a cut, save a PNG or copy the pair of settings. A lab link restores the parameters. The visitor’s credit and playback time stay private.
+
+### Verification
+
+Build and start the preview on port 4480 using the commands below. The browser checks use Chrome at 390 × 844, 768 × 1024 and 1440 × 900. These are simulated viewports.
+
+- `node evidence/cinema-layouts.mjs` measures [every new static chapter](evidence/cinema-layouts.json) in batches with offsets at rest.
+- `node evidence/cinema.mjs` checks [interactive workflows](evidence/cinema.json), downloads, browser errors, wheel timing, lab navigation and teardown for a sample covering all 20 formats.
+- `node evidence/film-playback.mjs` checks [one cover per story](evidence/film-playback.json), disposal of graphics contexts and simulated mobile swipes.
+- With `pnpm exec vp dev --host 127.0.0.1 --port 4491 --strictPort`, run `node evidence/optics.mjs` for the [motion and cut checks](evidence/optics.json). The full motion count is checked using two vertex positions, camera and light samples at three times. Separate 128 × 80 GPU captures compare 2,160 motions and all 2,000 transitions, then repeat the first frame. Numerical or pixel differences do not establish artistic originality.
+- `node evidence/plates.mjs` on the same development server regenerates the 200 story posters and [artwork sheet](evidence/plates.jpg).
 
 ## Atlas
 

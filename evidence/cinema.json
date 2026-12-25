@@ -1,0 +1,53 @@
+{
+  "browser": "159.0.8154.113",
+  "sample": [
+    "00001-afterlight-witness-premiere",
+    "14602-plateau-witness-title-sequence",
+    "29223-second-wind-evidence-installation",
+    "03824-last-orbit-evidence-storyboard",
+    "18445-cold-seed-echo-exhibition",
+    "33046-silver-dust-echo-trailer",
+    "07667-spring-tide-scale-workshop",
+    "22268-switchyard-scale-photo-book",
+    "36889-little-giant-absence-dome",
+    "11490-midnight-sun-absence-set-design",
+    "26111-spiral-court-pursuit-festival",
+    "00712-cold-atlas-pursuit-poster-press",
+    "15333-amber-lake-time-slip-light-show",
+    "29934-fast-lane-time-slip-archive",
+    "04555-the-sounder-inversion-dance-film",
+    "19156-silk-road-inversion-rehearsal",
+    "33777-day-for-night-threshold-costume",
+    "08378-headlights-threshold-miniatures",
+    "22999-parcel-service-dream-logic-location-scout",
+    "37600-the-baker-dream-logic-film-club"
+  ],
+  "views": [
+    {
+      "width": 390,
+      "height": 844,
+      "checks": 240,
+      "downloads": 20,
+      "cls": 0.0002702376406639563
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "checks": 240,
+      "downloads": 20,
+      "cls": 0.00040634426598747575
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "checks": 240,
+      "downloads": 20,
+      "cls": 0.0003620841069476595
+    }
+  ],
+  "wheel": {
+    "times": [1958, 1969],
+    "cleanup": [0, true]
+  },
+  "errors": []
+}
