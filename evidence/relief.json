@@ -1,0 +1,63 @@
+{
+  "browser": "159.0.8154.113",
+  "sample": [
+    "000001-vesper-ice-first-light-location-scout",
+    "065912-eastward-close-ground-film-unit",
+    "131823-seal-channel-mirror-path-field-press",
+    "017734-kora-wells-parallel-lines-photo-walk",
+    "083645-pelican-key-weather-window-trail-journal",
+    "148656-crown-of-air-blue-hour-design-lab",
+    "034567-bamboo-gate-echo-valley-expedition",
+    "100478-rose-gully-sky-survey-panorama",
+    "166389-egret-marsh-sun-dial-residency",
+    "051400-clover-reach-contour-animation",
+    "117311-milk-flats-deep-time-cartography",
+    "003222-eira-passage-quiet-mile-archive",
+    "069133-tamarisk-run-long-exposure-art-school",
+    "134144-polar-reach-watercourse-light-design",
+    "020055-ochre-bluff-storm-front-magazine",
+    "085966-sea-buttons-lost-trail-postcard-club",
+    "151877-stone-forest-below-deck-observatory",
+    "037788-black-orchard-last-light-architecture",
+    "102799-jagged-mile-far-field-field-notes",
+    "168710-reed-harbour-crosswind-art-walk",
+    "054621-northwake-wild-colour-textile-house",
+    "120532-saline-gate-return-flight-sound-walk",
+    "005543-winter-horn-shadow-play-cinema-club",
+    "071454-sage-plain-night-watch-route-study",
+    "137365-orchid-run-outer-limit-model-studio",
+    "023276-tall-shadow-split-horizon-press-room",
+    "088287-silver-strait-migration-poetry-walk",
+    "154198-granite-wake-after-rain-poster-house",
+    "040109-fire-mouth-rising-tide-travel-desk",
+    "106020-sienna-scar-stone-archive-survey-flight"
+  ],
+  "views": [
+    {
+      "width": 390,
+      "height": 844,
+      "checks": 390,
+      "downloads": 30,
+      "cls": 0.000019842174018714302
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "checks": 390,
+      "downloads": 30,
+      "cls": 0.006433139302923033
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "checks": 390,
+      "downloads": 30,
+      "cls": 0.0036662223407761063
+    }
+  ],
+  "wheel": {
+    "times": [1945, 1968],
+    "cleanup": [0, true]
+  },
+  "errors": []
+}

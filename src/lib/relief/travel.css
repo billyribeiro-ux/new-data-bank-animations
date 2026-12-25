@@ -1,0 +1,420 @@
+.expedition {
+  position: fixed;
+  inset: 0;
+  isolation: isolate;
+  height: 100dvh;
+  overflow: clip;
+  color: #fffbee;
+  background: #142027;
+  --edge: clamp(18px, 4vw, 82px);
+  --bar: clamp(59px, 8.4dvh, 92px);
+  --lemon: #e2ff6d;
+  --dark: #15180f;
+}
+.expedition:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(#10130eb0, transparent 20%, transparent 70%, #070b09bf);
+}
+.expedition .compassbar,
+.expedition nav {
+  position: absolute;
+  z-index: 4;
+  left: var(--edge);
+  right: var(--edge);
+  height: var(--bar);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  font-weight: 700;
+  font-size: clamp(13px, 1.05vw, 18px);
+}
+.expedition .compassbar {
+  top: 0;
+  border-bottom: 1px solid #ffffff66;
+}
+.expedition nav {
+  bottom: 0;
+  border-top: 1px solid #ffffff66;
+}
+.expedition .wordmark {
+  font: 600 clamp(23px, 2vw, 32px) "Space Grotesk";
+  letter-spacing: -0.07em;
+  gap: 6px;
+}
+.expedition .wordmark span {
+  display: inline-block;
+  color: var(--lemon);
+  font: normal 1.28em/1 Arial;
+}
+.expedition .compassbar > div {
+  display: flex;
+  gap: clamp(12px, 2.5vw, 50px);
+}
+.expedition .stations,
+.expedition .compassbar > small {
+  display: none;
+}
+.expedition small {
+  font: clamp(11px, 0.85vw, 16px)/1.3 var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.expedition nav > button {
+  font-size: 20px;
+  border-radius: 50%;
+  border: 1px solid #fff9;
+}
+.expedition select {
+  font-size: 14px;
+  background: transparent;
+  border: 0;
+  max-width: 41vw;
+}
+.expedition option {
+  background: #181b18;
+}
+.expedition section {
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  display: flex;
+  align-items: end;
+  padding: calc(var(--bar) + 3dvh) var(--edge) calc(var(--bar) + 4dvh);
+  background: linear-gradient(transparent 18%, #02070921 32%, #060d0a98 60%, #080c0bf7);
+}
+.expedition section[inert] {
+  pointer-events: none;
+}
+.expedition .field {
+  max-height: 100%;
+  width: 100%;
+  translate: 0 calc(var(--offset) * 22dvh);
+  overflow-wrap: anywhere;
+}
+.expedition .field > small {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: clamp(10px, 2dvh, 24px);
+}
+.expedition .field > small i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--lemon);
+}
+.expedition :is(h1, h2) {
+  font-weight: 400;
+  line-height: 0.98;
+  font-size: clamp(38px, min(11.5vw, 7.7dvh), 110px);
+  margin-bottom: 0.23em;
+  letter-spacing: -0.045em;
+}
+.expedition h1 {
+  font-size: clamp(46px, min(14vw, 10dvh), 158px);
+}
+.expedition [data-scene="10"] h2 {
+  font: clamp(41px, 7dvh, 82px)/1 var(--serif);
+}
+.expedition h2:first-letter {
+  text-transform: uppercase;
+}
+.expedition :is(h1, h2) span {
+  display: inline-block;
+  max-width: 100%;
+  transform-origin: 0 90%;
+}
+.expedition p,
+.expedition label {
+  font-size: clamp(15px, 1.25vw, 22px);
+  line-height: 1.45;
+  max-width: 38ch;
+  translate: 0 calc(var(--offset) * 13dvh);
+}
+.expedition input,
+.expedition textarea {
+  display: block;
+  width: min(100%, 420px);
+  accent-color: var(--lemon);
+  font: 500 17px Manrope;
+  color: inherit;
+  background: none;
+  border: 0;
+  margin: 14px 0;
+  padding: 0;
+}
+.expedition textarea {
+  height: 100px;
+  resize: none;
+  border-block: 1px solid;
+  padding: 8px 0;
+}
+.expedition textarea::placeholder {
+  color: inherit;
+  opacity: 0.78;
+}
+.expedition .trail {
+  width: min(100%, 340px);
+  margin-top: 10px;
+  display: block;
+  overflow: visible;
+}
+.trail polyline {
+  stroke: currentColor;
+  stroke-width: 1.6;
+  fill: none;
+}
+.trail circle {
+  fill: var(--lemon);
+}
+.trail text {
+  fill: var(--dark);
+  text-anchor: middle;
+  font: 13px var(--mono);
+}
+.expedition .solid,
+.expedition .choices,
+.expedition .flat {
+  margin-top: clamp(14px, 2.5dvh, 38px);
+  translate: 0 calc(var(--offset) * 15dvh);
+}
+.expedition .solid,
+.expedition .choices > * {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px 15px;
+  min-height: 46px;
+  border-radius: 3px;
+  font-size: clamp(14px, 1.1vw, 17px);
+  font-weight: 700;
+}
+.expedition .choices {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.expedition .choices > * {
+  border: 1px solid;
+}
+.expedition .solid,
+.expedition .choices [aria-pressed="true"] {
+  background: var(--lemon);
+  color: var(--dark);
+  border-color: var(--lemon);
+}
+.expedition .flat {
+  font-size: 15px;
+  border-bottom: 1px solid;
+  padding: 0 7px;
+}
+.expedition .solid + .flat {
+  margin-left: 10px;
+}
+.expedition .ledger {
+  font-size: clamp(14px, 1.2vw, 22px);
+  margin-top: 18px;
+}
+.expedition .ledger > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 12px 0;
+  border-top: 1px solid #8889;
+}
+.expedition
+  section:is([data-scene="9"], [data-scene="10"], [data-layout="6"]):not([data-scene="0"])
+  .field {
+  background: #f7f0dd;
+  color: var(--dark);
+  --lemon: #d1ed51;
+  padding: clamp(18px, 2.5vw, 44px);
+  border-radius: 2px;
+}
+.expedition [data-layout="1"],
+.expedition [data-layout="7"] {
+  text-align: center;
+  justify-content: center;
+}
+.expedition :is([data-layout="1"], [data-layout="7"]) :is(.choices, .field > small) {
+  justify-content: center;
+}
+.expedition :is([data-layout="1"], [data-layout="7"]) :is(p, input, textarea, svg) {
+  margin-inline: auto;
+}
+.expedition[data-edition="0"] h1,
+.expedition[data-edition="5"] h1 {
+  font-style: italic;
+}
+.expedition:is([data-edition="1"], [data-edition="6"]) h1 {
+  font-size: clamp(56px, min(16vw, 12dvh), 194px);
+  line-height: 0.89;
+  text-transform: uppercase;
+}
+.expedition:is([data-edition="2"], [data-edition="3"], [data-edition="8"])
+  :is(.solid, .choices > *) {
+  border-radius: 44px;
+}
+.expedition[data-edition="4"] .field > small,
+.expedition[data-edition="9"] .field > small {
+  border-top: 2px solid;
+  padding-top: 15px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .expedition [data-layout="0"] :is(h1, h2) span {
+    translate: 0 calc(var(--offset) * var(--index) * 18dvh);
+  }
+  .expedition [data-layout="1"] :is(h1, h2) span {
+    rotate: calc(var(--offset) * var(--index) * -27deg);
+  }
+  .expedition [data-layout="2"] :is(h1, h2) span {
+    transform: perspective(680px) rotateX(calc(var(--offset) * var(--index) * 95deg));
+  }
+  .expedition [data-layout="3"] :is(h1, h2) span {
+    translate: calc(var(--offset) * var(--index) * 19vw) 0;
+  }
+  .expedition [data-layout="4"] :is(h1, h2) span {
+    scale: calc(1 + var(--offset) * var(--index) * 0.87);
+  }
+  .expedition [data-layout="5"] :is(h1, h2) span {
+    transform: perspective(750px) rotateY(calc(var(--offset) * var(--index) * -92deg));
+  }
+  .expedition [data-layout="6"] :is(h1, h2) span {
+    transform: skewY(calc(var(--offset) * var(--index) * 19deg));
+  }
+  .expedition [data-layout="7"] :is(h1, h2) span {
+    scale: 1 calc(1 + var(--offset) * var(--index) * 2);
+  }
+  .expedition [data-layout="8"] :is(h1, h2) span {
+    translate: calc(var(--offset) * var(--index) * -22vw) 0;
+    rotate: calc(var(--offset) * 13deg);
+  }
+  .expedition [data-layout="9"] :is(h1, h2) span {
+    filter: blur(calc(abs(var(--offset)) * var(--index) * 18px));
+  }
+}
+@media (min-width: 768px) {
+  .expedition .compassbar > small {
+    display: block;
+  }
+  .expedition .field {
+    max-width: 78vw;
+  }
+}
+@media (orientation: portrait) and (min-height: 701px) {
+  .expedition [data-scene="0"]:is([data-layout="2"], [data-layout="5"], [data-layout="8"]) {
+    align-items: start;
+    background: linear-gradient(#090d0cbb, transparent 80%);
+  }
+  .expedition [data-scene="0"]:is([data-layout="3"], [data-layout="8"]) {
+    justify-content: end;
+    text-align: right;
+  }
+  .expedition [data-scene="0"]:is([data-layout="3"], [data-layout="8"]) .field > small {
+    justify-content: end;
+  }
+  .expedition [data-scene="0"]:is([data-layout="3"], [data-layout="8"]) p {
+    margin-left: auto;
+  }
+}
+@media (min-width: 850px) and (orientation: landscape) {
+  .expedition section {
+    align-items: center;
+    background: linear-gradient(90deg, #08130edb, transparent 82%);
+  }
+  .expedition .field {
+    max-width: min(54vw, 850px);
+  }
+  .expedition section:is([data-layout="2"], [data-layout="3"], [data-layout="9"]) {
+    background: linear-gradient(-90deg, #08130edb, transparent 78%);
+    justify-content: end;
+  }
+  .expedition section:is([data-layout="1"], [data-layout="7"], [data-layout="4"]) {
+    align-items: end;
+    background: linear-gradient(transparent 11%, #080b0ccf);
+  }
+  .expedition section:is([data-layout="1"], [data-layout="7"], [data-layout="4"]) .field {
+    max-width: min(86vw, 1100px);
+  }
+  .expedition section:is([data-layout="0"], [data-layout="3"], [data-layout="5"]) {
+    align-items: end;
+  }
+  .expedition section:is([data-layout="2"], [data-layout="3"], [data-layout="9"]) .field {
+    max-width: 45vw;
+  }
+  .expedition section[data-layout="8"] {
+    align-items: start;
+  }
+  .expedition section[data-layout="7"] {
+    align-items: center;
+  }
+  .expedition section[data-layout="6"] {
+    justify-content: end;
+  }
+  .expedition section[data-layout="6"] .field {
+    border: 1px solid #fff5;
+    padding: clamp(20px, 3vw, 55px);
+    background: #121912c7;
+  }
+  .expedition h1 {
+    font-size: clamp(52px, min(8.4vw, 13dvh), 172px);
+  }
+  .expedition h2 {
+    font-size: clamp(42px, min(5.4vw, 9.2dvh), 118px);
+  }
+  .expedition [data-scene="10"] .field {
+    max-width: 48vw;
+  }
+}
+@media (min-width: 1100px) {
+  .expedition .stations {
+    display: flex;
+    min-width: 572px;
+    width: 52%;
+  }
+  .stations button {
+    position: relative;
+    flex: 1;
+  }
+  .stations button:before,
+  .stations i {
+    position: absolute;
+    top: 50%;
+    left: 3px;
+    right: 3px;
+    content: "";
+    height: 3px;
+    background: #fff4;
+    transform-origin: left;
+  }
+  .stations i {
+    background: var(--lemon);
+  }
+}
+@media (max-height: 700px) {
+  .expedition .field {
+    padding: 4px;
+    overflow: auto;
+  }
+  .expedition .field :is(h1, h2) {
+    font-size: clamp(28px, 8dvh, 52px);
+  }
+  .expedition .trail {
+    height: 56px;
+  }
+  .expedition section {
+    padding-block: var(--bar);
+  }
+}
+@media (hover: hover) and (pointer: fine) {
+  .expedition :is(button, a):hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+}

@@ -1,15 +1,39 @@
 # Sakae motion editions
 
-[Kinoscope](http://127.0.0.1:4480/cinema/) · [3D motion lab](http://127.0.0.1:4480/cinema/lab/) · [Atlas](http://127.0.0.1:4480/atlas/) · [Composer](http://127.0.0.1:4480/motion/composer/) · [Original sites](http://127.0.0.1:4480/#sites) · [Original motion library](http://127.0.0.1:4480/motion/)
+[Relief](http://127.0.0.1:4480/relief/) · [Landscape lab](http://127.0.0.1:4480/relief/lab/) · [Kinoscope](http://127.0.0.1:4480/cinema/) · [3D motion lab](http://127.0.0.1:4480/cinema/lab/) · [Atlas](http://127.0.0.1:4480/atlas/) · [Composer](http://127.0.0.1:4480/motion/composer/) · [Original sites](http://127.0.0.1:4480/#sites) · [Original motion library](http://127.0.0.1:4480/motion/)
 
-| Counted item                       | Baseline at `b3763e6` |     Added |     Total |
-| ---------------------------------- | --------------------: | --------: | --------: |
-| Website editions                   |                 4,200 |    40,000 |    44,200 |
-| Chapters including closing screens |                49,936 |   480,000 |   529,936 |
-| Playable motion settings           |               235,056 | 2,160,000 | 2,395,056 |
-| Transition settings                |                   200 |     2,000 |     2,200 |
+| Counted item                       | Baseline at `30df0b4` |      Added |      Total |
+| ---------------------------------- | --------------------: | ---------: | ---------: |
+| Website editions                   |                44,200 |    180,000 |    224,200 |
+| Chapters including closing screens |               529,936 |  2,340,000 |  2,869,936 |
+| Playable motion settings           |             2,395,056 | 10,000,000 | 12,395,056 |
+| Transition settings                |                 2,200 |     10,000 |     12,200 |
 
-Five index or tool pages are excluded from the website count. A chapter uses motions and transitions from the library. These counts overlap and should never be added together.
+The [production inventory](evidence/relief-inventory.json) excludes seven directory and tool pages. Each edition has its own static address. The editions in each series share a player and design. Motion and transition totals count combinations of controls. A chapter uses these settings, so the rows overlap.
+
+## Relief
+
+Start with [Vesper Ice at first light](http://127.0.0.1:4480/relief/000001-vesper-ice-first-light-location-scout/) or [Granite Wake after rain](http://127.0.0.1:4480/relief/154198-granite-wake-after-rain-poster-house/). Scroll, swipe or use the arrow keys to move between 13 chapters. Choose a landmark, adjust the four-stop itinerary, add a note and download a 1440 × 2040 poster. Your selections stay in this visit. The locations and assignments are fictional.
+
+![Relief on desktop and mobile](evidence/relief.jpg)
+
+### How the collection works
+
+- `src/lib/relief/places.ts` and `catalog.ts` combine 200 places, 30 routes and 30 creative assignments. Each of the 2,340,000 chapters starts with a distinct motion ID. The [tests](src/lib/relief/relief.test.ts) check every default ID and verify that all 10,000 transitions occur.
+- `motion.ts` combines 20 terrain profiles, 20 camera moves, 10 geological deformations, 10 wind paths, 10 sun paths, five water patterns and five rhythms. Changing the palette or seed adds no entries to the count. Edit or scrub a combination in the [lab](http://127.0.0.1:4480/relief/lab/).
+- `land.ts` and `renderer.ts` render terrain, clouds, light and reflections in WebGL 2. A transition combines one of 20 reveal patterns with 20 exit transforms and 25 entrances. Browsers without WebGL 2 get a simplified 2D landscape.
+- `Expedition.svelte` controls travel and reduced motion. The [wheel test](evidence/relief.json) measured 1.95 seconds forward and 1.97 seconds back on the test machine.
+
+### Reproduce the checks
+
+Use the [build and preview commands](#verify) below. Chrome checks use simulated 390 × 844, 768 × 1024 and 1440 × 900 viewports.
+
+- `node evidence/relief-inventory.mjs` counts the built pages and compares each Relief page with its prerendered HTML byte for byte.
+- `node evidence/relief-layouts.mjs` checks [7,020,000 static layouts](evidence/relief-layouts.json) in batches with production CSS and motion offsets at rest.
+- `node evidence/relief.mjs` runs [30 interactive journeys at each size](evidence/relief.json), including 90 PNG downloads. `node evidence/relief-poster.mjs` checks [how landmark and note edits change the poster](evidence/relief-poster.json). See the [poster comparison](evidence/relief-poster.jpg).
+- `node evidence/relief-playback.mjs` tests [600 live covers](evidence/relief-playback.json), context disposal and simulated swipes with and without WebGL 2. This script, the journey checks and the layout checks also accept `--prerendered` to read the SvelteKit output during the static adapter copy.
+- With `pnpm exec vp dev --host 127.0.0.1 --port 4492 --strictPort`, run `node evidence/relief-motion.mjs` for [address and rendering checks](evidence/relief-motion.json). All ten million motion IDs round-trip. GPU comparisons cover 1,000 terrain, geology and water combinations, 3,000 distributed motions and all 10,000 transitions. Different IDs and sampled pixels do not establish artistic originality.
+- `node evidence/relief-art.mjs` on the same development server regenerates the 200 thumbnails and [landscape contact sheet](evidence/relief-art.jpg).
 
 ## Kinoscope
 
@@ -218,7 +242,7 @@ Open **All sites** to switch worlds. Filter by collection or search by name, top
 pnpm exec vp check
 pnpm exec tsc --noEmit
 pnpm exec vp test run
-pnpm exec vp build
+NODE_OPTIONS=--max-old-space-size=12288 pnpm exec vp build
 pnpm exec vp preview --host 127.0.0.1 --port 4480 --strictPort
 ```
 

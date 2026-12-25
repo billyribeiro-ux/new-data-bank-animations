@@ -56,7 +56,9 @@
 </svelte:head>
 <main class="kinoindex" id="top">
   <nav>
-    <a href="/atlas/">← Atlas</a><a href="/#sites">Originals</a><a href="/cinema/lab/">
+    <a href="/atlas/">← Atlas</a><a href="/#sites">Originals</a><a href="/relief/">Relief ↗</a><a
+      href="/cinema/lab/"
+    >
       Motion lab ↗
     </a>
   </nav>
@@ -191,6 +193,7 @@
   nav {
     border-bottom: 1px solid #555;
     min-height: 64px;
+    flex-wrap: wrap;
     font-size: 14px;
   }
   nav a:last-child,

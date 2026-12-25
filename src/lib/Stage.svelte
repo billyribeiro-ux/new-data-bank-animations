@@ -430,6 +430,7 @@
         {/each}
         <a href="/atlas/">4,000 Atlas editions ↗</a>
         <a href="/cinema/">40,000 cinema editions ↗</a>
+        <a href="/relief/">180,000 Relief editions ↗</a>
         <select
           aria-label="Browse industries"
           value={sectors.some((s) => s.name === query) ? query : ""}

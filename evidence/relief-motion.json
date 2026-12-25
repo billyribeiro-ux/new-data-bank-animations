@@ -1,0 +1,15 @@
+{
+  "browser": "159.0.8154.113",
+  "method": "All mixed-radix IDs round-tripped. Numeric camera, wind, sun and cadence traces at three phases. Independently hashed GPU samples at 96 × 72 for all terrain × geology × water settings with other controls fixed, 3,000 distributed full motions, and all transitions at two progress values and a reverse pass.",
+  "report": {
+    "addresses": 10000000,
+    "traces": 10000,
+    "geometryWaterPairs": 1000,
+    "mixed": 3000,
+    "cutPairs": 10000,
+    "nonReversible": 0,
+    "stationary": 0,
+    "error": 0
+  },
+  "errors": []
+}

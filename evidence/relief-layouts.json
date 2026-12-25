@@ -1,0 +1,32 @@
+{
+  "method": "All production HTML pages in Chrome with production CSS and offsets neutralized. Static resting layouts only.",
+  "browser": "159.0.8154.113",
+  "routes": 180000,
+  "titles": 180000,
+  "views": [
+    {
+      "width": 390,
+      "height": 844,
+      "checked": 2340000,
+      "issues": 0,
+      "examples": [],
+      "overflow": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "checked": 2340000,
+      "issues": 0,
+      "examples": [],
+      "overflow": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "checked": 2340000,
+      "issues": 0,
+      "examples": [],
+      "overflow": 0
+    }
+  ]
+}

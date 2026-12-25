@@ -1,0 +1,13 @@
+{
+  "method": "Count regular index.html files under build, excluding seven named directory and tool pages from editions. Compare every Relief edition with the prerendered HTML used in the layout audit byte for byte.",
+  "counts": {
+    "original": 200,
+    "atlas": 4000,
+    "cinema": 40000,
+    "relief": 180000,
+    "tools": 7
+  },
+  "html": 224207,
+  "editions": 224200,
+  "reliefMatchingPrerender": 180000
+}

@@ -1,0 +1,10 @@
+{
+  "browser": "159.0.8154.113",
+  "method": "Three PNG exports. Compare the top 940 rows after changing the chosen landmark, then the bottom 230 rows after changing only the note.",
+  "metrics": {
+    "coverDelta": 1333408,
+    "noteDelta": 24468,
+    "coverAfterNote": 0
+  },
+  "errors": []
+}
