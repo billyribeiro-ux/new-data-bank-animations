@@ -319,6 +319,19 @@
   opacity: 0.38;
   cursor: default;
 }
+.library .director {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 5px;
+}
+.library .director select {
+  width: 100%;
+  background: transparent;
+  color: inherit;
+  font-size: 14px;
+  border: 1px solid #19191755;
+}
+.library-grid canvas,
 .library-grid img {
   width: 100%;
   height: 100%;

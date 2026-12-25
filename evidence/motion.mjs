@@ -36,7 +36,7 @@ async function run(width, height, start, end) {
   const links = await page
     .locator(".posters a")
     .evaluateAll((nodes) => nodes.map((n) => n.pathname));
-  assert.equal(links.length, 32);
+  assert.equal(links.length, 200);
   await page.waitForSelector(".intro", { state: "hidden" });
   for (let i = start; i <= end; i++) {
     const linkIndex = i === end ? 0 : i;

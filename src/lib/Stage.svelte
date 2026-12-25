@@ -1,5 +1,8 @@
 <script lang="ts">
   import "../../transitions/lettering.css";
+  import Artwork from "../../scenes/Artwork.svelte";
+  import { sectors } from "../../scenes/collection";
+  let showing = $state(false);
   import { cruise, glide } from "../../transitions/stage";
   import { onMount, setContext, type Snippet } from "svelte";
   import { editions, address, number, type Cut, type Edition } from "./catalog";
@@ -54,10 +57,21 @@
   let query = $state("");
   const matches = $derived(
     editions.filter((s) =>
-      [s.name, s.subject, s.cut, "method" in s ? s.method + " " + s.family : "Originals"]
-        .join(" ")
-        .toLowerCase()
-        .includes(query.toLowerCase().trim()),
+      sectors.some((sector) => sector.name === query)
+        ? "collection" in s && s.collection === query
+        : [
+            s.name,
+            s.subject,
+            s.cut,
+            "collection" in s
+              ? s.method + " " + s.collection + " " + s.offers.join(" ")
+              : "method" in s
+                ? s.method + " " + s.family
+                : "Originals",
+          ]
+            .join(" ")
+            .toLowerCase()
+            .includes(query.toLowerCase().trim()),
     ),
   );
   let track: HTMLDivElement;
@@ -184,6 +198,7 @@
     query = "";
     modal.scrollTop = 0;
     menu = !picker;
+    showing = true;
     if (!modal.open) modal.showModal();
   }
   function keyboard(e: KeyboardEvent) {
@@ -247,6 +262,7 @@
       measure();
       resting = Math.round(target);
       position = target;
+      if (location.hash === "#sites") open(true);
     });
     const timer = setTimeout(() => {
       intro = false;
@@ -332,7 +348,11 @@
   {#if intro && !quiet && !reduced}
     <div class="intro" aria-hidden="true"><b>{site.mark}</b></div>
   {/if}
-  <dialog bind:this={modal} aria-label={menu ? "Chapters" : "All websites"}>
+  <dialog
+    bind:this={modal}
+    onclose={() => (showing = false)}
+    aria-label={menu ? "Chapters" : "All websites"}
+  >
     <div class="dialogtop">
       <button
         onclick={() => {
@@ -401,12 +421,22 @@
           bind:value={query}
         />
       </div>
-      <div class="tabs filters" aria-label="Browse by collection">
+      <div class="tabs filters" aria-label="Browse by collection" style:flex-wrap="wrap">
         {#each ["", "Originals", "Editorial", "Studios", "Tools"] as group (group)}
           <button aria-pressed={query === group} onclick={() => (query = group)}>
             {group || "All"}
           </button>
         {/each}
+        <select
+          aria-label="Browse industries"
+          value={sectors.some((s) => s.name === query) ? query : ""}
+          onchange={(e) => (query = e.currentTarget.value)}
+        >
+          <option value="">All industries</option>
+          {#each sectors as sector (sector.name)}
+            <option value={sector.name}>{sector.name}</option>
+          {/each}
+        </select>
       </div>
       {#if !matches.length}<p>No results. Try “3D”, “tea” or “SVG”.</p>{/if}
       <div class="posters">
@@ -422,7 +452,22 @@
             }}
           >
             <div class={"cover " + s.slug} style:--tile={s.color} style:--tone={s.ink}>
-              {#if s.image}
+              {#if "collection" in s}
+                {#if showing}
+                  {#if s.photographic}
+                    <img loading="lazy" src={"/images/" + s.photos[0] + ".webp"} alt="" />
+                  {:else}
+                    <Artwork
+                      preview
+                      photos={s.photos}
+                      id={s.art[0]}
+                      word={s.method.startsWith("Moving essays") ? s.premise : s.name.toUpperCase()}
+                    />
+                  {/if}
+                {:else}
+                  <b>{s.mark}</b>
+                {/if}
+              {:else if s.image}
                 <img loading="lazy" src={"/images/" + s.image + ".webp"} alt="" />
               {:else if "family" in s}
                 <img loading="lazy" src={"/images/" + s.slug + "-tile.webp"} alt="" />

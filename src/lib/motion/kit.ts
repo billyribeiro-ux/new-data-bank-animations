@@ -16,6 +16,7 @@ export function frame(
   p: number,
   phrase: string,
   palette: number,
+  photos?: HTMLImageElement[],
 ) {
   const { width, height } = c.canvas;
   const w = 1200,
@@ -122,6 +123,7 @@ export function frame(
     r: Math.min(500, h * 0.41),
     text,
     chars,
+    photos,
     at,
     box,
     clip,

@@ -1,0 +1,27 @@
+{
+  "browser": "159.0.8154.113",
+  "sites": 200,
+  "summary": [
+    {
+      "width": 390,
+      "sites": 168,
+      "chapters": 1680,
+      "painted": 1024
+    },
+    {
+      "width": 768,
+      "sites": 168,
+      "chapters": 1680,
+      "painted": 1024
+    },
+    {
+      "width": 1440,
+      "sites": 168,
+      "chapters": 1680,
+      "painted": 1024
+    }
+  ],
+  "mobileDownloads": 336,
+  "issues": [],
+  "errors": []
+}

@@ -18,7 +18,7 @@ async function test(range) {
   const active = page.locator(".panel:not([inert])");
   await page.goto("http://127.0.0.1:4480/");
   const links = await page.locator(".posters a").evaluateAll((nodes) => nodes.map((n) => n.href));
-  assert.equal(links.length, 32);
+  assert.equal(links.length, 200);
   const chapter = async (n) =>
     page.waitForFunction((i) => document.querySelectorAll(".panel")[i]?.inert === false, n);
   for (let i = range; i < range + 8; i++) {

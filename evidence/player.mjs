@@ -65,13 +65,13 @@ try {
       ),
     );
     const sizes = await cards.evaluateAll(async (els) => {
-      await Promise.all(els.map((el) => el.querySelector("img").decode()));
+      await Promise.all(els.map((el) => el.querySelector("img")?.decode()));
       const dialog = els[0].closest("dialog");
       return [
         dialog.scrollWidth - dialog.clientWidth,
         els.every(
           (el) =>
-            el.querySelector("img").naturalWidth > 0 &&
+            (el.querySelector("canvas") || el.querySelector("img")?.naturalWidth > 0) &&
             el.getBoundingClientRect().right <= innerWidth + 1,
         ),
       ];
@@ -88,12 +88,12 @@ try {
   await cards.first().click();
   await page.waitForSelector('canvas[data-frame="976"]');
   await button("Mix").click();
-  await page.waitForSelector('canvas[data-frame="101"]');
+  await page.waitForSelector('canvas[data-frame="2675"]');
   await page.locator(".mast .catalogue").click();
   const techniques = page.getByLabel("Filter techniques");
   await techniques.selectOption({ label: "Same composition" });
-  assert.equal(await cards.count(), 8);
-  assert.ok((await cards.allTextContents()).every((s) => s.includes("Stripes")));
+  assert.equal(await cards.count(), 24);
+  assert.ok((await cards.allTextContents()).every((s) => s.includes("Infinity")));
   await techniques.selectOption({ label: "All techniques" });
   await page.fill("input[type=search]", "OpenType");
   assert.equal(await page.locator(".library-grid button").count(), 8);

@@ -1,12 +1,36 @@
 # Sakae motion editions
 
-32 prerendered SvelteKit sites share 32 interchangeable scroll transitions. The eight originals have five chapters each. Every subsequent site has nine, including its own footer. The 256 chapters include interactive editing steps and result screens. Each row of the filmstrips follows a single journey.
+[Browse all 200 sites](http://127.0.0.1:4480/#sites) · [Industry directory](WEBSITES.md) · [Motion library](http://127.0.0.1:4480/motion/)
+
+The build has 200 website routes with 1,936 chapters, plus the standalone motion player. Eight originals have five chapters each, the next 24 have nine each and the latest 168 have ten each. Use **All sites** to search by brand or technique and **Browse industries** for the new sectors. Scroll, swipe, use the chapter buttons or press the arrow keys. Each site can use any of the 200 section transitions.
+
+### The 168 new sites
+
+Each site has an opening, a guide, three selectable features, three configuration chapters, a summary and a linked footer. Choices are kept locally when browser storage is available. The final screen exports a document or sample CSV and an SVG graphic based on the choices. The sites are fictional frontend experiences. There are no external bookings, payments or account services.
+
+These sites share 12 opening layouts and 14 industry workflows. The 168 additional transitions combine 14 incoming masks with 12 outgoing transforms. Photography comes from the existing local image bank. Brand content lives in `scenes/brands.ts`, pricing and planning logic in `scenes/collection.ts`, the page components in `scenes/Showcase.svelte` and the vector summaries in `scenes/Proof.svelte`.
+
+![New homepage contact sheet](evidence/covers.jpg)
+
+With the preview running on port 4480, run `node evidence/collection.mjs` for [chapter and download checks](evidence/collection.json), `node evidence/browse.mjs` for navigation, wheel and motion controls and `node evidence/covers.mjs` to regenerate the contact sheet.
 
 ## Motion library
 
-[Open the local player](http://127.0.0.1:4480/motion/) for 1,056 standalone studies in 24 groups. These are counted separately from the site chapters. Scroll to scrub forward and back, press ← or → to change studies, Space to play or pause, and I to search the index. The star saves a favorite in this browser. Adjust lets you edit text in 376 studies, try palettes, save a still as PNG or copy a link to the current frame. Shared text lives in the link. Recipients need access to the same server.
+[Open the local player](http://127.0.0.1:4480/motion/) for 11,056 playable entries in 44 groups. These are counted separately from the site chapters. Scroll to scrub forward and back, press ← or → to change studies, Space to play or pause, and I to search the index. The star saves a favorite in this browser. Adjust lets you edit text in 4,376 entries, try palettes, save a still as PNG or copy a link to the current frame. Shared text lives in the link. Recipients need access to the same server.
 
-**Mix** or M jumps between families. Index shows 24 previews at a time. Search for `new` to see the 960 additions, or `original` for the first 96. On any new entry choose **Index → All techniques → Same composition** to compare all eight ways it moves.
+**Mix** or M jumps between families. Index shows 24 previews at a time. Search for `new` for the 10,000 studio entries, `editions` for the earlier 960, `original` for the first 96 or a number such as `#11056`. **Index → All techniques → Same composition** compares related pieces.
+
+### Studio library
+
+The 10,000 new entries combine 20 families, 10 compositions per family, 5 treatments per composition and 10 movement patterns. These are combinations of shared algorithms. Each has a stable URL and is listed once. Adjust lets you change the three controls independently. The player renders each new index preview on demand.
+
+Start with [moving billboards](http://127.0.0.1:4480/motion/#billboard-type-express-run-riptide), [suspended letters](http://127.0.0.1:4480/motion/#string-letters-chandelier-twirl-tornado), [botanical drawing](http://127.0.0.1:4480/motion/#botanical-ink-dahlia-bloom-pendulum), [city blocks](http://127.0.0.1:4480/motion/#block-city-skyline-build-bounce) or [flow diagrams](http://127.0.0.1:4480/motion/#flow-exchange-network-reverse-firefly).
+
+Run `node evidence/atlas.mjs` against the development server on port 4491. The browser draws each new entry at 216 pixels wide using the player's aspect ratio at each viewport. It samples the same text, palette and four progress values and checks for unchanged, repeated or nonreversible frame sequences. [The comparison](evidence/studio.json) measures exact sampled changes. It does not measure artistic similarity or frame rate.
+
+![One sample per studio composition](evidence/studio.jpg)
+
+### Earlier 960 editions
 
 The expansion combines 12 families × 10 compositions × 8 motion treatments. The 960 entries share rendering code. Each has a stable link and works in both scroll directions. Changing the palette, playback speed or text does not create another entry.
 
@@ -39,7 +63,7 @@ Explore [opposing headlines](http://127.0.0.1:4480/motion/#counterflow), [guided
 
 In any of the sites, open **Menu → Heading motion** to combine one of 16 heading treatments with your chosen section transition. Original restores the site's typography. Reduced motion bypasses the animated headings.
 
-For reuse, look up a study in `src/lib/motion/catalog.ts`. In the browser, load the fonts as in `src/routes/motion/+page.svelte`, import `prepare` and `draw` from `#lib/motion/render`, await `prepare(study.id)` and call `draw(canvas, study, progress, phrase, palette)` with progress from 0 to 1. The optional palette defaults to the study's own colors. Run `node evidence/studies.mjs` against the local preview on port 4480 to check frame changes, reversibility and layout at three sizes.
+For reuse, look up a study in `src/lib/motion/catalog.ts`. In the browser, load the fonts as in `src/routes/motion/+page.svelte`, import `prepare` and `draw` from `#lib/motion/render`, await `prepare(study.id)` and call `draw(canvas, study, progress, phrase, palette)` with progress from 0 to 1. The optional palette defaults to the study's own colors. Run `node evidence/studies.mjs` against the local preview on port 4480 to check frame changes, reversibility and layout in the original 1,056 studies at three sizes.
 
 ![Frames from the 96 motion studies](evidence/motion-index.jpg)
 
@@ -141,6 +165,6 @@ pnpm exec vp preview --host 127.0.0.1 --port 4480 --strictPort
 
 With Chrome installed and the preview running, run `node evidence/motion.mjs` in another terminal. It records first-transition frame changes, cumulative layout shifts and active animation callbacks and WebGL contexts across site changes. The last sample at each width returns to Casa Lume for the cleanup check.
 
-Run `node evidence/workflows.mjs` to test the 24 new mobile journeys. The script edits settings, checks text selections or PNG dimensions, then verifies the footer’s return link. Run `node evidence/layouts.mjs` to check the 768 layouts in reduced motion. Chrome viewport simulations do not cover hardware-specific gesture behaviour.
+Run `node evidence/workflows.mjs` to test the earlier 24 mobile journeys. The script edits settings, checks text selections or PNG dimensions, then verifies the footer’s return link. Run `node evidence/layouts.mjs` to check the original 32 sites across 768 layouts in reduced motion. Chrome viewport simulations do not cover hardware-specific gesture behaviour.
 
 [Downloads](evidence/workflows.json) · [All layouts](evidence/layouts.json) · [Package registry receipts](evidence/stack.json) · [Original eight checks](evidence/verification.json) · [Motion samples](evidence/motion.json)

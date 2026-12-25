@@ -4,6 +4,15 @@
   import { page } from "$app/state";
   import { studies, groups, stock, inks, serial, match } from "#lib/motion/catalog";
   import { limitText, firstEdition } from "#lib/motion/editions";
+  import {
+    studioStart,
+    mixStride,
+    sameDesign,
+    decode,
+    studios,
+    encode,
+    directions,
+  } from "#lib/motion/studio";
   import "#lib/base.css";
   import "@fontsource-variable/roboto-flex";
   import "./gallery.css";
@@ -31,19 +40,48 @@
   const editable = $derived(limitText(item.group));
   const max = studies.length;
   // A stride coprime to the library size visits each study exactly once.
-  const mixed = studies.map((_, i) => studies[(firstEdition + i * 181) % max]);
+  const mixed = studies.map((_, i) => studies[(studioStart + i * mixStride) % max]);
   let offset = $state(0);
   const pageSize = 24;
   const filtered = $derived(
     (group === -1 && !onlySaved && !search ? mixed : studies).filter(
       (s) =>
         (!onlySaved || saved.includes(s.id)) &&
-        (group === -1 ||
-          group === s.group ||
-          (group === -2 && Math.floor(index / 8) === Math.floor(s.id / 8))) &&
+        (group === -1 || group === s.group || (group === -2 && sameDesign(index, s.id))) &&
         match(s, search),
     ),
   );
+  function thumbnail(id: number) {
+    return (el: HTMLCanvasElement) => {
+      let stopped = false;
+      const observer = new IntersectionObserver(
+        (entries) => {
+          if (!entries.some((entry) => entry.isIntersecting)) return;
+          observer.disconnect();
+          void (async () => {
+            const api = await import("#lib/motion/render");
+            await api.prepare(id);
+            if (!stopped) {
+              api.draw(el, studies[id], 0.41);
+              el.dataset.rendered = "yes";
+            }
+          })();
+        },
+        { root: panel, rootMargin: "300px" },
+      );
+      observer.observe(el);
+      return () => {
+        stopped = true;
+        observer.disconnect();
+      };
+    };
+  }
+  const params = $derived(decode(index));
+  function changeVariant(form: number, action: number, route: number) {
+    const id = encode(params.family, form, action, route);
+    if (phrases[index] && !phrases[id]) phrases[id] = phrases[index];
+    void loadStudy(id, fraction);
+  }
   function goPage(n: number) {
     offset = n;
     panel.scrollTop = 0;
@@ -245,7 +283,7 @@
     if (e.key === "ArrowRight" || e.key === "PageDown") void loadStudy(index + 1);
     else if (e.key === "ArrowLeft" || e.key === "PageUp") void loadStudy(index - 1);
     else if (e.key === " " && !(e.target instanceof HTMLButtonElement)) toggle();
-    else if (e.key.toLowerCase() === "m") void loadStudy(index + 181);
+    else if (e.key.toLowerCase() === "m") void loadStudy(index + mixStride);
     else if (e.key.toLowerCase() === "i") open(false);
     else return;
     e.preventDefault();
@@ -392,7 +430,7 @@
         {saved.includes(index) ? "★" : "☆"}
       </button>
       <button class="edit" onclick={() => open(true)}>Adjust</button>
-      <button class="mix" title="Mix studies (M)" onclick={() => void loadStudy(index + 181)}>
+      <button class="mix" title="Mix studies (M)" onclick={() => void loadStudy(index + mixStride)}>
         Mix
       </button>
       <button class="arrow" aria-label="Previous study" onclick={() => void loadStudy(index - 1)}>
@@ -453,6 +491,35 @@
             />
           </label>
         {/if}
+        {#if index >= studioStart}
+          <div class="director">
+            <select
+              aria-label="Composition"
+              onchange={(e) => changeVariant(+e.currentTarget.value, params.action, params.route)}
+              value={params.form}
+            >
+              {#each studios[params.family].forms as name, i (name)}
+                <option value={i}>{name}</option>
+              {/each}
+            </select>
+            <select
+              aria-label="Treatment"
+              onchange={(e) => changeVariant(params.form, +e.currentTarget.value, params.route)}
+              value={params.action}
+            >
+              {#each studios[params.family].actions as name, i (name)}
+                <option value={i}>{name}</option>
+              {/each}
+            </select>
+            <select
+              aria-label="Movement"
+              onchange={(e) => changeVariant(params.form, params.action, +e.currentTarget.value)}
+              value={params.route}
+            >
+              {#each directions as name, i (name)}<option value={i}>{name}</option>{/each}
+            </select>
+          </div>
+        {/if}
         <div class="inks">
           {#each stock as colors, i (colors)}
             <button
@@ -481,6 +548,7 @@
           </button>
           <button onclick={save} disabled={!ready}>Save PNG ↓</button>
           <button
+            disabled={!ready}
             onclick={async () => {
               try {
                 await navigator.clipboard.writeText(shareLink());
@@ -501,7 +569,7 @@
       <div class="filterbar">
         <input
           type="search"
-          placeholder="Search names and libraries"
+          placeholder="Search names, libraries or #ID"
           aria-label="Search studies"
           oninput={() => (offset = 0)}
           bind:value={search}
@@ -541,19 +609,30 @@
         {#each filtered.slice(offset, offset + pageSize) as s (s.key)}
           <button onclick={() => select(s.id)} aria-current={s.id === index ? "page" : undefined}>
             <span class="thumb" style:background={inks(s, -1)[0]}>
-              <img
-                class={{ strip: s.id >= firstEdition }}
-                style:transform={
-                  s.id >= firstEdition ? "translateX(" + -12.5 * s.slot + "%)" : undefined
-                }
-                src={
-                  "/motion-index/" +
-                  (s.id < firstEdition ? s.key : "strip-" + Math.floor((s.id - firstEdition) / 8)) +
-                  ".webp"
-                }
-                loading="lazy"
-                alt=""
-              />
+              {#if s.id >= studioStart}
+                <canvas
+                  width="252"
+                  height="144"
+                  aria-hidden="true"
+                  {@attach thumbnail(s.id)}
+                ></canvas>
+              {:else}
+                <img
+                  class={{ strip: s.id >= firstEdition }}
+                  style:transform={
+                    s.id >= firstEdition ? "translateX(" + -12.5 * s.slot + "%)" : undefined
+                  }
+                  src={
+                    "/motion-index/" +
+                    (s.id < firstEdition
+                      ? s.key
+                      : "strip-" + Math.floor((s.id - firstEdition) / 8)) +
+                    ".webp"
+                  }
+                  loading="lazy"
+                  alt=""
+                />
+              {/if}
             </span>
             <strong>{serial(s.id)} &nbsp; {s.title}</strong>
             <small>{s.library}</small>

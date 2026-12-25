@@ -1,3 +1,4 @@
+import { studioGroup, textLimit } from "./studio";
 // Each row binds ten compositions to eight independent time functions.
 // Order is stable because numeric IDs are used for local favorites.
 export const suites = [
@@ -89,6 +90,7 @@ export const perSuite = 80;
 export const variety = (id: number) => Math.floor(((id - firstEdition) % perSuite) / 8);
 export const volume = (id: number) => Math.floor((id - firstEdition) / perSuite);
 export function limitText(group: number) {
+  if (group >= studioGroup) return textLimit(group);
   if (group === 2 || group === 14) return 90;
   return group < 7 || (group >= 12 && group <= 15) ? 14 : 0;
 }

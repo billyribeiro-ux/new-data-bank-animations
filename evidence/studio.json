@@ -1,0 +1,32 @@
+{
+  "browser": "159.0.8154.113",
+  "frames": [0.12, 0.41, 0.77, 0.12],
+  "text": "MOTION",
+  "palette": 2,
+  "renderWidth": 216,
+  "sample": "36 by 20 RGB changes, absolute deltas",
+  "results": [
+    {
+      "width": 390,
+      "height": 844,
+      "distinct": 10000,
+      "bad": [],
+      "duplicates": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "distinct": 10000,
+      "bad": [],
+      "duplicates": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "distinct": 10000,
+      "bad": [],
+      "duplicates": []
+    }
+  ],
+  "errors": []
+}

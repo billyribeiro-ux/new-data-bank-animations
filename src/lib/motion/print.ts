@@ -21,7 +21,12 @@ const pairs = [
   "snow0 snow1",
   "grove0 grove3",
 ];
+import { studioStart, decode } from "./studio";
 function pairFor(id: number) {
+  if (id >= studioStart) {
+    const { form, family } = decode(id);
+    return pairs[(form + 6 * (family - 5)) % pairs.length].split(" ");
+  }
   return pairs[id < 96 ? id - 48 : Math.floor((id - 416) / 8) % pairs.length].split(" ");
 }
 export function cinemaPair(id: number) {
@@ -29,7 +34,12 @@ export function cinemaPair(id: number) {
 }
 export async function prepare(id: number) {
   if (id >= 32 && id < 40 && !font) font = parse(await (await fetch(file)).arrayBuffer());
-  if ((id < 48 || id >= 64) && (id < 416 || id >= 576)) return;
+  if (
+    (id < 48 || id >= 64) &&
+    (id < 416 || id >= 576) &&
+    (id < studioStart + 2500 || id >= studioStart + 3500)
+  )
+    return;
   await Promise.all(
     pairFor(id).map(async (name) => {
       if (photos.has(name)) return;

@@ -1,3 +1,4 @@
+import { collectionCut } from "./collectionCuts";
 import { additionalCut } from "./collection";
 import type { Cut } from "#lib/catalog.ts";
 export const clamp = (p: number) => Math.max(0, Math.min(1, p));
@@ -91,6 +92,9 @@ export function compose(cut: Cut, offset: number, reduced: boolean) {
             "px 0 0"
         : move("scale(" + (1 - 0.16 * t) + ")") + ";filter:brightness(" + (1 - 0.3 * t) + ")";
     default:
-      return additionalCut(cut, entering, t);
+      return (
+        collectionCut(cut, entering, t) ??
+        additionalCut(cut as Parameters<typeof additionalCut>[0], entering, t)
+      );
   }
 }

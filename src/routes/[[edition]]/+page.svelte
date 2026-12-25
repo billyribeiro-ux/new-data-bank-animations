@@ -14,6 +14,7 @@
   import Editorial from "../../../scenes/Editorial.svelte";
   import Studio from "../../../scenes/Studio.svelte";
   import Workshop from "../../../scenes/Workshop.svelte";
+  import Showcase from "../../../scenes/Showcase.svelte";
   import Closing from "../../../scenes/Closing.svelte";
   let switching: ViewTransition | undefined;
   onNavigate((navigation) => {
@@ -46,7 +47,9 @@
 {#key site.slug}
   <Stage {site}>
     {#snippet children(progress, go)}
-      {#if "family" in site}
+      {#if "collection" in site}
+        <Showcase {site} {go} {progress} />
+      {:else if "family" in site}
         {#if site.family === "Editorial"}
           <Editorial {site} {go} {progress} />
         {:else if site.family === "Studios"}

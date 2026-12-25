@@ -1,4 +1,5 @@
 import { suites, editions, firstEdition } from "./editions";
+import { studios, collection, studioStart } from "./studio";
 const originals = [
   {
     name: "Moving headlines",
@@ -85,7 +86,7 @@ const originals = [
     copy: "RANK|YEAR|TIDE|COUNT|RPM|CHANGE|RADAR|TOTAL",
   },
 ];
-export const groups = [...originals, ...suites];
+export const groups = [...originals, ...suites, ...studios];
 export const studies = originals
   .flatMap(({ name, titles, tool, copy }, group) =>
     titles.split("|").map((title, slot) => {
@@ -126,21 +127,25 @@ export const studies = originals
       };
     }),
   )
-  .concat(editions);
+  .concat(editions, collection);
 export type Study = (typeof studies)[number];
 export function serial(i: number) {
   return String(i + 1).padStart(2, "0");
 }
+const lookup = studies.map((item) =>
+  [item.title, item.category, item.library, serial(item.id), item.key].join(" ").toLowerCase(),
+);
 export function match(item: Study, query: string) {
-  const data = [item.title, item.category, item.library, serial(item.id), item.key]
-    .join(" ")
-    .toLowerCase();
+  if (!query) return true;
+  const data = lookup[item.id];
   return query
     .toLowerCase()
     .trim()
     .split(/\s+/)
     .every((part) => {
-      if (part === "new") return item.id >= firstEdition;
+      if (part === "new") return item.id >= studioStart;
+      if (part === "editions") return item.id >= firstEdition && item.id < studioStart;
+      if (part.startsWith("#")) return item.id + 1 === Number(part.slice(1));
       if (part === "original") return item.id < firstEdition;
       return data.includes(part);
     });

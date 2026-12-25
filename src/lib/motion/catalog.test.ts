@@ -1,18 +1,19 @@
 import { test, expect } from "vite-plus/test";
+import { studioStart, mixStride, collection } from "./studio";
 import { studies, groups, match } from "./catalog";
-import { firstEdition, suites, editions, variety, volume, limitText } from "./editions";
+import { suites, editions, variety, volume, limitText } from "./editions";
 test("stable links and favorites across the full index", () => {
-  expect(groups).toHaveLength(24);
-  expect(studies).toHaveLength(1056);
+  expect(groups).toHaveLength(44);
+  expect(studies).toHaveLength(11056);
   expect(new Set(studies.map((s) => s.key)).size).toBe(studies.length);
   expect(studies.every((s, i) => s.id === i && /^[a-z0-9-]+$/.test(s.key))).toBe(true);
   expect(studies[24].key).toBe("orbit-track");
-  expect(studies.filter((s) => limitText(s.group) > 0)).toHaveLength(376);
-  expect(studies.filter((s) => match(s, "new"))).toHaveLength(editions.length);
+  expect(studies.filter((s) => limitText(s.group) > 0)).toHaveLength(4376);
+  expect(studies.filter((s) => match(s, "new"))).toHaveLength(collection.length);
   expect(studies.filter((s) => match(s, "globe D3 Geo"))).toHaveLength(8);
 });
 test("mixed browsing is a complete permutation", () => {
-  expect(new Set(studies.map((_, i) => (firstEdition + i * 181) % studies.length)).size).toBe(
+  expect(new Set(studies.map((_, i) => (studioStart + i * mixStride) % studies.length)).size).toBe(
     studies.length,
   );
 });
