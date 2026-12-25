@@ -7,8 +7,12 @@ const hooks = registerHooks({
     return next(key.startsWith(".") && !key.endsWith(".ts") ? key + ".ts" : key, context);
   },
 });
-const { travel, typeMove, gates, cuts, encode, decode } =
-  await import("../src/lib/prism/motion.ts");
+const hadal = process.argv.includes("--hadal"),
+  bank = hadal ? "hadal" : "prism",
+  stride = hadal ? 1024 : 32;
+const { travel, typeMove, gates, cuts, encode, decode } = await import(
+  "../src/lib/" + bank + "/motion.ts"
+);
 hooks.deregister();
 // The mask, exit transform, entrance transform and glyph run each depend on
 // just one control plus the common timing control. Build each trace once.
@@ -35,7 +39,7 @@ function trace(id) {
 const table = gates[4].map((_, timing) =>
   gates.slice(0, 4).map((axis, k) =>
     axis.map((_, j) => {
-      const v = [0, 0, 0, 0, timing, 0];
+      const v = [0, 0, 0, 0, timing, 0, ...(hadal ? [0] : [])];
       v[k] = j;
       return trace(encode(v, gates))[k];
     }),
@@ -43,11 +47,11 @@ const table = gates[4].map((_, timing) =>
 );
 const signatures = new Set();
 let direct = 0;
-for (let i = 0; i < cuts; i += 32) {
+for (let i = 0; i < cuts; i += stride) {
   const v = decode(i, gates),
     a = table[v[4]];
   const fields = [a[0][v[0]], a[1][v[1]], a[2][v[2]], a[3][v[3]]];
-  if (i % 1777 === 0 || i === cuts - 32) {
+  if (i % 1777 === 0 || i === cuts - stride) {
     assert.deepEqual(trace(i), fields);
     direct++;
   }
@@ -55,11 +59,15 @@ for (let i = 0; i < cuts; i += 32) {
 }
 assert.ok(dictionary.size ** 4 < Number.MAX_SAFE_INTEGER);
 const patterns = new Set();
-for (let j = 0; j < 32; j++) {
-  patterns.add([0.306, 0.704].map((p) => travel(j, p, true).pattern).join("/"));
-  assert.deepEqual(trace(cuts - 32 + j), trace(cuts - 32));
+for (let j = 0; j < stride; j++) {
+  patterns.add(
+    [0.306, 0.704]
+      .map((p) => [travel(j, p, true).pattern, travel(j, p, true).flare].join(":"))
+      .join("/"),
+  );
+  assert.deepEqual(trace(cuts - stride + j), trace(cuts - stride));
 }
-assert.equal(patterns.size, 32);
+assert.equal(patterns.size, stride);
 assert.equal(signatures.size * patterns.size, cuts);
 console.log(cuts, "distinct combinations", direct, "direct comparisons");
 if (process.argv.includes("--numeric")) process.exit(0);
@@ -71,7 +79,7 @@ try {
     reducedMotion: "reduce",
   });
   p.on("pageerror", (e) => errors.push(e.message));
-  await p.goto("http://127.0.0.1:4480/prism/lab/");
+  await p.goto("http://127.0.0.1:4480/" + bank + "/lab/");
   await p.waitForFunction(() => document.querySelector("canvas")?.width > 300);
   await p.evaluate(() => document.fonts.ready);
   const images = new Set();
@@ -130,11 +138,11 @@ try {
     };
   }
   for (let i = 0; i < 32; i++) {
-    for (let j = 0; j < 6; j++)
+    for (let j = 0; j < gates.length; j++)
       await p
         .locator("select")
-        .nth(9 + j)
-        .selectOption({ index: (i * [1, 7, 11, 7, 1, 1][j] + j) % gates[j].length });
+        .nth((hadal ? 10 : 9) + j)
+        .selectOption({ index: (i * [1, 7, 11, 7, 1, 1, 9][j] + j) % gates[j].length });
     const a = await frame(0.306),
       b = await frame(0.704),
       c = await frame(0.306);
@@ -143,7 +151,12 @@ try {
       await p
         .locator(".film > div:last-child")
         .first()
-        .evaluate((e) => getComputedStyle(e).backgroundImage !== "none"),
+        .evaluate(
+          (e) =>
+            getComputedStyle(e).backgroundImage !== "none" &&
+            (!location.pathname.startsWith("/hadal/") ||
+              getComputedStyle(e).backgroundImage.includes("radial-gradient")),
+        ),
     );
     const forward = await diff(a.png, b.png),
       back = await diff(a.png, c.png);
@@ -157,7 +170,7 @@ try {
   assert.deepEqual(errors, []);
   const report = {
     method:
-      "Compare two-phase signatures of the mask, two art transforms and twelve glyph transforms. Cache by each control and the shared timing axis. Enumerate every combination of the five shared axes and verify the 32 independent screen patterns, cross-check direct calculations on a stride of 1777 plus the last ID. Chrome lab screenshots at the two phases and a reverse pass for 32 cuts covering every individual option. Require identical inline styles on return. Compare decoded PNGs by the largest RGB channel difference at each pixel, then average over the frame. Require the return error below one percent of forward change.",
+      "Compare two-phase signatures of the mask, two art transforms and twelve glyph transforms. Cache by each control and the shared timing axis. Enumerate every combination of the five shared axes and verify the independent screen combinations, cross-check direct calculations on a stride of 1777 plus the last ID. Chrome lab screenshots at the two phases and a reverse pass for 32 cuts covering every individual option. Require identical inline styles on return. Compare decoded PNGs by the largest RGB channel difference at each pixel, then average over the frame. Require the return error below one percent of forward change.",
     browser: browser.version(),
     baseSignatures: signatures.size,
     screenPatterns: patterns.size,
@@ -171,7 +184,7 @@ try {
     errors,
   };
   console.log(report);
-  fs.writeFileSync("evidence/prism-cuts.json", JSON.stringify(report, null, 2) + "\n");
+  fs.writeFileSync("evidence/" + bank + "-cuts.json", JSON.stringify(report, null, 2) + "\n");
 } finally {
   await browser.close();
 }

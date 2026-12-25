@@ -160,7 +160,7 @@
 <main class={{ playing: playing >= 0 }}>
   {#if playing < 0}
     <div class="mast">
-      <a href="/line/">Nightline ↗</a><a href="/prism/">✳ Prism</a><small>
+      <a href="/hadal/">Hadal ↗</a><a href="/prism/">✳ Prism</a><small>
         {fmt(total)} section instances
       </small><a href="/#sites">All sites ↗</a>
     </div>

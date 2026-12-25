@@ -17,6 +17,8 @@ const prism = await import("../src/lib/prism/motion.ts");
 const { perWork } = await import("../src/lib/prism/catalog.ts");
 const { perCity } = await import("../src/lib/line/atlas.ts");
 const { perDesign } = await import("../src/lib/pleat/collection.ts");
+const hadal = await import("../src/lib/hadal/motion.ts");
+const { perWork: perDive } = await import("../src/lib/hadal/catalog.ts");
 hooks.deregister();
 const { values: o } = parseArgs({
   options: {
@@ -79,8 +81,10 @@ for (const [i, b] of banks.entries()) {
     paths = new Set();
   let count = 0,
     editions = 0;
-  // These three collections share constant labels across all configurations of a path.
-  const batch = o.audit ? ({ line: perCity, prism: perWork, pleat: perDesign }[b.key] ?? 1) : 1;
+  // These collections share constant labels across all configurations of a path.
+  const batch = o.audit
+    ? ({ line: perCity, prism: perWork, hadal: perDive, pleat: perDesign }[b.key] ?? 1)
+    : 1;
   if (!o.audit && b.size && Number(o.section) > b.size) continue;
   for (let id = o.edition && !o.audit ? Number(o.edition) - 1 : 0; id < b.count; id += batch) {
     const book = source(i, id);
@@ -121,8 +125,15 @@ for (const [i, b] of banks.entries()) {
         label: item.name,
         url: origin + item.url,
       };
-      if (i === 0 || b.key === "line" || b.key === "prism") {
-        const motion = b.key === "prism" ? prism : b.key === "line" ? line : { shot, cut };
+      if (i === 0 || ["line", "prism", "hadal"].includes(b.key)) {
+        const motion =
+          b.key === "hadal"
+            ? hadal
+            : b.key === "prism"
+              ? prism
+              : b.key === "line"
+                ? line
+                : { shot, cut };
         data.motion = motion.shot(id, j);
         data.nextTransition = j === book.labels.length - 1 ? null : motion.cut(id, j);
       }
@@ -135,7 +146,7 @@ for (const [i, b] of banks.entries()) {
     if (
       count !== b.sections ||
       editions !== b.count ||
-      paths.size !== (i === 0 ? 210 : b.key === "line" || b.key === "prism" ? 240 : b.count)
+      paths.size !== (i === 0 ? 210 : ["line", "prism", "hadal"].includes(b.key) ? 240 : b.count)
     )
       throw Error(b.name);
     for (const [label, count] of types)
@@ -153,7 +164,7 @@ if (o.audit) {
   const report = {
     source: o.prerendered ? "SvelteKit prerendered pages" : "build",
     method:
-      "Group by displayed label within each collection and inspect each physical edition path. For fixed-label Pleat, Nightline and Prism, check the first and last configuration of each path and weight by the number of query configurations. Excludes tools and indexes.",
+      "Group by displayed label within each collection and inspect each physical edition path. For fixed-label Pleat, Nightline, Prism and Hadal, check the first and last configuration of each path and weight by the number of query configurations. Excludes tools and indexes.",
     staticPages: results.reduce((a, b) => a + b.staticPages, 0),
     editions: results.reduce((a, b) => a + b.editions, 0),
     sections: results.reduce((a, b) => a + b.sections, 0),

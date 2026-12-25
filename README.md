@@ -1,15 +1,63 @@
 # Sakae motion editions
 
-[Prism](http://127.0.0.1:4480/prism/) · [Print motion lab](http://127.0.0.1:4480/prism/lab/) · [Nightline](http://127.0.0.1:4480/line/) · [Rail motion lab](http://127.0.0.1:4480/line/lab/) · [Section library](http://127.0.0.1:4480/sections/) · [Pleat](http://127.0.0.1:4480/pleat/) · [Textile lab](http://127.0.0.1:4480/pleat/lab/) · [Relief](http://127.0.0.1:4480/relief/) · [Landscape lab](http://127.0.0.1:4480/relief/lab/) · [Kinoscope](http://127.0.0.1:4480/cinema/) · [3D motion lab](http://127.0.0.1:4480/cinema/lab/) · [Atlas](http://127.0.0.1:4480/atlas/) · [Composer](http://127.0.0.1:4480/motion/composer/) · [Original sites](http://127.0.0.1:4480/#sites) · [Original motion library](http://127.0.0.1:4480/motion/)
+[Hadal](http://127.0.0.1:4480/hadal/) · [Dive motion lab](http://127.0.0.1:4480/hadal/lab/) · [Prism](http://127.0.0.1:4480/prism/) · [Print motion lab](http://127.0.0.1:4480/prism/lab/) · [Nightline](http://127.0.0.1:4480/line/) · [Rail motion lab](http://127.0.0.1:4480/line/lab/) · [Section library](http://127.0.0.1:4480/sections/) · [Pleat](http://127.0.0.1:4480/pleat/) · [Textile lab](http://127.0.0.1:4480/pleat/lab/) · [Relief](http://127.0.0.1:4480/relief/) · [Landscape lab](http://127.0.0.1:4480/relief/lab/) · [Kinoscope](http://127.0.0.1:4480/cinema/) · [3D motion lab](http://127.0.0.1:4480/cinema/lab/) · [Atlas](http://127.0.0.1:4480/atlas/) · [Composer](http://127.0.0.1:4480/motion/composer/) · [Original sites](http://127.0.0.1:4480/#sites) · [Original motion library](http://127.0.0.1:4480/motion/)
 
-| Counted item                                | Baseline at `168904b` |           Added |           Total | Multiple |
-| ------------------------------------------- | --------------------: | --------------: | --------------: | -------: |
-| Website configurations                      |            71,444,200 |   2,304,000,000 |   2,375,444,200 |   33.25× |
-| Section instances including closing screens |         1,280,629,936 |  46,080,000,000 |  47,360,629,936 |   36.98× |
-| Playable motion settings                    |         5,455,211,056 | 221,184,000,000 | 226,639,211,056 |   41.55× |
-| Transition settings                         |             4,758,440 |     147,456,000 |     152,214,440 |   31.99× |
+| Counted item                                | Baseline at `a9d0966` |             Added |             Total | Multiple |
+| ------------------------------------------- | --------------------: | ----------------: | ----------------: | -------: |
+| Website configurations                      |         2,375,444,200 |    73,728,000,000 |    76,103,444,200 |   32.04× |
+| Section instances including closing screens |        47,360,629,936 | 1,622,016,000,000 | 1,669,376,629,936 |   35.25× |
+| Playable motion settings                    |       226,639,211,056 | 7,077,888,000,000 | 7,304,527,211,056 |   32.23× |
+| Transition settings                         |           152,214,440 |     4,718,592,000 |     4,870,806,440 |   32.00× |
 
-The [inventory](evidence/prism-summary.json) counts configurations that share code, artwork systems and layouts. The numbers overlap because sites contain sections and use motion and transition settings. There are **224,890 physical edition pages**, excluding tools and indexes. The earliest 224,200 editions each have a file. Pleat uses 210 pages with 10,000 configurations per page. Nightline uses 240 pages with 288,000 each. Prism adds 240 pages with 9,600,000 each. JavaScript selects an edition from the URL. The [previous audit](evidence/line-summary.json) gives the comparison totals.
+The [inventory](evidence/hadal-summary.json) counts URL configurations and combinations of controls. The totals overlap because sites contain sections and use motion and transition settings. Many configurations share art, code, and layouts. Browser tests sample visual behavior. They cannot establish artistic uniqueness at this scale.
+
+The build serves **225,130 physical edition pages** excluding indexes and tools. The first 224,200 editions have individual HTML files. Pleat uses 210 pages with 10,000 configurations each. Nightline, Prism and Hadal use 240 pages apiece with 288,000, 9,600,000 and 307,200,000 combinations per page respectively. JavaScript selects the configuration from each URL. The [Prism inventory](evidence/prism-summary.json) records the previous baseline.
+
+## Hadal
+
+Start with [Luna at Opal Bank](http://127.0.0.1:4480/hadal/luna/), dive with a [ribbon ray](http://127.0.0.1:4480/hadal/vela/), or visit [Zeriel at Last Deep](http://127.0.0.1:4480/hadal/zeriel/?light=19&form=19&flow=19&school=19&site=31&mission=59). This is an imaginary underwater field guide. Creatures, measurements and locations are fictional.
+
+Scroll, swipe or use the chapter selector. Bank the camera, illuminate a region and scrub the Time sample to choose a frame. Sign the dive record, save the frame as a 2400 × 1600 PNG and download a JSON log with all 22 links. The picture centers the specimen and adds the observer credit. Choices last for the visit. A fresh link opens with that edition's defaults.
+
+![One specimen from each of the 24 families](evidence/hadal-art.jpg)
+
+### Open sections separately
+
+Each of the 22 roles has 73,728,000,000 addressable instances. The links below open Luna's individual sections. Each CSV contains 240 examples in gallery order with edition, URL, sequence key, motion and next transition IDs. For other combinations, use the [section library](http://127.0.0.1:4480/sections/?bank=hadal&id=73727999999&s=21) or [export individual records](#export-individual-records).
+
+| Descent and encounter                                                                                                 | Observation and return                                                                                                 |
+| --------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| [01 First light](http://127.0.0.1:4480/hadal/luna/?section=1) · [CSV](evidence/hadal-sections/01-first-light.csv)     | [12 Magnification](http://127.0.0.1:4480/hadal/luna/?section=12) · [CSV](evidence/hadal-sections/12-magnification.csv) |
+| [02 Mission](http://127.0.0.1:4480/hadal/luna/?section=2) · [CSV](evidence/hadal-sections/02-mission.csv)             | [13 Pulse study](http://127.0.0.1:4480/hadal/luna/?section=13) · [CSV](evidence/hadal-sections/13-pulse-study.csv)     |
+| [03 Dive site](http://127.0.0.1:4480/hadal/luna/?section=3) · [CSV](evidence/hadal-sections/03-dive-site.csv)         | [14 Hydrograph](http://127.0.0.1:4480/hadal/luna/?section=14) · [CSV](evidence/hadal-sections/14-hydrograph.csv)       |
+| [04 Depth profile](http://127.0.0.1:4480/hadal/luna/?section=4) · [CSV](evidence/hadal-sections/04-depth-profile.csv) | [15 Observation](http://127.0.0.1:4480/hadal/luna/?section=15) · [CSV](evidence/hadal-sections/15-observation.csv)     |
+| [05 Encounter](http://127.0.0.1:4480/hadal/luna/?section=5) · [CSV](evidence/hadal-sections/05-encounter.csv)         | [16 Time sample](http://127.0.0.1:4480/hadal/luna/?section=16) · [CSV](evidence/hadal-sections/16-time-sample.csv)     |
+| [06 Anatomy](http://127.0.0.1:4480/hadal/luna/?section=6) · [CSV](evidence/hadal-sections/06-anatomy.csv)             | [17 Field note](http://127.0.0.1:4480/hadal/luna/?section=17) · [CSV](evidence/hadal-sections/17-field-note.csv)       |
+| [07 Pigment](http://127.0.0.1:4480/hadal/luna/?section=7) · [CSV](evidence/hadal-sections/07-pigment.csv)             | [18 Observer](http://127.0.0.1:4480/hadal/luna/?section=18) · [CSV](evidence/hadal-sections/18-observer.csv)           |
+| [08 Current](http://127.0.0.1:4480/hadal/luna/?section=8) · [CSV](evidence/hadal-sections/08-current.csv)             | [19 Dive record](http://127.0.0.1:4480/hadal/luna/?section=19) · [CSV](evidence/hadal-sections/19-dive-record.csv)     |
+| [09 Shoal](http://127.0.0.1:4480/hadal/luna/?section=9) · [CSV](evidence/hadal-sections/09-shoal.csv)                 | [20 Photograph](http://127.0.0.1:4480/hadal/luna/?section=20) · [CSV](evidence/hadal-sections/20-photograph.csv)       |
+| [10 Tracking](http://127.0.0.1:4480/hadal/luna/?section=10) · [CSV](evidence/hadal-sections/10-tracking.csv)          | [21 Log export](http://127.0.0.1:4480/hadal/luna/?section=21) · [CSV](evidence/hadal-sections/21-log-export.csv)       |
+| [11 Searchlight](http://127.0.0.1:4480/hadal/luna/?section=11) · [CSV](evidence/hadal-sections/11-searchlight.csv)    | [22 Surface](http://127.0.0.1:4480/hadal/luna/?section=22) · [CSV](evidence/hadal-sections/22-surface.csv)             |
+
+![The 22 sections viewed separately](evidence/hadal-sections.jpg)
+
+### Anatomy and motion
+
+- Six drawing routines animate bells, rays, fish, fans, squid and shells. Their moving outlines, trailing strands, wing beats and growth curves form 24 families with ten named specimens in each. The gallery combines each specimen with 20 light palettes, 20 forms, 20 currents, 20 shoal sizes, 32 sites and 60 missions. The missions vary the assignment and simulated dive time.
+- In the [lab](http://127.0.0.1:4480/hadal/lab/) each family, light, form, current, shoal and site combination has 20 depth settings × 16 camera tracks × 15 beats × 12 light positions. The resulting 57,600 settings contain 13,200 distinct defaults for ten specimens × 60 missions × 22 sections.
+- Transitions build on Prism’s 24 masks, 20 exits, 20 entrances, 16 letter motions, 30 timing curves and 32 screen patterns. A radial flare travels across the water in eight directions and four colors. IDs use full JavaScript number precision, including 11-digit edition IDs. All 32 reverse scrubs restored the CSS. Chrome showed small pixel differences on 10 returns. The largest mean return error was 0.42% or less of the forward change.
+
+### Reproduce the Hadal checks
+
+Use the [build and preview commands](#verify). The shared Prism scripts accept `--hadal` to select the underwater catalog.
+
+1. Run `node evidence/hadal-routes.mjs` to [check the original and new routes](evidence/hadal-routes.json), including all five Pelagic links. Run `node evidence/hadal-counts.mjs` for [address verification](evidence/hadal-counts.json). It round-trips every query tuple on the last specimen, checks every slug and selector at three configurations per specimen and verifies motion ranges by independent groups. It does not render every configuration.
+2. Run `node evidence/prism-sections.mjs --hadal` for the [22 CSV exports](evidence/hadal-sections/) and `node evidence/prism-gallery.mjs --hadal` for [all 5,280 example links in Chrome](evidence/hadal-gallery.json). Run `node evidence/sections-browser.mjs` for [mixed sequences](evidence/sections-browser.json) and `node evidence/sections-isolation.mjs` for [standalone playback](evidence/sections-isolation.json).
+3. Run `node evidence/hadal.mjs` for [workflows, downloads and scrolling](evidence/hadal.json), `node evidence/prism-playback.mjs --hadal` for [cover playback](evidence/hadal-playback.json) and `node evidence/prism-cuts.mjs --hadal` for [transition settings and reverse scrubbing](evidence/hadal-cuts.json).
+4. Run `node evidence/sections.mjs --audit` and `node evidence/hadal-summary.mjs` to reconcile the [per-label inventory](evidence/sections.csv) and the [final build](evidence/hadal-summary.json). The audit checks each physical path and weights fixed labels by its number of configurations.
+5. With the development server on port 4494, run `node evidence/hadal-art.mjs` to regenerate covers and `node evidence/hadal-pixels.mjs` for [frame comparisons](evidence/hadal-pixels.json). Format regenerated reports with `pnpm exec vp fmt evidence/hadal*.json`.
+
+![Selected desktop and phone dives](evidence/hadal.jpg)
 
 ## Prism
 
@@ -98,8 +146,9 @@ Use the [build and preview commands](#verify) with Chrome installed. The browser
 | Pleat      |        2,100,000 |                   16 |                        33,600,000 |
 | Nightline  |       69,120,000 |                   18 |                     1,244,160,000 |
 | Prism      |    2,304,000,000 |                   20 |                    46,080,000,000 |
+| Hadal      |   73,728,000,000 |                   22 |                 1,622,016,000,000 |
 
-Each full site and each section has its own link. Append `section=1` through the number of chapters as a query parameter. Examples include [Casa Lume, Sea passage](http://127.0.0.1:4480/?section=3), [Vesper Ice, Light](http://127.0.0.1:4480/relief/000001-vesper-ice-first-light-location-scout/?section=3) and [Pleat, Colour](http://127.0.0.1:4480/pleat/dahlia/?ink=1&print=8&piece=6&section=4). To browse multiple sections together, try [this seven-collection sequence](http://127.0.0.1:4480/sections/?reel=6-2303999999-19,5-0-0,0-0-0,1-0-2,2-0-3,3-0-2,4-0-2) and select Play.
+Each full site and each section has its own link. Append `section=1` through the number of chapters as a query parameter. Examples include [Casa Lume, Sea passage](http://127.0.0.1:4480/?section=3), [Vesper Ice, Light](http://127.0.0.1:4480/relief/000001-vesper-ice-first-light-location-scout/?section=3) and [Pleat, Colour](http://127.0.0.1:4480/pleat/dahlia/?ink=1&print=8&piece=6&section=4). To browse multiple sections together, try [this eight-collection sequence](http://127.0.0.1:4480/sections/?reel=7-73727999999-21,6-2303999999-19,5-0-0,0-0-0,1-0-2,2-0-3,3-0-2,4-0-2) and select Play.
 
 ![All sixteen Cinder sections](evidence/sections.jpg)
 
@@ -108,6 +157,7 @@ Each full site and each section has its own link. Append `section=1` through the
 Use Node 26 at the repository root. These commands stream records from the same catalogs as the browser. The default limit is 100 rows. The CLI uses one-based edition and section numbers. Motion IDs, transition IDs and internal sequence keys are zero-based. The CSV and JSONL contain references. The iframe embeds need a running copy of the site. Set `--origin` to its HTTP or HTTPS origin for use outside localhost.
 
 ```sh
+node evidence/sections.mjs --bank hadal --edition 73728000000 --section 22
 node evidence/sections.mjs --bank prism --edition 2304000000 --section 20
 node evidence/sections.mjs --bank line --edition 69120000 --section 18
 node evidence/sections.mjs --bank pleat --edition 1
@@ -116,7 +166,7 @@ node evidence/sections.mjs --bank cinema --edition 4 --section 6 --format iframe
 node evidence/sections.mjs --audit
 ```
 
-Use `original`, `atlas`, `cinema`, `relief`, `pleat`, `line` or `prism` as the bank. The [per-label breakdown](evidence/sections.json) counts occurrences by the displayed chapter name within each collection. The same layout can carry different labels.
+Use `original`, `atlas`, `cinema`, `relief`, `pleat`, `line`, `prism` or `hadal` as the bank. The [per-label breakdown](evidence/sections.json) counts occurrences by the displayed chapter name within each collection. The same layout can carry different labels.
 
 ## Pleat
 
@@ -127,7 +177,7 @@ Open [Cinder](http://127.0.0.1:4480/pleat/cinder/?ink=0&print=0&piece=0) or [Dah
 - `src/lib/pleat/collection.ts` combines 210 designs, 20 inks, 20 print patterns and 25 objects. Each of the 16 section types occurs 2,100,000 times. The individual section URLs point to those same instances and do not add to the count.
 - `silk.ts` maps a rectangular mesh to 21 surfaces and shades the cloth in WebGL 2. `renderer.ts` supplies the camera and light inputs and a simplified Canvas 2D fallback. Explore the [surface contact sheet](evidence/pleat-art.jpg).
 - `motion.ts` combines 21 forms × 20 prints × 20 deformations × 20 camera moves × 10 light positions × 10 pleat profiles × 8 rhythms. The transition controls combine 24 masks × 24 departures × 24 entrances × 10 letter motions. Use the [lab](http://127.0.0.1:4480/pleat/lab/) to scrub or share settings.
-- `Show.svelte` uses native scroll distance, controlled acceleration and braking, and a direct switch when reduced motion is enabled. `src/lib/sections.ts` maps the seven catalogs to the same section picker and export format.
+- `Show.svelte` uses native scroll distance, controlled acceleration and braking, and a direct switch when reduced motion is enabled. `src/lib/sections.ts` maps the eight catalogs to the same section picker and export format.
 
 ### Reproduce the checks
 

@@ -1,0 +1,77 @@
+{
+  "checks": {
+    "pageTitleChecks": 442,
+    "originalPelagicSections": 5,
+    "gallerySectionURLs": 5280,
+    "coverPlayback": 720,
+    "workflowSectionVisits": 3960,
+    "downloads": 144,
+    "isolationVisits": 660,
+    "transitionSamples": 32,
+    "nonIdenticalReturns": 10,
+    "maxReturnRatio": 0.004116054654623724
+  },
+  "baseline": "a9d0966505ecc4b80ccf9f55fcabe35599678b9c",
+  "method": "Compare the verified Prism baseline with Hadal's factorized catalog audit. Check each distinct physical edition page in build exists and is nonempty. Compare every Hadal, Prism, Nightline and Pleat page with prerendered HTML byte for byte. Counts exclude tools and directories. Section instances belong to editions. Motion and transition counts are control combinations.",
+  "totals": {
+    "editions": {
+      "previous": 2375444200,
+      "added": 73728000000,
+      "total": 76103444200,
+      "multiple": 32.0376
+    },
+    "sections": {
+      "previous": 47360629936,
+      "added": 1622016000000,
+      "total": 1669376629936,
+      "multiple": 35.2482
+    },
+    "motionSettings": {
+      "previous": 226639211056,
+      "added": 7077888000000,
+      "total": 7304527211056,
+      "multiple": 32.2298
+    },
+    "transitionSettings": {
+      "previous": 152214440,
+      "added": 4718592000,
+      "total": 4870806440,
+      "multiple": 31.9996
+    }
+  },
+  "physicalPages": 225130,
+  "counts": [
+    {
+      "collection": "Pleat",
+      "pages": 210
+    },
+    {
+      "collection": "Relief",
+      "pages": 180000
+    },
+    {
+      "collection": "Kinoscope",
+      "pages": 40000
+    },
+    {
+      "collection": "Atlas",
+      "pages": 4000
+    },
+    {
+      "collection": "Originals",
+      "pages": 200
+    },
+    {
+      "collection": "Nightline",
+      "pages": 240
+    },
+    {
+      "collection": "Prism",
+      "pages": 240
+    },
+    {
+      "collection": "Hadal",
+      "pages": 240
+    }
+  ]
+}

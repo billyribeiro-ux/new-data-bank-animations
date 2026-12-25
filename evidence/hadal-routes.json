@@ -1,0 +1,31 @@
+{
+  "method": "Fetch every original and Hadal HTML page, reject redirects, and compare each document title against the respective catalog. Load all five legacy Pelagic selectors in Chrome and verify the active panel.",
+  "browser": "159.0.8154.113",
+  "originals": 200,
+  "specimens": 240,
+  "tools": 2,
+  "matched": 442,
+  "errors": [],
+  "legacy": [
+    {
+      "section": 1,
+      "label": "Open ocean"
+    },
+    {
+      "section": 2,
+      "label": "Drifters"
+    },
+    {
+      "section": 3,
+      "label": "The shoal"
+    },
+    {
+      "section": 4,
+      "label": "Gliders"
+    },
+    {
+      "section": 5,
+      "label": "Field notes"
+    }
+  ]
+}

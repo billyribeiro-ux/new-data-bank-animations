@@ -1,9 +1,11 @@
 {
-  "method": "Export JSONL, CSV and iframe code for each section in thirteen editions. Load each individual URL in Chrome with reduced motion, then PageDown and wheel. Check the chosen section stays active, visible, with no horizontal overflow or page movement.",
+  "method": "Export JSONL, CSV and iframe code for each section in sixteen editions. Load each individual URL in Chrome with reduced motion, then PageDown and wheel. Check the chosen section stays active, visible, with no horizontal overflow or page movement.",
   "browser": "159.0.8154.113",
   "cases": [
     ["pleat", 1],
     ["line", 1],
+    ["hadal", 1],
+    ["hadal", 73728000000],
     ["prism", 1],
     ["prism", 2304000000],
     ["line", 69120000],
@@ -11,6 +13,7 @@
     ["cinema", 40000],
     ["atlas", 4000],
     ["original", 1],
+    ["original", 3],
     ["original", 9],
     ["original", 17],
     ["original", 25],
@@ -23,13 +26,14 @@
       "counts": {
         "pleat": 16,
         "line": 36,
+        "hadal": 44,
         "prism": 40,
         "relief": 13,
         "cinema": 12,
         "atlas": 12,
-        "original": 42
+        "original": 47
       },
-      "checked": 171
+      "checked": 220
     },
     {
       "width": 768,
@@ -37,13 +41,14 @@
       "counts": {
         "pleat": 16,
         "line": 36,
+        "hadal": 44,
         "prism": 40,
         "relief": 13,
         "cinema": 12,
         "atlas": 12,
-        "original": 42
+        "original": 47
       },
-      "checked": 171
+      "checked": 220
     },
     {
       "width": 1440,
@@ -51,13 +56,14 @@
       "counts": {
         "pleat": 16,
         "line": 36,
+        "hadal": 44,
         "prism": 40,
         "relief": 13,
         "cinema": 12,
         "atlas": 12,
-        "original": 42
+        "original": 47
       },
-      "checked": 171
+      "checked": 220
     }
   ],
   "errors": []

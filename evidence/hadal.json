@@ -1,0 +1,281 @@
+{
+  "browser": "159.0.8154.113",
+  "method": "Live Chrome at three simulated sizes. 60 missions per size covering all options in the gallery. Check text bounds and choices, download JSON and PNG (2400 × 1600) for all 24 families. Restore highest lab IDs. Reduced motion for the workflow. Separate real-time wheel and simulated touch tests.",
+  "views": [
+    {
+      "width": 768,
+      "height": 1024,
+      "checks": 1320,
+      "downloads": 48,
+      "examples": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "checks": 1320,
+      "downloads": 48,
+      "examples": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "checks": 1320,
+      "downloads": 48,
+      "examples": []
+    }
+  ],
+  "proofs": [
+    {
+      "href": "/hadal/luna/?light=0&form=0&flow=0&school=0&site=0&mission=0",
+      "title": "Luna · Opal Bank · 1 — Hadal"
+    },
+    {
+      "href": "/hadal/auris/?light=7&form=13&flow=9&school=3&site=1&mission=1",
+      "title": "Auris · Ember Reef · 3497055422 — Hadal"
+    },
+    {
+      "href": "/hadal/nelora/?light=14&form=6&flow=18&school=6&site=2&mission=2",
+      "title": "Nelora · Echo Point · 6978750843 — Hadal"
+    },
+    {
+      "href": "/hadal/miren/?light=1&form=19&flow=7&school=9&site=3&mission=3",
+      "title": "Miren · Hollow Cape · 10167838264 — Hadal"
+    },
+    {
+      "href": "/hadal/velium/?light=8&form=12&flow=16&school=12&site=4&mission=4",
+      "title": "Velium · Tern Rise · 13649533685 — Hadal"
+    },
+    {
+      "href": "/hadal/sorae/?light=15&form=5&flow=5&school=15&site=5&mission=5",
+      "title": "Sorae · Keel Ridge · 17130461106 — Hadal"
+    },
+    {
+      "href": "/hadal/calon/?light=2&form=18&flow=14&school=18&site=6&mission=6",
+      "title": "Calon · Beryl Bay · 20320316527 — Hadal"
+    },
+    {
+      "href": "/hadal/yareth/?light=9&form=11&flow=3&school=1&site=7&mission=7",
+      "title": "Yareth · Glass Ford · 23801205548 — Hadal"
+    },
+    {
+      "href": "/hadal/finos/?light=16&form=4&flow=12&school=4&site=8&mission=8",
+      "title": "Finos · Crystal Arc · 27282900969 — Hadal"
+    },
+    {
+      "href": "/hadal/takiel/?light=3&form=17&flow=1&school=7&site=9&mission=9",
+      "title": "Takiel · Alto Shoal · 30471988390 — Hadal"
+    },
+    {
+      "href": "/hadal/bela/?light=10&form=10&flow=10&school=10&site=10&mission=10",
+      "title": "Bela · Low Sound · 30881683811 — Hadal"
+    },
+    {
+      "href": "/hadal/ophis/?light=17&form=3&flow=19&school=13&site=11&mission=11",
+      "title": "Ophis · Pilot Reef · 34363379232 — Hadal"
+    },
+    {
+      "href": "/hadal/ariora/?light=4&form=16&flow=8&school=16&site=12&mission=12",
+      "title": "Ariora · Delta Wall · 37552466653 — Hadal"
+    },
+    {
+      "href": "/hadal/emen/?light=11&form=9&flow=17&school=19&site=13&mission=13",
+      "title": "Emen · Cobalt Key · 41034162074 — Hadal"
+    },
+    {
+      "href": "/hadal/silium/?light=18&form=2&flow=6&school=2&site=14&mission=14",
+      "title": "Silium · Twin Peaks · 44515051095 — Hadal"
+    },
+    {
+      "href": "/hadal/nivae/?light=5&form=15&flow=15&school=5&site=15&mission=15",
+      "title": "Nivae · Halo Rift · 47704906516 — Hadal"
+    },
+    {
+      "href": "/hadal/osson/?light=12&form=8&flow=4&school=8&site=16&mission=16",
+      "title": "Osson · Mica Banks · 51185833937 — Hadal"
+    },
+    {
+      "href": "/hadal/kyreth/?light=19&form=1&flow=13&school=11&site=17&mission=17",
+      "title": "Kyreth · Moon Pool · 54667529358 — Hadal"
+    },
+    {
+      "href": "/hadal/talos/?light=6&form=14&flow=2&school=14&site=18&mission=18",
+      "title": "Talos · Azure Cape · 57856616779 — Hadal"
+    },
+    {
+      "href": "/hadal/coriel/?light=13&form=7&flow=11&school=17&site=19&mission=19",
+      "title": "Coriel · Tide Falls · 61338312200 — Hadal"
+    },
+    {
+      "href": "/hadal/duna/?light=0&form=0&flow=0&school=0&site=20&mission=20",
+      "title": "Duna · Signal Cay · 61440001221 — Hadal"
+    },
+    {
+      "href": "/hadal/pelis/?light=7&form=13&flow=9&school=3&site=21&mission=21",
+      "title": "Pelis · North Arch · 64937056642 — Hadal"
+    },
+    {
+      "href": "/hadal/marora/?light=14&form=6&flow=18&school=6&site=22&mission=22",
+      "title": "Marora · Aster Shelf · 68418752063 — Hadal"
+    },
+    {
+      "href": "/hadal/zeren/?light=1&form=19&flow=7&school=9&site=23&mission=23",
+      "title": "Zeren · Kelp Roads · 71607839484 — Hadal"
+    },
+    {
+      "href": "/hadal/lunis/?light=8&form=12&flow=16&school=12&site=24&mission=24",
+      "title": "Lunis · Cloud Head · 439934905 — Hadal"
+    },
+    {
+      "href": "/hadal/aurora/?light=15&form=5&flow=5&school=15&site=25&mission=25",
+      "title": "Aurora · Kite Bank · 3920862326 — Hadal"
+    },
+    {
+      "href": "/hadal/nelen/?light=2&form=18&flow=14&school=18&site=26&mission=26",
+      "title": "Nelen · Amber Rock · 7110717747 — Hadal"
+    },
+    {
+      "href": "/hadal/mirium/?light=9&form=11&flow=3&school=1&site=27&mission=27",
+      "title": "Mirium · Salt Reach · 10591606768 — Hadal"
+    },
+    {
+      "href": "/hadal/velae/?light=16&form=4&flow=12&school=4&site=28&mission=28",
+      "title": "Velae · Nacre Rise · 14073302189 — Hadal"
+    },
+    {
+      "href": "/hadal/soron/?light=3&form=17&flow=1&school=7&site=29&mission=29",
+      "title": "Soron · Dark Peak · 17262389610 — Hadal"
+    },
+    {
+      "href": "/hadal/caleth/?light=10&form=10&flow=10&school=10&site=30&mission=30",
+      "title": "Caleth · Silent Sea · 20744085031 — Hadal"
+    },
+    {
+      "href": "/hadal/yaros/?light=17&form=3&flow=19&school=13&site=31&mission=31",
+      "title": "Yaros · Last Deep · 24225780452 — Hadal"
+    },
+    {
+      "href": "/hadal/finiel/?light=4&form=16&flow=8&school=16&site=0&mission=32",
+      "title": "Finiel · Opal Bank · 27414865953 — Hadal"
+    },
+    {
+      "href": "/hadal/taka/?light=11&form=9&flow=17&school=19&site=1&mission=33",
+      "title": "Taka · Ember Reef · 27824561374 — Hadal"
+    },
+    {
+      "href": "/hadal/belis/?light=18&form=2&flow=6&school=2&site=2&mission=34",
+      "title": "Belis · Echo Point · 31305450395 — Hadal"
+    },
+    {
+      "href": "/hadal/ophora/?light=5&form=15&flow=15&school=5&site=3&mission=35",
+      "title": "Ophora · Hollow Cape · 34495305816 — Hadal"
+    },
+    {
+      "href": "/hadal/arien/?light=12&form=8&flow=4&school=8&site=4&mission=36",
+      "title": "Arien · Tern Rise · 37976233237 — Hadal"
+    },
+    {
+      "href": "/hadal/emium/?light=19&form=1&flow=13&school=11&site=5&mission=37",
+      "title": "Emium · Keel Ridge · 41457928658 — Hadal"
+    },
+    {
+      "href": "/hadal/silae/?light=6&form=14&flow=2&school=14&site=6&mission=38",
+      "title": "Silae · Beryl Bay · 44647016079 — Hadal"
+    },
+    {
+      "href": "/hadal/nivon/?light=13&form=7&flow=11&school=17&site=7&mission=39",
+      "title": "Nivon · Glass Ford · 48128711500 — Hadal"
+    },
+    {
+      "href": "/hadal/osseth/?light=0&form=0&flow=0&school=0&site=8&mission=40",
+      "title": "Osseth · Crystal Arc · 51302400521 — Hadal"
+    },
+    {
+      "href": "/hadal/kyros/?light=7&form=13&flow=9&school=3&site=9&mission=41",
+      "title": "Kyros · Alto Shoal · 54799455942 — Hadal"
+    },
+    {
+      "href": "/hadal/taliel/?light=14&form=6&flow=18&school=6&site=10&mission=42",
+      "title": "Taliel · Low Sound · 58281151363 — Hadal"
+    },
+    {
+      "href": "/hadal/cora/?light=1&form=19&flow=7&school=9&site=11&mission=43",
+      "title": "Cora · Pilot Reef · 58398238784 — Hadal"
+    },
+    {
+      "href": "/hadal/dunis/?light=8&form=12&flow=16&school=12&site=12&mission=44",
+      "title": "Dunis · Delta Wall · 61879934205 — Hadal"
+    },
+    {
+      "href": "/hadal/pelora/?light=15&form=5&flow=5&school=15&site=13&mission=45",
+      "title": "Pelora · Cobalt Key · 65360861626 — Hadal"
+    },
+    {
+      "href": "/hadal/maren/?light=2&form=18&flow=14&school=18&site=14&mission=46",
+      "title": "Maren · Twin Peaks · 68550717047 — Hadal"
+    },
+    {
+      "href": "/hadal/zerium/?light=9&form=11&flow=3&school=1&site=15&mission=47",
+      "title": "Zerium · Halo Rift · 72031606068 — Hadal"
+    },
+    {
+      "href": "/hadal/lunora/?light=16&form=4&flow=12&school=4&site=16&mission=48",
+      "title": "Lunora · Mica Banks · 863701489 — Hadal"
+    },
+    {
+      "href": "/hadal/auren/?light=3&form=17&flow=1&school=7&site=17&mission=49",
+      "title": "Auren · Moon Pool · 4052788910 — Hadal"
+    },
+    {
+      "href": "/hadal/nelium/?light=10&form=10&flow=10&school=10&site=18&mission=50",
+      "title": "Nelium · Azure Cape · 7534484331 — Hadal"
+    },
+    {
+      "href": "/hadal/mirae/?light=17&form=3&flow=19&school=13&site=19&mission=51",
+      "title": "Mirae · Tide Falls · 11016179752 — Hadal"
+    },
+    {
+      "href": "/hadal/velon/?light=4&form=16&flow=8&school=16&site=20&mission=52",
+      "title": "Velon · Signal Cay · 14205267173 — Hadal"
+    },
+    {
+      "href": "/hadal/soreth/?light=11&form=9&flow=17&school=19&site=21&mission=53",
+      "title": "Soreth · North Arch · 17686962594 — Hadal"
+    },
+    {
+      "href": "/hadal/calos/?light=18&form=2&flow=6&school=2&site=22&mission=54",
+      "title": "Calos · Aster Shelf · 21167851615 — Hadal"
+    },
+    {
+      "href": "/hadal/yariel/?light=5&form=15&flow=15&school=5&site=23&mission=55",
+      "title": "Yariel · Kelp Roads · 24357707036 — Hadal"
+    },
+    {
+      "href": "/hadal/fina/?light=12&form=8&flow=4&school=8&site=24&mission=56",
+      "title": "Fina · Cloud Head · 24766634457 — Hadal"
+    },
+    {
+      "href": "/hadal/takis/?light=19&form=1&flow=13&school=11&site=25&mission=57",
+      "title": "Takis · Kite Bank · 28248329878 — Hadal"
+    },
+    {
+      "href": "/hadal/belora/?light=6&form=14&flow=2&school=14&site=26&mission=58",
+      "title": "Belora · Amber Rock · 31437417299 — Hadal"
+    },
+    {
+      "href": "/hadal/ophen/?light=13&form=7&flow=11&school=17&site=27&mission=59",
+      "title": "Ophen · Salt Reach · 34919112720 — Hadal"
+    }
+  ],
+  "link": "http://127.0.0.1:4480/hadal/lab/?m=7077887999999&c=4718591999&seed=0&time=0.4600&p=0.416",
+  "motion": [
+    {
+      "touch": false,
+      "elapsed": [1914, 1916]
+    },
+    {
+      "touch": true,
+      "elapsed": [2349, 2350]
+    }
+  ],
+  "errors": []
+}

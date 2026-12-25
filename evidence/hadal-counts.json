@@ -1,0 +1,19 @@
+{
+  "method": "Factorized verification. Round-trip every query tuple on the highest slug index. Verify all distinct slugs and all section selectors on three editions of every work. Check every motion prefix at both end rows, and enumerate every independent suffix. The first 13,200 occupied suffixes per prefix are distinct by construction. Transition assignment permutes consecutive scene boundaries modulo the settings count with coprime stride 3,571. Browser renders are sampled separately.",
+  "node": "v26.15.1",
+  "works": 240,
+  "queries": 307200000,
+  "sectionSelectors": 22,
+  "sectionChecks": 15840,
+  "editionAxes": [20, 20, 20, 20, 32, 60],
+  "motionAxes": [24, 20, 20, 20, 20, 32, 20, 16, 15, 12],
+  "prefixCount": 122880000,
+  "suffixes": 57600,
+  "usedSuffixes": 13200,
+  "uniqueDefaultIds": 1622016000000,
+  "transitionAxes": [24, 20, 20, 16, 30, 32, 32],
+  "editions": 73728000000,
+  "sections": 1622016000000,
+  "motionSettings": 7077888000000,
+  "transitionSettings": 4718592000
+}

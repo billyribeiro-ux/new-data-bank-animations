@@ -1,7 +1,8 @@
 import { chromium } from "playwright-core";
 import fs from "node:fs";
 import assert from "node:assert/strict";
-const base = "http://127.0.0.1:4480/prism/";
+const bank = process.argv.includes("--hadal") ? "hadal" : "prism";
+const base = "http://127.0.0.1:4480/" + bank + "/";
 const browser = await chromium.launch({ channel: "chrome", headless: true });
 const errors = [];
 function observe(p) {
@@ -26,59 +27,62 @@ async function play([width, height]) {
     })),
   );
   assert.equal(new Set(sample.map((a) => a.id)).size, 240);
-  const report = await p.evaluate(async (ids) => {
-    const frame = () => new Promise((resolve) => requestAnimationFrame(resolve));
-    const link = document.createElement("a");
-    document.body.appendChild(link);
-    const tiny = document.createElement("canvas");
-    tiny.width = 64;
-    tiny.height = 64;
-    const ctx = tiny.getContext("2d", { willReadFrequently: true });
-    function snapshot(node) {
-      ctx.drawImage(node, 0, 0, 64, 64);
-      const data = ctx.getImageData(0, 0, 64, 64).data;
-      let key = 1;
-      for (let i = 0; i < data.length; i += 4)
-        key = Math.imul(key ^ (data[i] * 65536 + data[i + 1] * 256 + data[i + 2]), 16777619);
-      return key;
-    }
-    let moving = 0,
-      detached = 0;
-    let last;
-    let edges = 0;
-    const covers = new Set();
-    for (const { id, href } of ids) {
-      link.href = href;
-      link.click();
-      let canvas;
-      const start = performance.now();
-      do {
+  const report = await p.evaluate(
+    async ({ ids, bank }) => {
+      const frame = () => new Promise((resolve) => requestAnimationFrame(resolve));
+      const link = document.createElement("a");
+      document.body.appendChild(link);
+      const tiny = document.createElement("canvas");
+      tiny.width = 64;
+      tiny.height = 64;
+      const ctx = tiny.getContext("2d", { willReadFrequently: true });
+      function snapshot(node) {
+        ctx.drawImage(node, 0, 0, 64, 64);
+        const data = ctx.getImageData(0, 0, 64, 64).data;
+        let key = 1;
+        for (let i = 0; i < data.length; i += 4)
+          key = Math.imul(key ^ (data[i] * 65536 + data[i + 1] * 256 + data[i + 2]), 16777619);
+        return key;
+      }
+      let moving = 0,
+        detached = 0;
+      let last;
+      let edges = 0;
+      const covers = new Set();
+      for (const { id, href } of ids) {
+        link.href = href;
+        link.click();
+        let canvas;
+        const start = performance.now();
+        do {
+          await frame();
+          canvas = document.querySelector("[data-" + bank + '="' + id + '"] canvas');
+          if (performance.now() - start > 12000) throw Error("Missing canvas frame for " + id);
+        } while (!canvas || canvas.width <= 300);
         await frame();
-        canvas = document.querySelector('[data-prism="' + id + '"] canvas');
-        if (performance.now() - start > 12000) throw Error("Missing canvas frame for " + id);
-      } while (!canvas || canvas.width <= 300);
-      await frame();
-      await frame();
-      if (last && !last.isConnected) detached++;
-      last = canvas;
-      const title = document.querySelector(".info h1 span:last-child").getBoundingClientRect();
-      if (title.left < 0 || title.right > innerWidth + 1) edges++;
-      const first = snapshot(canvas);
-      covers.add(first);
-      for (let n = 0; n < 6; n++) {
         await frame();
-        if (snapshot(canvas) !== first) {
-          moving++;
-          break;
+        if (last && !last.isConnected) detached++;
+        last = canvas;
+        const title = document.querySelector(".info h1 span:last-child").getBoundingClientRect();
+        if (title.left < 0 || title.right > innerWidth + 1) edges++;
+        const first = snapshot(canvas);
+        covers.add(first);
+        for (let n = 0; n < 6; n++) {
+          await frame();
+          if (snapshot(canvas) !== first) {
+            moving++;
+            break;
+          }
         }
       }
-    }
-    link.href = "/prism/";
-    link.click();
-    for (let i = 0; i < 300 && last.isConnected; i++) await frame();
-    if (!last.isConnected) detached++;
-    return { moving, detached, covers: covers.size, edges };
-  }, sample);
+      link.href = "/" + bank + "/";
+      link.click();
+      for (let i = 0; i < 300 && last.isConnected; i++) await frame();
+      if (!last.isConnected) detached++;
+      return { moving, detached, covers: covers.size, edges };
+    },
+    { ids: sample, bank },
+  );
   await p.close();
   return { width, height, ...report };
 }
@@ -99,11 +103,11 @@ try {
   }
   assert.deepEqual(errors, []);
   fs.writeFileSync(
-    "evidence/prism-playback.json",
+    "evidence/" + bank + "-playback.json",
     JSON.stringify(
       {
         method:
-          "Navigate to each of 240 prints at each size via internal links. Compare 64 × 64 canvas samples, title bounds and canvas removal on route changes.",
+          "Navigate to each of 240 gallery entries at each size via internal links. Compare 64 × 64 canvas samples, title bounds and canvas removal on route changes.",
         browser: browser.version(),
         views,
         errors,

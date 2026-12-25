@@ -51,9 +51,9 @@
 </svelte:head>
 <main class="depot" data-ready={ready}>
   <nav>
-    <a href="/sections/?bank=prism">Sections ↗</a><a href="/line/">Nightline ↗</a><a href="/#sites">
-      Originals ↗
-    </a><a href="/prism/lab/">Motion lab ↗</a>
+    <a href="/sections/?bank=prism">Sections ↗</a><a href="/hadal/">Hadal ↗</a><a href="/line/">
+      Nightline ↗
+    </a><a href="/#sites">Originals ↗</a><a href="/prism/lab/">Motion lab ↗</a>
   </nav>
   <div class="introline">
     <h1><i>✳</i> Prism</h1>

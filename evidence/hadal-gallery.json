@@ -1,0 +1,96 @@
+{
+  "method": "Read all gallery section CSVs. Follow each link via internal navigation in Chrome at 960 × 600 with reduced motion. Require the expected URL, edition ID, active section, label, one isolated panel, no player navigation or scroll offset and an opaque canvas sample.",
+  "browser": "159.0.8154.113",
+  "checked": 5280,
+  "results": [
+    {
+      "file": "01-first-light.csv",
+      "count": 240
+    },
+    {
+      "file": "02-mission.csv",
+      "count": 240
+    },
+    {
+      "file": "03-dive-site.csv",
+      "count": 240
+    },
+    {
+      "file": "04-depth-profile.csv",
+      "count": 240
+    },
+    {
+      "file": "05-encounter.csv",
+      "count": 240
+    },
+    {
+      "file": "06-anatomy.csv",
+      "count": 240
+    },
+    {
+      "file": "07-pigment.csv",
+      "count": 240
+    },
+    {
+      "file": "08-current.csv",
+      "count": 240
+    },
+    {
+      "file": "09-shoal.csv",
+      "count": 240
+    },
+    {
+      "file": "10-tracking.csv",
+      "count": 240
+    },
+    {
+      "file": "11-searchlight.csv",
+      "count": 240
+    },
+    {
+      "file": "12-magnification.csv",
+      "count": 240
+    },
+    {
+      "file": "13-pulse-study.csv",
+      "count": 240
+    },
+    {
+      "file": "14-hydrograph.csv",
+      "count": 240
+    },
+    {
+      "file": "15-observation.csv",
+      "count": 240
+    },
+    {
+      "file": "16-time-sample.csv",
+      "count": 240
+    },
+    {
+      "file": "17-field-note.csv",
+      "count": 240
+    },
+    {
+      "file": "18-observer.csv",
+      "count": 240
+    },
+    {
+      "file": "19-dive-record.csv",
+      "count": 240
+    },
+    {
+      "file": "20-photograph.csv",
+      "count": 240
+    },
+    {
+      "file": "21-log-export.csv",
+      "count": 240
+    },
+    {
+      "file": "22-surface.csv",
+      "count": 240
+    }
+  ],
+  "errors": []
+}

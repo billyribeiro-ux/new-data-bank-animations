@@ -1,9 +1,9 @@
 {
   "source": "build",
-  "method": "Group by displayed label within each collection and inspect each physical edition path. For fixed-label Pleat, Nightline and Prism, check the first and last configuration of each path and weight by the number of query configurations. Excludes tools and indexes.",
-  "staticPages": 224890,
-  "editions": 2375444200,
-  "sections": 47360629936,
+  "method": "Group by displayed label within each collection and inspect each physical edition path. For fixed-label Pleat, Nightline, Prism and Hadal, check the first and last configuration of each path and weight by the number of query configurations. Excludes tools and indexes.",
+  "staticPages": 225130,
+  "editions": 76103444200,
+  "sections": 1669376629936,
   "results": [
     {
       "collection": "Pleat",
@@ -1530,6 +1530,36 @@
         "Poster": 2304000000,
         "Recipe": 2304000000,
         "Colophon": 2304000000
+      }
+    },
+    {
+      "collection": "Hadal",
+      "staticPages": 240,
+      "editions": 73728000000,
+      "sections": 1622016000000,
+      "byLabel": {
+        "First light": 73728000000,
+        "Mission": 73728000000,
+        "Dive site": 73728000000,
+        "Depth profile": 73728000000,
+        "Encounter": 73728000000,
+        "Anatomy": 73728000000,
+        "Pigment": 73728000000,
+        "Current": 73728000000,
+        "Shoal": 73728000000,
+        "Tracking": 73728000000,
+        "Searchlight": 73728000000,
+        "Magnification": 73728000000,
+        "Pulse study": 73728000000,
+        "Hydrograph": 73728000000,
+        "Observation": 73728000000,
+        "Time sample": 73728000000,
+        "Field note": 73728000000,
+        "Observer": 73728000000,
+        "Dive record": 73728000000,
+        "Photograph": 73728000000,
+        "Log export": 73728000000,
+        "Surface": 73728000000
       }
     }
   ]
