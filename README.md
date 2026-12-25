@@ -1,15 +1,52 @@
 # Sakae motion editions
 
-[Nightline](http://127.0.0.1:4480/line/) · [Rail motion lab](http://127.0.0.1:4480/line/lab/) · [Section library](http://127.0.0.1:4480/sections/) · [Pleat](http://127.0.0.1:4480/pleat/) · [Textile lab](http://127.0.0.1:4480/pleat/lab/) · [Relief](http://127.0.0.1:4480/relief/) · [Landscape lab](http://127.0.0.1:4480/relief/lab/) · [Kinoscope](http://127.0.0.1:4480/cinema/) · [3D motion lab](http://127.0.0.1:4480/cinema/lab/) · [Atlas](http://127.0.0.1:4480/atlas/) · [Composer](http://127.0.0.1:4480/motion/composer/) · [Original sites](http://127.0.0.1:4480/#sites) · [Original motion library](http://127.0.0.1:4480/motion/)
+[Prism](http://127.0.0.1:4480/prism/) · [Print motion lab](http://127.0.0.1:4480/prism/lab/) · [Nightline](http://127.0.0.1:4480/line/) · [Rail motion lab](http://127.0.0.1:4480/line/lab/) · [Section library](http://127.0.0.1:4480/sections/) · [Pleat](http://127.0.0.1:4480/pleat/) · [Textile lab](http://127.0.0.1:4480/pleat/lab/) · [Relief](http://127.0.0.1:4480/relief/) · [Landscape lab](http://127.0.0.1:4480/relief/lab/) · [Kinoscope](http://127.0.0.1:4480/cinema/) · [3D motion lab](http://127.0.0.1:4480/cinema/lab/) · [Atlas](http://127.0.0.1:4480/atlas/) · [Composer](http://127.0.0.1:4480/motion/composer/) · [Original sites](http://127.0.0.1:4480/#sites) · [Original motion library](http://127.0.0.1:4480/motion/)
 
-| Counted item                       | Baseline at `79290c3` |         Added |         Total | Multiple |
-| ---------------------------------- | --------------------: | ------------: | ------------: | -------: |
-| Website editions                   |             2,324,200 |    69,120,000 |    71,444,200 |   30.74× |
-| Sections including closing screens |            36,469,936 | 1,244,160,000 | 1,280,629,936 |   35.11× |
-| Playable motion settings           |           146,795,056 | 5,308,416,000 | 5,455,211,056 |   37.16× |
-| Transition settings                |               150,440 |     4,608,000 |     4,758,440 |   31.63× |
+| Counted item                                | Baseline at `168904b` |           Added |           Total | Multiple |
+| ------------------------------------------- | --------------------: | --------------: | --------------: | -------: |
+| Website configurations                      |            71,444,200 |   2,304,000,000 |   2,375,444,200 |   33.25× |
+| Section instances including closing screens |         1,280,629,936 |  46,080,000,000 |  47,360,629,936 |   36.98× |
+| Playable motion settings                    |         5,455,211,056 | 221,184,000,000 | 226,639,211,056 |   41.55× |
+| Transition settings                         |             4,758,440 |     147,456,000 |     152,214,440 |   31.99× |
 
-The [inventory](evidence/line-summary.json) counts addressable configurations. Each collection shares its player, layouts and artwork code. The totals overlap because sites use sections and motion settings. The build serves 224,650 physical edition pages. The earlier 224,200 editions each have their own HTML file. Pleat uses 210 pages with 10,000 configurations per page. Nightline uses 240 pages with 288,000 configurations per page. JavaScript selects the configuration from the URL and runs playback. The count excludes indexes and tools.
+The [inventory](evidence/prism-summary.json) counts configurations that share code, artwork systems and layouts. The numbers overlap because sites contain sections and use motion and transition settings. There are **224,890 physical edition pages**, excluding tools and indexes. The earliest 224,200 editions each have a file. Pleat uses 210 pages with 10,000 configurations per page. Nightline uses 240 pages with 288,000 each. Prism adds 240 pages with 9,600,000 each. JavaScript selects an edition from the URL. The [previous audit](evidence/line-summary.json) gives the comparison totals.
+
+## Prism
+
+Open [Corona](http://127.0.0.1:4480/prism/corona/) or [Blaze at the last combination](http://127.0.0.1:4480/prism/blaze/?mark=19&field=19&ink=19&format=19&brief=59). Choose a fictional event, adjust the paper texture, scale, registration and tempo, then isolate a plate and scrub to a still. Add your headline, signature and print run. Save the finished poster as a PNG with a 2400 px long edge or download a JSON recipe with all 20 links. These edits last for the current visit. Standalone links open with the edition defaults.
+
+![Kinetic print studies from all 24 compositions](evidence/prism-art.jpg)
+
+### Individual Prism sections
+
+Each role has 2,304,000,000 addressable instances. Open the example or choose the CSV for 240 examples in gallery order. To choose any other instance, use the [section library](http://127.0.0.1:4480/sections/?bank=prism&id=2303999999&s=19) or the [export command](#export-individual-records).
+
+| Design                                                                                                                | Press setup                                                                                                            | Motion and lettering                                                                                               | Edition                                                                                                              |
+| --------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------- |
+| [01 Frontispiece](http://127.0.0.1:4480/prism/corona/?section=1) · [CSV](evidence/prism-sections/01-frontispiece.csv) | [06 Ink set](http://127.0.0.1:4480/prism/corona/?section=6) · [CSV](evidence/prism-sections/06-ink-set.csv)            | [11 Separation](http://127.0.0.1:4480/prism/corona/?section=11) · [CSV](evidence/prism-sections/11-separation.csv) | [16 Press run](http://127.0.0.1:4480/prism/corona/?section=16) · [CSV](evidence/prism-sections/16-press-run.csv)     |
+| [02 Commission](http://127.0.0.1:4480/prism/corona/?section=2) · [CSV](evidence/prism-sections/02-commission.csv)     | [07 Stock](http://127.0.0.1:4480/prism/corona/?section=7) · [CSV](evidence/prism-sections/07-stock.csv)                | [12 Rhythm](http://127.0.0.1:4480/prism/corona/?section=12) · [CSV](evidence/prism-sections/12-rhythm.csv)         | [17 Press sheet](http://127.0.0.1:4480/prism/corona/?section=17) · [CSV](evidence/prism-sections/17-press-sheet.csv) |
+| [03 Composition](http://127.0.0.1:4480/prism/corona/?section=3) · [CSV](evidence/prism-sections/03-composition.csv)   | [08 Dimensions](http://127.0.0.1:4480/prism/corona/?section=8) · [CSV](evidence/prism-sections/08-dimensions.csv)      | [13 Exposure](http://127.0.0.1:4480/prism/corona/?section=13) · [CSV](evidence/prism-sections/13-exposure.csv)     | [18 Poster](http://127.0.0.1:4480/prism/corona/?section=18) · [CSV](evidence/prism-sections/18-poster.csv)           |
+| [04 Mark library](http://127.0.0.1:4480/prism/corona/?section=4) · [CSV](evidence/prism-sections/04-mark-library.csv) | [09 Proof size](http://127.0.0.1:4480/prism/corona/?section=9) · [CSV](evidence/prism-sections/09-proof-size.csv)      | [14 Caption](http://127.0.0.1:4480/prism/corona/?section=14) · [CSV](evidence/prism-sections/14-caption.csv)       | [19 Recipe](http://127.0.0.1:4480/prism/corona/?section=19) · [CSV](evidence/prism-sections/19-recipe.csv)           |
+| [05 Flow study](http://127.0.0.1:4480/prism/corona/?section=5) · [CSV](evidence/prism-sections/05-flow-study.csv)     | [10 Registration](http://127.0.0.1:4480/prism/corona/?section=10) · [CSV](evidence/prism-sections/10-registration.csv) | [15 Imprint](http://127.0.0.1:4480/prism/corona/?section=15) · [CSV](evidence/prism-sections/15-imprint.csv)       | [20 Colophon](http://127.0.0.1:4480/prism/corona/?section=20) · [CSV](evidence/prism-sections/20-colophon.csv)       |
+
+![All twenty sections opened separately](evidence/prism-sections.jpg)
+
+### How the controls work
+
+- The gallery uses 24 motion compositions with 10 named prints apiece. Each print accepts 20 marks, 20 flow fields, 20 ink sets, 20 print formats and 60 event briefs. Ten events and six commissions determine the headline, venue, date and assignment. The thumbnails show the original gallery selections.
+- The [motion lab](http://127.0.0.1:4480/prism/lab/) combines composition, mark, field, ink and format with 20 lens positions, 16 overprints, 15 repeat counts and 12 pulse settings. Each combination of the first five controls has 57,600 possible motion settings. The 10 variants × 60 briefs × 20 sections use 12,000 distinct defaults in that group.
+- The cuts extend Nightline’s 24 masks, 20 exits, 20 entrances, 16 letter movements and 30 timings with 32 moving or fading screens. The lab supports reverse scrubbing and copying settings. Keep the numeric IDs in full JavaScript precision. In the 32-cut Chrome sample all styles restored on reverse. Small pixel differences remained on 22 returns, with a maximum mean error of 0.217 or less on the 0–255 scale.
+
+### Reproduce the Prism checks
+
+Run the [production build and preview](#verify) first. Chrome checks simulate screen sizes. Catalog checks prove address counts. Visual tests sample behavior and cannot establish artistic uniqueness for billions of settings.
+
+1. Run `node evidence/prism-counts.mjs` for the [factorized address checks](evidence/prism-counts.json). They test every query combination on the final work, every slug and selector on three configurations per work, and the independent motion ranges. Run `node evidence/prism-sections.mjs` to regenerate the [20 CSVs](evidence/prism-sections/). Run `node evidence/prism-gallery.mjs` to [open all 4,800 exported examples in Chrome](evidence/prism-gallery.json).
+2. Run `node evidence/prism.mjs` for [workflow, exports and scrolling](evidence/prism.json), `node evidence/prism-playback.mjs` for [cover playback](evidence/prism-playback.json) and `node evidence/prism-cuts.mjs` for [transition signatures and reverse scrubbing](evidence/prism-cuts.json). Use `node evidence/sections-isolation.mjs` and `node evidence/sections-browser.mjs` to check standalone links and mixed sequences.
+3. Run `node evidence/sections.mjs --audit` and `node evidence/prism-summary.mjs` for the [label totals](evidence/sections.csv) and [build comparison](evidence/prism-summary.json). The label audit visits every physical edition path and weights fixed labels by the number of parameter combinations on that path.
+4. On the development server at port 4494, run `node evidence/prism-art.mjs` for thumbnails or `node evidence/prism-pixels.mjs` for [sampled canvas frames](evidence/prism-pixels.json). After regenerating reports run `pnpm exec vp fmt evidence/prism*.json`.
+
+![Selected Prism editions on desktop and mobile](evidence/prism.jpg)
 
 ## Nightline
 
@@ -43,7 +80,7 @@ Each type below has 69,120,000 instances. These links use Veyra as the example. 
 
 Use the [build and preview commands](#verify) with Chrome installed. The browser checks use simulated viewport sizes.
 
-- `node evidence/sections-links.mjs` checks every [section address](evidence/sections-links.json), motion ID and transition ID in the new collection. It checks the section links for the older collections too. The script uses parallel workers and may take several minutes.
+- `node evidence/sections-links.mjs` checks every [section address](evidence/sections-links.json), motion ID and transition ID in Nightline. It also checks the five earlier collections. The script uses parallel workers and may take several minutes.
 - `node evidence/sections.mjs --audit` enumerates all collections and writes the [label inventory](evidence/sections.json) and [sample links by label](evidence/sections.csv). Add `--prerendered` to read the staged pages once prerendering has finished. Run `node evidence/line-summary.mjs` after the static build and cut audit to check the final files and totals.
 - `node evidence/line.mjs` checks [journeys and downloads](evidence/line.json) at three sizes, a saved motion with the highest IDs, wheel motion and touch. `node evidence/line-playback.mjs` checks [each city's cover](evidence/line-playback.json).
 - `node evidence/line-cuts.mjs` enumerates [transition signatures](evidence/line-cuts.json) using shared transform values and checks a sample in Chrome. All 30 sampled cuts restored their inline styles. Nine returned frames had small pixel differences. The largest average channel error on return was 0.153 on a 0–255 scale, under 0.22% of the forward change. With `pnpm exec vp dev --host 127.0.0.1 --port 4494 --strictPort`, run `node evidence/line-pixels.mjs` for [pixel comparisons](evidence/line-pixels.json) or `node evidence/line-art.mjs` to regenerate the thumbnails. Numeric uniqueness and sampled pixel differences do not establish visual uniqueness across the catalog.
@@ -60,8 +97,9 @@ Use the [build and preview commands](#verify) with Chrome installed. The browser
 | Relief     |          180,000 |                   13 |                         2,340,000 |
 | Pleat      |        2,100,000 |                   16 |                        33,600,000 |
 | Nightline  |       69,120,000 |                   18 |                     1,244,160,000 |
+| Prism      |    2,304,000,000 |                   20 |                    46,080,000,000 |
 
-Each full site and each section has its own link. Append `section=1` through the number of chapters as a query parameter. Examples include [Casa Lume, Sea passage](http://127.0.0.1:4480/?section=3), [Vesper Ice, Light](http://127.0.0.1:4480/relief/000001-vesper-ice-first-light-location-scout/?section=3) and [Pleat, Colour](http://127.0.0.1:4480/pleat/dahlia/?ink=1&print=8&piece=6&section=4). To browse multiple sections together, try [this six-collection sequence](http://127.0.0.1:4480/sections/?reel=5-0-0,0-0-0,1-0-2,2-0-3,3-0-2,4-0-2) and select Play.
+Each full site and each section has its own link. Append `section=1` through the number of chapters as a query parameter. Examples include [Casa Lume, Sea passage](http://127.0.0.1:4480/?section=3), [Vesper Ice, Light](http://127.0.0.1:4480/relief/000001-vesper-ice-first-light-location-scout/?section=3) and [Pleat, Colour](http://127.0.0.1:4480/pleat/dahlia/?ink=1&print=8&piece=6&section=4). To browse multiple sections together, try [this seven-collection sequence](http://127.0.0.1:4480/sections/?reel=6-2303999999-19,5-0-0,0-0-0,1-0-2,2-0-3,3-0-2,4-0-2) and select Play.
 
 ![All sixteen Cinder sections](evidence/sections.jpg)
 
@@ -70,6 +108,7 @@ Each full site and each section has its own link. Append `section=1` through the
 Use Node 26 at the repository root. These commands stream records from the same catalogs as the browser. The default limit is 100 rows. The CLI uses one-based edition and section numbers. Motion IDs, transition IDs and internal sequence keys are zero-based. The CSV and JSONL contain references. The iframe embeds need a running copy of the site. Set `--origin` to its HTTP or HTTPS origin for use outside localhost.
 
 ```sh
+node evidence/sections.mjs --bank prism --edition 2304000000 --section 20
 node evidence/sections.mjs --bank line --edition 69120000 --section 18
 node evidence/sections.mjs --bank pleat --edition 1
 node evidence/sections.mjs --bank relief --section 3 --limit 200 --format csv
@@ -77,7 +116,7 @@ node evidence/sections.mjs --bank cinema --edition 4 --section 6 --format iframe
 node evidence/sections.mjs --audit
 ```
 
-Use `original`, `atlas`, `cinema`, `relief`, `pleat` or `line` as the bank. The [per-label breakdown](evidence/sections.json) counts occurrences by the displayed chapter name within each collection. The same layout can carry different labels.
+Use `original`, `atlas`, `cinema`, `relief`, `pleat`, `line` or `prism` as the bank. The [per-label breakdown](evidence/sections.json) counts occurrences by the displayed chapter name within each collection. The same layout can carry different labels.
 
 ## Pleat
 
@@ -88,14 +127,14 @@ Open [Cinder](http://127.0.0.1:4480/pleat/cinder/?ink=0&print=0&piece=0) or [Dah
 - `src/lib/pleat/collection.ts` combines 210 designs, 20 inks, 20 print patterns and 25 objects. Each of the 16 section types occurs 2,100,000 times. The individual section URLs point to those same instances and do not add to the count.
 - `silk.ts` maps a rectangular mesh to 21 surfaces and shades the cloth in WebGL 2. `renderer.ts` supplies the camera and light inputs and a simplified Canvas 2D fallback. Explore the [surface contact sheet](evidence/pleat-art.jpg).
 - `motion.ts` combines 21 forms × 20 prints × 20 deformations × 20 camera moves × 10 light positions × 10 pleat profiles × 8 rhythms. The transition controls combine 24 masks × 24 departures × 24 entrances × 10 letter motions. Use the [lab](http://127.0.0.1:4480/pleat/lab/) to scrub or share settings.
-- `Show.svelte` uses native scroll distance, controlled acceleration and braking, and a direct switch when reduced motion is enabled. `src/lib/sections.ts` maps the six catalogs to the same section picker and export format.
+- `Show.svelte` uses native scroll distance, controlled acceleration and braking, and a direct switch when reduced motion is enabled. `src/lib/sections.ts` maps the seven catalogs to the same section picker and export format.
 
 ### Reproduce the checks
 
 Follow [Verify](#verify) for the build and preview. Run the following with Chrome installed. Screen sizes in the evidence are simulated.
 
 - `node evidence/sections.mjs --audit` checks every catalog path in the finished build and recounts chapter labels.
-- `node evidence/sections-links.mjs` generates and validates [all 1,280,629,936 individual addresses](evidence/sections-links.json) in memory. This checks URL construction and decoding. The browser tests below visit samples.
+- `node evidence/sections-links.mjs` generates and validates [the first six collections’ 1,280,629,936 individual addresses](evidence/sections-links.json) in memory. This checks URL construction and decoding. The browser tests below visit samples.
 - `node evidence/sections-browser.mjs` checks [selection, embeds and mixed sequences](evidence/sections-browser.json). `node evidence/sections-isolation.mjs` checks [individual links, exports and scroll isolation](evidence/sections-isolation.json).
 - `node evidence/pleat-playback.mjs` checks [live covers and graphics cleanup](evidence/pleat-playback.json) across all designs at three sizes.
 - `node evidence/pleat.mjs` runs [interactive checks](evidence/pleat.json) including the two download formats, motion links, wheel and simulated touch. `node evidence/pleat-cuts.mjs` compares [transition transforms and browser captures](evidence/pleat-cuts.json).

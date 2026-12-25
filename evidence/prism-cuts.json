@@ -1,0 +1,399 @@
+{
+  "method": "Compare two-phase signatures of the mask, two art transforms and twelve glyph transforms. Cache by each control and the shared timing axis. Enumerate every combination of the five shared axes and verify the 32 independent screen patterns, cross-check direct calculations on a stride of 1777 plus the last ID. Chrome lab screenshots at the two phases and a reverse pass for 32 cuts covering every individual option. Require identical inline styles on return. Compare decoded PNGs by the largest RGB channel difference at each pixel, then average over the frame. Require the return error below one percent of forward change.",
+  "browser": "159.0.8154.113",
+  "baseSignatures": 4608000,
+  "screenPatterns": 32,
+  "distinctCss": 147456000,
+  "nonIdenticalReturns": 22,
+  "maxReturnMean": 0.21606014220817696,
+  "maxReturnRatio": 0.001749595643542234,
+  "direct": 2595,
+  "distinctBrowserPairs": 32,
+  "pixels": [
+    {
+      "forward": {
+        "changed": 402870,
+        "max": 255,
+        "mean": 142.5428451510962
+      },
+      "back": {
+        "changed": 0,
+        "max": 0,
+        "mean": 0
+      }
+    },
+    {
+      "forward": {
+        "changed": 403131,
+        "max": 255,
+        "mean": 135.78726051747975
+      },
+      "back": {
+        "changed": 1137,
+        "max": 115,
+        "mean": 0.09606458621370728
+      }
+    },
+    {
+      "forward": {
+        "changed": 403305,
+        "max": 255,
+        "mean": 146.69278836658108
+      },
+      "back": {
+        "changed": 84,
+        "max": 48,
+        "mean": 0.0003234248469286984
+      }
+    },
+    {
+      "forward": {
+        "changed": 402528,
+        "max": 255,
+        "mean": 125.03032293106854
+      },
+      "back": {
+        "changed": 6,
+        "max": 55,
+        "mean": 0.0006493185858186845
+      }
+    },
+    {
+      "forward": {
+        "changed": 403693,
+        "max": 255,
+        "mean": 132.67025478965041
+      },
+      "back": {
+        "changed": 0,
+        "max": 0,
+        "mean": 0
+      }
+    },
+    {
+      "forward": {
+        "changed": 403008,
+        "max": 255,
+        "mean": 133.02963411021133
+      },
+      "back": {
+        "changed": 116,
+        "max": 55,
+        "mean": 0.003629271183093028
+      }
+    },
+    {
+      "forward": {
+        "changed": 402430,
+        "max": 255,
+        "mean": 140.3491507011653
+      },
+      "back": {
+        "changed": 82,
+        "max": 56,
+        "mean": 0.009885443412996247
+      }
+    },
+    {
+      "forward": {
+        "changed": 401456,
+        "max": 255,
+        "mean": 121.33142652577523
+      },
+      "back": {
+        "changed": 0,
+        "max": 0,
+        "mean": 0
+      }
+    },
+    {
+      "forward": {
+        "changed": 404420,
+        "max": 255,
+        "mean": 133.1565820659688
+      },
+      "back": {
+        "changed": 0,
+        "max": 0,
+        "mean": 0
+      }
+    },
+    {
+      "forward": {
+        "changed": 398797,
+        "max": 255,
+        "mean": 139.53139196128777
+      },
+      "back": {
+        "changed": 2,
+        "max": 54,
+        "mean": 0.0002666403318190796
+      }
+    },
+    {
+      "forward": {
+        "changed": 403883,
+        "max": 255,
+        "mean": 128.95450572782934
+      },
+      "back": {
+        "changed": 2517,
+        "max": 47,
+        "mean": 0.09615593521627494
+      }
+    },
+    {
+      "forward": {
+        "changed": 400276,
+        "max": 255,
+        "mean": 113.27691092237804
+      },
+      "back": {
+        "changed": 1688,
+        "max": 46,
+        "mean": 0.0609248469286984
+      }
+    },
+    {
+      "forward": {
+        "changed": 404223,
+        "max": 255,
+        "mean": 117.59584979261308
+      },
+      "back": {
+        "changed": 93,
+        "max": 30,
+        "mean": 0.002466423069326486
+      }
+    },
+    {
+      "forward": {
+        "changed": 404283,
+        "max": 255,
+        "mean": 122.31792168674698
+      },
+      "back": {
+        "changed": 0,
+        "max": 0,
+        "mean": 0
+      }
+    },
+    {
+      "forward": {
+        "changed": 404422,
+        "max": 255,
+        "mean": 123.94888899861742
+      },
+      "back": {
+        "changed": 0,
+        "max": 0,
+        "mean": 0
+      }
+    },
+    {
+      "forward": {
+        "changed": 404435,
+        "max": 255,
+        "mean": 123.41192227928106
+      },
+      "back": {
+        "changed": 0,
+        "max": 0,
+        "mean": 0
+      }
+    },
+    {
+      "forward": {
+        "changed": 403740,
+        "max": 255,
+        "mean": 125.5626209757061
+      },
+      "back": {
+        "changed": 1818,
+        "max": 113,
+        "mean": 0.14476348015010862
+      }
+    },
+    {
+      "forward": {
+        "changed": 402292,
+        "max": 255,
+        "mean": 112.55491309500296
+      },
+      "back": {
+        "changed": 1791,
+        "max": 143,
+        "mean": 0.17540983606557378
+      }
+    },
+    {
+      "forward": {
+        "changed": 404261,
+        "max": 255,
+        "mean": 123.48778145368358
+      },
+      "back": {
+        "changed": 2177,
+        "max": 113,
+        "mean": 0.17553328066363816
+      }
+    },
+    {
+      "forward": {
+        "changed": 404176,
+        "max": 255,
+        "mean": 123.4914724471657
+      },
+      "back": {
+        "changed": 2866,
+        "max": 117,
+        "mean": 0.21606014220817696
+      }
+    },
+    {
+      "forward": {
+        "changed": 397819,
+        "max": 255,
+        "mean": 130.39350928303378
+      },
+      "back": {
+        "changed": 183,
+        "max": 57,
+        "mean": 0.0011208769504246494
+      }
+    },
+    {
+      "forward": {
+        "changed": 402608,
+        "max": 255,
+        "mean": 128.0112112383962
+      },
+      "back": {
+        "changed": 159,
+        "max": 54,
+        "mean": 0.0011381591941536638
+      }
+    },
+    {
+      "forward": {
+        "changed": 403648,
+        "max": 255,
+        "mean": 141.55154058858383
+      },
+      "back": {
+        "changed": 23,
+        "max": 1,
+        "mean": 0.0000567845151096188
+      }
+    },
+    {
+      "forward": {
+        "changed": 398898,
+        "max": 255,
+        "mean": 117.79962225952993
+      },
+      "back": {
+        "changed": 80,
+        "max": 55,
+        "mean": 0.0005505629073671736
+      }
+    },
+    {
+      "forward": {
+        "changed": 403729,
+        "max": 255,
+        "mean": 135.50217756270985
+      },
+      "back": {
+        "changed": 0,
+        "max": 0,
+        "mean": 0
+      }
+    },
+    {
+      "forward": {
+        "changed": 402150,
+        "max": 255,
+        "mean": 129.95038761603791
+      },
+      "back": {
+        "changed": 74,
+        "max": 48,
+        "mean": 0.000382678253999605
+      }
+    },
+    {
+      "forward": {
+        "changed": 402318,
+        "max": 255,
+        "mean": 134.0052612087695
+      },
+      "back": {
+        "changed": 63,
+        "max": 55,
+        "mean": 0.00044933833695437486
+      }
+    },
+    {
+      "forward": {
+        "changed": 403468,
+        "max": 255,
+        "mean": 126.48081917835276
+      },
+      "back": {
+        "changed": 2063,
+        "max": 112,
+        "mean": 0.18153021923760615
+      }
+    },
+    {
+      "forward": {
+        "changed": 404196,
+        "max": 255,
+        "mean": 139.9913514714596
+      },
+      "back": {
+        "changed": 1673,
+        "max": 114,
+        "mean": 0.12433093027849101
+      }
+    },
+    {
+      "forward": {
+        "changed": 391389,
+        "max": 255,
+        "mean": 148.74457831325302
+      },
+      "back": {
+        "changed": 201,
+        "max": 52,
+        "mean": 0.000622160774244519
+      }
+    },
+    {
+      "forward": {
+        "changed": 403782,
+        "max": 255,
+        "mean": 135.40384406478373
+      },
+      "back": {
+        "changed": 0,
+        "max": 0,
+        "mean": 0
+      }
+    },
+    {
+      "forward": {
+        "changed": 390402,
+        "max": 255,
+        "mean": 142.88464596089275
+      },
+      "back": {
+        "changed": 0,
+        "max": 0,
+        "mean": 0
+      }
+    }
+  ],
+  "errors": []
+}

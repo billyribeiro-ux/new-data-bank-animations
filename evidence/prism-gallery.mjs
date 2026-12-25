@@ -1,0 +1,102 @@
+import { chromium } from "playwright-core";
+import fs from "node:fs";
+import assert from "node:assert/strict";
+const dir = "evidence/prism-sections/";
+const files = fs
+  .readdirSync(dir)
+  .filter((f) => f.endsWith(".csv"))
+  .sort();
+assert.equal(files.length, 20);
+const browser = await chromium.launch({ channel: "chrome" });
+const errors = [];
+try {
+  async function worker(start) {
+    const page = await browser.newPage({
+      viewport: { width: 960, height: 600 },
+      reducedMotion: "reduce",
+    });
+    const counts = [];
+    page.on("pageerror", (e) => errors.push(e.message));
+    await page.goto("http://127.0.0.1:4480/prism/");
+    await page.waitForSelector("main[data-ready=true]");
+    for (let s = start; s < 20; s += 5) {
+      const file = files[s];
+      const rows = fs
+        .readFileSync(dir + file, "utf8")
+        .trim()
+        .split("\n")
+        .slice(1)
+        .map((line) => {
+          const [, , edition, section, label, href] = line.slice(1, -1).split('","');
+          assert.equal(Number(section), s + 1);
+          return { id: Number(edition) - 1, s, label, href };
+        });
+      assert.equal(rows.length, 240);
+      const count = await page.evaluate(async (records) => {
+        const tick = () => new Promise((r) => requestAnimationFrame(r));
+        const a = document.createElement("a");
+        document.body.appendChild(a);
+        let seen = 0;
+        for (const { href, id, s, label } of records) {
+          a.href = href;
+          a.click();
+          const begin = performance.now();
+          while (true) {
+            await tick();
+            const main = document.querySelector("main[data-prism]"),
+              section = main?.querySelector("section:not([inert])");
+            const canvas = section?.querySelector("canvas");
+            if (
+              location.href === href &&
+              main?.dataset.prism === String(id) &&
+              section?.dataset.scene === String(s) &&
+              section.getAttribute("aria-label") === label &&
+              canvas?.width > 300
+            ) {
+              if (
+                main.querySelector("nav,footer") ||
+                main.querySelectorAll("section").length !== 1 ||
+                scrollY !== 0
+              )
+                throw Error("Isolation failed at " + href);
+              if (!canvas.getContext("2d").getImageData(3, 3, 1, 1).data[3])
+                throw Error("Unpainted " + href);
+              seen++;
+              break;
+            }
+            if (performance.now() - begin > 12000) throw Error("Missing " + href);
+          }
+        }
+        return seen;
+      }, rows);
+      assert.equal(count, 240);
+      console.log(file, count);
+      counts.push({ file, count });
+    }
+    await page.close();
+    return counts;
+  }
+  const results = (await Promise.all([0, 1, 2, 3, 4].map(worker)))
+    .flat()
+    .sort((a, b) => a.file.localeCompare(b.file));
+  const checked = results.reduce((n, r) => n + r.count, 0);
+  assert.equal(checked, 4800);
+  assert.deepEqual(errors, []);
+  fs.writeFileSync(
+    "evidence/prism-gallery.json",
+    JSON.stringify(
+      {
+        method:
+          "Read all 20 gallery section CSVs. Follow each link via internal navigation in Chrome at 960 × 600 with reduced motion. Require the expected URL, edition ID, active section, label, one isolated panel, no player navigation or scroll offset and an opaque canvas sample.",
+        browser: browser.version(),
+        checked,
+        results,
+        errors,
+      },
+      null,
+      2,
+    ) + "\n",
+  );
+} finally {
+  await browser.close();
+}

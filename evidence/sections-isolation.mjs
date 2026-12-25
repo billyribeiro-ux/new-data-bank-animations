@@ -9,6 +9,9 @@ await sheet.evaluate(() => {
   window.c = document.createElement("canvas");
   c.width = 1440;
   c.height = 900;
+  window.prints = document.createElement("canvas");
+  prints.width = 1440;
+  prints.height = 1125;
   window.train = document.createElement("canvas");
   train.width = 1344;
   train.height = 1680;
@@ -16,6 +19,8 @@ await sheet.evaluate(() => {
 const cases = [
   ["pleat", 1],
   ["line", 1],
+  ["prism", 1],
+  ["prism", 2304000000],
   ["line", 69120000],
   ["relief", 180000],
   ["cinema", 40000],
@@ -65,11 +70,13 @@ async function check(width, height) {
           const active = panels.find((s) => !s.inert);
           const n = bank === "original" ? panels.indexOf(active) : Number(active?.dataset.scene);
           return (
-            (bank === "line"
-              ? !!main?.dataset.line && active?.querySelector("canvas")?.width > 300
-              : bank === "pleat"
-                ? !!main?.dataset.pleat && active?.querySelector("canvas")?.width > 300
-                : document.documentElement.dataset.isolated === String(section)) &&
+            (bank === "prism"
+              ? !!main?.dataset.prism && active?.querySelector("canvas")?.width > 300
+              : bank === "line"
+                ? !!main?.dataset.line && active?.querySelector("canvas")?.width > 300
+                : bank === "pleat"
+                  ? !!main?.dataset.pleat && active?.querySelector("canvas")?.width > 300
+                  : document.documentElement.dataset.isolated === String(section)) &&
             n === section - 1 &&
             (!active.querySelector("canvas") || active.querySelector("canvas").width > 0)
           );
@@ -97,14 +104,21 @@ async function check(width, height) {
         ];
       });
       assert.deepEqual(state, [1, section - 1, 0, 0, "visible"], url + " " + state);
-      if (width === 1440 && (bank === "pleat" || (bank === "line" && entry.edition === 1))) {
+      if (
+        width === 1440 &&
+        (bank === "pleat" || (["line", "prism"].includes(bank) && entry.edition === 1))
+      ) {
         const jpeg = (await p.screenshot({ type: "jpeg", quality: 87 })).toString("base64");
         await sheet.evaluate(
           async ({ jpeg, n, bank }) => {
             const im = new Image();
             im.src = "data:image/jpeg;base64," + jpeg;
             await im.decode();
-            if (bank === "line")
+            if (bank === "prism")
+              prints
+                .getContext("2d")
+                .drawImage(im, (n % 4) * 360, Math.floor(n / 4) * 225, 360, 225);
+            else if (bank === "line")
               train
                 .getContext("2d")
                 .drawImage(im, (n % 3) * 448, Math.floor(n / 3) * 280, 448, 280);
@@ -129,6 +143,10 @@ try {
     ].map(([w, h]) => check(w, h)),
   );
   assert.deepEqual(errors, []);
+  const prints = await sheet.evaluate(
+    () => window.prints.toDataURL("image/jpeg", 0.94).split(",")[1],
+  );
+  fs.writeFileSync("evidence/prism-sections.jpg", Buffer.from(prints, "base64"));
   const grid = await sheet.evaluate(() => train.toDataURL("image/jpeg", 0.95).split(",")[1]);
   fs.writeFileSync("evidence/line-sections.jpg", Buffer.from(grid, "base64"));
   const jpeg = await sheet.evaluate(() => c.toDataURL("image/jpeg", 0.94).split(",")[1]);
@@ -138,7 +156,7 @@ try {
     JSON.stringify(
       {
         method:
-          "Export JSONL, CSV and iframe code for each section in eleven editions. Load each individual URL in Chrome with reduced motion, then PageDown and wheel. Check the chosen section stays active, visible, with no horizontal overflow or page movement.",
+          "Export JSONL, CSV and iframe code for each section in thirteen editions. Load each individual URL in Chrome with reduced motion, then PageDown and wheel. Check the chosen section stays active, visible, with no horizontal overflow or page movement.",
         browser: b.version(),
         cases,
         views,

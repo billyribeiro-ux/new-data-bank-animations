@@ -59,7 +59,9 @@
 </svelte:head>
 <main class="depot" data-ready={ready}>
   <nav>
-    <a href="/sections/">Sections ↗</a><a href="/pleat/">Pleat ↗</a><a href="/#sites">
+    <a href="/prism/">Prism ↗</a><a href="/sections/">Sections ↗</a><a href="/pleat/">Pleat ↗</a><a
+      href="/#sites"
+    >
       Originals ↗
     </a><a href="/line/lab/">Motion lab ↗</a>
   </nav>

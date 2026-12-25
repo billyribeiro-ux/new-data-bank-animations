@@ -13,6 +13,10 @@ const hooks = registerHooks({
 const { banks, source, entry } = await import("../src/lib/sections.ts");
 const { shot, cut } = await import("../src/lib/pleat/motion.ts");
 const line = await import("../src/lib/line/motion.ts");
+const prism = await import("../src/lib/prism/motion.ts");
+const { perWork } = await import("../src/lib/prism/catalog.ts");
+const { perCity } = await import("../src/lib/line/atlas.ts");
+const { perDesign } = await import("../src/lib/pleat/collection.ts");
 hooks.deregister();
 const { values: o } = parseArgs({
   options: {
@@ -75,9 +79,17 @@ for (const [i, b] of banks.entries()) {
     paths = new Set();
   let count = 0,
     editions = 0;
-  for (let id = o.edition && !o.audit ? Number(o.edition) - 1 : 0; id < b.count; id++) {
+  // These three collections share constant labels across all configurations of a path.
+  const batch = o.audit ? ({ line: perCity, prism: perWork, pleat: perDesign }[b.key] ?? 1) : 1;
+  if (!o.audit && b.size && Number(o.section) > b.size) continue;
+  for (let id = o.edition && !o.audit ? Number(o.edition) - 1 : 0; id < b.count; id += batch) {
     const book = source(i, id);
     if (o.audit) {
+      if (batch > 1) {
+        const last = source(i, id + batch - 1);
+        if (book.labels !== last.labels || book.url.split("?")[0] !== last.url.split("?")[0])
+          throw Error(b.key);
+      }
       const pathname = book.url.split("?")[0];
       if (!paths.has(pathname)) {
         const file =
@@ -89,14 +101,14 @@ for (const [i, b] of banks.entries()) {
         paths.add(pathname);
       }
     }
-    editions++;
+    editions += batch;
     for (let j = 0; j < book.labels.length; j++) {
       if (o.audit) {
         const label = book.labels[j];
         if (!label) throw Error(book.url);
         if (!types.has(label)) first.set(label, [id + 1, j + 1, origin + entry(i, id, j).url]);
-        types.set(label, (types.get(label) ?? 0) + 1);
-        count++;
+        types.set(label, (types.get(label) ?? 0) + batch);
+        count += batch;
         continue;
       }
       if (o.section && Number(o.section) !== j + 1) continue;
@@ -109,8 +121,8 @@ for (const [i, b] of banks.entries()) {
         label: item.name,
         url: origin + item.url,
       };
-      if (i === 0 || b.key === "line") {
-        const motion = b.key === "line" ? line : { shot, cut };
+      if (i === 0 || b.key === "line" || b.key === "prism") {
+        const motion = b.key === "prism" ? prism : b.key === "line" ? line : { shot, cut };
         data.motion = motion.shot(id, j);
         data.nextTransition = j === book.labels.length - 1 ? null : motion.cut(id, j);
       }
@@ -123,7 +135,7 @@ for (const [i, b] of banks.entries()) {
     if (
       count !== b.sections ||
       editions !== b.count ||
-      paths.size !== (i === 0 ? 210 : b.key === "line" ? 240 : b.count)
+      paths.size !== (i === 0 ? 210 : b.key === "line" || b.key === "prism" ? 240 : b.count)
     )
       throw Error(b.name);
     for (const [label, count] of types)
@@ -141,7 +153,7 @@ if (o.audit) {
   const report = {
     source: o.prerendered ? "SvelteKit prerendered pages" : "build",
     method:
-      "Enumerate each catalog section and group by displayed label within its collection. Check the nonempty production HTML file for every distinct catalog path. Pleat and Nightline use query configurations on 210 and 240 HTML pages respectively. Excludes tools and indexes.",
+      "Group by displayed label within each collection and inspect each physical edition path. For fixed-label Pleat, Nightline and Prism, check the first and last configuration of each path and weight by the number of query configurations. Excludes tools and indexes.",
     staticPages: results.reduce((a, b) => a + b.staticPages, 0),
     editions: results.reduce((a, b) => a + b.editions, 0),
     sections: results.reduce((a, b) => a + b.sections, 0),

@@ -13,7 +13,14 @@ const { cities, perCity } = await import("../src/lib/line/atlas.ts");
 const { designs, perDesign } = await import("../src/lib/pleat/collection.ts");
 hooks.deregister();
 const read = (name) => JSON.parse(fs.readFileSync("evidence/" + name + ".json", "utf8"));
-const catalog = read("sections"),
+const results = read("sections").results.slice(0, 6);
+const sum = (k) => results.reduce((s, b) => s + b[k], 0);
+const catalog = {
+    results,
+    sections: sum("sections"),
+    editions: sum("editions"),
+    staticPages: sum("staticPages"),
+  },
   links = read("sections-links"),
   before = read("pleat-counts");
 const line = links.collections.find((x) => x.name === "Nightline");
@@ -53,7 +60,7 @@ assert.equal(
   ),
 );
 const counts = [];
-for (const [i, b] of banks.entries()) {
+for (const [i, b] of banks.slice(0, 6).entries()) {
   const step = b.key === "line" ? perCity : b.key === "pleat" ? perDesign : 1;
   const paths = new Set();
   for (let n = 0; n < b.count; n += step) {

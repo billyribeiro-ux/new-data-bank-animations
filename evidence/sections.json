@@ -1,9 +1,9 @@
 {
-  "source": "SvelteKit prerendered pages",
-  "method": "Enumerate each catalog section and group by displayed label within its collection. Check the nonempty production HTML file for every distinct catalog path. Pleat and Nightline use query configurations on 210 and 240 HTML pages respectively. Excludes tools and indexes.",
-  "staticPages": 224650,
-  "editions": 71444200,
-  "sections": 1280629936,
+  "source": "build",
+  "method": "Group by displayed label within each collection and inspect each physical edition path. For fixed-label Pleat, Nightline and Prism, check the first and last configuration of each path and weight by the number of query configurations. Excludes tools and indexes.",
+  "staticPages": 224890,
+  "editions": 2375444200,
+  "sections": 47360629936,
   "results": [
     {
       "collection": "Pleat",
@@ -1502,6 +1502,34 @@
         "Boarding pass": 69120000,
         "Travel print": 69120000,
         "Arrivals": 69120000
+      }
+    },
+    {
+      "collection": "Prism",
+      "staticPages": 240,
+      "editions": 2304000000,
+      "sections": 46080000000,
+      "byLabel": {
+        "Frontispiece": 2304000000,
+        "Commission": 2304000000,
+        "Composition": 2304000000,
+        "Mark library": 2304000000,
+        "Flow study": 2304000000,
+        "Ink set": 2304000000,
+        "Stock": 2304000000,
+        "Dimensions": 2304000000,
+        "Proof size": 2304000000,
+        "Registration": 2304000000,
+        "Separation": 2304000000,
+        "Rhythm": 2304000000,
+        "Exposure": 2304000000,
+        "Caption": 2304000000,
+        "Imprint": 2304000000,
+        "Press run": 2304000000,
+        "Press sheet": 2304000000,
+        "Poster": 2304000000,
+        "Recipe": 2304000000,
+        "Colophon": 2304000000
       }
     }
   ]

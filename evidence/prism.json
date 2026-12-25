@@ -1,0 +1,281 @@
+{
+  "browser": "159.0.8154.113",
+  "method": "Live Chrome at three simulated sizes. 60 commissions per size covering all options in the gallery. Check text bounds and choices, download JSON and PNG (2400 px long edge) for all 20 formats and highest lab IDs. Reduced motion for the workflow. Separate real-time wheel and simulated touch tests.",
+  "views": [
+    {
+      "width": 768,
+      "height": 1024,
+      "checks": 1200,
+      "downloads": 40,
+      "examples": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "checks": 1200,
+      "downloads": 40,
+      "examples": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "checks": 1200,
+      "downloads": 40,
+      "examples": []
+    }
+  ],
+  "proofs": [
+    {
+      "href": "/prism/corona/?mark=0&field=0&ink=0&format=0&brief=0",
+      "title": "Corona · Print Fair / 1 · 1 — Prism"
+    },
+    {
+      "href": "/prism/drop/?mark=7&field=13&ink=9&format=3&brief=1",
+      "title": "Drop · Night Swim / 1 · 109282982 — Prism"
+    },
+    {
+      "href": "/prism/spine/?mark=14&field=6&ink=18&format=6&brief=2",
+      "title": "Spine · Poetry Club / 1 · 218085963 — Prism"
+    },
+    {
+      "href": "/prism/gale/?mark=1&field=19&ink=7&format=9&brief=3",
+      "title": "Gale · Garden Walk / 1 · 317744944 — Prism"
+    },
+    {
+      "href": "/prism/echo/?mark=8&field=12&ink=16&format=12&brief=4",
+      "title": "Echo · Jazz Week / 1 · 426547925 — Prism"
+    },
+    {
+      "href": "/prism/bud/?mark=15&field=5&ink=5&format=15&brief=5",
+      "title": "Bud · Book Room / 1 · 535326906 — Prism"
+    },
+    {
+      "href": "/prism/spark/?mark=2&field=18&ink=14&format=18&brief=6",
+      "title": "Spark · Lab Nights / 1 · 635009887 — Prism"
+    },
+    {
+      "href": "/prism/cliff/?mark=9&field=11&ink=3&format=1&brief=7",
+      "title": "Cliff · Bike Rally / 1 · 743787668 — Prism"
+    },
+    {
+      "href": "/prism/club/?mark=16&field=4&ink=12&format=4&brief=8",
+      "title": "Club · Food Fest / 1 · 852590649 — Prism"
+    },
+    {
+      "href": "/prism/column/?mark=3&field=17&ink=1&format=7&brief=9",
+      "title": "Column · Open Film / 1 · 952249630 — Prism"
+    },
+    {
+      "href": "/prism/vortex/?mark=10&field=10&ink=10&format=10&brief=10",
+      "title": "Vortex · Print Fair / 2 · 965052611 — Prism"
+    },
+    {
+      "href": "/prism/pearl/?mark=17&field=3&ink=19&format=13&brief=11",
+      "title": "Pearl · Night Swim / 2 · 1073855592 — Prism"
+    },
+    {
+      "href": "/prism/wind/?mark=4&field=16&ink=8&format=16&brief=12",
+      "title": "Wind · Poetry Club / 2 · 1173514573 — Prism"
+    },
+    {
+      "href": "/prism/mars/?mark=11&field=9&ink=17&format=19&brief=13",
+      "title": "Mars · Garden Walk / 2 · 1282317554 — Prism"
+    },
+    {
+      "href": "/prism/aria/?mark=18&field=2&ink=6&format=2&brief=14",
+      "title": "Aria · Jazz Week / 2 · 1391095335 — Prism"
+    },
+    {
+      "href": "/prism/felt/?mark=5&field=15&ink=15&format=5&brief=15",
+      "title": "Felt · Book Room / 2 · 1490778316 — Prism"
+    },
+    {
+      "href": "/prism/quartz/?mark=12&field=8&ink=4&format=8&brief=16",
+      "title": "Quartz · Lab Nights / 2 · 1599557297 — Prism"
+    },
+    {
+      "href": "/prism/vine/?mark=19&field=1&ink=13&format=11&brief=17",
+      "title": "Vine · Bike Rally / 2 · 1708360278 — Prism"
+    },
+    {
+      "href": "/prism/town/?mark=6&field=14&ink=2&format=14&brief=18",
+      "title": "Town · Food Fest / 2 · 1808019259 — Prism"
+    },
+    {
+      "href": "/prism/neon/?mark=13&field=7&ink=11&format=17&brief=19",
+      "title": "Neon · Open Film / 2 · 1916822240 — Prism"
+    },
+    {
+      "href": "/prism/dune/?mark=0&field=0&ink=0&format=0&brief=20",
+      "title": "Dune · Print Fair / 3 · 1920000021 — Prism"
+    },
+    {
+      "href": "/prism/waltz/?mark=7&field=13&ink=9&format=3&brief=21",
+      "title": "Waltz · Night Swim / 3 · 2029283002 — Prism"
+    },
+    {
+      "href": "/prism/flash/?mark=14&field=6&ink=18&format=6&brief=22",
+      "title": "Flash · Poetry Club / 3 · 2138085983 — Prism"
+    },
+    {
+      "href": "/prism/torch/?mark=1&field=19&ink=7&format=9&brief=23",
+      "title": "Torch · Garden Walk / 3 · 2237744964 — Prism"
+    },
+    {
+      "href": "/prism/solstice/?mark=8&field=12&ink=16&format=12&brief=24",
+      "title": "Solstice · Jazz Week / 3 · 13747945 — Prism"
+    },
+    {
+      "href": "/prism/tide/?mark=15&field=5&ink=5&format=15&brief=25",
+      "title": "Tide · Book Room / 3 · 122526926 — Prism"
+    },
+    {
+      "href": "/prism/index/?mark=2&field=18&ink=14&format=18&brief=26",
+      "title": "Index · Lab Nights / 3 · 222209907 — Prism"
+    },
+    {
+      "href": "/prism/rush/?mark=9&field=11&ink=3&format=1&brief=27",
+      "title": "Rush · Bike Rally / 3 · 330987688 — Prism"
+    },
+    {
+      "href": "/prism/pulse/?mark=16&field=4&ink=12&format=4&brief=28",
+      "title": "Pulse · Food Fest / 3 · 439790669 — Prism"
+    },
+    {
+      "href": "/prism/fern/?mark=3&field=17&ink=1&format=7&brief=29",
+      "title": "Fern · Open Film / 3 · 539449650 — Prism"
+    },
+    {
+      "href": "/prism/amp/?mark=10&field=10&ink=10&format=10&brief=30",
+      "title": "Amp · Print Fair / 4 · 648252631 — Prism"
+    },
+    {
+      "href": "/prism/peak/?mark=17&field=3&ink=19&format=13&brief=31",
+      "title": "Peak · Night Swim / 4 · 757055612 — Prism"
+    },
+    {
+      "href": "/prism/beat/?mark=4&field=16&ink=8&format=16&brief=32",
+      "title": "Beat · Poetry Club / 4 · 856714593 — Prism"
+    },
+    {
+      "href": "/prism/vault/?mark=11&field=9&ink=17&format=19&brief=33",
+      "title": "Vault · Garden Walk / 4 · 869517574 — Prism"
+    },
+    {
+      "href": "/prism/eddy/?mark=18&field=2&ink=6&format=2&brief=34",
+      "title": "Eddy · Jazz Week / 4 · 978295355 — Prism"
+    },
+    {
+      "href": "/prism/coral/?mark=5&field=15&ink=15&format=5&brief=35",
+      "title": "Coral · Book Room / 4 · 1077978336 — Prism"
+    },
+    {
+      "href": "/prism/wing/?mark=12&field=8&ink=4&format=8&brief=36",
+      "title": "Wing · Lab Nights / 4 · 1186757317 — Prism"
+    },
+    {
+      "href": "/prism/nova/?mark=19&field=1&ink=13&format=11&brief=37",
+      "title": "Nova · Bike Rally / 4 · 1295560298 — Prism"
+    },
+    {
+      "href": "/prism/chord/?mark=6&field=14&ink=2&format=14&brief=38",
+      "title": "Chord · Food Fest / 4 · 1395219279 — Prism"
+    },
+    {
+      "href": "/prism/weft/?mark=13&field=7&ink=11&format=17&brief=39",
+      "title": "Weft · Open Film / 4 · 1504022260 — Prism"
+    },
+    {
+      "href": "/prism/beryl/?mark=0&field=0&ink=0&format=0&brief=40",
+      "title": "Beryl · Print Fair / 5 · 1603200041 — Prism"
+    },
+    {
+      "href": "/prism/bark/?mark=7&field=13&ink=9&format=3&brief=41",
+      "title": "Bark · Night Swim / 5 · 1712483022 — Prism"
+    },
+    {
+      "href": "/prism/bridge/?mark=14&field=6&ink=18&format=6&brief=42",
+      "title": "Bridge · Poetry Club / 5 · 1821286003 — Prism"
+    },
+    {
+      "href": "/prism/prism/?mark=1&field=19&ink=7&format=9&brief=43",
+      "title": "Prism · Garden Walk / 5 · 1824944984 — Prism"
+    },
+    {
+      "href": "/prism/sand/?mark=8&field=12&ink=16&format=12&brief=44",
+      "title": "Sand · Jazz Week / 5 · 1933747965 — Prism"
+    },
+    {
+      "href": "/prism/jazz/?mark=15&field=5&ink=5&format=15&brief=45",
+      "title": "Jazz · Book Room / 5 · 2042526946 — Prism"
+    },
+    {
+      "href": "/prism/shutter/?mark=2&field=18&ink=14&format=18&brief=46",
+      "title": "Shutter · Lab Nights / 5 · 2142209927 — Prism"
+    },
+    {
+      "href": "/prism/moon/?mark=9&field=11&ink=3&format=1&brief=47",
+      "title": "Moon · Bike Rally / 5 · 2250987708 — Prism"
+    },
+    {
+      "href": "/prism/halo/?mark=16&field=4&ink=12&format=4&brief=48",
+      "title": "Halo · Food Fest / 5 · 26990689 — Prism"
+    },
+    {
+      "href": "/prism/raft/?mark=3&field=17&ink=1&format=7&brief=49",
+      "title": "Raft · Open Film / 5 · 126649670 — Prism"
+    },
+    {
+      "href": "/prism/margin/?mark=10&field=10&ink=10&format=10&brief=50",
+      "title": "Margin · Print Fair / 6 · 235452651 — Prism"
+    },
+    {
+      "href": "/prism/mist/?mark=17&field=3&ink=19&format=13&brief=51",
+      "title": "Mist · Night Swim / 6 · 344255632 — Prism"
+    },
+    {
+      "href": "/prism/tone/?mark=4&field=16&ink=8&format=16&brief=52",
+      "title": "Tone · Poetry Club / 6 · 443914613 — Prism"
+    },
+    {
+      "href": "/prism/iris/?mark=11&field=9&ink=17&format=19&brief=53",
+      "title": "Iris · Garden Walk / 6 · 552717594 — Prism"
+    },
+    {
+      "href": "/prism/chip/?mark=18&field=2&ink=6&format=2&brief=54",
+      "title": "Chip · Jazz Week / 6 · 661495375 — Prism"
+    },
+    {
+      "href": "/prism/ramp/?mark=5&field=15&ink=15&format=5&brief=55",
+      "title": "Ramp · Book Room / 6 · 761178356 — Prism"
+    },
+    {
+      "href": "/prism/disco/?mark=12&field=8&ink=4&format=8&brief=56",
+      "title": "Disco · Lab Nights / 6 · 773957337 — Prism"
+    },
+    {
+      "href": "/prism/arch/?mark=19&field=1&ink=13&format=11&brief=57",
+      "title": "Arch · Bike Rally / 6 · 882760318 — Prism"
+    },
+    {
+      "href": "/prism/curl/?mark=6&field=14&ink=2&format=14&brief=58",
+      "title": "Curl · Food Fest / 6 · 982419299 — Prism"
+    },
+    {
+      "href": "/prism/shell/?mark=13&field=7&ink=11&format=17&brief=59",
+      "title": "Shell · Open Film / 6 · 1091222280 — Prism"
+    }
+  ],
+  "link": "http://127.0.0.1:4480/prism/lab/?m=221183999999&c=147455999&seed=0&time=0.4600&p=0.416",
+  "motion": [
+    {
+      "touch": false,
+      "elapsed": [1915, 1917]
+    },
+    {
+      "touch": true,
+      "elapsed": [2348, 2349]
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,61 @@
+{
+  "baseline": "168904b048b915050786714ecc5cefa8dbaade08",
+  "method": "Compare the verified Nightline baseline with Prism's factorized catalog audit. Check each distinct physical edition page in build exists and is nonempty. Compare every Prism, Nightline and Pleat page with prerendered HTML byte for byte. Counts exclude tools and directories. Section instances belong to editions. Motion and transition counts are control combinations.",
+  "totals": {
+    "editions": {
+      "previous": 71444200,
+      "added": 2304000000,
+      "total": 2375444200,
+      "multiple": 33.2489
+    },
+    "sections": {
+      "previous": 1280629936,
+      "added": 46080000000,
+      "total": 47360629936,
+      "multiple": 36.9823
+    },
+    "motionSettings": {
+      "previous": 5455211056,
+      "added": 221184000000,
+      "total": 226639211056,
+      "multiple": 41.5455
+    },
+    "transitionSettings": {
+      "previous": 4758440,
+      "added": 147456000,
+      "total": 152214440,
+      "multiple": 31.9883
+    }
+  },
+  "physicalPages": 224890,
+  "counts": [
+    {
+      "collection": "Pleat",
+      "pages": 210
+    },
+    {
+      "collection": "Relief",
+      "pages": 180000
+    },
+    {
+      "collection": "Kinoscope",
+      "pages": 40000
+    },
+    {
+      "collection": "Atlas",
+      "pages": 4000
+    },
+    {
+      "collection": "Originals",
+      "pages": 200
+    },
+    {
+      "collection": "Nightline",
+      "pages": 240
+    },
+    {
+      "collection": "Prism",
+      "pages": 240
+    }
+  ]
+}
