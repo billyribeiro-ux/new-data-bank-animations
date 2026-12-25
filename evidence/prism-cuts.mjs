@@ -7,9 +7,11 @@ const hooks = registerHooks({
     return next(key.startsWith(".") && !key.endsWith(".ts") ? key + ".ts" : key, context);
   },
 });
-const hadal = process.argv.includes("--hadal"),
-  bank = hadal ? "hadal" : "prism",
-  stride = hadal ? 1024 : 32;
+const sidera = process.argv.includes("--sidera"),
+  examples = sidera ? 54 : 32,
+  hadal = process.argv.includes("--hadal"),
+  bank = sidera ? "sidera" : hadal ? "hadal" : "prism",
+  stride = sidera ? 55296 : sidera ? 11 : hadal ? 1024 : 32;
 const { travel, typeMove, gates, cuts, encode, decode } = await import(
   "../src/lib/" + bank + "/motion.ts"
 );
@@ -39,7 +41,7 @@ function trace(id) {
 const table = gates[4].map((_, timing) =>
   gates.slice(0, 4).map((axis, k) =>
     axis.map((_, j) => {
-      const v = [0, 0, 0, 0, timing, 0, ...(hadal ? [0] : [])];
+      const v = [0, 0, 0, 0, timing, ...gates.slice(5).map(() => 0)];
       v[k] = j;
       return trace(encode(v, gates))[k];
     }),
@@ -62,10 +64,13 @@ const patterns = new Set();
 for (let j = 0; j < stride; j++) {
   patterns.add(
     [0.306, 0.704]
-      .map((p) => [travel(j, p, true).pattern, travel(j, p, true).flare].join(":"))
+      .map((p) =>
+        [travel(j, p, true).pattern, travel(j, p, true).flare, travel(j, p, true).streak].join(":"),
+      )
       .join("/"),
   );
-  assert.deepEqual(trace(cuts - stride + j), trace(cuts - stride));
+  if (!sidera || j % 53 === 0 || j === stride - 1)
+    assert.deepEqual(trace(cuts - stride + j), trace(cuts - stride));
 }
 assert.equal(patterns.size, stride);
 assert.equal(signatures.size * patterns.size, cuts);
@@ -137,12 +142,12 @@ try {
       png: (await p.locator(".stageview").screenshot({ type: "png" })).toString("base64"),
     };
   }
-  for (let i = 0; i < 32; i++) {
+  for (let i = 0; i < examples; i++) {
     for (let j = 0; j < gates.length; j++)
       await p
         .locator("select")
-        .nth((hadal ? 10 : 9) + j)
-        .selectOption({ index: (i * [1, 7, 11, 7, 1, 1, 9][j] + j) % gates[j].length });
+        .nth((sidera ? 11 : hadal ? 10 : 9) + j)
+        .selectOption({ index: (i * [1, 7, 11, 7, 1, 1, 9, 5][j] + j) % gates[j].length });
     const a = await frame(0.306),
       b = await frame(0.704),
       c = await frame(0.306);
@@ -154,6 +159,8 @@ try {
         .evaluate(
           (e) =>
             getComputedStyle(e).backgroundImage !== "none" &&
+            (!location.pathname.startsWith("/sidera/") ||
+              getComputedStyle(e).backgroundImage.includes("linear-gradient")) &&
             (!location.pathname.startsWith("/hadal/") ||
               getComputedStyle(e).backgroundImage.includes("radial-gradient")),
         ),
@@ -166,11 +173,13 @@ try {
     pixels.push({ forward, back });
     images.add(a.png + b.png);
   }
-  assert.equal(images.size, 32);
+  assert.equal(images.size, examples);
   assert.deepEqual(errors, []);
   const report = {
     method:
-      "Compare two-phase signatures of the mask, two art transforms and twelve glyph transforms. Cache by each control and the shared timing axis. Enumerate every combination of the five shared axes and verify the independent screen combinations, cross-check direct calculations on a stride of 1777 plus the last ID. Chrome lab screenshots at the two phases and a reverse pass for 32 cuts covering every individual option. Require identical inline styles on return. Compare decoded PNGs by the largest RGB channel difference at each pixel, then average over the frame. Require the return error below one percent of forward change.",
+      "Compare two-phase signatures of the mask, two art transforms and twelve glyph transforms. Cache by each control and the shared timing axis. Enumerate every combination of the five shared axes and verify the independent screen combinations, cross-check direct calculations on a stride of 1777 plus the last ID. Chrome lab screenshots at the two phases and a reverse pass for " +
+      examples +
+      " cuts covering every individual option. Require identical inline styles on return. Compare decoded PNGs by the largest RGB channel difference at each pixel, then average over the frame. Require the return error below one percent of forward change.",
     browser: browser.version(),
     baseSignatures: signatures.size,
     screenPatterns: patterns.size,

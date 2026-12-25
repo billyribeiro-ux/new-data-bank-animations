@@ -46,7 +46,17 @@ try {
     }
     await p.goto(base + "/sections/");
     await preview.locator(".press canvas").waitFor();
-    const banks = ["pleat", "relief", "cinema", "atlas", "original", "line", "prism", "hadal"];
+    const banks = [
+      "pleat",
+      "relief",
+      "cinema",
+      "atlas",
+      "original",
+      "line",
+      "prism",
+      "hadal",
+      "sidera",
+    ];
     const cases = [
       [2099999, 15],
       [179999, 4],
@@ -56,6 +66,7 @@ try {
       [69119999, 17],
       [2303999999, 19],
       [73727999999, 21],
+      [3981311999999, 23],
     ];
     for (const [i, [id, j]] of cases.entries()) {
       await p.locator("aside select").first().selectOption(String(i));
@@ -76,14 +87,14 @@ try {
       assert.ok((await p.url()).includes("bank=" + banks[i]));
     }
     await p.getByLabel("Move up").last().click();
-    await p.getByLabel("Move down").nth(6).click();
+    await p.getByLabel("Move down").nth(7).click();
     await p.getByText("Share sequence").click();
     await p.getByText("Sequence copied").waitFor();
     const url = await p.evaluate(() => navigator.clipboard.readText());
     await p.goto("about:blank");
     await p.goto(url);
     await p.locator(".row").last().waitFor();
-    assert.equal(await p.locator(".row").count(), 8);
+    assert.equal(await p.locator(".row").count(), 9);
     const [d] = await Promise.all([p.waitForEvent("download"), p.getByText("Save JSON").click()]);
     const items = JSON.parse(fs.readFileSync(await d.path(), "utf8"));
     assert.deepEqual(
@@ -98,17 +109,17 @@ try {
         await p.waitForTimeout(850);
         await p.mouse.move(width / 2, height / 2);
         await p.mouse.wheel(0, 350);
-      } else if (i < 7) await p.getByRole("button", { name: "↓", exact: true }).click();
+      } else if (i < 8) await p.getByRole("button", { name: "↓", exact: true }).click();
     }
     await p.getByText("Exit", { exact: true }).click();
     await p.getByLabel("Remove", { exact: true }).last().click();
-    assert.equal(await p.locator(".row").count(), 7);
+    assert.equal(await p.locator(".row").count(), 8);
     assert.equal(await p.evaluate(() => document.documentElement.scrollWidth - innerWidth), 0);
     runs.push({
       width,
       height,
-      isolated: 8,
-      embeds: 8,
+      isolated: 9,
+      embeds: 9,
       sequence: items.map((e) => e.key),
       json: true,
     });
@@ -123,7 +134,7 @@ try {
         {
           browser: b.version(),
           method:
-            "Select one isolated chapter per collection. Check that only one section is active, navigation is hidden and embed URLs match. Add, reorder, share, reload, save JSON and play all eight, including a wheel step.",
+            "Select one isolated chapter per collection. Check that only one section is active, navigation is hidden and embed URLs match. Add, reorder, share, reload, save JSON and play all nine, including a wheel step.",
           runs,
           errors,
         },

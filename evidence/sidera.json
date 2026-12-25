@@ -1,0 +1,281 @@
+{
+  "browser": "159.0.8154.113",
+  "method": "Live Chrome at three simulated sizes. 60 flights per size covering all options in the gallery. Check text bounds and choices, download JSON and PNG (2400 × 1600) for all 24 families. Restore highest lab IDs. Reduced motion for the workflow. Separate real-time wheel and simulated touch tests.",
+  "views": [
+    {
+      "width": 390,
+      "height": 844,
+      "checks": 1440,
+      "downloads": 48,
+      "examples": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "checks": 1440,
+      "downloads": 48,
+      "examples": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "checks": 1440,
+      "downloads": 48,
+      "examples": []
+    }
+  ],
+  "proofs": [
+    {
+      "href": "/sidera/vora/?star=0&axis=0&sector=0&dust=0&rings=0&moon=0&flight=0",
+      "title": "Vora · Zenith · 1 — Sidera"
+    },
+    {
+      "href": "/sidera/isken/?star=7&axis=13&sector=9&dust=3&rings=1&moon=1&flight=1",
+      "title": "Isken · Hunter · 188840992742 — Sidera"
+    },
+    {
+      "href": "/sidera/ophis/?star=14&axis=6&sector=18&dust=6&rings=2&moon=2&flight=2",
+      "title": "Ophis · Veil · 376852545483 — Sidera"
+    },
+    {
+      "href": "/sidera/helum/?star=1&axis=19&sector=7&dust=9&rings=3&moon=3&flight=3",
+      "title": "Helum · Glyph · 549063266224 — Sidera"
+    },
+    {
+      "href": "/sidera/orieo/?star=8&axis=12&sector=16&dust=12&rings=4&moon=4&flight=4",
+      "title": "Orieo · Arc · 737074818965 — Sidera"
+    },
+    {
+      "href": "/sidera/kavara/?star=15&axis=5&sector=5&dust=15&rings=5&moon=5&flight=5",
+      "title": "Kavara · Warden · 925044899706 — Sidera"
+    },
+    {
+      "href": "/sidera/eldion/?star=2&axis=18&sector=14&dust=18&rings=6&moon=6&flight=6",
+      "title": "Eldion · Wing · 1097297092447 — Sidera"
+    },
+    {
+      "href": "/sidera/tavus/?star=9&axis=11&sector=3&dust=1&rings=7&moon=7&flight=7",
+      "title": "Tavus · Crux · 1285265099588 — Sidera"
+    },
+    {
+      "href": "/sidera/acreth/?star=16&axis=4&sector=12&dust=4&rings=8&moon=8&flight=8",
+      "title": "Acreth · Vault · 1473276652329 — Sidera"
+    },
+    {
+      "href": "/sidera/noxora/?star=3&axis=17&sector=1&dust=7&rings=9&moon=9&flight=9",
+      "title": "Noxora · Umbra · 1645487373070 — Sidera"
+    },
+    {
+      "href": "/sidera/zepha/?star=10&axis=10&sector=10&dust=10&rings=10&moon=10&flight=10",
+      "title": "Zepha · Beacon · 1667610925811 — Sidera"
+    },
+    {
+      "href": "/sidera/roden/?star=17&axis=3&sector=19&dust=13&rings=11&moon=11&flight=11",
+      "title": "Roden · Apex · 1855622478552 — Sidera"
+    },
+    {
+      "href": "/sidera/tiris/?star=4&axis=16&sector=8&dust=16&rings=12&moon=12&flight=12",
+      "title": "Tiris · Vela · 2027833199293 — Sidera"
+    },
+    {
+      "href": "/sidera/kryum/?star=11&axis=9&sector=17&dust=19&rings=13&moon=13&flight=13",
+      "title": "Kryum · Spear · 2215844752034 — Sidera"
+    },
+    {
+      "href": "/sidera/brieo/?star=18&axis=2&sector=6&dust=2&rings=14&moon=14&flight=14",
+      "title": "Brieo · Needle · 2403812759175 — Sidera"
+    },
+    {
+      "href": "/sidera/synara/?star=5&axis=15&sector=15&dust=5&rings=15&moon=15&flight=15",
+      "title": "Synara · Dagger · 2576064951916 — Sidera"
+    },
+    {
+      "href": "/sidera/lyrion/?star=12&axis=8&sector=4&dust=8&rings=16&moon=16&flight=16",
+      "title": "Lyrion · Lyre · 2764035032657 — Sidera"
+    },
+    {
+      "href": "/sidera/astus/?star=19&axis=1&sector=13&dust=11&rings=17&moon=17&flight=17",
+      "title": "Astus · Lantern · 2952046585398 — Sidera"
+    },
+    {
+      "href": "/sidera/moreth/?star=6&axis=14&sector=2&dust=14&rings=18&moon=18&flight=18",
+      "title": "Moreth · Cradle · 3124257306139 — Sidera"
+    },
+    {
+      "href": "/sidera/aldora/?star=13&axis=7&sector=11&dust=17&rings=19&moon=19&flight=19",
+      "title": "Aldora · Anchor · 3312268858880 — Sidera"
+    },
+    {
+      "href": "/sidera/eosa/?star=0&axis=0&sector=0&dust=0&rings=20&moon=20&flight=20",
+      "title": "Eosa · Zenith · 3317760066021 — Sidera"
+    },
+    {
+      "href": "/sidera/orren/?star=7&axis=13&sector=9&dust=3&rings=21&moon=21&flight=21",
+      "title": "Orren · Hunter · 3506601058762 — Sidera"
+    },
+    {
+      "href": "/sidera/junis/?star=14&axis=6&sector=18&dust=6&rings=22&moon=22&flight=22",
+      "title": "Junis · Veil · 3694612611503 — Sidera"
+    },
+    {
+      "href": "/sidera/vexum/?star=1&axis=19&sector=7&dust=9&rings=23&moon=23&flight=23",
+      "title": "Vexum · Glyph · 3866823332244 — Sidera"
+    },
+    {
+      "href": "/sidera/voren/?star=8&axis=12&sector=16&dust=12&rings=24&moon=24&flight=24",
+      "title": "Voren · Arc · 23756484985 — Sidera"
+    },
+    {
+      "href": "/sidera/iskis/?star=15&axis=5&sector=5&dust=15&rings=25&moon=25&flight=25",
+      "title": "Iskis · Warden · 211726565726 — Sidera"
+    },
+    {
+      "href": "/sidera/ophum/?star=2&axis=18&sector=14&dust=18&rings=26&moon=26&flight=26",
+      "title": "Ophum · Wing · 383978758467 — Sidera"
+    },
+    {
+      "href": "/sidera/heleo/?star=9&axis=11&sector=3&dust=1&rings=27&moon=27&flight=27",
+      "title": "Heleo · Crux · 571946765608 — Sidera"
+    },
+    {
+      "href": "/sidera/oriara/?star=16&axis=4&sector=12&dust=4&rings=28&moon=28&flight=28",
+      "title": "Oriara · Vault · 759958318349 — Sidera"
+    },
+    {
+      "href": "/sidera/kavion/?star=3&axis=17&sector=1&dust=7&rings=29&moon=29&flight=29",
+      "title": "Kavion · Umbra · 932169039090 — Sidera"
+    },
+    {
+      "href": "/sidera/eldus/?star=10&axis=10&sector=10&dust=10&rings=30&moon=30&flight=30",
+      "title": "Eldus · Beacon · 1120180591831 — Sidera"
+    },
+    {
+      "href": "/sidera/taveth/?star=17&axis=3&sector=19&dust=13&rings=31&moon=31&flight=31",
+      "title": "Taveth · Apex · 1308192144572 — Sidera"
+    },
+    {
+      "href": "/sidera/acrora/?star=4&axis=16&sector=8&dust=16&rings=0&moon=32&flight=32",
+      "title": "Acrora · Vela · 1480402761633 — Sidera"
+    },
+    {
+      "href": "/sidera/noxa/?star=11&axis=9&sector=17&dust=19&rings=1&moon=33&flight=33",
+      "title": "Noxa · Spear · 1502526314374 — Sidera"
+    },
+    {
+      "href": "/sidera/zephen/?star=18&axis=2&sector=6&dust=2&rings=2&moon=34&flight=34",
+      "title": "Zephen · Needle · 1690494321515 — Sidera"
+    },
+    {
+      "href": "/sidera/rodis/?star=5&axis=15&sector=15&dust=5&rings=3&moon=35&flight=35",
+      "title": "Rodis · Dagger · 1862746514256 — Sidera"
+    },
+    {
+      "href": "/sidera/tirum/?star=12&axis=8&sector=4&dust=8&rings=4&moon=36&flight=36",
+      "title": "Tirum · Lyre · 2050716594997 — Sidera"
+    },
+    {
+      "href": "/sidera/kryeo/?star=19&axis=1&sector=13&dust=11&rings=5&moon=37&flight=37",
+      "title": "Kryeo · Lantern · 2238728147738 — Sidera"
+    },
+    {
+      "href": "/sidera/briara/?star=6&axis=14&sector=2&dust=14&rings=6&moon=38&flight=38",
+      "title": "Briara · Cradle · 2410938868479 — Sidera"
+    },
+    {
+      "href": "/sidera/synion/?star=13&axis=7&sector=11&dust=17&rings=7&moon=39&flight=39",
+      "title": "Synion · Anchor · 2598950421220 — Sidera"
+    },
+    {
+      "href": "/sidera/lyrus/?star=0&axis=0&sector=0&dust=0&rings=8&moon=40&flight=40",
+      "title": "Lyrus · Zenith · 2770329628361 — Sidera"
+    },
+    {
+      "href": "/sidera/asteth/?star=7&axis=13&sector=9&dust=3&rings=9&moon=41&flight=41",
+      "title": "Asteth · Hunter · 2959170621102 — Sidera"
+    },
+    {
+      "href": "/sidera/morora/?star=14&axis=6&sector=18&dust=6&rings=10&moon=42&flight=42",
+      "title": "Morora · Veil · 3147182173843 — Sidera"
+    },
+    {
+      "href": "/sidera/alda/?star=1&axis=19&sector=7&dust=9&rings=11&moon=43&flight=43",
+      "title": "Alda · Glyph · 3153504894584 — Sidera"
+    },
+    {
+      "href": "/sidera/eosen/?star=8&axis=12&sector=16&dust=12&rings=12&moon=44&flight=44",
+      "title": "Eosen · Arc · 3341516447325 — Sidera"
+    },
+    {
+      "href": "/sidera/orris/?star=15&axis=5&sector=5&dust=15&rings=13&moon=45&flight=45",
+      "title": "Orris · Warden · 3529486528066 — Sidera"
+    },
+    {
+      "href": "/sidera/junum/?star=2&axis=18&sector=14&dust=18&rings=14&moon=46&flight=46",
+      "title": "Junum · Wing · 3701738720807 — Sidera"
+    },
+    {
+      "href": "/sidera/vexeo/?star=9&axis=11&sector=3&dust=1&rings=15&moon=47&flight=47",
+      "title": "Vexeo · Crux · 3889706727948 — Sidera"
+    },
+    {
+      "href": "/sidera/voris/?star=16&axis=4&sector=12&dust=4&rings=16&moon=48&flight=48",
+      "title": "Voris · Vault · 46639880689 — Sidera"
+    },
+    {
+      "href": "/sidera/iskum/?star=3&axis=17&sector=1&dust=7&rings=17&moon=49&flight=49",
+      "title": "Iskum · Umbra · 218850601430 — Sidera"
+    },
+    {
+      "href": "/sidera/opheo/?star=10&axis=10&sector=10&dust=10&rings=18&moon=50&flight=50",
+      "title": "Opheo · Beacon · 406862154171 — Sidera"
+    },
+    {
+      "href": "/sidera/helara/?star=17&axis=3&sector=19&dust=13&rings=19&moon=51&flight=51",
+      "title": "Helara · Apex · 594873706912 — Sidera"
+    },
+    {
+      "href": "/sidera/oriion/?star=4&axis=16&sector=8&dust=16&rings=20&moon=52&flight=52",
+      "title": "Oriion · Vela · 767084427653 — Sidera"
+    },
+    {
+      "href": "/sidera/kavus/?star=11&axis=9&sector=17&dust=19&rings=21&moon=53&flight=53",
+      "title": "Kavus · Spear · 955095980394 — Sidera"
+    },
+    {
+      "href": "/sidera/eldeth/?star=18&axis=2&sector=6&dust=2&rings=22&moon=0&flight=54",
+      "title": "Eldeth · Needle · 1143063984295 — Sidera"
+    },
+    {
+      "href": "/sidera/tavora/?star=5&axis=15&sector=15&dust=5&rings=23&moon=1&flight=55",
+      "title": "Tavora · Dagger · 1315316177036 — Sidera"
+    },
+    {
+      "href": "/sidera/acra/?star=12&axis=8&sector=4&dust=8&rings=24&moon=2&flight=56",
+      "title": "Acra · Lyre · 1337398257777 — Sidera"
+    },
+    {
+      "href": "/sidera/noxen/?star=19&axis=1&sector=13&dust=11&rings=25&moon=3&flight=57",
+      "title": "Noxen · Lantern · 1525409810518 — Sidera"
+    },
+    {
+      "href": "/sidera/zephis/?star=6&axis=14&sector=2&dust=14&rings=26&moon=4&flight=58",
+      "title": "Zephis · Cradle · 1697620531259 — Sidera"
+    },
+    {
+      "href": "/sidera/rodum/?star=13&axis=7&sector=11&dust=17&rings=27&moon=5&flight=59",
+      "title": "Rodum · Anchor · 1885632084000 — Sidera"
+    }
+  ],
+  "link": "http://127.0.0.1:4480/sidera/lab/?m=382205951999999&c=254803967999&seed=0&time=0.4600&p=0.416",
+  "motion": [
+    {
+      "touch": false,
+      "elapsed": [1918, 1916]
+    },
+    {
+      "touch": true,
+      "elapsed": [2348, 2349]
+    }
+  ],
+  "errors": []
+}

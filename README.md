@@ -1,17 +1,76 @@
 # Sakae motion editions
 
-[Hadal](http://127.0.0.1:4480/hadal/) · [Dive motion lab](http://127.0.0.1:4480/hadal/lab/) · [Prism](http://127.0.0.1:4480/prism/) · [Print motion lab](http://127.0.0.1:4480/prism/lab/) · [Nightline](http://127.0.0.1:4480/line/) · [Rail motion lab](http://127.0.0.1:4480/line/lab/) · [Section library](http://127.0.0.1:4480/sections/) · [Pleat](http://127.0.0.1:4480/pleat/) · [Textile lab](http://127.0.0.1:4480/pleat/lab/) · [Relief](http://127.0.0.1:4480/relief/) · [Landscape lab](http://127.0.0.1:4480/relief/lab/) · [Kinoscope](http://127.0.0.1:4480/cinema/) · [3D motion lab](http://127.0.0.1:4480/cinema/lab/) · [Atlas](http://127.0.0.1:4480/atlas/) · [Composer](http://127.0.0.1:4480/motion/composer/) · [Original sites](http://127.0.0.1:4480/#sites) · [Original motion library](http://127.0.0.1:4480/motion/)
+[Sidera](http://127.0.0.1:4480/sidera/) · [Orbit motion lab](http://127.0.0.1:4480/sidera/lab/) · [Hadal](http://127.0.0.1:4480/hadal/) · [Dive motion lab](http://127.0.0.1:4480/hadal/lab/) · [Prism](http://127.0.0.1:4480/prism/) · [Print motion lab](http://127.0.0.1:4480/prism/lab/) · [Nightline](http://127.0.0.1:4480/line/) · [Rail motion lab](http://127.0.0.1:4480/line/lab/) · [Section library](http://127.0.0.1:4480/sections/) · [Pleat](http://127.0.0.1:4480/pleat/) · [Textile lab](http://127.0.0.1:4480/pleat/lab/) · [Relief](http://127.0.0.1:4480/relief/) · [Landscape lab](http://127.0.0.1:4480/relief/lab/) · [Kinoscope](http://127.0.0.1:4480/cinema/) · [3D motion lab](http://127.0.0.1:4480/cinema/lab/) · [Atlas](http://127.0.0.1:4480/atlas/) · [Composer](http://127.0.0.1:4480/motion/composer/) · [Original sites](http://127.0.0.1:4480/#sites) · [Original motion library](http://127.0.0.1:4480/motion/)
 
-| Counted item                                | Baseline at `a9d0966` |             Added |             Total | Multiple |
-| ------------------------------------------- | --------------------: | ----------------: | ----------------: | -------: |
-| Website configurations                      |         2,375,444,200 |    73,728,000,000 |    76,103,444,200 |   32.04× |
-| Section instances including closing screens |        47,360,629,936 | 1,622,016,000,000 | 1,669,376,629,936 |   35.25× |
-| Playable motion settings                    |       226,639,211,056 | 7,077,888,000,000 | 7,304,527,211,056 |   32.23× |
-| Transition settings                         |           152,214,440 |     4,718,592,000 |     4,870,806,440 |   32.00× |
+| Counted item                                | Baseline at `ce165cc` |               Added |               Total | Multiple |
+| ------------------------------------------- | --------------------: | ------------------: | ------------------: | -------: |
+| Website configurations                      |        76,103,444,200 |   3,981,312,000,000 |   4,057,415,444,200 |   53.31× |
+| Section instances including closing screens |     1,669,376,629,936 |  95,551,488,000,000 |  97,220,864,629,936 |   58.24× |
+| Playable motion settings                    |     7,304,527,211,056 | 382,205,952,000,000 | 389,510,479,211,056 |   53.32× |
+| Transition settings                         |         4,870,806,440 |     254,803,968,000 |     259,674,774,440 |   53.31× |
 
-The [inventory](evidence/hadal-summary.json) counts URL configurations and combinations of controls. The totals overlap because sites contain sections and use motion and transition settings. Many configurations share art, code, and layouts. Browser tests sample visual behavior. They cannot establish artistic uniqueness at this scale.
+The [build inventory](evidence/sidera-summary.json) compares the [previous eight collections](evidence/hadal-summary.json) with the current nine. These counts measure addressable combinations. They overlap because editions contain sections and use motion and transition settings. Designs share templates, artwork and code. Only a sample has been visually checked.
 
-The build serves **225,130 physical edition pages** excluding indexes and tools. The first 224,200 editions have individual HTML files. Pleat uses 210 pages with 10,000 configurations each. Nightline, Prism and Hadal use 240 pages apiece with 288,000, 9,600,000 and 307,200,000 combinations per page respectively. JavaScript selects the configuration from each URL. The [Prism inventory](evidence/prism-summary.json) records the previous baseline.
+There are **225,370 physical edition pages** excluding directories and tools. The first 224,200 have individual HTML files. Pleat uses 210 pages with 10,000 configurations per page. Nightline, Prism, Hadal and Sidera use 240 pages apiece with 288,000, 9,600,000, 307,200,000 and 16,588,800,000 configurations per page respectively. JavaScript reads the controls from the URL.
+
+## Sidera
+
+Start a flight over [Vora](http://127.0.0.1:4480/sidera/vora/), open the [Sidera atlas](http://127.0.0.1:4480/sidera/), or jump to a [survey of Vexora](http://127.0.0.1:4480/sidera/vexora/?star=19&axis=19&sector=19&dust=19&rings=31&moon=53&flight=59&section=18). Scroll or swipe to move between 24 scenes. Set the orbital plane and tracking, magnify the planet, adjust exposure and scrub the survey frame. Add an observation and call sign. Save a 2400 × 1600 PNG and a JSON flight record with links and motion IDs for all 24 sections. Controls reset on a fresh visit. These worlds and their observations are fictional.
+
+![One planet from each class](evidence/sidera-art.jpg)
+
+### Open Sidera sections separately
+
+Each link opens one Vora scene. Each CSV has a standalone URL and motion ID for that scene on all 240 gallery worlds, plus the next transition ID where applicable. The [section library](http://127.0.0.1:4480/sections/?bank=sidera&id=0&s=0) and [command line](#export-individual-records) also reach configurations outside the gallery.
+
+| Survey                                                                                                                  | Observation and export                                                                                                           |
+| ----------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| [01 Approach](http://127.0.0.1:4480/sidera/vora/?section=1) · [CSV](evidence/sidera-sections/01-approach.csv)           | [13 Tracking](http://127.0.0.1:4480/sidera/vora/?section=13) · [CSV](evidence/sidera-sections/13-tracking.csv)                   |
+| [02 Flight plan](http://127.0.0.1:4480/sidera/vora/?section=2) · [CSV](evidence/sidera-sections/02-flight-plan.csv)     | [14 Magnification](http://127.0.0.1:4480/sidera/vora/?section=14) · [CSV](evidence/sidera-sections/14-magnification.csv)         |
+| [03 Star chart](http://127.0.0.1:4480/sidera/vora/?section=3) · [CSV](evidence/sidera-sections/03-star-chart.csv)       | [15 Exposure](http://127.0.0.1:4480/sidera/vora/?section=15) · [CSV](evidence/sidera-sections/15-exposure.csv)                   |
+| [04 Stellar light](http://127.0.0.1:4480/sidera/vora/?section=4) · [CSV](evidence/sidera-sections/04-stellar-light.csv) | [16 Time lapse](http://127.0.0.1:4480/sidera/vora/?section=16) · [CSV](evidence/sidera-sections/16-time-lapse.csv)               |
+| [05 World class](http://127.0.0.1:4480/sidera/vora/?section=5) · [CSV](evidence/sidera-sections/05-world-class.csv)     | [17 Spectrum](http://127.0.0.1:4480/sidera/vora/?section=17) · [CSV](evidence/sidera-sections/17-spectrum.csv)                   |
+| [06 Surface](http://127.0.0.1:4480/sidera/vora/?section=6) · [CSV](evidence/sidera-sections/06-surface.csv)             | [18 Survey frame](http://127.0.0.1:4480/sidera/vora/?section=18) · [CSV](evidence/sidera-sections/18-survey-frame.csv)           |
+| [07 Horizon](http://127.0.0.1:4480/sidera/vora/?section=7) · [CSV](evidence/sidera-sections/07-horizon.csv)             | [19 Observation](http://127.0.0.1:4480/sidera/vora/?section=19) · [CSV](evidence/sidera-sections/19-observation.csv)             |
+| [08 Rotation](http://127.0.0.1:4480/sidera/vora/?section=8) · [CSV](evidence/sidera-sections/08-rotation.csv)           | [20 Call sign](http://127.0.0.1:4480/sidera/vora/?section=20) · [CSV](evidence/sidera-sections/20-call-sign.csv)                 |
+| [09 Ring system](http://127.0.0.1:4480/sidera/vora/?section=9) · [CSV](evidence/sidera-sections/09-ring-system.csv)     | [21 Flight record](http://127.0.0.1:4480/sidera/vora/?section=21) · [CSV](evidence/sidera-sections/21-flight-record.csv)         |
+| [10 Moon transit](http://127.0.0.1:4480/sidera/vora/?section=10) · [CSV](evidence/sidera-sections/10-moon-transit.csv)  | [22 Observatory print](http://127.0.0.1:4480/sidera/vora/?section=22) · [CSV](evidence/sidera-sections/22-observatory-print.csv) |
+| [11 Debris field](http://127.0.0.1:4480/sidera/vora/?section=11) · [CSV](evidence/sidera-sections/11-debris-field.csv)  | [23 Mission export](http://127.0.0.1:4480/sidera/vora/?section=23) · [CSV](evidence/sidera-sections/23-mission-export.csv)       |
+| [12 Orbit plane](http://127.0.0.1:4480/sidera/vora/?section=12) · [CSV](evidence/sidera-sections/12-orbit-plane.csv)    | [24 Return](http://127.0.0.1:4480/sidera/vora/?section=24) · [CSV](evidence/sidera-sections/24-return.csv)                       |
+
+![All 24 isolated sections](evidence/sidera-sections.jpg)
+
+### Rendering and counts
+
+- The renderer projects a seven-octave terrain map onto a rotating sphere. Surface normals control the moving light and rim. The rings, moon and orbiting dust pass behind and in front of the globe. The [motion lab](http://127.0.0.1:4480/sidera/lab/) can scrub time and transitions separately.
+- The 240 worlds cover 24 surface classes. Each world combines 20 stars, 20 axial tilts, 20 sectors, 20 debris densities, 32 ring systems, 54 moon settings and 60 flight plans. Each flight plan pairs a crew with an assignment. The 24 sections share their order across flights.
+- Each default motion uses the class and first six controls for its prefix. The world variant, flight plan and section select 14,400 distinct assignments among 57,600 combinations of camera distance, azimuth, spin and flare. The [address audit](evidence/sidera-counts.json) checks the independent factors and boundary IDs. The lab also reaches settings outside the default assignments.
+- Sidera adds six streak treatments at nine angles to Hadal’s transition controls. The [transition audit](evidence/sidera-cuts.json) combines 4,608,000 base signatures with 55,296 screen settings. CSS signatures measure differences in instructions. The browser samples visible changes and return accuracy.
+
+### Reproduce the Sidera checks
+
+Use the [build and preview commands](#verify) and Chrome. Run the following at the repository root.
+
+```sh
+node evidence/sidera-counts.mjs
+node evidence/sidera-routes.mjs
+node evidence/sidera-return.mjs
+node evidence/prism-sections.mjs --sidera
+node evidence/prism-gallery.mjs --sidera
+node evidence/prism-cuts.mjs --sidera
+node evidence/prism-playback.mjs --sidera
+node evidence/sidera.mjs
+node evidence/sections-browser.mjs
+node evidence/sections-isolation.mjs
+node evidence/sections.mjs --audit
+node evidence/sidera-summary.mjs
+```
+
+With the development server on port 4494, run `node evidence/sidera-art.mjs` to regenerate covers before building. Use `node evidence/sidera-pixels.mjs` for [software canvas frame comparisons](evidence/sidera-pixels.json) and add `--default` to test Chrome’s default renderer. Run `pnpm exec vp fmt evidence/sidera*.json` after regenerating reports.
+
+The [default canvas test](evidence/sidera-default.json) recorded a first-read difference of 19.22% of the forward motion when it read pixels directly. The software canvas reproduced the frame exactly. The [production screenshot test](evidence/sidera-return.json) used the visible lab on fresh pages for both flagged motion IDs. The phone screenshots matched exactly. Desktop differences reached 0.12% of forward change. Across the separate 54 transition samples, 18 returns differed by up to 0.31% of forward change.
+
+[Route checks](evidence/sidera-routes.json) · [5,760 isolated gallery links](evidence/sidera-gallery.json) · [Playback](evidence/sidera-playback.json) · [Scroll and downloads](evidence/sidera.json) · [Desktop and phone previews](evidence/sidera.jpg) · [Mixed sequences](evidence/sections-browser.json) · [All collections by label](evidence/sections.csv)
 
 ## Hadal
 
@@ -137,18 +196,19 @@ Use the [build and preview commands](#verify) with Chrome installed. The browser
 
 [Choose a collection](http://127.0.0.1:4480/sections/), enter an edition number and select a section. Open the section alone or copy its URL or iframe. To mix collections, add sections to a sequence, move them with the arrows, then play, share or save the JSON. The player supports up to 64 entries. Each entry starts with its own defaults. Sequences use local storage when available. A recipient needs access to the same site origin.
 
-| Collection | Website editions | Sections per edition | Individually addressable sections |
-| ---------- | ---------------: | -------------------: | --------------------------------: |
-| Originals  |              200 |                 5–10 |                             1,936 |
-| Atlas      |            4,000 |                   12 |                            48,000 |
-| Kinoscope  |           40,000 |                   12 |                           480,000 |
-| Relief     |          180,000 |                   13 |                         2,340,000 |
-| Pleat      |        2,100,000 |                   16 |                        33,600,000 |
-| Nightline  |       69,120,000 |                   18 |                     1,244,160,000 |
-| Prism      |    2,304,000,000 |                   20 |                    46,080,000,000 |
-| Hadal      |   73,728,000,000 |                   22 |                 1,622,016,000,000 |
+| Collection |  Website editions | Sections per edition | Individually addressable sections |
+| ---------- | ----------------: | -------------------: | --------------------------------: |
+| Originals  |               200 |                 5–10 |                             1,936 |
+| Atlas      |             4,000 |                   12 |                            48,000 |
+| Kinoscope  |            40,000 |                   12 |                           480,000 |
+| Relief     |           180,000 |                   13 |                         2,340,000 |
+| Pleat      |         2,100,000 |                   16 |                        33,600,000 |
+| Nightline  |        69,120,000 |                   18 |                     1,244,160,000 |
+| Prism      |     2,304,000,000 |                   20 |                    46,080,000,000 |
+| Hadal      |    73,728,000,000 |                   22 |                 1,622,016,000,000 |
+| Sidera     | 3,981,312,000,000 |                   24 |                95,551,488,000,000 |
 
-Each full site and each section has its own link. Append `section=1` through the number of chapters as a query parameter. Examples include [Casa Lume, Sea passage](http://127.0.0.1:4480/?section=3), [Vesper Ice, Light](http://127.0.0.1:4480/relief/000001-vesper-ice-first-light-location-scout/?section=3) and [Pleat, Colour](http://127.0.0.1:4480/pleat/dahlia/?ink=1&print=8&piece=6&section=4). To browse multiple sections together, try [this eight-collection sequence](http://127.0.0.1:4480/sections/?reel=7-73727999999-21,6-2303999999-19,5-0-0,0-0-0,1-0-2,2-0-3,3-0-2,4-0-2) and select Play.
+Each full site and each section has its own link. Append `section=1` through the number of chapters as a query parameter. Examples include [Casa Lume, Sea passage](http://127.0.0.1:4480/?section=3), [Vesper Ice, Light](http://127.0.0.1:4480/relief/000001-vesper-ice-first-light-location-scout/?section=3) and [Pleat, Colour](http://127.0.0.1:4480/pleat/dahlia/?ink=1&print=8&piece=6&section=4). To browse multiple sections together, try [this nine-collection sequence](http://127.0.0.1:4480/sections/?reel=8-3981311999999-23,7-73727999999-21,6-2303999999-19,5-0-0,0-0-0,1-0-2,2-0-3,3-0-2,4-0-2) and select Play.
 
 ![All sixteen Cinder sections](evidence/sections.jpg)
 
@@ -157,6 +217,7 @@ Each full site and each section has its own link. Append `section=1` through the
 Use Node 26 at the repository root. These commands stream records from the same catalogs as the browser. The default limit is 100 rows. The CLI uses one-based edition and section numbers. Motion IDs, transition IDs and internal sequence keys are zero-based. The CSV and JSONL contain references. The iframe embeds need a running copy of the site. Set `--origin` to its HTTP or HTTPS origin for use outside localhost.
 
 ```sh
+node evidence/sections.mjs --bank sidera --edition 3981312000000 --section 24
 node evidence/sections.mjs --bank hadal --edition 73728000000 --section 22
 node evidence/sections.mjs --bank prism --edition 2304000000 --section 20
 node evidence/sections.mjs --bank line --edition 69120000 --section 18
@@ -166,7 +227,7 @@ node evidence/sections.mjs --bank cinema --edition 4 --section 6 --format iframe
 node evidence/sections.mjs --audit
 ```
 
-Use `original`, `atlas`, `cinema`, `relief`, `pleat`, `line`, `prism` or `hadal` as the bank. The [per-label breakdown](evidence/sections.json) counts occurrences by the displayed chapter name within each collection. The same layout can carry different labels.
+Use `original`, `atlas`, `cinema`, `relief`, `pleat`, `line`, `prism`, `hadal` or `sidera` as the bank. The [per-label breakdown](evidence/sections.json) counts occurrences by the displayed chapter name within each collection. The same layout can carry different labels.
 
 ## Pleat
 
@@ -177,7 +238,7 @@ Open [Cinder](http://127.0.0.1:4480/pleat/cinder/?ink=0&print=0&piece=0) or [Dah
 - `src/lib/pleat/collection.ts` combines 210 designs, 20 inks, 20 print patterns and 25 objects. Each of the 16 section types occurs 2,100,000 times. The individual section URLs point to those same instances and do not add to the count.
 - `silk.ts` maps a rectangular mesh to 21 surfaces and shades the cloth in WebGL 2. `renderer.ts` supplies the camera and light inputs and a simplified Canvas 2D fallback. Explore the [surface contact sheet](evidence/pleat-art.jpg).
 - `motion.ts` combines 21 forms × 20 prints × 20 deformations × 20 camera moves × 10 light positions × 10 pleat profiles × 8 rhythms. The transition controls combine 24 masks × 24 departures × 24 entrances × 10 letter motions. Use the [lab](http://127.0.0.1:4480/pleat/lab/) to scrub or share settings.
-- `Show.svelte` uses native scroll distance, controlled acceleration and braking, and a direct switch when reduced motion is enabled. `src/lib/sections.ts` maps the eight catalogs to the same section picker and export format.
+- `Show.svelte` uses native scroll distance, controlled acceleration and braking, and a direct switch when reduced motion is enabled. `src/lib/sections.ts` maps the nine catalogs to the same section picker and export format.
 
 ### Reproduce the checks
 

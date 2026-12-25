@@ -15,7 +15,14 @@ const { cities, perCity } = await import("../src/lib/line/atlas.ts");
 const { designs, perDesign } = await import("../src/lib/pleat/collection.ts");
 hooks.deregister();
 const read = (name) => JSON.parse(fs.readFileSync("evidence/" + name + ".json", "utf8"));
-const catalog = read("sections"),
+const results = read("sections").results.slice(0, 8);
+const sum = (k) => results.reduce((s, b) => s + b[k], 0);
+const catalog = {
+    results,
+    sections: sum("sections"),
+    editions: sum("editions"),
+    staticPages: sum("staticPages"),
+  },
   added = read("hadal-counts"),
   previous = read("prism-summary");
 const totals = {};
@@ -40,7 +47,7 @@ assert.deepEqual(Object.keys(hadal.byLabel), labels);
 for (const n of Object.values(hadal.byLabel)) assert.equal(n, added.editions);
 const all = new Set();
 const counts = [];
-for (const [i, b] of banks.entries()) {
+for (const [i, b] of banks.slice(0, 8).entries()) {
   const step =
     b.key === "hadal"
       ? perWork

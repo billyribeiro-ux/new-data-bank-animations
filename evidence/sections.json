@@ -1,9 +1,9 @@
 {
   "source": "build",
-  "method": "Group by displayed label within each collection and inspect each physical edition path. For fixed-label Pleat, Nightline, Prism and Hadal, check the first and last configuration of each path and weight by the number of query configurations. Excludes tools and indexes.",
-  "staticPages": 225130,
-  "editions": 76103444200,
-  "sections": 1669376629936,
+  "method": "Group by displayed label within each collection and inspect each physical edition path. For fixed-label Pleat, Nightline, Prism, Hadal and Sidera, check the first and last configuration of each path and weight by the number of query configurations. Excludes tools and indexes.",
+  "staticPages": 225370,
+  "editions": 4057415444200,
+  "sections": 97220864629936,
   "results": [
     {
       "collection": "Pleat",
@@ -1560,6 +1560,38 @@
         "Photograph": 73728000000,
         "Log export": 73728000000,
         "Surface": 73728000000
+      }
+    },
+    {
+      "collection": "Sidera",
+      "staticPages": 240,
+      "editions": 3981312000000,
+      "sections": 95551488000000,
+      "byLabel": {
+        "Approach": 3981312000000,
+        "Flight plan": 3981312000000,
+        "Star chart": 3981312000000,
+        "Stellar light": 3981312000000,
+        "World class": 3981312000000,
+        "Surface": 3981312000000,
+        "Horizon": 3981312000000,
+        "Rotation": 3981312000000,
+        "Ring system": 3981312000000,
+        "Moon transit": 3981312000000,
+        "Debris field": 3981312000000,
+        "Orbit plane": 3981312000000,
+        "Tracking": 3981312000000,
+        "Magnification": 3981312000000,
+        "Exposure": 3981312000000,
+        "Time lapse": 3981312000000,
+        "Spectrum": 3981312000000,
+        "Survey frame": 3981312000000,
+        "Observation": 3981312000000,
+        "Call sign": 3981312000000,
+        "Flight record": 3981312000000,
+        "Observatory print": 3981312000000,
+        "Mission export": 3981312000000,
+        "Return": 3981312000000
       }
     }
   ]

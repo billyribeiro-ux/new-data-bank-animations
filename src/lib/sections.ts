@@ -6,6 +6,7 @@ import * as pleat from "./pleat/collection";
 import * as line from "./line/atlas";
 import * as prism from "./prism/catalog";
 import * as hadal from "./hadal/catalog";
+import * as sidera from "./sidera/catalog";
 export const banks = [
   { name: "Pleat", key: "pleat", count: pleat.pages, size: pleat.chapters.length },
   { name: "Relief", key: "relief", count: relief.pages, size: relief.chapterNames.length },
@@ -15,6 +16,7 @@ export const banks = [
   { name: "Nightline", key: "line", count: line.pages, size: line.labels.length },
   { name: "Prism", key: "prism", count: prism.pages, size: prism.labels.length },
   { name: "Hadal", key: "hadal", count: hadal.pages, size: hadal.labels.length },
+  { name: "Sidera", key: "sidera", count: sidera.pages, size: sidera.labels.length },
 ].map((b) => ({
   ...b,
   sections: b.size ? b.count * b.size : editions.reduce((a, e) => a + e.chapters.length, 0),
@@ -43,6 +45,8 @@ export function source(
       return { url: prism.link(id), title: prism.edition(id).title, labels: prism.labels };
     case 7:
       return { url: hadal.link(id), title: hadal.edition(id).title, labels: hadal.labels };
+    case 8:
+      return { url: sidera.link(id), title: sidera.edition(id).title, labels: sidera.labels };
     default: {
       const e = editions[id];
       return { url: address(e), title: e.name, labels: e.chapters };
@@ -68,7 +72,7 @@ export type Entry = ReturnType<typeof entry>;
 export function parse(text: string): Entry[] {
   const result: Entry[] = [];
   for (const key of text.split(",").slice(0, 64)) {
-    if (!/^\d-\d{1,11}-\d{1,2}$/.test(key)) continue;
+    if (!/^\d-\d{1,13}-\d{1,2}$/.test(key)) continue;
     const [bank, id, s] = key.split("-").map(Number);
     if (!banks[bank] || id >= banks[bank].count || s >= source(bank, id).labels.length) continue;
     result.push(entry(bank, id, s));

@@ -1,0 +1,80 @@
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import { registerHooks } from "node:module";
+import { chromium } from "playwright-core";
+const hooks = registerHooks({
+  resolve(name, context, next) {
+    return next(name.startsWith(".") && !name.endsWith(".ts") ? name + ".ts" : name, context);
+  },
+});
+const { editions, address } = await import("../src/lib/catalog.ts");
+const { works, edition, link, sample } = await import("../src/lib/sidera/catalog.ts");
+hooks.deregister();
+const expected = [
+  ...editions.map((site) => [address(site), site.name + " — " + site.subject]),
+  ...works.map((_, i) => [link(sample(i)).split("?")[0], edition(sample(i)).title + " — Sidera"]),
+  ["/sidera/", "Sidera — Planetary atlas"],
+  ["/sidera/lab/", "Sidera — Motion lab"],
+];
+const dev = process.argv.includes("--dev");
+const base = dev ? "http://127.0.0.1:4494" : "http://127.0.0.1:4480";
+const browser = await chromium.launch({ channel: "chrome" });
+try {
+  const p = await browser.newPage({ reducedMotion: "reduce" });
+  await p.goto(base + "/sidera/");
+  const paths = new Set(expected.map(([path]) => path));
+  assert.equal(paths.size, 442);
+  const result = await p.evaluate(async (entries) => {
+    const errors = [];
+    let matched = 0;
+    const queue = [...entries];
+    async function next() {
+      while (queue.length) {
+        const [path, title] = queue.shift();
+        const r = await fetch(path, { redirect: "error" });
+        const root = new DOMParser().parseFromString(await r.text(), "text/html");
+        if (!r.ok || root.title !== title)
+          errors.push({ path, title, status: r.status, actual: root.title });
+        else matched++;
+      }
+    }
+    await Promise.all(Array.from({ length: 6 }, next));
+    return { matched, errors };
+  }, expected);
+  console.log(result.matched, result.errors.slice(0, 3));
+  assert.equal(result.errors.length, 0);
+  const legacy = [];
+  for (let n = 1; n <= 5; n++) {
+    await p.goto(base + "/pelagic/?section=" + n);
+    await p.waitForFunction((n) => document.documentElement.dataset.isolated === String(n), n);
+    const name = await p.title();
+    assert.equal(name, "Pelagic — Marine field guide");
+    const active = await p.evaluate(() =>
+      [...document.querySelectorAll("main section.panel")]
+        .map((e, i) => (!e.inert ? i + 1 : 0))
+        .filter(Boolean),
+    );
+    assert.deepEqual(active, [n]);
+    legacy.push({ section: n, label: editions[2].chapters[n - 1] });
+  }
+  if (!dev)
+    fs.writeFileSync(
+      "evidence/sidera-routes.json",
+      JSON.stringify(
+        {
+          method:
+            "Fetch every original and Sidera HTML page, reject redirects, and compare each document title against the respective catalog. Load all five legacy Pelagic selectors in Chrome and verify the active panel.",
+          browser: browser.version(),
+          originals: editions.length,
+          worlds: works.length,
+          tools: 2,
+          ...result,
+          legacy,
+        },
+        null,
+        2,
+      ) + "\n",
+    );
+} finally {
+  await browser.close();
+}

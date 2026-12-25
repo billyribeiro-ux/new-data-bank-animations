@@ -1,0 +1,87 @@
+{
+  "checks": {
+    "distinctWorldHTML": 240,
+    "distinctCoverFiles": 240,
+    "labelsAcrossCollections": 1517,
+    "firstCanvasReadErrorRatio": 0.19215478349142137,
+    "maxLabScreenshotReturnRatio": 0.0011612838739484819,
+    "sampledMotionPairs": 4096,
+    "pageTitleChecks": 442,
+    "originalPelagicSections": 5,
+    "gallerySectionURLs": 5760,
+    "coverPlayback": 720,
+    "workflowSectionVisits": 4320,
+    "downloads": 144,
+    "isolationVisits": 804,
+    "transitionSamples": 54,
+    "nonIdenticalReturns": 18,
+    "maxReturnRatio": 0.0030950858678446295
+  },
+  "baseline": "ce165cc6ba1350eb2dbb3231b90fc662e2dbd394",
+  "method": "Compare the verified Hadal baseline with Sidera's factorized catalog audit. Check each distinct physical edition page in build exists and is nonempty. Compare every Sidera, Hadal, Prism, Nightline and Pleat page with prerendered HTML byte for byte. Counts exclude tools and directories. Section instances belong to editions. Motion and transition counts are control combinations.",
+  "totals": {
+    "editions": {
+      "previous": 76103444200,
+      "added": 3981312000000,
+      "total": 4057415444200,
+      "multiple": 53.3145
+    },
+    "sections": {
+      "previous": 1669376629936,
+      "added": 95551488000000,
+      "total": 97220864629936,
+      "multiple": 58.2378
+    },
+    "motionSettings": {
+      "previous": 7304527211056,
+      "added": 382205952000000,
+      "total": 389510479211056,
+      "multiple": 53.3245
+    },
+    "transitionSettings": {
+      "previous": 4870806440,
+      "added": 254803968000,
+      "total": 259674774440,
+      "multiple": 53.3125
+    }
+  },
+  "physicalPages": 225370,
+  "counts": [
+    {
+      "collection": "Pleat",
+      "pages": 210
+    },
+    {
+      "collection": "Relief",
+      "pages": 180000
+    },
+    {
+      "collection": "Kinoscope",
+      "pages": 40000
+    },
+    {
+      "collection": "Atlas",
+      "pages": 4000
+    },
+    {
+      "collection": "Originals",
+      "pages": 200
+    },
+    {
+      "collection": "Nightline",
+      "pages": 240
+    },
+    {
+      "collection": "Prism",
+      "pages": 240
+    },
+    {
+      "collection": "Hadal",
+      "pages": 240
+    },
+    {
+      "collection": "Sidera",
+      "pages": 240
+    }
+  ]
+}

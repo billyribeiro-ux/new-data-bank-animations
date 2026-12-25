@@ -1,7 +1,11 @@
 import { chromium } from "playwright-core";
 import fs from "node:fs";
 import assert from "node:assert/strict";
-const bank = process.argv.includes("--hadal") ? "hadal" : "prism";
+const bank = process.argv.includes("--sidera")
+  ? "sidera"
+  : process.argv.includes("--hadal")
+    ? "hadal"
+    : "prism";
 const base = "http://127.0.0.1:4480/" + bank + "/";
 const browser = await chromium.launch({ channel: "chrome", headless: true });
 const errors = [];

@@ -15,6 +15,9 @@ await sheet.evaluate(() => {
   window.dives = document.createElement("canvas");
   dives.width = 1440;
   dives.height = 1350;
+  window.worlds = document.createElement("canvas");
+  worlds.width = 1440;
+  worlds.height = 1350;
   window.train = document.createElement("canvas");
   train.width = 1344;
   train.height = 1680;
@@ -22,6 +25,8 @@ await sheet.evaluate(() => {
 const cases = [
   ["pleat", 1],
   ["line", 1],
+  ["sidera", 1],
+  ["sidera", 3981312000000],
   ["hadal", 1],
   ["hadal", 73728000000],
   ["prism", 1],
@@ -76,7 +81,7 @@ async function check(width, height) {
           const active = panels.find((s) => !s.inert);
           const n = bank === "original" ? panels.indexOf(active) : Number(active?.dataset.scene);
           return (
-            (["hadal", "prism"].includes(bank)
+            (["sidera", "hadal", "prism"].includes(bank)
               ? !!main?.dataset[bank] && active?.querySelector("canvas")?.width > 300
               : bank === "line"
                 ? !!main?.dataset.line && active?.querySelector("canvas")?.width > 300
@@ -112,7 +117,8 @@ async function check(width, height) {
       assert.deepEqual(state, [1, section - 1, 0, 0, "visible"], url + " " + state);
       if (
         width === 1440 &&
-        (bank === "pleat" || (["line", "prism", "hadal"].includes(bank) && entry.edition === 1))
+        (bank === "pleat" ||
+          (["line", "prism", "hadal", "sidera"].includes(bank) && entry.edition === 1))
       ) {
         const jpeg = (await p.screenshot({ type: "jpeg", quality: 87 })).toString("base64");
         await sheet.evaluate(
@@ -120,7 +126,11 @@ async function check(width, height) {
             const im = new Image();
             im.src = "data:image/jpeg;base64," + jpeg;
             await im.decode();
-            if (bank === "hadal")
+            if (bank === "sidera")
+              worlds
+                .getContext("2d")
+                .drawImage(im, (n % 4) * 360, Math.floor(n / 4) * 225, 360, 225);
+            else if (bank === "hadal")
               dives
                 .getContext("2d")
                 .drawImage(im, (n % 4) * 360, Math.floor(n / 4) * 225, 360, 225);
@@ -161,6 +171,13 @@ try {
     () => window.dives.toDataURL("image/jpeg", 0.94).split(",")[1],
   );
   fs.writeFileSync("evidence/hadal-sections.jpg", Buffer.from(dives, "base64"));
+  fs.writeFileSync(
+    "evidence/sidera-sections.jpg",
+    Buffer.from(
+      await sheet.evaluate(() => window.worlds.toDataURL("image/jpeg", 0.94).split(",")[1]),
+      "base64",
+    ),
+  );
   const grid = await sheet.evaluate(() => train.toDataURL("image/jpeg", 0.95).split(",")[1]);
   fs.writeFileSync("evidence/line-sections.jpg", Buffer.from(grid, "base64"));
   const jpeg = await sheet.evaluate(() => c.toDataURL("image/jpeg", 0.94).split(",")[1]);
@@ -170,7 +187,7 @@ try {
     JSON.stringify(
       {
         method:
-          "Export JSONL, CSV and iframe code for each section in sixteen editions. Load each individual URL in Chrome with reduced motion, then PageDown and wheel. Check the chosen section stays active, visible, with no horizontal overflow or page movement.",
+          "Export JSONL, CSV and iframe code for each section in eighteen editions. Load each individual URL in Chrome with reduced motion, then PageDown and wheel. Check the chosen section stays active, visible, with no horizontal overflow or page movement.",
         browser: b.version(),
         cases,
         views,

@@ -1,5 +1,9 @@
-// Export each section in gallery order for Prism or Hadal.
-const collection = process.argv.includes("--hadal") ? "hadal" : "prism";
+// Export each section in gallery order for Prism, Hadal or Sidera.
+const collection = process.argv.includes("--sidera")
+  ? "sidera"
+  : process.argv.includes("--hadal")
+    ? "hadal"
+    : "prism";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import { registerHooks } from "node:module";
@@ -16,7 +20,7 @@ const { banks, entry, parse } = await import("../src/lib/sections.ts");
 hooks.deregister();
 const bank = banks.findIndex((x) => x.key === collection);
 const origin = new URL(
-  process.argv.slice(2).find((s) => s !== "--hadal") ?? "http://127.0.0.1:4480",
+  process.argv.slice(2).find((s) => !s.startsWith("--")) ?? "http://127.0.0.1:4480",
 ).origin;
 if (!/^https?:/.test(origin)) throw Error("Supply an HTTP or HTTPS origin");
 const dir = "evidence/" + collection + "-sections/";
@@ -24,7 +28,11 @@ fs.mkdirSync(dir, { recursive: true });
 const seen = new Set();
 for (const [s, label] of labels.entries()) {
   const rows = [
-    (collection === "prism" ? "Print,Structure" : "Specimen,Family") +
+    (collection === "prism"
+      ? "Print,Structure"
+      : collection === "sidera"
+        ? "World,Class"
+        : "Specimen,Family") +
       ",Edition,Section,Label,URL,Sequence key,Motion ID,Next transition ID",
   ];
   for (let n = 0; n < works.length; n++) {
@@ -57,5 +65,5 @@ for (const [s, label] of labels.entries()) {
     rows.join("\n") + "\n",
   );
 }
-assert.equal(seen.size, collection === "prism" ? 4800 : 5280);
+assert.equal(seen.size, collection === "prism" ? 4800 : collection === "sidera" ? 5760 : 5280);
 console.log(labels.length, "section files,", seen.size, "distinct gallery links");

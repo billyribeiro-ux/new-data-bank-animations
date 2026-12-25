@@ -1,0 +1,21 @@
+{
+  "method": "Factorized address audit. Test all five-field query prefixes and all moon and flight suffixes independently on the highest slug. Test three editions and every selector per slug. Verify independent class, query and moon components of motion prefixes at both row extremes and enumerate all 57,600 suffixes. Each prefix has 14,400 distinct assigned shots. Coprime stride 3571 permutes section boundaries modulo the transition count. Rendering is sampled separately.",
+  "queryPrefixesChecked": 5120000,
+  "querySuffixesChecked": 3240,
+  "node": "v26.15.1",
+  "works": 240,
+  "queries": 16588800000,
+  "sectionSelectors": 24,
+  "sectionChecks": 17280,
+  "editionAxes": [20, 20, 20, 20, 32, 54, 60],
+  "motionAxes": [24, 20, 20, 20, 20, 32, 54, 20, 16, 15, 12],
+  "prefixCount": 6635520000,
+  "suffixes": 57600,
+  "usedSuffixes": 14400,
+  "uniqueDefaultIds": 95551488000000,
+  "transitionAxes": [24, 20, 20, 16, 30, 32, 32, 54],
+  "editions": 3981312000000,
+  "sections": 95551488000000,
+  "motionSettings": 382205952000000,
+  "transitionSettings": 254803968000
+}

@@ -1,0 +1,104 @@
+{
+  "method": "Read all gallery section CSVs. Follow each link via internal navigation in Chrome at 960 × 600 with reduced motion. Require the expected URL, edition ID, active section, label, one isolated panel, no player navigation or scroll offset and an opaque canvas sample.",
+  "browser": "159.0.8154.113",
+  "checked": 5760,
+  "results": [
+    {
+      "file": "01-approach.csv",
+      "count": 240
+    },
+    {
+      "file": "02-flight-plan.csv",
+      "count": 240
+    },
+    {
+      "file": "03-star-chart.csv",
+      "count": 240
+    },
+    {
+      "file": "04-stellar-light.csv",
+      "count": 240
+    },
+    {
+      "file": "05-world-class.csv",
+      "count": 240
+    },
+    {
+      "file": "06-surface.csv",
+      "count": 240
+    },
+    {
+      "file": "07-horizon.csv",
+      "count": 240
+    },
+    {
+      "file": "08-rotation.csv",
+      "count": 240
+    },
+    {
+      "file": "09-ring-system.csv",
+      "count": 240
+    },
+    {
+      "file": "10-moon-transit.csv",
+      "count": 240
+    },
+    {
+      "file": "11-debris-field.csv",
+      "count": 240
+    },
+    {
+      "file": "12-orbit-plane.csv",
+      "count": 240
+    },
+    {
+      "file": "13-tracking.csv",
+      "count": 240
+    },
+    {
+      "file": "14-magnification.csv",
+      "count": 240
+    },
+    {
+      "file": "15-exposure.csv",
+      "count": 240
+    },
+    {
+      "file": "16-time-lapse.csv",
+      "count": 240
+    },
+    {
+      "file": "17-spectrum.csv",
+      "count": 240
+    },
+    {
+      "file": "18-survey-frame.csv",
+      "count": 240
+    },
+    {
+      "file": "19-observation.csv",
+      "count": 240
+    },
+    {
+      "file": "20-call-sign.csv",
+      "count": 240
+    },
+    {
+      "file": "21-flight-record.csv",
+      "count": 240
+    },
+    {
+      "file": "22-observatory-print.csv",
+      "count": 240
+    },
+    {
+      "file": "23-mission-export.csv",
+      "count": 240
+    },
+    {
+      "file": "24-return.csv",
+      "count": 240
+    }
+  ],
+  "errors": []
+}
