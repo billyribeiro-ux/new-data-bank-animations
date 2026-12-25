@@ -1,0 +1,357 @@
+.press {
+  position: fixed;
+  inset: 0;
+  height: 100dvh;
+  background: #151512;
+  color: #f5f1e6;
+  isolation: isolate;
+  overflow: hidden;
+  --side: 4.7vw;
+  --paper: #f4f0e6;
+}
+.press section {
+  inset: 0;
+  position: absolute;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 70% 47%, #302d28, #151512 66%);
+  color: var(--paper);
+}
+.press .light {
+  background: radial-gradient(ellipse at 70% 47%, #e6ded0, var(--paper) 68%);
+  color: #181713;
+}
+.press header,
+.press nav {
+  position: absolute;
+  left: var(--side);
+  right: var(--side);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  gap: 1.4vw;
+  color: white;
+  mix-blend-mode: difference;
+}
+.press header {
+  padding-inline: 0;
+  top: 1.7dvh;
+  border-bottom: 1px solid #ffffff66;
+  padding-bottom: 1.3dvh;
+}
+.press header div,
+.press .out,
+.press .qty {
+  display: flex;
+  align-items: center;
+  gap: 2vw;
+}
+.press .sign {
+  font: bold 31px "Space Grotesk";
+  letter-spacing: -0.07em;
+}
+.press nav {
+  bottom: 1.8dvh;
+  padding-top: 1dvh;
+  border-top: 1px solid #ffffff66;
+}
+.press nav div {
+  display: flex;
+  flex: 1;
+}
+.press nav div button {
+  flex: 1;
+  min-width: 0;
+  position: relative;
+}
+.press nav div button:before,
+.press nav i {
+  content: "";
+  display: block;
+  position: absolute;
+  top: 50%;
+  height: 2px;
+  width: 90%;
+  background: #ffffff44;
+  transform-origin: left;
+}
+.press nav i {
+  background: white;
+}
+.press nav button[aria-current] i {
+  height: 5px;
+}
+.press nav > button:first-child,
+.press .qty button {
+  border: 1px solid;
+  border-radius: 50%;
+  font-size: 21px;
+}
+.press select {
+  max-width: 48%;
+  padding: 0;
+  background: none;
+  border: none;
+  font: 13px var(--mono);
+}
+.press option {
+  color: black;
+}
+.press .object {
+  position: absolute;
+  left: 30%;
+  width: 72%;
+  top: 3%;
+  height: 94%;
+  filter: drop-shadow(0 3.8vh 2.4vh #08030044);
+}
+.press .reverse .object {
+  left: -3%;
+}
+.press .copy {
+  position: absolute;
+  left: 7.5vw;
+  top: 13%;
+  height: 74%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  width: 39%;
+  gap: 2.7dvh;
+}
+.press .reverse .copy {
+  left: 59%;
+}
+.press small,
+.press .code,
+.press .swatches {
+  display: flex;
+  align-items: center;
+  gap: 1ch;
+  font: clamp(10px, 1vw, 14px) var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+}
+.press .code {
+  opacity: 0.7;
+  font-size: 12px;
+}
+.press small b {
+  background: var(--dye);
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+}
+.press h1 {
+  font: 400 min(calc(74vw / var(--len)), 10vw, 16dvh)/0.98 var(--serif);
+  letter-spacing: -0.054em;
+  white-space: nowrap;
+}
+.press h1.hero {
+  font-size: min(calc(89vw / var(--len)), 15vw, 23dvh);
+  margin-left: -0.03em;
+}
+.press h1 span {
+  display: inline-block;
+}
+.press p {
+  width: 85%;
+  max-width: 33ch;
+  font-size: clamp(15px, min(1.5vw, 2.6dvh), 26px);
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.press .wide .copy {
+  justify-content: flex-end;
+  text-shadow: 0 2px 24px #151512;
+}
+.press .wide .object {
+  left: 5%;
+  width: 90%;
+}
+.press .wide .copy:before {
+  content: "";
+  position: absolute;
+  inset: 0 -10vw -10vh;
+  background: radial-gradient(ellipse at 40% 85%, #151512cf, transparent 65%);
+  z-index: -1;
+}
+.press .action,
+.press input[type="text"] {
+  border: none;
+  border-bottom: 1px solid;
+  background: none;
+  padding: 6px 0;
+  border-radius: 0;
+}
+.press input {
+  width: min(100%, 320px);
+  accent-color: var(--dye);
+}
+.press .swatches > div > div {
+  height: 6dvh;
+  background: red;
+  margin-bottom: 8px;
+}
+.press .swatches {
+  gap: 1.6vw;
+}
+.press .pattern {
+  border: 1px dashed;
+  height: min(13dvh, 11vw);
+  background:
+    linear-gradient(90deg, currentColor 1px, transparent 1px),
+    linear-gradient(currentColor 1px, transparent 1px);
+  opacity: 0.7;
+}
+.press .ruler {
+  width: 80%;
+  height: 28px;
+  background: linear-gradient(90deg, var(--dye) 2px, transparent 2px);
+}
+.press dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  width: 92%;
+  font: clamp(12px, 1.2vw, 17px) var(--mono);
+  margin: 0;
+  gap: 6px;
+}
+.press dd {
+  text-align: right;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.press .out a {
+  border-bottom: 1px solid;
+}
+@media (max-width: 760px), (max-aspect-ratio: 4/5) {
+  .press header small,
+  .press nav div {
+    display: none;
+  }
+  .press header div,
+  .press .out,
+  .press .qty {
+    gap: 4vw;
+  }
+  .press .sign {
+    font-size: 24px;
+  }
+  .press header,
+  .press nav,
+  .press .out {
+    font-size: 13px;
+  }
+  .press .object,
+  .press .wide .object,
+  .press .reverse .object {
+    left: 0;
+    width: 100%;
+    top: 7%;
+    height: 48%;
+  }
+  .press .copy,
+  .press .reverse .copy,
+  .press .wide .copy {
+    top: 49%;
+    height: 40%;
+    left: 7%;
+    width: 86%;
+    gap: 1.35dvh;
+    justify-content: center;
+  }
+  .press .wide .copy:before {
+    display: none;
+  }
+  .press h1,
+  .press h1.hero {
+    font-size: min(calc(146vw / var(--len)), 10dvh);
+  }
+  .press h1.hero {
+    font-size: min(calc(164vw / var(--len)), 12dvh);
+  }
+  .press p {
+    font-size: clamp(14px, 2dvh, 21px);
+    width: 100%;
+  }
+  .press .pattern {
+    position: absolute;
+    right: 0;
+    top: 5%;
+    height: 6dvh;
+  }
+  .press .swatches {
+    gap: 16px;
+  }
+  .press .swatches > div > div {
+    height: 3dvh;
+  }
+  .press [data-scene="13"] h1 {
+    font-size: 5dvh;
+  }
+  .press dl {
+    width: 100%;
+  }
+  .press .code {
+    font-size: 10px;
+  }
+}
+@media (max-height: 560px) and (orientation: landscape) {
+  .press .object,
+  .press .wide .object,
+  .press .reverse .object {
+    left: 47%;
+    width: 53%;
+    top: 9%;
+    height: 82%;
+  }
+  .press .copy,
+  .press .reverse .copy,
+  .press .wide .copy {
+    left: 5%;
+    width: 45%;
+    top: 16%;
+    height: 68%;
+    gap: 1.25dvh;
+    justify-content: center;
+  }
+  .press h1,
+  .press h1.hero {
+    font-size: min(calc(70vw / var(--len)), 14dvh);
+  }
+  .press p,
+  .press .out {
+    font-size: 13px;
+  }
+  .press nav div,
+  .press header small,
+  .press .pattern {
+    display: none;
+  }
+  .press dl {
+    font-size: 10px;
+    gap: 2px;
+  }
+  .press .out {
+    gap: 1vw;
+  }
+}
+@media (max-height: 660px) and (orientation: portrait) {
+  .press .object,
+  .press .reverse .object,
+  .press .wide .object {
+    height: 35%;
+    top: 10%;
+  }
+  .press .copy,
+  .press .reverse .copy,
+  .press .wide .copy {
+    top: 43%;
+    height: 45%;
+  }
+  .press .pattern {
+    display: none;
+  }
+}

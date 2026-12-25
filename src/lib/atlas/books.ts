@@ -260,6 +260,20 @@ export type Book = (typeof catalog)[number];
 export const bySlug = new Map(catalog.map((s) => [s.slug, s]));
 export const address = (book: Book) => "/atlas/" + book.slug + "/";
 export const size = 12;
+export function labels({ format: f, subject: s }: Book) {
+  return [
+    "Cover",
+    "Brief",
+    ...s.motifs,
+    "Sequence",
+    f.option,
+    f.label,
+    "Credit",
+    "Proof",
+    "Download",
+    "Colophon",
+  ];
+}
 export const graphic = (id: number, i: number) => wrap((id * size + i) * 7351 + 31);
 export const pad = (i: number) => String(i).padStart(2, "0");
 export function plan(b: Book, order: number[], choice: number, n: number) {

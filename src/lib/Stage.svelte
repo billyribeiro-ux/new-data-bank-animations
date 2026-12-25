@@ -1,4 +1,6 @@
 <script lang="ts">
+  import { isolate, releaseSection, followSection } from "./isolated";
+  let pinned = -1;
   import "../../transitions/lettering.css";
   import Artwork from "../../scenes/Artwork.svelte";
   import { sectors } from "../../scenes/collection";
@@ -185,6 +187,10 @@
     } else if (Math.abs(target - resting) > 0.001) schedule();
   }
   function go(index: number) {
+    if (pinned >= 0) {
+      if (index !== pinned) followSection(index);
+      return;
+    }
     clearTimeout(settleTimer);
     resting = Math.min(last, Math.max(index, 0));
     // Keep long menu jumps proportional without queuing several full glides.
@@ -202,6 +208,7 @@
     if (!modal.open) modal.showModal();
   }
   function keyboard(e: KeyboardEvent) {
+    if (pinned >= 0) return;
     if (e.key === "Escape" && scrub) {
       const original = scrub.start;
       scrub = undefined;
@@ -243,6 +250,16 @@
       if (savedType && lettering.includes(savedType)) treatment = savedType;
     } catch {
       /* Respect device settings. */
+    }
+    pinned = isolate(last + 1);
+    if (pinned >= 0) {
+      position = resting = target = pinned;
+      intro = false;
+      pref.addEventListener("change", preference);
+      return () => {
+        pref.removeEventListener("change", preference);
+        releaseSection();
+      };
     }
     pref.addEventListener("change", preference);
     window.addEventListener("scroll", scroll, { passive: true });
@@ -430,7 +447,11 @@
         {/each}
         <a href="/atlas/">4,000 Atlas editions ↗</a>
         <a href="/cinema/">40,000 cinema editions ↗</a>
-        <a href="/relief/">180,000 Relief editions ↗</a>
+        <a href="/relief/">180,000 Relief editions ↗</a><a href="/pleat/">Pleat ↗</a><a
+          href="/sections/"
+        >
+          Sections ↗
+        </a>
         <select
           aria-label="Browse industries"
           value={sectors.some((s) => s.name === query) ? query : ""}

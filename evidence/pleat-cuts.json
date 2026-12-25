@@ -1,0 +1,7 @@
+{
+  "method": "All transition configurations compared at two phases using the actual mask, art and text transforms and two letter transforms. Repeat the first phase. Chrome lab screenshots at those phases for 24 distributed cuts covering each individual control value with motion paused.",
+  "browser": "159.0.8154.113",
+  "distinctCss": 138240,
+  "distinctBrowserPairs": 24,
+  "errors": []
+}

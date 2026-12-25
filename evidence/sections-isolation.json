@@ -1,0 +1,54 @@
+{
+  "method": "Export JSONL, CSV and iframe code for each section in nine editions. Load each individual URL in Chrome with reduced motion, then PageDown and wheel. Check the chosen section stays active, visible, with no horizontal overflow or page movement.",
+  "browser": "159.0.8154.113",
+  "cases": [
+    ["pleat", 1],
+    ["relief", 180000],
+    ["cinema", 40000],
+    ["atlas", 4000],
+    ["original", 1],
+    ["original", 9],
+    ["original", 17],
+    ["original", 25],
+    ["original", 200]
+  ],
+  "views": [
+    {
+      "width": 390,
+      "height": 844,
+      "counts": {
+        "pleat": 16,
+        "relief": 13,
+        "cinema": 12,
+        "atlas": 12,
+        "original": 42
+      },
+      "checked": 95
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "counts": {
+        "pleat": 16,
+        "relief": 13,
+        "cinema": 12,
+        "atlas": 12,
+        "original": 42
+      },
+      "checked": 95
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "counts": {
+        "pleat": 16,
+        "relief": 13,
+        "cinema": 12,
+        "atlas": 12,
+        "original": 42
+      },
+      "checked": 95
+    }
+  ],
+  "errors": []
+}

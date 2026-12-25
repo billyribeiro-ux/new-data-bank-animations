@@ -1,0 +1,43 @@
+{
+  "method": "Chrome WebGL 2. Compare RGB hashes at two phases and repeat the first at 112 × 96 pixels. All form × print combinations with other controls fixed, 2,500 distributed motion IDs, then vary each individual control.",
+  "browser": "159.0.8154.113",
+  "data": {
+    "formPrintPairs": 420,
+    "mixed": 2500,
+    "controls": [
+      {
+        "distinct": 21,
+        "options": 21
+      },
+      {
+        "distinct": 20,
+        "options": 20
+      },
+      {
+        "distinct": 20,
+        "options": 20
+      },
+      {
+        "distinct": 20,
+        "options": 20
+      },
+      {
+        "distinct": 10,
+        "options": 10
+      },
+      {
+        "distinct": 10,
+        "options": 10
+      },
+      {
+        "distinct": 8,
+        "options": 8
+      }
+    ],
+    "still": 0,
+    "reverse": 0,
+    "empty": 0,
+    "error": 0
+  },
+  "errors": []
+}

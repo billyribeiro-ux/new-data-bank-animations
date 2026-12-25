@@ -1,0 +1,31 @@
+{
+  "method": "Navigate to each of 210 different designs at each size via internal links. Compare 64 × 64 canvas samples, title bounds and WebGL context disposal on route changes.",
+  "browser": "159.0.8154.113",
+  "views": [
+    {
+      "width": 390,
+      "height": 844,
+      "moving": 210,
+      "disposed": 210,
+      "covers": 210,
+      "edges": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "moving": 210,
+      "disposed": 210,
+      "covers": 210,
+      "edges": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "moving": 210,
+      "disposed": 210,
+      "covers": 210,
+      "edges": 0
+    }
+  ],
+  "errors": []
+}

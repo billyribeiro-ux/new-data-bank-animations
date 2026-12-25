@@ -1,15 +1,66 @@
 # Sakae motion editions
 
-[Relief](http://127.0.0.1:4480/relief/) · [Landscape lab](http://127.0.0.1:4480/relief/lab/) · [Kinoscope](http://127.0.0.1:4480/cinema/) · [3D motion lab](http://127.0.0.1:4480/cinema/lab/) · [Atlas](http://127.0.0.1:4480/atlas/) · [Composer](http://127.0.0.1:4480/motion/composer/) · [Original sites](http://127.0.0.1:4480/#sites) · [Original motion library](http://127.0.0.1:4480/motion/)
+[Section library](http://127.0.0.1:4480/sections/) · [Pleat](http://127.0.0.1:4480/pleat/) · [Textile lab](http://127.0.0.1:4480/pleat/lab/) · [Relief](http://127.0.0.1:4480/relief/) · [Landscape lab](http://127.0.0.1:4480/relief/lab/) · [Kinoscope](http://127.0.0.1:4480/cinema/) · [3D motion lab](http://127.0.0.1:4480/cinema/lab/) · [Atlas](http://127.0.0.1:4480/atlas/) · [Composer](http://127.0.0.1:4480/motion/composer/) · [Original sites](http://127.0.0.1:4480/#sites) · [Original motion library](http://127.0.0.1:4480/motion/)
 
-| Counted item                       | Baseline at `30df0b4` |      Added |      Total |
-| ---------------------------------- | --------------------: | ---------: | ---------: |
-| Website editions                   |                44,200 |    180,000 |    224,200 |
-| Chapters including closing screens |               529,936 |  2,340,000 |  2,869,936 |
-| Playable motion settings           |             2,395,056 | 10,000,000 | 12,395,056 |
-| Transition settings                |                 2,200 |     10,000 |     12,200 |
+| Counted item                       | Baseline at `c9b5ca6` |       Added |       Total | Multiple |
+| ---------------------------------- | --------------------: | ----------: | ----------: | -------: |
+| Website editions                   |               224,200 |   2,100,000 |   2,324,200 |   10.37× |
+| Sections including closing screens |             2,869,936 |  33,600,000 |  36,469,936 |   12.71× |
+| Playable motion settings           |            12,395,056 | 134,400,000 | 146,795,056 |   11.84× |
+| Transition settings                |                12,200 |     138,240 |     150,440 |   12.33× |
 
-The [production inventory](evidence/relief-inventory.json) excludes seven directory and tool pages. Each edition has its own static address. The editions in each series share a player and design. Motion and transition totals count combinations of controls. A chapter uses these settings, so the rows overlap.
+The [catalog audit](evidence/pleat-counts.json) counts addressable configurations. A site uses sections, motions and transitions, so these rows overlap. Each series shares code and layouts. The [production inventory](evidence/sections.json) distinguishes the 224,410 physical edition pages from the configurations they serve. The 224,200 earlier editions each have their own HTML file. Pleat adds 210 HTML pages, each with 10,000 combinations of ink, print and object selected by URL. Enable JavaScript for those controls, playback and individual section links. Indexes and tools are excluded.
+
+## Section library
+
+[Choose a collection](http://127.0.0.1:4480/sections/), enter an edition number and select a section. Open the section alone or copy its URL or iframe. To mix collections, add sections to a sequence, move them with the arrows, then play, share or save the JSON. The player supports up to 64 entries. Each entry starts with its own defaults. Sequences use local storage when available. A recipient needs access to the same site origin.
+
+| Collection | Website editions | Sections per edition | Individually addressable sections |
+| ---------- | ---------------: | -------------------: | --------------------------------: |
+| Originals  |              200 |                 5–10 |                             1,936 |
+| Atlas      |            4,000 |                   12 |                            48,000 |
+| Kinoscope  |           40,000 |                   12 |                           480,000 |
+| Relief     |          180,000 |                   13 |                         2,340,000 |
+| Pleat      |        2,100,000 |                   16 |                        33,600,000 |
+
+Each full site and each section has its own link. Append `section=1` through the number of chapters as a query parameter. Examples include [Casa Lume, Sea passage](http://127.0.0.1:4480/?section=3), [Vesper Ice, Light](http://127.0.0.1:4480/relief/000001-vesper-ice-first-light-location-scout/?section=3) and [Pleat, Colour](http://127.0.0.1:4480/pleat/dahlia/?ink=1&print=8&piece=6&section=4). To browse multiple sections together, try [this five-collection sequence](http://127.0.0.1:4480/sections/?reel=0-0-0,1-0-2,2-0-3,3-0-2,4-0-2) and select Play.
+
+![All sixteen Cinder sections](evidence/sections.jpg)
+
+### Export individual records
+
+Use Node 26 at the repository root. These commands stream records from the same catalogs as the browser. The default limit is 100 rows. The CLI uses one-based edition and section numbers. Motion IDs, transition IDs and internal sequence keys are zero-based. The CSV and JSONL contain references. The iframe embeds need a running copy of the site. Set `--origin` to its HTTP or HTTPS origin for use outside localhost.
+
+```sh
+node evidence/sections.mjs --bank pleat --edition 1
+node evidence/sections.mjs --bank relief --section 3 --limit 200 --format csv
+node evidence/sections.mjs --bank cinema --edition 4 --section 6 --format iframe
+node evidence/sections.mjs --audit
+```
+
+Use `original`, `atlas`, `cinema`, `relief` or `pleat` as the bank. The [per-label breakdown](evidence/sections.json) counts occurrences by the displayed chapter name within each collection. The same layout can carry different labels.
+
+## Pleat
+
+Open [Cinder](http://127.0.0.1:4480/pleat/cinder/?ink=0&print=0&piece=0) or [Dahlia](http://127.0.0.1:4480/pleat/dahlia/?ink=1&print=8&piece=6). Scroll, swipe or use the chapter controls. Tilt the fabric with the pointer. Set the pattern repeat, inspect the weave, adjust the run size and sign the sheet. Export a specification or a transparent PNG of the current cloth. These are visual studies of fictional products. The area estimate uses rectangular cuts before finishing.
+
+![Selected desktop and mobile editions](evidence/pleat.jpg)
+
+- `src/lib/pleat/collection.ts` combines 210 designs, 20 inks, 20 print patterns and 25 objects. Each of the 16 section types occurs 2,100,000 times. The individual section URLs point to those same instances and do not add to the count.
+- `silk.ts` maps a rectangular mesh to 21 surfaces and shades the cloth in WebGL 2. `renderer.ts` supplies the camera and light inputs and a simplified Canvas 2D fallback. Explore the [surface contact sheet](evidence/pleat-art.jpg).
+- `motion.ts` combines 21 forms × 20 prints × 20 deformations × 20 camera moves × 10 light positions × 10 pleat profiles × 8 rhythms. The transition controls combine 24 masks × 24 departures × 24 entrances × 10 letter motions. Use the [lab](http://127.0.0.1:4480/pleat/lab/) to scrub or share settings.
+- `Show.svelte` uses native scroll distance, controlled acceleration and braking, and a direct switch when reduced motion is enabled. `src/lib/sections.ts` maps the five catalogs to the same section picker and export format.
+
+### Reproduce the checks
+
+Follow [Verify](#verify) for the build and preview. Run the following with Chrome installed. Screen sizes in the evidence are simulated.
+
+- `node evidence/sections.mjs --audit` checks every catalog path in the finished build and recounts chapter labels.
+- `node evidence/sections-links.mjs` generates and validates [all 36,469,936 individual addresses](evidence/sections-links.json) in memory. This checks URL construction and decoding. The browser tests below visit samples.
+- `node evidence/sections-browser.mjs` checks [selection, embeds and mixed sequences](evidence/sections-browser.json). `node evidence/sections-isolation.mjs` checks [individual links, exports and scroll isolation](evidence/sections-isolation.json).
+- `node evidence/pleat-playback.mjs` checks [live covers and graphics cleanup](evidence/pleat-playback.json) across all designs at three sizes.
+- `node evidence/pleat.mjs` runs [interactive checks](evidence/pleat.json) including the two download formats, motion links, wheel and simulated touch. `node evidence/pleat-cuts.mjs` compares [transition transforms and browser captures](evidence/pleat-cuts.json).
+- With `pnpm exec vp dev --host 127.0.0.1 --port 4493 --strictPort`, run `node evidence/pleat-counts.mjs` to check every edition, all 33,600,000 new default motion IDs and the full setting ranges. Run `node evidence/pleat-gpu.mjs` for [GPU samples](evidence/pleat-gpu.json). Run `node evidence/pleat-art.mjs` to regenerate thumbnails. Pixel differences establish movement for sampled frames. Artistic originality requires human judgment.
 
 ## Relief
 

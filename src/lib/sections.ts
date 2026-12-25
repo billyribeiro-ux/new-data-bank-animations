@@ -1,0 +1,63 @@
+import { editions, address } from "./catalog";
+import * as atlas from "./atlas/books";
+import * as cinema from "./cinema/catalog";
+import * as relief from "./relief/catalog";
+import * as pleat from "./pleat/collection";
+export const banks = [
+  { name: "Pleat", key: "pleat", count: pleat.pages, size: pleat.chapters.length },
+  { name: "Relief", key: "relief", count: relief.pages, size: relief.chapterNames.length },
+  { name: "Kinoscope", key: "cinema", count: cinema.pages, size: cinema.chapters.length },
+  { name: "Atlas", key: "atlas", count: atlas.catalog.length, size: atlas.size },
+  { name: "Originals", key: "original", count: editions.length, size: 0 },
+].map((b) => ({
+  ...b,
+  sections: b.size ? b.count * b.size : editions.reduce((a, e) => a + e.chapters.length, 0),
+}));
+export const total = banks.reduce((a, b) => a + b.sections, 0);
+export function source(
+  bank: number,
+  id: number,
+): { url: string; title: string; labels: readonly string[] } {
+  if (!banks[bank] || !Number.isInteger(id) || id < 0 || id >= banks[bank].count)
+    throw RangeError("Unknown edition");
+  switch (bank) {
+    case 0:
+      return { url: pleat.link(id), title: pleat.edition(id).title, labels: pleat.chapters };
+    case 1:
+      return { url: relief.link(id), title: relief.edition(id).title, labels: relief.chapterNames };
+    case 2:
+      return { url: cinema.link(id), title: cinema.select(id).title, labels: cinema.chapters };
+    case 3: {
+      const b = atlas.catalog[id];
+      return { url: atlas.address(b), title: b.title, labels: atlas.labels(b) };
+    }
+    default: {
+      const e = editions[id];
+      return { url: address(e), title: e.name, labels: e.chapters };
+    }
+  }
+}
+export function entry(bank: number, id: number, s: number) {
+  const e = source(bank, id);
+  if (!Number.isInteger(s) || !e.labels[s]) throw RangeError("Unknown section");
+  return {
+    bank,
+    id,
+    s,
+    edition: e.title,
+    name: e.labels[s],
+    key: [bank, id, s].join("-"),
+    url: e.url + (e.url.includes("?") ? "&" : "?") + "section=" + (s + 1),
+  };
+}
+export type Entry = ReturnType<typeof entry>;
+export function parse(text: string): Entry[] {
+  const result: Entry[] = [];
+  for (const key of text.split(",").slice(0, 64)) {
+    if (!/^\d-\d{1,7}-\d{1,2}$/.test(key)) continue;
+    const [bank, id, s] = key.split("-").map(Number);
+    if (!banks[bank] || id >= banks[bank].count || s >= source(bank, id).labels.length) continue;
+    result.push(entry(bank, id, s));
+  }
+  return result;
+}

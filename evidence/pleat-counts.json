@@ -1,0 +1,66 @@
+{
+  "method": "Catalog enumeration in Chrome. Decode every Pleat edition URL and check older paths per series. Count each section label and test the section selector at every position. Sample complete section links every 761 editions and at the end of each series. Check all Pleat default motion IDs without repeats, all cut IDs used and every control address round-tripped. No visual equivalence inferred.",
+  "browser": "159.0.8154.113",
+  "baseline": {
+    "commit": "c9b5ca6",
+    "editions": 224200,
+    "sections": 2869936,
+    "motions": 12395056,
+    "transitions": 12200
+  },
+  "series": [
+    {
+      "collection": "Pleat",
+      "editions": 2100000,
+      "sections": 33600000
+    },
+    {
+      "collection": "Relief",
+      "editions": 180000,
+      "sections": 2340000
+    },
+    {
+      "collection": "Kinoscope",
+      "editions": 40000,
+      "sections": 480000
+    },
+    {
+      "collection": "Atlas",
+      "editions": 4000,
+      "sections": 48000
+    },
+    {
+      "collection": "Originals",
+      "editions": 200,
+      "sections": 1936
+    }
+  ],
+  "sections": 36469936,
+  "sites": 2324200,
+  "pleat": {
+    "pages": 2100000,
+    "sectionTypes": [
+      "Cover",
+      "Origin",
+      "Silhouette",
+      "Colour",
+      "Pattern",
+      "Repeat",
+      "Material",
+      "Cutting plan",
+      "Detail",
+      "Edge",
+      "Setting",
+      "Quantity",
+      "Signature",
+      "Specification",
+      "Print",
+      "Colophon"
+    ],
+    "defaultMotions": 33600000,
+    "motions": 134400000,
+    "transitions": 138240
+  },
+  "motions": 146795056,
+  "transitions": 150440
+}

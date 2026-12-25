@@ -1,0 +1,148 @@
+{
+  "browser": "159.0.8154.113",
+  "method": "25 editions covering every product, ink, form and pattern. Live Chrome navigation with reduced motion, text bounds against viewport and chrome, spec and PNG downloads. Separate lab restoration and real-time scroll checks.",
+  "views": [
+    {
+      "width": 390,
+      "height": 844,
+      "checked": 400,
+      "files": 50,
+      "widestOverflow": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "checked": 400,
+      "files": 50,
+      "widestOverflow": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "checked": 400,
+      "files": 50,
+      "widestOverflow": 0
+    }
+  ],
+  "proofs": [
+    {
+      "title": "Cinder / Vermilion / Pinstripe / Scarf — Pleat",
+      "path": "/pleat/cinder/?ink=0&print=0&piece=0"
+    },
+    {
+      "title": "Clover / Mauve / Scales / Runner — Pleat",
+      "path": "/pleat/clover/?ink=7&print=13&piece=1"
+    },
+    {
+      "title": "Bell / Copper / Ikat / Cushion — Pleat",
+      "path": "/pleat/bell/?ink=14&print=6&piece=2"
+    },
+    {
+      "title": "Urn / Chartreuse / Speckle / Throw — Pleat",
+      "path": "/pleat/urn/?ink=1&print=19&piece=3"
+    },
+    {
+      "title": "Dune / Canyon / Rings / Screen — Pleat",
+      "path": "/pleat/dune/?ink=8&print=12&piece=4"
+    },
+    {
+      "title": "Quail / Petrol / Grid / Canopy — Pleat",
+      "path": "/pleat/quail/?ink=15&print=5&piece=5"
+    },
+    {
+      "title": "Atlas / Cornflower / Waves / Apron — Pleat",
+      "path": "/pleat/atlas/?ink=2&print=18&piece=6"
+    },
+    {
+      "title": "Conch / Evergreen / Plaid / Banner — Pleat",
+      "path": "/pleat/conch/?ink=9&print=11&piece=7"
+    },
+    {
+      "title": "Birch / Melon / Moire / Napkin — Pleat",
+      "path": "/pleat/birch/?ink=16&print=4&piece=8"
+    },
+    {
+      "title": "Spool / Ochre / Basket / Curtain — Pleat",
+      "path": "/pleat/spool/?ink=3&print=17&piece=9"
+    },
+    {
+      "title": "Span / Carmine / Marble / Kerchief — Pleat",
+      "path": "/pleat/span/?ink=10&print=10&piece=10"
+    },
+    {
+      "title": "Wick / Fennel / Chevron / Tote — Pleat",
+      "path": "/pleat/wick/?ink=17&print=3&piece=11"
+    },
+    {
+      "title": "Eye / Peony / Seersucker / Shade — Pleat",
+      "path": "/pleat/eye/?ink=4&print=16&piece=12"
+    },
+    {
+      "title": "Swell / Cobalt / Selvage / Panel — Pleat",
+      "path": "/pleat/swell/?ink=11&print=9&piece=13"
+    },
+    {
+      "title": "Rose / Silver / Half tone / Coverlet — Pleat",
+      "path": "/pleat/rose/?ink=18&print=2&piece=14"
+    },
+    {
+      "title": "Letter / Porcelain / Crosshatch / Wrap — Pleat",
+      "path": "/pleat/letter/?ink=5&print=15&piece=15"
+    },
+    {
+      "title": "Shoal / Sand / Diamonds / Blind — Pleat",
+      "path": "/pleat/shoal/?ink=12&print=8&piece=16"
+    },
+    {
+      "title": "Loch / Lemon / Houndstooth / Patch — Pleat",
+      "path": "/pleat/loch/?ink=19&print=1&piece=17"
+    },
+    {
+      "title": "Shaft / Lagoon / Shibori / Rug — Pleat",
+      "path": "/pleat/shaft/?ink=6&print=14&piece=18"
+    },
+    {
+      "title": "Signal / Orchid / Satin / Pennant — Pleat",
+      "path": "/pleat/signal/?ink=13&print=7&piece=19"
+    },
+    {
+      "title": "Paper / Vermilion / Pinstripe / Belt — Pleat",
+      "path": "/pleat/paper/?ink=0&print=0&piece=20"
+    },
+    {
+      "title": "Sway / Mauve / Scales / Quilt — Pleat",
+      "path": "/pleat/sway/?ink=7&print=13&piece=21"
+    },
+    {
+      "title": "Lotus / Copper / Ikat / Shirt — Pleat",
+      "path": "/pleat/lotus/?ink=14&print=6&piece=22"
+    },
+    {
+      "title": "Helix / Chartreuse / Speckle / Kimono — Pleat",
+      "path": "/pleat/helix/?ink=1&print=19&piece=23"
+    },
+    {
+      "title": "Porron / Canyon / Rings / Jacket — Pleat",
+      "path": "/pleat/porron/?ink=8&print=12&piece=24"
+    }
+  ],
+  "link": "http://127.0.0.1:4480/pleat/lab/?m=13473778&c=12022&ink=2&v=0&t=0.3200&p=0.49",
+  "motion": [
+    {
+      "touch": false,
+      "fallback": false,
+      "elapsed": [1899, 1916]
+    },
+    {
+      "touch": true,
+      "fallback": false,
+      "elapsed": [2346, 2350]
+    },
+    {
+      "touch": true,
+      "fallback": true,
+      "elapsed": [2357, 2439]
+    }
+  ],
+  "errors": []
+}

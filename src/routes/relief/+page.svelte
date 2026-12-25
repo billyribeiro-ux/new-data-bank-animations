@@ -57,9 +57,9 @@
 </svelte:head>
 <main class="directory" id="top">
   <nav>
-    <a href="/cinema/">← Kinoscope</a><a href="/#sites">Originals</a><a href="/relief/lab/">
-      Motion lab ↗
-    </a>
+    <a href="/pleat/">Pleat ↗</a><a href="/sections/">Sections ↗</a><a href="/cinema/">
+      ← Kinoscope
+    </a><a href="/#sites">Originals</a><a href="/relief/lab/">Motion lab ↗</a>
   </nav>
   <div class="mast">
     <h1>Relief<sup>✳</sup></h1>
@@ -190,6 +190,7 @@
     justify-content: space-between;
   }
   nav {
+    flex-wrap: wrap;
     border-bottom: 1px solid #555;
     min-height: 64px;
     font-size: 14px;

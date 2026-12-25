@@ -1,6 +1,7 @@
 <script lang="ts">
+  import { isolate, releaseSection, followSection } from "../isolated";
   import { onMount } from "svelte";
-  import { catalog, graphic, address, plan, pad, type Book } from "./books";
+  import { labels, catalog, graphic, address, plan, pad, type Book } from "./books";
   import { palettes, visualLink, wrap } from "./score";
   import { poster } from "./export";
   import { editions } from "../catalog";
@@ -11,18 +12,7 @@
   let { book }: { book: Book } = $props();
   const f = $derived(book.format),
     s = $derived(book.subject);
-  const titles = $derived([
-    "Cover",
-    "Brief",
-    ...s.motifs,
-    "Sequence",
-    f.option,
-    f.label,
-    "Credit",
-    "Proof",
-    "Download",
-    "Colophon",
-  ]);
+  const titles = $derived(labels(book));
   const fonts = [
     '"Archivo Black"',
     '"Barlow Condensed"',
@@ -76,6 +66,7 @@
     );
   }
   onMount(() => {
+    const pinned = isolate(12);
     const media = matchMedia("(prefers-reduced-motion: reduce)");
     function preference() {
       reduced = media.matches;
@@ -91,6 +82,10 @@
     const unit = () => Math.max(1, (track.clientHeight - innerHeight) / 11);
     const bound = (v: number) => Math.min(11, Math.max(0, v));
     go = (i) => {
+      if (pinned >= 0) {
+        if (i !== pinned) followSection(i);
+        return;
+      }
       clearTimeout(timer);
       target = origin = bound(i);
       window.scrollTo({ top: Math.round(unit() * target), behavior: "instant" });
@@ -159,6 +154,14 @@
     }
     target = position = origin = bound(Math.round(scrollY / unit()));
     raf = requestAnimationFrame(frame);
+    if (pinned >= 0) {
+      position = origin = target = pinned;
+      return () => {
+        releaseSection();
+        cancelAnimationFrame(raf);
+        media.removeEventListener("change", preference);
+      };
+    }
     window.addEventListener("scroll", follow, { passive: true });
     window.addEventListener("keydown", key);
     window.addEventListener("resize", resize);

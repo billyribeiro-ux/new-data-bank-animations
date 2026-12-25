@@ -1,0 +1,32 @@
+{
+  "method": "Generate each isolated URL with the same entry function as the library. Check exact parent URL, label and section selector round trip. Require unique parent paths for older sites, disjoint from Pleat. Decode the parent slug and query for every Pleat edition. This is address validation, not HTTP requests.",
+  "node": "v26.15.1",
+  "collections": [
+    {
+      "name": "Pleat",
+      "editions": 2100000,
+      "links": 33600000
+    },
+    {
+      "name": "Relief",
+      "editions": 180000,
+      "links": 2340000
+    },
+    {
+      "name": "Kinoscope",
+      "editions": 40000,
+      "links": 480000
+    },
+    {
+      "name": "Atlas",
+      "editions": 4000,
+      "links": 48000
+    },
+    {
+      "name": "Originals",
+      "editions": 200,
+      "links": 1936
+    }
+  ],
+  "links": 36469936
+}

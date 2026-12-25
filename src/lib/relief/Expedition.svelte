@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { isolate, releaseSection, followSection } from "../isolated";
   import { onMount } from "svelte";
   import { glide } from "../../../transitions/stage";
   import Landscape from "./Landscape.svelte";
@@ -62,6 +63,7 @@
   }
   let go: (v: number) => void = () => {};
   onMount(() => {
+    const pinned = isolate(13);
     const media = matchMedia("(prefers-reduced-motion: reduce)");
     function preference() {
       quiet = media.matches;
@@ -80,6 +82,10 @@
     progress = target;
 
     go = (n) => {
+      if (pinned >= 0) {
+        if (n !== pinned) followSection(n);
+        return;
+      }
       clearTimeout(timer);
       target = origin = bound(n);
       window.scrollTo({ top: Math.round(target * step()), behavior: "instant" });
@@ -155,6 +161,14 @@
     }
     raf = requestAnimationFrame(animate);
     media.addEventListener("change", preference);
+    if (pinned >= 0) {
+      progress = origin = target = pinned;
+      return () => {
+        releaseSection();
+        cancelAnimationFrame(raf);
+        media.removeEventListener("change", preference);
+      };
+    }
     window.addEventListener("scroll", scroll, { passive: true });
     window.addEventListener("resize", resize);
     window.addEventListener("keydown", key);

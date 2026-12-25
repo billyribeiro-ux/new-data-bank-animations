@@ -1,0 +1,31 @@
+{
+  "browser": "159.0.8154.113",
+  "method": "Select one isolated chapter per collection. Check that only one section is active, navigation is hidden and embed URLs match. Add, reorder, share, reload, save JSON and play all five, including a wheel step.",
+  "runs": [
+    {
+      "width": 390,
+      "height": 844,
+      "isolated": 5,
+      "embeds": 5,
+      "sequence": ["0-2099999-15", "1-179999-4", "2-39999-6", "3-3999-8", "4-0-2"],
+      "json": true
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "isolated": 5,
+      "embeds": 5,
+      "sequence": ["0-2099999-15", "1-179999-4", "2-39999-6", "3-3999-8", "4-0-2"],
+      "json": true
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "isolated": 5,
+      "embeds": 5,
+      "sequence": ["0-2099999-15", "1-179999-4", "2-39999-6", "3-3999-8", "4-0-2"],
+      "json": true
+    }
+  ],
+  "errors": []
+}

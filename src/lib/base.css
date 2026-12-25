@@ -19,6 +19,23 @@
   --serif: "Instrument Serif", serif;
   --mono: "Space Mono", monospace;
 }
+html[data-isolated],
+html[data-isolated] body {
+  overflow: hidden;
+}
+html[data-isolated]
+  :is(
+    .stage > header,
+    .stage > footer,
+    .compassbar,
+    .binding,
+    .filmhead,
+    .theatre > nav,
+    .folio > nav,
+    .expedition > nav
+  ) {
+  display: none;
+}
 body {
   margin: 0;
   background: #101010;
