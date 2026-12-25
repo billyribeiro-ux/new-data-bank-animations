@@ -1,0 +1,36 @@
+{
+  "browser": "159.0.8154.113",
+  "routes": 4000,
+  "distinctTitles": 4000,
+  "chapters": 48000,
+  "method": "Prerendered HTML and production CSS, 20 pages per batch with section offsets at rest. No client interactions in this test.",
+  "layouts": [
+    {
+      "width": 390,
+      "height": 844,
+      "checked": 48000,
+      "controls": 120000,
+      "over": 0,
+      "issueCount": 0,
+      "examples": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "checked": 48000,
+      "controls": 120000,
+      "over": 0,
+      "issueCount": 0,
+      "examples": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "checked": 48000,
+      "controls": 120000,
+      "over": 0,
+      "issueCount": 0,
+      "examples": []
+    }
+  ]
+}

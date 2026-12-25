@@ -1,0 +1,54 @@
+{
+  "browser": "159.0.8154.113",
+  "frames": [
+    0.13,
+    0.44,
+    0.76,
+    0.13
+  ],
+  "word": "FORM",
+  "palette": 0,
+  "method": "Changed pixel positions and signed packed RGBA deltas across three poses. Repeat compares every pixel.",
+  "results": [
+    {
+      "width": 390,
+      "height": 844,
+      "canvas": [
+        48,
+        76
+      ],
+      "total": 224000,
+      "distinct": 224000,
+      "repeated": [],
+      "idle": [],
+      "reverse": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "canvas": [
+        64,
+        68
+      ],
+      "total": 224000,
+      "distinct": 224000,
+      "repeated": [],
+      "idle": [],
+      "reverse": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "canvas": [
+        84,
+        48
+      ],
+      "total": 224000,
+      "distinct": 224000,
+      "repeated": [],
+      "idle": [],
+      "reverse": []
+    }
+  ],
+  "errors": []
+}

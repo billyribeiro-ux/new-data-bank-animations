@@ -566,6 +566,7 @@
         </div>
       </div>
     {:else}
+      <a href="/motion/composer/">Composer · 224,000 combinations ↗</a>
       <div class="filterbar">
         <input
           type="search"

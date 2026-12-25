@@ -1,0 +1,213 @@
+/* Cover designs use the same controls and document order as the inner chapters. */
+.folio .headline span {
+  display: inline-block;
+  max-width: 100%;
+  transform-origin: left bottom;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .folio [data-layout="0"] .headline span {
+    transform: rotate(calc(var(--shift) * var(--step) * -18deg));
+  }
+  .folio [data-layout="1"] .headline span {
+    transform: translateX(calc(var(--shift) * var(--step) * -6vw));
+  }
+  .folio [data-layout="2"] .headline span {
+    transform: skewX(calc(var(--shift) * var(--step) * 12deg));
+  }
+  .folio [data-layout="3"] .headline span {
+    transform: perspective(500px) rotateX(calc(var(--shift) * var(--step) * 75deg));
+  }
+  .folio [data-layout="4"] .headline span {
+    transform: translateY(calc(var(--shift) * var(--step) * -14dvh));
+  }
+  .folio [data-layout="5"] .headline span {
+    scale: calc(1 + var(--shift) * var(--step) * 0.32) 1;
+  }
+  .folio [data-layout="6"] .headline span {
+    transform-origin: 50% 50%;
+    rotate: calc(var(--shift) * var(--step) * 80deg);
+  }
+  .folio [data-layout="7"] .headline span {
+    transform: perspective(600px) rotateY(calc(var(--shift) * var(--step) * 70deg));
+  }
+  .folio [data-layout="8"] .headline span {
+    scale: 1 calc(1 - var(--shift) * var(--step) * 0.6);
+  }
+  .folio [data-layout="9"] .headline span {
+    transform: translateX(calc(var(--shift) * var(--step) * 6vw)) rotate(calc(var(--shift) * -8deg));
+  }
+}
+.folio .sleeve {
+  position: relative;
+}
+.folio .sleeve .copy {
+  z-index: 1;
+}
+.folio .sleeve .ticker {
+  font: 12px var(--mono);
+  white-space: nowrap;
+  overflow: clip;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: var(--ink);
+  color: var(--paper);
+  padding-block: 4px;
+}
+.folio .sleeve .ticker div {
+  width: max-content;
+  display: flex;
+  transform: translateX(calc(-12% + var(--shift) * 11%));
+}
+.folio .sleeve .ticker span {
+  padding-right: 1.5em;
+  text-transform: uppercase;
+}
+.folio .sleeve:is([data-shape="1"], [data-shape="11"]) h1 {
+  font-size: clamp(58px, min(17vw, 11dvh), 155px);
+  text-transform: uppercase;
+  line-height: 0.86;
+}
+.folio .sleeve:is([data-shape="3"], [data-shape="4"], [data-shape="14"]) h1 {
+  font-style: italic;
+}
+.folio .sleeve:is([data-shape="5"], [data-shape="17"]) .primary {
+  border-radius: 0;
+}
+.folio .sleeve:is([data-shape="2"], [data-shape="6"], [data-shape="10"], [data-shape="18"]) .copy {
+  border-block: 1px solid;
+  padding-block: clamp(12px, 2dvh, 30px);
+}
+.folio .sleeve[data-shape="8"] .plate:after {
+  inset: 10%;
+  border: 1px solid;
+  clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%, 0% 85%, 100% 85%, 100% 15%, 0% 15%);
+}
+.folio
+  .sleeve:is(
+    [data-shape="0"],
+    [data-shape="6"],
+    [data-shape="11"],
+    [data-shape="12"],
+    [data-shape="16"]
+  ) {
+  padding-bottom: calc(var(--edge) + 21px);
+}
+@media (min-height: 651px) and (orientation: portrait), (min-height: 651px) and (max-width: 849px) {
+  .folio .sleeve:is([data-layout="2"], [data-layout="4"], [data-layout="5"], [data-layout="8"]) {
+    grid-template-rows: auto minmax(0, 1fr);
+  }
+  .folio
+    .sleeve:is([data-layout="2"], [data-layout="4"], [data-layout="5"], [data-layout="8"])
+    .plate {
+    order: 1;
+  }
+  .folio .sleeve:is([data-layout="1"], [data-layout="3"], [data-layout="7"]) .copy {
+    text-align: center;
+  }
+  .folio .sleeve:is([data-layout="1"], [data-layout="3"], [data-layout="7"]) p {
+    margin: auto;
+  }
+  .folio .sleeve[data-layout="3"] .plate {
+    margin-inline: 9%;
+  }
+  .folio .sleeve[data-layout="5"] .plate {
+    rotate: -4deg;
+    margin: 6%;
+  }
+  .folio .sleeve[data-layout="4"] .plate {
+    margin-inline: calc(-1 * var(--edge));
+    border-radius: 50% 50% 0 0;
+    margin-bottom: calc(-1 * var(--edge));
+  }
+  .folio .sleeve[data-layout="8"] .copy {
+    text-align: right;
+  }
+  .folio .sleeve[data-layout="8"] p {
+    margin-left: auto;
+  }
+}
+@media (min-height: 651px) {
+  .folio
+    .sleeve:is(
+      [data-shape="6"],
+      [data-shape="9"],
+      [data-shape="12"],
+      [data-shape="15"],
+      [data-shape="19"]
+    ) {
+    display: flex;
+    align-items: end;
+  }
+  .folio
+    .sleeve:is(
+      [data-shape="6"],
+      [data-shape="9"],
+      [data-shape="12"],
+      [data-shape="15"],
+      [data-shape="19"]
+    )
+    .plate {
+    position: absolute;
+    inset: 0;
+    outline: 0;
+    border: none;
+    margin: 0;
+    border-radius: 0;
+    rotate: 0deg;
+    height: 100%;
+  }
+  .folio
+    .sleeve:is(
+      [data-shape="6"],
+      [data-shape="9"],
+      [data-shape="12"],
+      [data-shape="15"],
+      [data-shape="19"]
+    )
+    .copy {
+    background: var(--paper);
+    border: 1px solid;
+    align-self: end;
+    width: min(100%, 600px);
+    padding: clamp(16px, 3vw, 40px);
+  }
+  .folio .sleeve[data-shape="6"] .copy {
+    background: var(--ink);
+    color: var(--paper);
+    border: none;
+  }
+  .folio .sleeve[data-shape="6"] .primary {
+    background: var(--paper);
+    color: var(--ink);
+  }
+  .folio .sleeve[data-shape="9"] .copy {
+    align-self: start;
+    box-shadow: 8px 8px var(--ink);
+  }
+  .folio .sleeve[data-shape="12"] .copy {
+    align-self: center;
+    margin: auto;
+    text-align: center;
+  }
+  .folio .sleeve[data-shape="12"] p {
+    margin: auto;
+  }
+  .folio .sleeve[data-shape="15"] .copy {
+    align-self: center;
+    border-radius: 30px;
+    margin-left: auto;
+  }
+  .folio .sleeve[data-shape="19"] .copy {
+    border-radius: 0 60px 0 0;
+  }
+}
+@media (max-height: 650px) {
+  .folio .sleeve .ticker {
+    display: none;
+  }
+  .folio .sleeve h1.headline {
+    font-size: clamp(26px, 7dvh, 46px);
+  }
+}

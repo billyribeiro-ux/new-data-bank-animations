@@ -1,0 +1,56 @@
+{
+  "browser": "159.0.8154.113",
+  "paths": [
+    "/atlas/tide-line-print-shop/",
+    "/atlas/solar-wind-film-studio/",
+    "/atlas/open-court-design-school/",
+    "/atlas/moss-island-gallery/",
+    "/atlas/bean-roast-field-journal/",
+    "/atlas/fired-enamel-type-foundry/",
+    "/atlas/street-tram-festival/",
+    "/atlas/climb-wall-textile-mill/",
+    "/atlas/mix-desk-photo-lab/",
+    "/atlas/handbill-architecture-office/",
+    "/atlas/crater-lake-editorial-desk/",
+    "/atlas/rain-coat-dance-company/",
+    "/atlas/still-room-creative-agency/",
+    "/atlas/film-projector-ceramics/",
+    "/atlas/moon-pool-animation-lab/",
+    "/atlas/scan-line-reading-club/",
+    "/atlas/night-shift-identity-studio/",
+    "/atlas/owl-night-light-workshop/",
+    "/atlas/star-map-puzzle-press/",
+    "/atlas/soundings-residency/"
+  ],
+  "samples": [
+    {
+      "width": 390,
+      "height": 844,
+      "sites": 20,
+      "chapters": 240,
+      "downloads": 20,
+      "cls": 0.0031649745632858937
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "sites": 20,
+      "chapters": 240,
+      "downloads": 20,
+      "cls": 0.004699967956791321
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "sites": 20,
+      "chapters": 240,
+      "downloads": 20,
+      "cls": 0.0034189495573318544
+    }
+  ],
+  "wheelMs": {
+    "down": 2020,
+    "up": 2017
+  },
+  "errors": []
+}

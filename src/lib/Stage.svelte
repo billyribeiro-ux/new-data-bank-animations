@@ -349,6 +349,7 @@
     <div class="intro" aria-hidden="true"><b>{site.mark}</b></div>
   {/if}
   <dialog
+    id="sites"
     bind:this={modal}
     onclose={() => (showing = false)}
     aria-label={menu ? "Chapters" : "All websites"}
@@ -427,6 +428,7 @@
             {group || "All"}
           </button>
         {/each}
+        <a href="/atlas/">4,000 Atlas editions ↗</a>
         <select
           aria-label="Browse industries"
           value={sectors.some((s) => s.name === query) ? query : ""}

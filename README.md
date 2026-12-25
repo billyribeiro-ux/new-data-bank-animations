@@ -1,8 +1,41 @@
 # Sakae motion editions
 
-[Browse all 200 sites](http://127.0.0.1:4480/#sites) · [Industry directory](WEBSITES.md) · [Motion library](http://127.0.0.1:4480/motion/)
+[Browse Atlas](http://127.0.0.1:4480/atlas/) · [Open Composer](http://127.0.0.1:4480/motion/composer/) · [Original 200 sites](http://127.0.0.1:4480/#sites) · [Original motion library](http://127.0.0.1:4480/motion/)
 
-The build has 200 website routes with 1,936 chapters, plus the standalone motion player. Eight originals have five chapters each, the next 24 have nine each and the latest 168 have ten each. Use **All sites** to search by brand or technique and **Browse industries** for the new sectors. Scroll, swipe, use the chapter buttons or press the arrow keys. Each site can use any of the 200 section transitions.
+| Counted item                       | Baseline at `df6c21d` |   Added |   Total |
+| ---------------------------------- | --------------------: | ------: | ------: |
+| Website routes                     |                   200 |   4,000 |   4,200 |
+| Chapters including closing screens |                 1,936 |  48,000 |  49,936 |
+| Playable motion entries            |                11,056 | 224,000 | 235,056 |
+
+The website count excludes the three tools and directories. Motion entries count playable configurations. The chapters reuse those motions, so the two figures should never be added together.
+
+## Atlas
+
+Pick a [film studio](http://127.0.0.1:4480/atlas/solar-wind-film-studio/), [gallery](http://127.0.0.1:4480/atlas/moss-island-gallery/) or [festival](http://127.0.0.1:4480/atlas/street-tram-festival/). Scroll, swipe or use the chapter selector. Reorder three studies, choose a direction, set a quantity, add a credit and review the result. **Save PNG** downloads the artwork and plan together at 1440 × 1920. The selections live in memory for the current visit. These are fictional browser experiences. No order or booking is sent.
+
+Each of the 20 project formats in `src/lib/atlas/books.ts` pairs with 200 themed briefs in `subjects.ts`. Each combination has a prerendered address. They share a Svelte component, a 12-chapter structure, the existing transition collection and a Canvas 2D renderer. The contact sheet shows the same 20 examples on desktop and mobile.
+
+![Twenty Atlas covers at two sizes](evidence/worlds.jpg)
+
+## Composer
+
+Choose artwork, motion, layout, sequence and projection. The five controls index 20 × 20 × 14 × 10 × 4 combinations. Text and palette changes do not increase the count. Try editing lettering on the first five artwork types. Scrub over the canvas, step between entries with the arrow keys, pin IDs locally or save a PNG. Copy link includes the current frame, palette and text, so only share text intended for the recipient.
+
+### Reproducing the checks
+
+After building, keep the production preview on port 4480 for the first three scripts. The viewport sizes are 390 × 844, 768 × 1024 and 1440 × 900.
+
+- `node evidence/pages.mjs` checks the [rendered HTML and resting layouts](evidence/pages.json) for all Atlas chapters in batches. This test uses production CSS with the transition offsets reset.
+- `node evidence/live.mjs` checks [live covers](evidence/live.json) through client navigation and samples changes in canvas pixels. It tracks pending animation callbacks during navigation and after leaving the viewer.
+- `node evidence/worlds.mjs` exercises [one interactive example per format](evidence/worlds.json) at each size, including 60 PNG downloads, directory filters, history, Composer controls and an additional desktop wheel timing sample.
+- Start `pnpm exec vp dev --host 127.0.0.1 --port 4491 --strictPort` and run `node evidence/composer.mjs`. The [render comparison](evidence/composer.json) uses the same palette and word for every entry at 48 × 76, 64 × 68 and 84 × 48 canvas pixels. It compares changes at three progress values and repeats the first frame pixel for pixel. Distinct signatures establish a difference at the sampled frames. They cannot establish artistic originality or a production frame rate.
+
+## Original collection
+
+[Industry directory](WEBSITES.md)
+
+The original collection has 200 website routes with 1,936 chapters, plus the standalone motion player. Eight originals have five chapters each, the next 24 have nine each and the latest 168 have ten each. Use **All sites** to search by brand or technique and **Browse industries** for the new sectors. Scroll, swipe, use the chapter buttons or press the arrow keys. Each site can use any of the 200 section transitions.
 
 ### The 168 new sites
 

@@ -1,0 +1,335 @@
+.folio {
+  position: fixed;
+  inset: 0;
+  height: 100dvh;
+  overflow: clip;
+  background: #161615;
+  isolation: isolate;
+  --edge: clamp(16px, 4vw, 72px);
+  --bar: clamp(50px, 7.4dvh, 78px);
+}
+.folio .binding,
+.folio nav {
+  position: absolute;
+  inset-inline: 0;
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-inline: var(--edge);
+  height: var(--bar);
+  background: #161615;
+  color: #f6f3ea;
+  font-size: clamp(13px, 1.1vw, 18px);
+}
+.folio .binding {
+  top: 0;
+}
+.folio .binding a {
+  font: 600 20px "Space Grotesk";
+  letter-spacing: -1px;
+}
+.folio .binding strong {
+  text-transform: uppercase;
+  font: 12px var(--mono);
+}
+.folio nav {
+  bottom: 0;
+}
+.folio nav i {
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 3px;
+  background: #fa5726;
+}
+.folio nav button {
+  font-size: 21px;
+  border: 1px solid #ffffff60;
+  border-radius: 50%;
+}
+.folio select {
+  width: min(39vw, 250px);
+  background: none;
+  color: inherit;
+  border: none;
+  text-overflow: ellipsis;
+  font-size: 14px;
+}
+.folio small {
+  font: clamp(11px, 0.9vw, 14px)/1.2 var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 0.035em;
+}
+.folio section {
+  position: absolute;
+  inset: var(--bar) 0;
+  overflow: clip;
+  color: var(--ink);
+  background: var(--paper);
+}
+.folio .paper {
+  height: 100%;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  padding: var(--edge);
+  gap: clamp(12px, 3dvh, 40px);
+}
+.folio .plate {
+  overflow: clip;
+  position: relative;
+  transform: scale(calc(1 + var(--shift) * 0.16));
+  outline: 1px solid var(--ink);
+}
+.folio .plate:before,
+.folio .plate:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.folio .copy {
+  min-width: 0;
+  align-self: center;
+  overflow-wrap: anywhere;
+}
+.folio .copy > small {
+  display: block;
+  margin-bottom: clamp(10px, 2dvh, 28px);
+}
+.folio :is(h1, h2) {
+  font-family: var(--face);
+  font-weight: 400;
+  line-height: 0.99;
+  font-size: clamp(36px, min(10vw, 6.4dvh), 100px);
+  margin: 0 0 0.2em;
+  translate: 0 calc(var(--shift) * 12dvh);
+}
+.folio h1 {
+  font-size: clamp(44px, min(14vw, 8dvh), 140px);
+}
+.folio .copy p {
+  translate: 0 calc(var(--shift) * 18dvh);
+}
+.folio .primary,
+.folio .remix,
+.folio .choices button {
+  font-size: clamp(14px, 1.12vw, 18px);
+  padding: 10px 16px;
+  line-height: 1.35;
+  border-radius: 32px;
+  font-weight: 700;
+}
+.folio .primary,
+.folio .remix {
+  margin-top: clamp(10px, 2dvh, 32px);
+}
+.folio .primary,
+.folio .choices button[aria-pressed="true"] {
+  color: var(--paper);
+  background: var(--ink);
+}
+.folio .primary span {
+  margin-left: 15px;
+}
+.folio .choices,
+.folio .endlinks {
+  margin-top: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.folio .endlinks {
+  gap: 16px;
+  font-size: 14px;
+}
+.folio .choices button {
+  border: 1px solid;
+}
+.folio input {
+  display: block;
+  width: min(100%, 430px);
+  background: none;
+  border: none;
+  border-bottom: 1px solid;
+  accent-color: var(--ink);
+  border-radius: 0;
+  margin: 10px 0;
+  font-size: 20px;
+}
+.folio input::placeholder {
+  color: inherit;
+  opacity: 0.7;
+}
+.folio .notes {
+  margin-top: 12px;
+}
+.folio .notes > div {
+  display: grid;
+  grid-template-columns: 32% 1fr;
+  align-items: center;
+  gap: 4px;
+  border-top: 1px solid;
+  padding-block: 8px;
+  font-size: clamp(13px, 1vw, 18px);
+}
+.folio [data-shape="1"] .plate,
+.folio [data-shape="15"] .plate {
+  border-radius: 50%;
+}
+.folio [data-shape="3"] .plate,
+.folio [data-shape="10"] .plate {
+  border-radius: 50% 50% 0 0;
+}
+.folio [data-shape="4"] .plate,
+.folio [data-shape="19"] .plate {
+  border-radius: 0 50%;
+}
+.folio [data-shape="7"] .plate,
+.folio [data-shape="13"] .plate {
+  clip-path: polygon(12% 0, 100% 0, 88% 100%, 0 100%);
+  background: var(--pop);
+  outline: 0;
+}
+.folio [data-shape="7"] canvas,
+.folio [data-shape="13"] canvas {
+  mix-blend-mode: multiply;
+}
+.folio [data-shape="6"] .plate,
+.folio [data-shape="14"] .plate {
+  border-radius: 8vw;
+}
+.folio [data-shape="11"] .plate:before,
+.folio [data-shape="8"] .plate:before {
+  background: repeating-linear-gradient(
+    90deg,
+    transparent 0 calc(25% - 3px),
+    var(--ink) calc(25% - 3px) 25%
+  );
+}
+.folio [data-shape="2"] .plate:after,
+.folio [data-shape="16"] .plate:after {
+  inset: 7%;
+  border: 1px solid;
+  border-radius: 50%;
+}
+.folio [data-shape="5"] .plate,
+.folio [data-shape="12"] .plate {
+  box-shadow: 6px 6px var(--ink);
+}
+.folio [data-shape="9"] .plate:after,
+.folio [data-shape="17"] .plate:after {
+  inset: 5%;
+  border: 1px solid;
+}
+.folio [data-shape="18"] .plate {
+  border: 8px solid;
+}
+@media (min-width: 768px) and (orientation: portrait) {
+  .folio .copy {
+    max-width: 86%;
+  }
+  .folio :is(h1, h2) {
+    font-size: clamp(54px, 8vw, 82px);
+  }
+  .folio h1 {
+    font-size: 11vw;
+  }
+}
+@media (min-width: 850px) and (orientation: landscape),
+  (max-height: 550px) and (orientation: landscape) {
+  .folio .paper {
+    grid-template-rows: minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+    gap: var(--edge);
+  }
+  .folio :is(h1, h2) {
+    font-size: clamp(32px, min(5.35vw, 9dvh), 104px);
+  }
+  .folio h1 {
+    font-size: clamp(36px, min(7.1vw, 11.8dvh), 144px);
+  }
+  .folio
+    .paper:is(
+      [data-layout="0"],
+      [data-layout="2"],
+      [data-layout="6"],
+      [data-layout="8"],
+      [data-layout="9"]
+    )
+    .plate {
+    order: 1;
+  }
+  .folio [data-layout="1"] {
+    grid-template-columns: 1fr 1fr;
+  }
+  .folio [data-layout="1"] .copy {
+    text-align: center;
+  }
+  .folio [data-layout="1"] :is(input, p) {
+    margin-inline: auto;
+  }
+  .folio [data-layout="1"] :is(.choices, .endlinks) {
+    justify-content: center;
+  }
+  .folio [data-layout="2"] .plate,
+  .folio [data-layout="7"] .plate {
+    margin: calc(-1 * var(--edge)) 0;
+  }
+  .folio [data-layout="3"] .copy,
+  .folio [data-layout="6"] .copy {
+    align-self: end;
+  }
+  .folio [data-layout="4"] .plate,
+  .folio [data-layout="6"] .plate {
+    height: 75%;
+    align-self: start;
+  }
+  .folio [data-layout="5"] .plate {
+    rotate: -5deg;
+    margin: 4%;
+  }
+  .folio [data-layout="8"] .plate {
+    rotate: 5deg;
+    margin: 4%;
+  }
+  .folio [data-layout="9"] .plate {
+    margin: calc(-1 * var(--edge));
+    margin-left: 0;
+  }
+  .folio [data-layout="0"] .plate {
+    border: 1vw solid;
+  }
+  .folio [data-layout="7"] .copy {
+    align-self: start;
+  }
+}
+@media (max-height: 650px) {
+  .folio .paper {
+    padding: 12px;
+    gap: 12px;
+  }
+  .folio .copy {
+    max-height: 100%;
+    overflow: auto;
+    padding: 5px;
+  }
+  .folio :is(h1, h2) {
+    font-size: clamp(26px, 7dvh, 46px);
+  }
+  .folio .copy p {
+    font-size: 13px;
+  }
+  .folio .primary,
+  .folio .remix,
+  .folio .choices {
+    margin-top: 6px;
+  }
+}
+@media (hover: hover) and (pointer: fine) {
+  .folio :is(button, a):hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+}
