@@ -1,0 +1,86 @@
+{
+  "method": "One-based inclusive ranges in collection, edition and section order. Verify direct CLI access at each boundary and across 2^53 and stream all variable-length originals.",
+  "total": "11276744960629936",
+  "ranges": [
+    {
+      "bank": "pleat",
+      "first": "1",
+      "last": "33600000",
+      "count": "33600000",
+      "firstURL": "http://127.0.0.1:4480/pleat/cinder/?ink=0&print=0&piece=0&section=1",
+      "lastURL": "http://127.0.0.1:4480/pleat/corner/?ink=19&print=19&piece=24&section=16"
+    },
+    {
+      "bank": "relief",
+      "first": "33600001",
+      "last": "35940000",
+      "count": "2340000",
+      "firstURL": "http://127.0.0.1:4480/relief/000001-vesper-ice-first-light-location-scout/?section=1",
+      "lastURL": "http://127.0.0.1:4480/relief/180000-tranquil-arc-last-light-survey-flight/?section=13"
+    },
+    {
+      "bank": "cinema",
+      "first": "35940001",
+      "last": "36420000",
+      "count": "480000",
+      "firstURL": "http://127.0.0.1:4480/cinema/00001-afterlight-witness-premiere/?section=1",
+      "lastURL": "http://127.0.0.1:4480/cinema/40000-a-good-return-dream-logic-film-club/?section=12"
+    },
+    {
+      "bank": "atlas",
+      "first": "36420001",
+      "last": "36468000",
+      "count": "48000",
+      "firstURL": "http://127.0.0.1:4480/atlas/tide-line-print-shop/?section=1",
+      "lastURL": "http://127.0.0.1:4480/atlas/ribbon-twist-residency/?section=12"
+    },
+    {
+      "bank": "original",
+      "first": "36468001",
+      "last": "36469936",
+      "count": "1936",
+      "firstURL": "http://127.0.0.1:4480/?section=1",
+      "lastURL": "http://127.0.0.1:4480/fast-film/?section=10"
+    },
+    {
+      "bank": "line",
+      "first": "36469937",
+      "last": "1280629936",
+      "count": "1244160000",
+      "firstURL": "http://127.0.0.1:4480/line/veyra/?route=0&train=0&sky=0&guide=0&section=1",
+      "lastURL": "http://127.0.0.1:4480/line/orion/?route=19&train=19&sky=19&guide=35&section=18"
+    },
+    {
+      "bank": "prism",
+      "first": "1280629937",
+      "last": "47360629936",
+      "count": "46080000000",
+      "firstURL": "http://127.0.0.1:4480/prism/corona/?mark=0&field=0&ink=0&format=0&brief=0&section=1",
+      "lastURL": "http://127.0.0.1:4480/prism/blaze/?mark=19&field=19&ink=19&format=19&brief=59&section=20"
+    },
+    {
+      "bank": "hadal",
+      "first": "47360629937",
+      "last": "1669376629936",
+      "count": "1622016000000",
+      "firstURL": "http://127.0.0.1:4480/hadal/luna/?light=0&form=0&flow=0&school=0&site=0&mission=0&section=1",
+      "lastURL": "http://127.0.0.1:4480/hadal/zeriel/?light=19&form=19&flow=19&school=19&site=31&mission=59&section=22"
+    },
+    {
+      "bank": "sidera",
+      "first": "1669376629937",
+      "last": "97220864629936",
+      "count": "95551488000000",
+      "firstURL": "http://127.0.0.1:4480/sidera/vora/?star=0&axis=0&sector=0&dust=0&rings=0&moon=0&flight=0&section=1",
+      "lastURL": "http://127.0.0.1:4480/sidera/vexora/?star=19&axis=19&sector=19&dust=19&rings=31&moon=53&flight=59&section=24"
+    },
+    {
+      "bank": "florica",
+      "first": "97220864629937",
+      "last": "11276744960629936",
+      "count": "11179524096000000",
+      "firstURL": "http://127.0.0.1:4480/florica/lisa/?ink=0&lean=0&garden=0&pollen=0&leaf=0&heart=0&wind=0&job=0&section=1",
+      "lastURL": "http://127.0.0.1:4480/florica/zinora/?ink=19&lean=19&garden=19&pollen=19&leaf=31&heart=53&wind=107&job=59&section=26"
+    }
+  ]
+}

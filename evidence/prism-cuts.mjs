@@ -7,11 +7,12 @@ const hooks = registerHooks({
     return next(key.startsWith(".") && !key.endsWith(".ts") ? key + ".ts" : key, context);
   },
 });
-const sidera = process.argv.includes("--sidera"),
-  examples = sidera ? 54 : 32,
+const florica = process.argv.includes("--florica"),
+  sidera = process.argv.includes("--sidera"),
+  examples = florica ? 108 : sidera ? 54 : 32,
   hadal = process.argv.includes("--hadal"),
-  bank = sidera ? "sidera" : hadal ? "hadal" : "prism",
-  stride = sidera ? 55296 : sidera ? 11 : hadal ? 1024 : 32;
+  bank = florica ? "florica" : sidera ? "sidera" : hadal ? "hadal" : "prism",
+  stride = florica ? 55296 * 108 : sidera ? 55296 : hadal ? 1024 : 32;
 const { travel, typeMove, gates, cuts, encode, decode } = await import(
   "../src/lib/" + bank + "/motion.ts"
 );
@@ -43,7 +44,7 @@ const table = gates[4].map((_, timing) =>
     axis.map((_, j) => {
       const v = [0, 0, 0, 0, timing, ...gates.slice(5).map(() => 0)];
       v[k] = j;
-      return trace(encode(v, gates))[k];
+      return trace(Number(encode(v, gates)))[k];
     }),
   ),
 );
@@ -60,20 +61,33 @@ for (let i = 0; i < cuts; i += stride) {
   signatures.add(fields.reduce((n, x) => n * dictionary.size + x, 0));
 }
 assert.ok(dictionary.size ** 4 < Number.MAX_SAFE_INTEGER);
-const patterns = new Set();
-for (let j = 0; j < stride; j++) {
-  patterns.add(
-    [0.306, 0.704]
-      .map((p) =>
-        [travel(j, p, true).pattern, travel(j, p, true).flare, travel(j, p, true).streak].join(":"),
-      )
-      .join("/"),
-  );
-  if (!sidera || j % 53 === 0 || j === stride - 1)
-    assert.deepEqual(trace(cuts - stride + j), trace(cuts - stride));
+// Each screen layer reads only its own digit. Compare both sampled phases
+// independently, then verify the composition at distributed full IDs.
+const screens = ["pattern", "flare", "streak", "petals"].slice(0, gates.length - 5);
+function overlay(id, key) {
+  return [0.306, 0.704].map((p) => travel(id, p, true)[key]).join("/");
 }
-assert.equal(patterns.size, stride);
-assert.equal(signatures.size * patterns.size, cuts);
+const layers = screens.map((key, j) => {
+  const values = gates[j + 5].map((_, n) => {
+    const digits = gates.map(() => 0);
+    digits[j + 5] = n;
+    return overlay(Number(encode(digits, gates)), key);
+  });
+  assert.equal(new Set(values).size, values.length);
+  return values;
+});
+const patternCount = layers.reduce((n, l) => n * l.length, 1);
+assert.equal(patternCount, stride);
+for (let i = 0; i <= 4096; i++) {
+  const id =
+    i === 4096 ? cuts - 1 : Math.floor(cuts / 4096) * i + ((i * 9631) % Math.floor(cuts / 4096));
+  const digits = decode(id, gates);
+  const stripped = id - (id % stride);
+  assert.deepEqual(trace(id), trace(stripped));
+  for (const [j, key] of screens.entries())
+    assert.equal(overlay(id, key), layers[j][digits[j + 5]]);
+}
+assert.equal(signatures.size * patternCount, cuts);
 console.log(cuts, "distinct combinations", direct, "direct comparisons");
 if (process.argv.includes("--numeric")) process.exit(0);
 const browser = await chromium.launch({ channel: "chrome" });
@@ -146,8 +160,8 @@ try {
     for (let j = 0; j < gates.length; j++)
       await p
         .locator("select")
-        .nth((sidera ? 11 : hadal ? 10 : 9) + j)
-        .selectOption({ index: (i * [1, 7, 11, 7, 1, 1, 9, 5][j] + j) % gates[j].length });
+        .nth((florica ? 12 : sidera ? 11 : hadal ? 10 : 9) + j)
+        .selectOption({ index: (i * [1, 7, 11, 7, 1, 1, 9, 5, 5][j] + j) % gates[j].length });
     const a = await frame(0.306),
       b = await frame(0.704),
       c = await frame(0.306);
@@ -159,6 +173,8 @@ try {
         .evaluate(
           (e) =>
             getComputedStyle(e).backgroundImage !== "none" &&
+            (!location.pathname.startsWith("/florica/") ||
+              getComputedStyle(e).backgroundImage.includes("repeating-conic-gradient")) &&
             (!location.pathname.startsWith("/sidera/") ||
               getComputedStyle(e).backgroundImage.includes("linear-gradient")) &&
             (!location.pathname.startsWith("/hadal/") ||
@@ -177,13 +193,14 @@ try {
   assert.deepEqual(errors, []);
   const report = {
     method:
-      "Compare two-phase signatures of the mask, two art transforms and twelve glyph transforms. Cache by each control and the shared timing axis. Enumerate every combination of the five shared axes and verify the independent screen combinations, cross-check direct calculations on a stride of 1777 plus the last ID. Chrome lab screenshots at the two phases and a reverse pass for " +
+      "Compare two-phase signatures of the mask, two art transforms and twelve glyph transforms. Cache by each control and the shared timing axis. Enumerate every combination of the five shared axes and verify each screen digit independently and compare 4097 composite settings, cross-check direct calculations on a stride of 1777 plus the last ID. Chrome lab screenshots at the two phases and a reverse pass for " +
       examples +
       " cuts covering every individual option. Require identical inline styles on return. Compare decoded PNGs by the largest RGB channel difference at each pixel, then average over the frame. Require the return error below one percent of forward change.",
     browser: browser.version(),
     baseSignatures: signatures.size,
-    screenPatterns: patterns.size,
-    distinctCss: signatures.size * patterns.size,
+    screenPatterns: patternCount,
+    screenAxes: layers.map((l) => l.length),
+    distinctCss: signatures.size * patternCount,
     nonIdenticalReturns: pixels.filter((x) => x.back.changed > 0).length,
     maxReturnMean: Math.max(...pixels.map((x) => x.back.mean)),
     maxReturnRatio: Math.max(...pixels.map((x) => x.back.mean / x.forward.mean)),

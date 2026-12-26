@@ -1,12 +1,12 @@
 {
   "browser": "159.0.8154.113",
-  "method": "Select one isolated chapter per collection. Check that only one section is active, navigation is hidden and embed URLs match. Add, reorder, share, reload, save JSON and play all nine, including a wheel step.",
+  "method": "Select one isolated chapter per collection. Check that only one section is active, navigation is hidden and embed URLs match. Add, reorder, share, reload, save JSON and play all ten, including a wheel step.",
   "runs": [
     {
       "width": 390,
       "height": 844,
-      "isolated": 9,
-      "embeds": 9,
+      "isolated": 10,
+      "embeds": 10,
       "sequence": [
         "0-2099999-15",
         "1-179999-4",
@@ -16,15 +16,16 @@
         "5-69119999-17",
         "6-2303999999-19",
         "7-73727999999-21",
-        "8-3981311999999-23"
+        "8-3981311999999-23",
+        "9-429981695999999-25"
       ],
       "json": true
     },
     {
       "width": 768,
       "height": 1024,
-      "isolated": 9,
-      "embeds": 9,
+      "isolated": 10,
+      "embeds": 10,
       "sequence": [
         "0-2099999-15",
         "1-179999-4",
@@ -34,15 +35,16 @@
         "5-69119999-17",
         "6-2303999999-19",
         "7-73727999999-21",
-        "8-3981311999999-23"
+        "8-3981311999999-23",
+        "9-429981695999999-25"
       ],
       "json": true
     },
     {
       "width": 1440,
       "height": 900,
-      "isolated": 9,
-      "embeds": 9,
+      "isolated": 10,
+      "embeds": 10,
       "sequence": [
         "0-2099999-15",
         "1-179999-4",
@@ -52,7 +54,8 @@
         "5-69119999-17",
         "6-2303999999-19",
         "7-73727999999-21",
-        "8-3981311999999-23"
+        "8-3981311999999-23",
+        "9-429981695999999-25"
       ],
       "json": true
     }

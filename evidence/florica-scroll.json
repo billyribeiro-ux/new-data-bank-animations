@@ -1,0 +1,311 @@
+{
+  "bank": "florica",
+  "browser": "159.0.8154.113",
+  "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+  "min": 1756,
+  "median": 1781,
+  "max": 2018,
+  "steps": [
+    {
+      "from": 1,
+      "to": 2,
+      "label": "Commission",
+      "elapsed": 1756
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "label": "Garden plan",
+      "elapsed": 1778
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "label": "Pigment",
+      "elapsed": 1780
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "label": "Petal shape",
+      "elapsed": 1781
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "label": "Veins",
+      "elapsed": 1781
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "label": "Inclination",
+      "elapsed": 1781
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "label": "Opening",
+      "elapsed": 1781
+    },
+    {
+      "from": 8,
+      "to": 9,
+      "label": "Foliage",
+      "elapsed": 1779
+    },
+    {
+      "from": 9,
+      "to": 10,
+      "label": "Flower heart",
+      "elapsed": 1786
+    },
+    {
+      "from": 10,
+      "to": 11,
+      "label": "Pollen",
+      "elapsed": 1777
+    },
+    {
+      "from": 11,
+      "to": 12,
+      "label": "Arrangement",
+      "elapsed": 1782
+    },
+    {
+      "from": 12,
+      "to": 13,
+      "label": "Lighting",
+      "elapsed": 1783
+    },
+    {
+      "from": 13,
+      "to": 14,
+      "label": "Scale",
+      "elapsed": 1779
+    },
+    {
+      "from": 14,
+      "to": 15,
+      "label": "Ink depth",
+      "elapsed": 1779
+    },
+    {
+      "from": 15,
+      "to": 16,
+      "label": "Breeze",
+      "elapsed": 1783
+    },
+    {
+      "from": 16,
+      "to": 17,
+      "label": "Colour proof",
+      "elapsed": 1780
+    },
+    {
+      "from": 17,
+      "to": 18,
+      "label": "Press time",
+      "elapsed": 1780
+    },
+    {
+      "from": 18,
+      "to": 19,
+      "label": "Dedication",
+      "elapsed": 1781
+    },
+    {
+      "from": 19,
+      "to": 20,
+      "label": "Signature",
+      "elapsed": 1781
+    },
+    {
+      "from": 20,
+      "to": 21,
+      "label": "Proof sheet",
+      "elapsed": 1784
+    },
+    {
+      "from": 21,
+      "to": 22,
+      "label": "Art print",
+      "elapsed": 1779
+    },
+    {
+      "from": 22,
+      "to": 23,
+      "label": "Studio record",
+      "elapsed": 1779
+    },
+    {
+      "from": 23,
+      "to": 24,
+      "label": "Air study",
+      "elapsed": 1800
+    },
+    {
+      "from": 24,
+      "to": 25,
+      "label": "Companion",
+      "elapsed": 1776
+    },
+    {
+      "from": 25,
+      "to": 26,
+      "label": "Colophon",
+      "elapsed": 1869
+    },
+    {
+      "from": 26,
+      "to": 25,
+      "label": "Companion",
+      "elapsed": 1776
+    },
+    {
+      "from": 25,
+      "to": 24,
+      "label": "Air study",
+      "elapsed": 1776
+    },
+    {
+      "from": 24,
+      "to": 23,
+      "label": "Studio record",
+      "elapsed": 1785
+    },
+    {
+      "from": 23,
+      "to": 22,
+      "label": "Art print",
+      "elapsed": 1770
+    },
+    {
+      "from": 22,
+      "to": 21,
+      "label": "Proof sheet",
+      "elapsed": 1780
+    },
+    {
+      "from": 21,
+      "to": 20,
+      "label": "Signature",
+      "elapsed": 1788
+    },
+    {
+      "from": 20,
+      "to": 19,
+      "label": "Dedication",
+      "elapsed": 1781
+    },
+    {
+      "from": 19,
+      "to": 18,
+      "label": "Press time",
+      "elapsed": 1786
+    },
+    {
+      "from": 18,
+      "to": 17,
+      "label": "Colour proof",
+      "elapsed": 1836
+    },
+    {
+      "from": 17,
+      "to": 16,
+      "label": "Breeze",
+      "elapsed": 1806
+    },
+    {
+      "from": 16,
+      "to": 15,
+      "label": "Ink depth",
+      "elapsed": 1847
+    },
+    {
+      "from": 15,
+      "to": 14,
+      "label": "Scale",
+      "elapsed": 1785
+    },
+    {
+      "from": 14,
+      "to": 13,
+      "label": "Lighting",
+      "elapsed": 1779
+    },
+    {
+      "from": 13,
+      "to": 12,
+      "label": "Arrangement",
+      "elapsed": 1783
+    },
+    {
+      "from": 12,
+      "to": 11,
+      "label": "Pollen",
+      "elapsed": 1779
+    },
+    {
+      "from": 11,
+      "to": 10,
+      "label": "Flower heart",
+      "elapsed": 1787
+    },
+    {
+      "from": 10,
+      "to": 9,
+      "label": "Foliage",
+      "elapsed": 1777
+    },
+    {
+      "from": 9,
+      "to": 8,
+      "label": "Opening",
+      "elapsed": 1774
+    },
+    {
+      "from": 8,
+      "to": 7,
+      "label": "Inclination",
+      "elapsed": 1786
+    },
+    {
+      "from": 7,
+      "to": 6,
+      "label": "Veins",
+      "elapsed": 1793
+    },
+    {
+      "from": 6,
+      "to": 5,
+      "label": "Petal shape",
+      "elapsed": 1779
+    },
+    {
+      "from": 5,
+      "to": 4,
+      "label": "Pigment",
+      "elapsed": 1794
+    },
+    {
+      "from": 4,
+      "to": 3,
+      "label": "Garden plan",
+      "elapsed": 2018
+    },
+    {
+      "from": 3,
+      "to": 2,
+      "label": "Commission",
+      "elapsed": 1779
+    },
+    {
+      "from": 2,
+      "to": 1,
+      "label": "Plate",
+      "elapsed": 1782
+    }
+  ],
+  "errors": []
+}

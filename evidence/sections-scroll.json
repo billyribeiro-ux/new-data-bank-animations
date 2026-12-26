@@ -1,0 +1,1197 @@
+[
+  {
+    "bank": "pleat",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1769,
+    "median": 1782,
+    "max": 1972,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "Origin",
+        "elapsed": 1785
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Silhouette",
+        "elapsed": 1780
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Colour",
+        "elapsed": 1781
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Pattern",
+        "elapsed": 1782
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Repeat",
+        "elapsed": 1783
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Material",
+        "elapsed": 1780
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Cutting plan",
+        "elapsed": 1782
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Detail",
+        "elapsed": 1769
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Edge",
+        "elapsed": 1779
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Setting",
+        "elapsed": 1780
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Quantity",
+        "elapsed": 1782
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Signature",
+        "elapsed": 1782
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Specification",
+        "elapsed": 1782
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Print",
+        "elapsed": 1782
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Colophon",
+        "elapsed": 1782
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Print",
+        "elapsed": 1782
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Specification",
+        "elapsed": 1782
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Signature",
+        "elapsed": 1782
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Quantity",
+        "elapsed": 1782
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Setting",
+        "elapsed": 1782
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Edge",
+        "elapsed": 1782
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Detail",
+        "elapsed": 1783
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Cutting plan",
+        "elapsed": 1781
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Material",
+        "elapsed": 1783
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Repeat",
+        "elapsed": 1782
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Pattern",
+        "elapsed": 1786
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Colour",
+        "elapsed": 1776
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Silhouette",
+        "elapsed": 1783
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "Origin",
+        "elapsed": 1879
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Cover",
+        "elapsed": 1972
+      }
+    ],
+    "errors": []
+  },
+  {
+    "bank": "line",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1770,
+    "median": 1782,
+    "max": 1814,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "Line map",
+        "elapsed": 1778
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Rolling stock",
+        "elapsed": 1779
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Timetable",
+        "elapsed": 1781
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Window seat",
+        "elapsed": 1782
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "First stop",
+        "elapsed": 1781
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Second stop",
+        "elapsed": 1782
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Third stop",
+        "elapsed": 1782
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Terminus",
+        "elapsed": 1770
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Assignment",
+        "elapsed": 1776
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Postcard",
+        "elapsed": 1782
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Transfer",
+        "elapsed": 1781
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Passengers",
+        "elapsed": 1782
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Journal",
+        "elapsed": 1782
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Itinerary",
+        "elapsed": 1783
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Boarding pass",
+        "elapsed": 1781
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Travel print",
+        "elapsed": 1782
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Arrivals",
+        "elapsed": 1781
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Travel print",
+        "elapsed": 1782
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Boarding pass",
+        "elapsed": 1783
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Itinerary",
+        "elapsed": 1782
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Journal",
+        "elapsed": 1782
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Passengers",
+        "elapsed": 1782
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Transfer",
+        "elapsed": 1781
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Postcard",
+        "elapsed": 1783
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Assignment",
+        "elapsed": 1783
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Terminus",
+        "elapsed": 1782
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Third stop",
+        "elapsed": 1780
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Second stop",
+        "elapsed": 1782
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "First stop",
+        "elapsed": 1782
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Window seat",
+        "elapsed": 1814
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Timetable",
+        "elapsed": 1782
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Rolling stock",
+        "elapsed": 1782
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "Line map",
+        "elapsed": 1782
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Departure",
+        "elapsed": 1783
+      }
+    ],
+    "errors": []
+  },
+  {
+    "bank": "prism",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1769,
+    "median": 1782,
+    "max": 1798,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "Commission",
+        "elapsed": 1782
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Composition",
+        "elapsed": 1781
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Mark library",
+        "elapsed": 1782
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Flow study",
+        "elapsed": 1782
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Ink set",
+        "elapsed": 1782
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Stock",
+        "elapsed": 1783
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Dimensions",
+        "elapsed": 1782
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Proof size",
+        "elapsed": 1769
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Registration",
+        "elapsed": 1779
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Separation",
+        "elapsed": 1782
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Rhythm",
+        "elapsed": 1782
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Exposure",
+        "elapsed": 1782
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Caption",
+        "elapsed": 1783
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Imprint",
+        "elapsed": 1782
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Press run",
+        "elapsed": 1782
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Press sheet",
+        "elapsed": 1783
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Poster",
+        "elapsed": 1782
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "label": "Recipe",
+        "elapsed": 1782
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "label": "Colophon",
+        "elapsed": 1782
+      },
+      {
+        "from": 20,
+        "to": 19,
+        "label": "Recipe",
+        "elapsed": 1783
+      },
+      {
+        "from": 19,
+        "to": 18,
+        "label": "Poster",
+        "elapsed": 1782
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Press sheet",
+        "elapsed": 1782
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Press run",
+        "elapsed": 1782
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Imprint",
+        "elapsed": 1783
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Caption",
+        "elapsed": 1782
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Exposure",
+        "elapsed": 1783
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Rhythm",
+        "elapsed": 1781
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Separation",
+        "elapsed": 1782
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Registration",
+        "elapsed": 1782
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Proof size",
+        "elapsed": 1798
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Dimensions",
+        "elapsed": 1783
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Stock",
+        "elapsed": 1782
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Ink set",
+        "elapsed": 1782
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Flow study",
+        "elapsed": 1782
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Mark library",
+        "elapsed": 1783
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Composition",
+        "elapsed": 1782
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "Commission",
+        "elapsed": 1782
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Frontispiece",
+        "elapsed": 1782
+      }
+    ],
+    "errors": []
+  },
+  {
+    "bank": "hadal",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1776,
+    "median": 1782,
+    "max": 1801,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "Mission",
+        "elapsed": 1785
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Dive site",
+        "elapsed": 1781
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Depth profile",
+        "elapsed": 1781
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Encounter",
+        "elapsed": 1782
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Anatomy",
+        "elapsed": 1782
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Pigment",
+        "elapsed": 1782
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Current",
+        "elapsed": 1782
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Shoal",
+        "elapsed": 1783
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Tracking",
+        "elapsed": 1781
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Searchlight",
+        "elapsed": 1783
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Magnification",
+        "elapsed": 1781
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Pulse study",
+        "elapsed": 1783
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Hydrograph",
+        "elapsed": 1782
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Observation",
+        "elapsed": 1781
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Time sample",
+        "elapsed": 1782
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Field note",
+        "elapsed": 1782
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Observer",
+        "elapsed": 1782
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "label": "Dive record",
+        "elapsed": 1782
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "label": "Photograph",
+        "elapsed": 1782
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "label": "Log export",
+        "elapsed": 1782
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "label": "Surface",
+        "elapsed": 1782
+      },
+      {
+        "from": 22,
+        "to": 21,
+        "label": "Log export",
+        "elapsed": 1782
+      },
+      {
+        "from": 21,
+        "to": 20,
+        "label": "Photograph",
+        "elapsed": 1781
+      },
+      {
+        "from": 20,
+        "to": 19,
+        "label": "Dive record",
+        "elapsed": 1783
+      },
+      {
+        "from": 19,
+        "to": 18,
+        "label": "Observer",
+        "elapsed": 1782
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Field note",
+        "elapsed": 1781
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Time sample",
+        "elapsed": 1783
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Observation",
+        "elapsed": 1782
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Hydrograph",
+        "elapsed": 1782
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Pulse study",
+        "elapsed": 1797
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Magnification",
+        "elapsed": 1782
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Searchlight",
+        "elapsed": 1783
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Tracking",
+        "elapsed": 1782
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Shoal",
+        "elapsed": 1801
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Current",
+        "elapsed": 1776
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Pigment",
+        "elapsed": 1783
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Anatomy",
+        "elapsed": 1781
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Encounter",
+        "elapsed": 1783
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Depth profile",
+        "elapsed": 1783
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Dive site",
+        "elapsed": 1782
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "Mission",
+        "elapsed": 1782
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "First light",
+        "elapsed": 1781
+      }
+    ],
+    "errors": []
+  },
+  {
+    "bank": "sidera",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1765,
+    "median": 1782,
+    "max": 1799,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "Flight plan",
+        "elapsed": 1777
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Star chart",
+        "elapsed": 1781
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Stellar light",
+        "elapsed": 1782
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "World class",
+        "elapsed": 1782
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Surface",
+        "elapsed": 1782
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Horizon",
+        "elapsed": 1781
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Rotation",
+        "elapsed": 1782
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Ring system",
+        "elapsed": 1765
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Moon transit",
+        "elapsed": 1782
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Debris field",
+        "elapsed": 1782
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Orbit plane",
+        "elapsed": 1782
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Tracking",
+        "elapsed": 1782
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Magnification",
+        "elapsed": 1782
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Exposure",
+        "elapsed": 1783
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Time lapse",
+        "elapsed": 1777
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Spectrum",
+        "elapsed": 1782
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Survey frame",
+        "elapsed": 1782
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "label": "Observation",
+        "elapsed": 1782
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "label": "Call sign",
+        "elapsed": 1782
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "label": "Flight record",
+        "elapsed": 1783
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "label": "Observatory print",
+        "elapsed": 1782
+      },
+      {
+        "from": 22,
+        "to": 23,
+        "label": "Mission export",
+        "elapsed": 1781
+      },
+      {
+        "from": 23,
+        "to": 24,
+        "label": "Return",
+        "elapsed": 1783
+      },
+      {
+        "from": 24,
+        "to": 23,
+        "label": "Mission export",
+        "elapsed": 1782
+      },
+      {
+        "from": 23,
+        "to": 22,
+        "label": "Observatory print",
+        "elapsed": 1782
+      },
+      {
+        "from": 22,
+        "to": 21,
+        "label": "Flight record",
+        "elapsed": 1782
+      },
+      {
+        "from": 21,
+        "to": 20,
+        "label": "Call sign",
+        "elapsed": 1781
+      },
+      {
+        "from": 20,
+        "to": 19,
+        "label": "Observation",
+        "elapsed": 1782
+      },
+      {
+        "from": 19,
+        "to": 18,
+        "label": "Survey frame",
+        "elapsed": 1786
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Spectrum",
+        "elapsed": 1779
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Time lapse",
+        "elapsed": 1784
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Exposure",
+        "elapsed": 1781
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Magnification",
+        "elapsed": 1783
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Tracking",
+        "elapsed": 1791
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Orbit plane",
+        "elapsed": 1784
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Debris field",
+        "elapsed": 1781
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Moon transit",
+        "elapsed": 1783
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Ring system",
+        "elapsed": 1783
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Rotation",
+        "elapsed": 1782
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Horizon",
+        "elapsed": 1782
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Surface",
+        "elapsed": 1782
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "World class",
+        "elapsed": 1799
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Stellar light",
+        "elapsed": 1784
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Star chart",
+        "elapsed": 1783
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "Flight plan",
+        "elapsed": 1782
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Approach",
+        "elapsed": 1780
+      }
+    ],
+    "errors": []
+  }
+]

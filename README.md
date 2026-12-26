@@ -1,17 +1,84 @@
 # Sakae motion editions
 
-[Sidera](http://127.0.0.1:4480/sidera/) · [Orbit motion lab](http://127.0.0.1:4480/sidera/lab/) · [Hadal](http://127.0.0.1:4480/hadal/) · [Dive motion lab](http://127.0.0.1:4480/hadal/lab/) · [Prism](http://127.0.0.1:4480/prism/) · [Print motion lab](http://127.0.0.1:4480/prism/lab/) · [Nightline](http://127.0.0.1:4480/line/) · [Rail motion lab](http://127.0.0.1:4480/line/lab/) · [Section library](http://127.0.0.1:4480/sections/) · [Pleat](http://127.0.0.1:4480/pleat/) · [Textile lab](http://127.0.0.1:4480/pleat/lab/) · [Relief](http://127.0.0.1:4480/relief/) · [Landscape lab](http://127.0.0.1:4480/relief/lab/) · [Kinoscope](http://127.0.0.1:4480/cinema/) · [3D motion lab](http://127.0.0.1:4480/cinema/lab/) · [Atlas](http://127.0.0.1:4480/atlas/) · [Composer](http://127.0.0.1:4480/motion/composer/) · [Original sites](http://127.0.0.1:4480/#sites) · [Original motion library](http://127.0.0.1:4480/motion/)
+[Florica](http://127.0.0.1:4480/florica/) · [Botanical motion lab](http://127.0.0.1:4480/florica/lab/) · [Sidera](http://127.0.0.1:4480/sidera/) · [Orbit motion lab](http://127.0.0.1:4480/sidera/lab/) · [Hadal](http://127.0.0.1:4480/hadal/) · [Dive motion lab](http://127.0.0.1:4480/hadal/lab/) · [Prism](http://127.0.0.1:4480/prism/) · [Print motion lab](http://127.0.0.1:4480/prism/lab/) · [Nightline](http://127.0.0.1:4480/line/) · [Rail motion lab](http://127.0.0.1:4480/line/lab/) · [Section library](http://127.0.0.1:4480/sections/) · [Pleat](http://127.0.0.1:4480/pleat/) · [Textile lab](http://127.0.0.1:4480/pleat/lab/) · [Relief](http://127.0.0.1:4480/relief/) · [Landscape lab](http://127.0.0.1:4480/relief/lab/) · [Kinoscope](http://127.0.0.1:4480/cinema/) · [3D motion lab](http://127.0.0.1:4480/cinema/lab/) · [Atlas](http://127.0.0.1:4480/atlas/) · [Composer](http://127.0.0.1:4480/motion/composer/) · [Original sites](http://127.0.0.1:4480/#sites) · [Original motion library](http://127.0.0.1:4480/motion/)
 
-| Counted item                                | Baseline at `ce165cc` |               Added |               Total | Multiple |
-| ------------------------------------------- | --------------------: | ------------------: | ------------------: | -------: |
-| Website configurations                      |        76,103,444,200 |   3,981,312,000,000 |   4,057,415,444,200 |   53.31× |
-| Section instances including closing screens |     1,669,376,629,936 |  95,551,488,000,000 |  97,220,864,629,936 |   58.24× |
-| Playable motion settings                    |     7,304,527,211,056 | 382,205,952,000,000 | 389,510,479,211,056 |   53.32× |
-| Transition settings                         |         4,870,806,440 |     254,803,968,000 |     259,674,774,440 |   53.31× |
+| Counted item                                | Baseline at `794b2d3` |                  Added |                  Total | Multiple |
+| ------------------------------------------- | --------------------: | ---------------------: | ---------------------: | -------: |
+| Website configurations                      |     4,057,415,444,200 |    429,981,696,000,000 |    434,039,111,444,200 |  106.97× |
+| Section instances including closing screens |    97,220,864,629,936 | 11,179,524,096,000,000 | 11,276,744,960,629,936 |  115.99× |
+| Playable motion settings                    |   389,510,479,211,056 | 41,278,242,816,000,000 | 41,667,753,295,211,056 |  106.97× |
+| Transition settings                         |       259,674,774,440 |     27,518,828,544,000 |     27,778,503,318,440 |  106.97× |
 
-The [build inventory](evidence/sidera-summary.json) compares the [previous eight collections](evidence/hadal-summary.json) with the current nine. These counts measure addressable combinations. They overlap because editions contain sections and use motion and transition settings. Designs share templates, artwork and code. Only a sample has been visually checked.
+The [build inventory](evidence/florica-summary.json) compares the [previous nine collections](evidence/sidera-summary.json) with the current ten. Counts measure combinations of URL and control settings. A website contains sections and uses motions and transitions, so the four rows overlap. Configurations share designs, layouts, rendering code and assets. Browser checks cover the gallery and a sample of the wider space.
 
-There are **225,370 physical edition pages** excluding directories and tools. The first 224,200 have individual HTML files. Pleat uses 210 pages with 10,000 configurations per page. Nightline, Prism, Hadal and Sidera use 240 pages apiece with 288,000, 9,600,000, 307,200,000 and 16,588,800,000 configurations per page respectively. JavaScript reads the controls from the URL.
+The build has **225,610 physical edition pages**, up from 225,370, excluding directories and tools. The first 224,200 have individual HTML files. Pleat has 210 pages and 10,000 configurations per page. Nightline, Prism, Hadal, Sidera and Florica have 240 pages each, with 288,000, 9,600,000, 307,200,000, 16,588,800,000 and 1,791,590,400,000 configurations per page respectively.
+
+## Florica
+
+Enter [Lisa’s garden](http://127.0.0.1:4480/florica/lisa/), choose a flower in the [studio](http://127.0.0.1:4480/florica/) or open [Zinora’s press](http://127.0.0.1:4480/florica/zinora/?ink=19&lean=19&garden=19&pollen=19&leaf=31&heart=53&wind=107&job=59&section=18). Scroll, swipe or use the arrow keys to move between 26 sections. Reduced motion switches scenes directly.
+
+Adjust the petal opening, lighting, orientation and ink density. Set the breeze, choose the instant for the print and toggle the gilt border. Add a dedication and signature. Save a 2400 × 1600 PNG and a JSON studio record with all 26 section links, motion IDs, transitions and settings for the print. The companion link switches flowers while keeping the eight URL selections. Local adjustments last for the visit. Flowers, gardens and commissions are fictional.
+
+![Botanical studies in all 24 flower families](evidence/florica-art.jpg)
+
+### Open Florica sections separately
+
+Each title opens that section alone. Each CSV lists 240 gallery examples with individual URLs, sequence keys, motion IDs and the outgoing transition where applicable. For any other configuration, choose the edition number and chapter in the [section library](http://127.0.0.1:4480/sections/?bank=florica) or use the [export commands](#export-individual-records).
+
+| Botanical study                                                                                                          | Print studio                                                                                                               |
+| ------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------- |
+| [01 Plate](http://127.0.0.1:4480/florica/lisa/?section=1) · [CSV](evidence/florica-sections/01-plate.csv)                | [14 Scale](http://127.0.0.1:4480/florica/lisa/?section=14) · [CSV](evidence/florica-sections/14-scale.csv)                 |
+| [02 Commission](http://127.0.0.1:4480/florica/lisa/?section=2) · [CSV](evidence/florica-sections/02-commission.csv)      | [15 Ink depth](http://127.0.0.1:4480/florica/lisa/?section=15) · [CSV](evidence/florica-sections/15-ink-depth.csv)         |
+| [03 Garden plan](http://127.0.0.1:4480/florica/lisa/?section=3) · [CSV](evidence/florica-sections/03-garden-plan.csv)    | [16 Breeze](http://127.0.0.1:4480/florica/lisa/?section=16) · [CSV](evidence/florica-sections/16-breeze.csv)               |
+| [04 Pigment](http://127.0.0.1:4480/florica/lisa/?section=4) · [CSV](evidence/florica-sections/04-pigment.csv)            | [17 Colour proof](http://127.0.0.1:4480/florica/lisa/?section=17) · [CSV](evidence/florica-sections/17-colour-proof.csv)   |
+| [05 Petal shape](http://127.0.0.1:4480/florica/lisa/?section=5) · [CSV](evidence/florica-sections/05-petal-shape.csv)    | [18 Press time](http://127.0.0.1:4480/florica/lisa/?section=18) · [CSV](evidence/florica-sections/18-press-time.csv)       |
+| [06 Veins](http://127.0.0.1:4480/florica/lisa/?section=6) · [CSV](evidence/florica-sections/06-veins.csv)                | [19 Dedication](http://127.0.0.1:4480/florica/lisa/?section=19) · [CSV](evidence/florica-sections/19-dedication.csv)       |
+| [07 Inclination](http://127.0.0.1:4480/florica/lisa/?section=7) · [CSV](evidence/florica-sections/07-inclination.csv)    | [20 Signature](http://127.0.0.1:4480/florica/lisa/?section=20) · [CSV](evidence/florica-sections/20-signature.csv)         |
+| [08 Opening](http://127.0.0.1:4480/florica/lisa/?section=8) · [CSV](evidence/florica-sections/08-opening.csv)            | [21 Proof sheet](http://127.0.0.1:4480/florica/lisa/?section=21) · [CSV](evidence/florica-sections/21-proof-sheet.csv)     |
+| [09 Foliage](http://127.0.0.1:4480/florica/lisa/?section=9) · [CSV](evidence/florica-sections/09-foliage.csv)            | [22 Art print](http://127.0.0.1:4480/florica/lisa/?section=22) · [CSV](evidence/florica-sections/22-art-print.csv)         |
+| [10 Flower heart](http://127.0.0.1:4480/florica/lisa/?section=10) · [CSV](evidence/florica-sections/10-flower-heart.csv) | [23 Studio record](http://127.0.0.1:4480/florica/lisa/?section=23) · [CSV](evidence/florica-sections/23-studio-record.csv) |
+| [11 Pollen](http://127.0.0.1:4480/florica/lisa/?section=11) · [CSV](evidence/florica-sections/11-pollen.csv)             | [24 Air study](http://127.0.0.1:4480/florica/lisa/?section=24) · [CSV](evidence/florica-sections/24-air-study.csv)         |
+| [12 Arrangement](http://127.0.0.1:4480/florica/lisa/?section=12) · [CSV](evidence/florica-sections/12-arrangement.csv)   | [25 Companion](http://127.0.0.1:4480/florica/lisa/?section=25) · [CSV](evidence/florica-sections/25-companion.csv)         |
+| [13 Lighting](http://127.0.0.1:4480/florica/lisa/?section=13) · [CSV](evidence/florica-sections/13-lighting.csv)         | [26 Colophon](http://127.0.0.1:4480/florica/lisa/?section=26) · [CSV](evidence/florica-sections/26-colophon.csv)           |
+
+![All 26 sections in isolation](evidence/florica-sections.jpg)
+
+### How the counts work
+
+- The 240 flower routes group ten named variants into each of 24 families. A URL selects one of 20 inks, 20 stem angles, 20 gardens, 20 pollen densities, 32 foliage settings, 54 flower centres, 108 breeze settings and 60 commissions.
+- Canvas draws overlapping petal paths, veins, translucent folds, spiral centres, stamens, leaves and dew. Nine wind patterns at twelve strengths affect the petals and drifting pollen. In the [motion lab](http://127.0.0.1:4480/florica/lab/), change distance, rotation, tempo and dew independently. The [address audit](evidence/florica-counts.json) checks all 5,120,000 five-field prefixes and 349,920 remaining suffixes independently. It also checks every chapter on three configurations per flower.
+- Each motion prefix fixes the family and seven visual controls. The variant, commission and chapter occupy 15,600 different slots among 57,600 camera and animation settings. The lab exposes the remaining slots. Large values use BigInt arithmetic. Motion IDs use decimal strings in JSON and URLs. Import long IDs as **text** when using spreadsheets.
+- Transitions combine 4,608,000 base settings with four independently controlled layers. Florica adds nine fan widths at twelve moving origins to the 55,296 combinations from Sidera. The [transition audit](evidence/florica-cuts.json) checks two-phase CSS signatures, compares layered results at 4,097 IDs, and samples 108 transitions in Chrome. Different signatures can look similar.
+
+### Playback checks
+
+Desktop Chrome visited every chapter in both directions using PageDown and PageUp. All 50 steps ended on one active canvas with the right selector. The median time was 1.781 seconds, including browser automation. The shared player now clamps chapter positions directly. Previously, dividing a position by 25 and multiplying back could leave an extra scene mounted at chapters 8 and 15.
+
+In the separate transition test, all 108 sampled pairs moved and their inline styles matched on return. Chrome screenshots showed small changes in 41 cases. The highest mean return error was 0.35% of the forward change. Frame hashes in both offscreen canvas tests matched on return for the sampled motions.
+
+### Reproduce the Florica checks
+
+Use the [build and preview instructions](#verify) and Chrome. With a development server on port 4494, run `node evidence/florica-art.mjs` to regenerate covers before building. Compare frames using `node evidence/florica-pixels.mjs` for [software rendering](evidence/florica-pixels.json) and `node evidence/florica-pixels.mjs --default` for [default rendering](evidence/florica-default.json).
+
+```sh
+node evidence/florica-counts.mjs
+node evidence/florica-routes.mjs
+node evidence/florica-return.mjs
+node evidence/florica-scroll.mjs
+node evidence/florica-scroll.mjs --shared
+node evidence/prism-sections.mjs --florica
+node evidence/prism-gallery.mjs --florica
+node evidence/prism-cuts.mjs --florica
+node evidence/prism-playback.mjs --florica
+node evidence/florica.mjs
+node evidence/sections-browser.mjs
+node evidence/sections-isolation.mjs
+node evidence/section-ranges.mjs
+node evidence/sections.mjs --audit
+node evidence/florica-summary.mjs
+```
+
+[All 50 forward and reverse steps](evidence/florica-scroll.json) · [190 steps on earlier collections](evidence/sections-scroll.json) · [Page titles](evidence/florica-routes.json) · [Gallery links](evidence/florica-gallery.json) · [Cover playback](evidence/florica-playback.json) · [High-ID screenshots](evidence/florica-return.json) · [Scroll and downloads](evidence/florica.json) · [Desktop and phone previews](evidence/florica.jpg) · [Mixed sequences](evidence/sections-browser.json) · [All collections by label](evidence/sections.csv)
 
 ## Sidera
 
@@ -196,27 +263,33 @@ Use the [build and preview commands](#verify) with Chrome installed. The browser
 
 [Choose a collection](http://127.0.0.1:4480/sections/), enter an edition number and select a section. Open the section alone or copy its URL or iframe. To mix collections, add sections to a sequence, move them with the arrows, then play, share or save the JSON. The player supports up to 64 entries. Each entry starts with its own defaults. Sequences use local storage when available. A recipient needs access to the same site origin.
 
-| Collection |  Website editions | Sections per edition | Individually addressable sections |
-| ---------- | ----------------: | -------------------: | --------------------------------: |
-| Originals  |               200 |                 5–10 |                             1,936 |
-| Atlas      |             4,000 |                   12 |                            48,000 |
-| Kinoscope  |            40,000 |                   12 |                           480,000 |
-| Relief     |           180,000 |                   13 |                         2,340,000 |
-| Pleat      |         2,100,000 |                   16 |                        33,600,000 |
-| Nightline  |        69,120,000 |                   18 |                     1,244,160,000 |
-| Prism      |     2,304,000,000 |                   20 |                    46,080,000,000 |
-| Hadal      |    73,728,000,000 |                   22 |                 1,622,016,000,000 |
-| Sidera     | 3,981,312,000,000 |                   24 |                95,551,488,000,000 |
+| Collection |    Website editions | Sections per edition | Individually addressable sections |
+| ---------- | ------------------: | -------------------: | --------------------------------: |
+| Originals  |                 200 |                 5–10 |                             1,936 |
+| Atlas      |               4,000 |                   12 |                            48,000 |
+| Kinoscope  |              40,000 |                   12 |                           480,000 |
+| Relief     |             180,000 |                   13 |                         2,340,000 |
+| Pleat      |           2,100,000 |                   16 |                        33,600,000 |
+| Nightline  |          69,120,000 |                   18 |                     1,244,160,000 |
+| Prism      |       2,304,000,000 |                   20 |                    46,080,000,000 |
+| Hadal      |      73,728,000,000 |                   22 |                 1,622,016,000,000 |
+| Sidera     |   3,981,312,000,000 |                   24 |                95,551,488,000,000 |
+| Florica    | 429,981,696,000,000 |                   26 |            11,179,524,096,000,000 |
 
-Each full site and each section has its own link. Append `section=1` through the number of chapters as a query parameter. Examples include [Casa Lume, Sea passage](http://127.0.0.1:4480/?section=3), [Vesper Ice, Light](http://127.0.0.1:4480/relief/000001-vesper-ice-first-light-location-scout/?section=3) and [Pleat, Colour](http://127.0.0.1:4480/pleat/dahlia/?ink=1&print=8&piece=6&section=4). To browse multiple sections together, try [this nine-collection sequence](http://127.0.0.1:4480/sections/?reel=8-3981311999999-23,7-73727999999-21,6-2303999999-19,5-0-0,0-0-0,1-0-2,2-0-3,3-0-2,4-0-2) and select Play.
+Each full site and each section has its own link. Append `section=1` through the number of chapters as a query parameter. Examples include [Casa Lume, Sea passage](http://127.0.0.1:4480/?section=3), [Vesper Ice, Light](http://127.0.0.1:4480/relief/000001-vesper-ice-first-light-location-scout/?section=3) and [Pleat, Colour](http://127.0.0.1:4480/pleat/dahlia/?ink=1&print=8&piece=6&section=4). To browse multiple sections together, try [this ten-collection sequence](http://127.0.0.1:4480/sections/?reel=9-429981695999999-25,8-3981311999999-23,7-73727999999-21,6-2303999999-19,5-0-0,0-0-0,1-0-2,2-0-3,3-0-2,4-0-2) and select Play.
 
 ![All sixteen Cinder sections](evidence/sections.jpg)
 
 ### Export individual records
 
+To select an individual section by position, use `--from-section` with a one-based integer from the [section ranges](evidence/section-ranges.json). The default is one section in this mode. Add `--limit` to continue in collection, edition and chapter order. This positional index describes this inventory. Use the URL or sequence key for saved selections.
+
 Use Node 26 at the repository root. These commands stream records from the same catalogs as the browser. The default limit is 100 rows. The CLI uses one-based edition and section numbers. Motion IDs, transition IDs and internal sequence keys are zero-based. The CSV and JSONL contain references. The iframe embeds need a running copy of the site. Set `--origin` to its HTTP or HTTPS origin for use outside localhost.
 
 ```sh
+node evidence/sections.mjs --from-section 11276744960629936
+node evidence/sections.mjs --from-section 97220864629937 --limit 26 --format csv
+node evidence/sections.mjs --bank florica --edition 429981696000000 --section 26
 node evidence/sections.mjs --bank sidera --edition 3981312000000 --section 24
 node evidence/sections.mjs --bank hadal --edition 73728000000 --section 22
 node evidence/sections.mjs --bank prism --edition 2304000000 --section 20
@@ -227,7 +300,7 @@ node evidence/sections.mjs --bank cinema --edition 4 --section 6 --format iframe
 node evidence/sections.mjs --audit
 ```
 
-Use `original`, `atlas`, `cinema`, `relief`, `pleat`, `line`, `prism`, `hadal` or `sidera` as the bank. The [per-label breakdown](evidence/sections.json) counts occurrences by the displayed chapter name within each collection. The same layout can carry different labels.
+Use `original`, `atlas`, `cinema`, `relief`, `pleat`, `line`, `prism`, `hadal`, `sidera` or `florica` as the bank. The [per-label breakdown](evidence/sections.json) counts occurrences by the displayed chapter name within each collection. The same layout can carry different labels.
 
 ## Pleat
 
@@ -238,7 +311,7 @@ Open [Cinder](http://127.0.0.1:4480/pleat/cinder/?ink=0&print=0&piece=0) or [Dah
 - `src/lib/pleat/collection.ts` combines 210 designs, 20 inks, 20 print patterns and 25 objects. Each of the 16 section types occurs 2,100,000 times. The individual section URLs point to those same instances and do not add to the count.
 - `silk.ts` maps a rectangular mesh to 21 surfaces and shades the cloth in WebGL 2. `renderer.ts` supplies the camera and light inputs and a simplified Canvas 2D fallback. Explore the [surface contact sheet](evidence/pleat-art.jpg).
 - `motion.ts` combines 21 forms × 20 prints × 20 deformations × 20 camera moves × 10 light positions × 10 pleat profiles × 8 rhythms. The transition controls combine 24 masks × 24 departures × 24 entrances × 10 letter motions. Use the [lab](http://127.0.0.1:4480/pleat/lab/) to scrub or share settings.
-- `Show.svelte` uses native scroll distance, controlled acceleration and braking, and a direct switch when reduced motion is enabled. `src/lib/sections.ts` maps the nine catalogs to the same section picker and export format.
+- `Show.svelte` uses native scroll distance, controlled acceleration and braking, and a direct switch when reduced motion is enabled. `src/lib/sections.ts` maps the ten catalogs to the same section picker and export format.
 
 ### Reproduce the checks
 

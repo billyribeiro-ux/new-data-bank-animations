@@ -1,0 +1,112 @@
+{
+  "method": "Read all gallery section CSVs. Follow each link via internal navigation in Chrome at 960 × 600 with reduced motion. Require the expected URL, edition ID, active section, label, one isolated panel, no player navigation or scroll offset and an opaque canvas sample.",
+  "browser": "159.0.8154.113",
+  "checked": 6240,
+  "results": [
+    {
+      "file": "01-plate.csv",
+      "count": 240
+    },
+    {
+      "file": "02-commission.csv",
+      "count": 240
+    },
+    {
+      "file": "03-garden-plan.csv",
+      "count": 240
+    },
+    {
+      "file": "04-pigment.csv",
+      "count": 240
+    },
+    {
+      "file": "05-petal-shape.csv",
+      "count": 240
+    },
+    {
+      "file": "06-veins.csv",
+      "count": 240
+    },
+    {
+      "file": "07-inclination.csv",
+      "count": 240
+    },
+    {
+      "file": "08-opening.csv",
+      "count": 240
+    },
+    {
+      "file": "09-foliage.csv",
+      "count": 240
+    },
+    {
+      "file": "10-flower-heart.csv",
+      "count": 240
+    },
+    {
+      "file": "11-pollen.csv",
+      "count": 240
+    },
+    {
+      "file": "12-arrangement.csv",
+      "count": 240
+    },
+    {
+      "file": "13-lighting.csv",
+      "count": 240
+    },
+    {
+      "file": "14-scale.csv",
+      "count": 240
+    },
+    {
+      "file": "15-ink-depth.csv",
+      "count": 240
+    },
+    {
+      "file": "16-breeze.csv",
+      "count": 240
+    },
+    {
+      "file": "17-colour-proof.csv",
+      "count": 240
+    },
+    {
+      "file": "18-press-time.csv",
+      "count": 240
+    },
+    {
+      "file": "19-dedication.csv",
+      "count": 240
+    },
+    {
+      "file": "20-signature.csv",
+      "count": 240
+    },
+    {
+      "file": "21-proof-sheet.csv",
+      "count": 240
+    },
+    {
+      "file": "22-art-print.csv",
+      "count": 240
+    },
+    {
+      "file": "23-studio-record.csv",
+      "count": 240
+    },
+    {
+      "file": "24-air-study.csv",
+      "count": 240
+    },
+    {
+      "file": "25-companion.csv",
+      "count": 240
+    },
+    {
+      "file": "26-colophon.csv",
+      "count": 240
+    }
+  ],
+  "errors": []
+}

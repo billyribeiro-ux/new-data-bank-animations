@@ -1,0 +1,94 @@
+{
+  "checks": {
+    "normalSpeedSteps": 50,
+    "normalSpeedLegacySteps": 190,
+    "medianStepMs": 1781,
+    "distinctFlowerHTML": 240,
+    "distinctCoverFiles": 240,
+    "labelsAcrossCollections": 1543,
+    "firstCanvasReadErrorRatio": 0,
+    "maxLabScreenshotReturnRatio": 0.00027057417015315935,
+    "sampledMotionPairs": 4096,
+    "pageTitleChecks": 442,
+    "originalPelagicSections": 5,
+    "gallerySectionURLs": 6240,
+    "coverPlayback": 720,
+    "workflowSectionVisits": 8424,
+    "downloads": 144,
+    "isolationVisits": 960,
+    "transitionSamples": 108,
+    "nonIdenticalReturns": 41,
+    "maxReturnRatio": 0.0034790395148132478
+  },
+  "baseline": "794b2d3e61447a5523c28d5ea05faf97800adcbf",
+  "method": "Compare the verified Sidera baseline with Florica's factorized catalog audit. Check each distinct physical edition page in build exists and is nonempty. Compare every Florica, Sidera, Hadal, Prism, Nightline and Pleat page with prerendered HTML byte for byte. Counts exclude tools and directories. Section instances belong to editions. Motion and transition counts are control combinations. Counts above the safe integer limit use exact decimal strings.",
+  "totals": {
+    "editions": {
+      "previous": 4057415444200,
+      "added": 429981696000000,
+      "total": 434039111444200,
+      "multiple": 106.9743
+    },
+    "sections": {
+      "previous": 97220864629936,
+      "added": "11179524096000000",
+      "total": "11276744960629936",
+      "multiple": 115.991
+    },
+    "motionSettings": {
+      "previous": 389510479211056,
+      "added": "41278242816000000",
+      "total": "41667753295211056",
+      "multiple": 106.9747
+    },
+    "transitionSettings": {
+      "previous": 259674774440,
+      "added": 27518828544000,
+      "total": 27778503318440,
+      "multiple": 106.9742
+    }
+  },
+  "physicalPages": 225610,
+  "counts": [
+    {
+      "collection": "Pleat",
+      "pages": 210
+    },
+    {
+      "collection": "Relief",
+      "pages": 180000
+    },
+    {
+      "collection": "Kinoscope",
+      "pages": 40000
+    },
+    {
+      "collection": "Atlas",
+      "pages": 4000
+    },
+    {
+      "collection": "Originals",
+      "pages": 200
+    },
+    {
+      "collection": "Nightline",
+      "pages": 240
+    },
+    {
+      "collection": "Prism",
+      "pages": 240
+    },
+    {
+      "collection": "Hadal",
+      "pages": 240
+    },
+    {
+      "collection": "Sidera",
+      "pages": 240
+    },
+    {
+      "collection": "Florica",
+      "pages": 240
+    }
+  ]
+}

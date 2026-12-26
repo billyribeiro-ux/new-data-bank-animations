@@ -1,9 +1,9 @@
 {
   "source": "build",
-  "method": "Group by displayed label within each collection and inspect each physical edition path. For fixed-label Pleat, Nightline, Prism, Hadal and Sidera, check the first and last configuration of each path and weight by the number of query configurations. Excludes tools and indexes.",
-  "staticPages": 225370,
-  "editions": 4057415444200,
-  "sections": 97220864629936,
+  "method": "Group by displayed label within each collection and inspect each physical edition path. For fixed-label Pleat, Nightline, Prism, Hadal, Sidera and Florica, check the first and last configuration of each path and weight by the number of query configurations. Excludes tools and indexes. Totals beyond safe integers use decimal strings.",
+  "staticPages": 225610,
+  "editions": 434039111444200,
+  "sections": "11276744960629936",
   "results": [
     {
       "collection": "Pleat",
@@ -1592,6 +1592,40 @@
         "Observatory print": 3981312000000,
         "Mission export": 3981312000000,
         "Return": 3981312000000
+      }
+    },
+    {
+      "collection": "Florica",
+      "staticPages": 240,
+      "editions": 429981696000000,
+      "sections": "11179524096000000",
+      "byLabel": {
+        "Plate": 429981696000000,
+        "Commission": 429981696000000,
+        "Garden plan": 429981696000000,
+        "Pigment": 429981696000000,
+        "Petal shape": 429981696000000,
+        "Veins": 429981696000000,
+        "Inclination": 429981696000000,
+        "Opening": 429981696000000,
+        "Foliage": 429981696000000,
+        "Flower heart": 429981696000000,
+        "Pollen": 429981696000000,
+        "Arrangement": 429981696000000,
+        "Lighting": 429981696000000,
+        "Scale": 429981696000000,
+        "Ink depth": 429981696000000,
+        "Breeze": 429981696000000,
+        "Colour proof": 429981696000000,
+        "Press time": 429981696000000,
+        "Dedication": 429981696000000,
+        "Signature": 429981696000000,
+        "Proof sheet": 429981696000000,
+        "Art print": 429981696000000,
+        "Studio record": 429981696000000,
+        "Air study": 429981696000000,
+        "Companion": 429981696000000,
+        "Colophon": 429981696000000
       }
     }
   ]

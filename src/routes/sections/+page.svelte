@@ -16,7 +16,7 @@
   const book = $derived(source(bank, id)),
     choice = $derived(entry(bank, id, s)),
     current = $derived(playing >= 0 ? items[playing] : choice);
-  const fmt = (n: number) => n.toLocaleString("en-US");
+  const fmt = (n: number | bigint) => n.toLocaleString("en-US");
   const storage = "sakae:sections:v1";
   const list = $derived(items.map((a) => a.key).join(","));
   function update() {
@@ -160,9 +160,9 @@
 <main class={{ playing: playing >= 0 }}>
   {#if playing < 0}
     <div class="mast">
-      <a href="/hadal/">Hadal ↗</a><a href="/sidera/">✴ Sidera</a><small>
-        {fmt(total)} section instances
-      </small><a href="/#sites">All sites ↗</a>
+      <a href="/hadal/">Hadal ↗</a><a href="/sidera/">✴ Sidera</a><a href="/florica/">
+        ✽ Florica
+      </a><small>{fmt(total)} section instances</small><a href="/#sites">All sites ↗</a>
     </div>
     <h1>Section library</h1>
     <div class="layout">

@@ -17,6 +17,8 @@ const prism = await import("../src/lib/prism/motion.ts");
 const { perWork } = await import("../src/lib/prism/catalog.ts");
 const { perCity } = await import("../src/lib/line/atlas.ts");
 const { perDesign } = await import("../src/lib/pleat/collection.ts");
+const florica = await import("../src/lib/florica/motion.ts");
+const { perWork: perFlower } = await import("../src/lib/florica/catalog.ts");
 const sidera = await import("../src/lib/sidera/motion.ts");
 const { perWork: perWorld } = await import("../src/lib/sidera/catalog.ts");
 const hadal = await import("../src/lib/hadal/motion.ts");
@@ -25,6 +27,7 @@ hooks.deregister();
 const { values: o } = parseArgs({
   options: {
     bank: { type: "string" },
+    "from-section": { type: "string" },
     edition: { type: "string" },
     section: { type: "string" },
     limit: { type: "string" },
@@ -34,7 +37,17 @@ const { values: o } = parseArgs({
     origin: { type: "string", default: "http://127.0.0.1:4480" },
   },
 });
-const limit = Number(o.limit ?? 100);
+// Jump directly to a one-based position in the whole inventory. Only Originals
+// has variable chapter counts, and that collection has just 200 routes.
+const from = o["from-section"];
+let skip = 0n;
+if (from !== undefined) {
+  if (o.audit || o.bank !== undefined || o.edition !== undefined || o.section !== undefined)
+    throw Error("Use --from-section without edition, bank, section or audit filters");
+  if (!/^[1-9]\d{0,16}$/.test(from)) throw Error("Expected a positive whole section number");
+  skip = BigInt(from) - 1n;
+}
+const limit = Number(o.limit ?? (from === undefined ? 100 : 1));
 for (const value of [o.edition, o.section, limit])
   if (value !== undefined && (!Number.isSafeInteger(Number(value)) || Number(value) < 1))
     throw Error("Use positive, one-based numbers");
@@ -60,6 +73,7 @@ function row(item) {
     );
   if (o.format === "csv") {
     const keys = [
+      ...(from === undefined ? [] : ["sectionId"]),
       "bank",
       "edition",
       "title",
@@ -78,19 +92,36 @@ const results = [];
 const examples = ["Collection,Section label,Instances,Example edition,Section number,Example URL"];
 for (const [i, b] of banks.entries()) {
   if (!o.audit && o.bank && o.bank !== b.key) continue;
+  if (skip >= BigInt(b.sections)) {
+    skip -= BigInt(b.sections);
+    continue;
+  }
+  let start = o.edition && !o.audit ? Number(o.edition) - 1 : 0;
+  if (skip && b.size) {
+    start = Number(skip / BigInt(b.size));
+    skip %= BigInt(b.size);
+  } else if (skip) {
+    while (skip >= BigInt(source(i, start).labels.length))
+      skip -= BigInt(source(i, start++).labels.length);
+  }
   const first = new Map(),
     types = new Map(),
     paths = new Set();
-  let count = 0,
+  let count = 0n,
     editions = 0;
   // These collections share constant labels across all configurations of a path.
   const batch = o.audit
-    ? ({ line: perCity, prism: perWork, sidera: perWorld, hadal: perDive, pleat: perDesign }[
-        b.key
-      ] ?? 1)
+    ? ({
+        line: perCity,
+        prism: perWork,
+        florica: perFlower,
+        sidera: perWorld,
+        hadal: perDive,
+        pleat: perDesign,
+      }[b.key] ?? 1)
     : 1;
   if (!o.audit && b.size && Number(o.section) > b.size) continue;
-  for (let id = o.edition && !o.audit ? Number(o.edition) - 1 : 0; id < b.count; id += batch) {
+  for (let id = start; id < b.count; id += batch) {
     const book = source(i, id);
     if (o.audit) {
       if (batch > 1) {
@@ -110,18 +141,21 @@ for (const [i, b] of banks.entries()) {
       }
     }
     editions += batch;
-    for (let j = 0; j < book.labels.length; j++) {
+    const firstChapter = Number(skip);
+    skip = 0n;
+    for (let j = firstChapter; j < book.labels.length; j++) {
       if (o.audit) {
         const label = book.labels[j];
         if (!label) throw Error(book.url);
         if (!types.has(label)) first.set(label, [id + 1, j + 1, origin + entry(i, id, j).url]);
         types.set(label, (types.get(label) ?? 0) + batch);
-        count += batch;
+        count += BigInt(batch);
         continue;
       }
       if (o.section && Number(o.section) !== j + 1) continue;
       const item = entry(i, id, j);
       const data = {
+        ...(from === undefined ? {} : { sectionId: String(BigInt(from) + BigInt(rows)) }),
         bank: b.key,
         edition: id + 1,
         title: item.edition,
@@ -129,17 +163,19 @@ for (const [i, b] of banks.entries()) {
         label: item.name,
         url: origin + item.url,
       };
-      if (i === 0 || ["line", "prism", "hadal", "sidera"].includes(b.key)) {
+      if (i === 0 || ["line", "prism", "hadal", "sidera", "florica"].includes(b.key)) {
         const motion =
-          b.key === "sidera"
-            ? sidera
-            : b.key === "hadal"
-              ? hadal
-              : b.key === "prism"
-                ? prism
-                : b.key === "line"
-                  ? line
-                  : { shot, cut };
+          b.key === "florica"
+            ? florica
+            : b.key === "sidera"
+              ? sidera
+              : b.key === "hadal"
+                ? hadal
+                : b.key === "prism"
+                  ? prism
+                  : b.key === "line"
+                    ? line
+                    : { shot, cut };
         data.motion = motion.shot(id, j);
         data.nextTransition = j === book.labels.length - 1 ? null : motion.cut(id, j);
       }
@@ -150,10 +186,14 @@ for (const [i, b] of banks.entries()) {
   }
   if (o.audit) {
     if (
-      count !== b.sections ||
+      count !== BigInt(b.sections) ||
       editions !== b.count ||
       paths.size !==
-        (i === 0 ? 210 : ["line", "prism", "hadal", "sidera"].includes(b.key) ? 240 : b.count)
+        (i === 0
+          ? 210
+          : ["line", "prism", "hadal", "sidera", "florica"].includes(b.key)
+            ? 240
+            : b.count)
     )
       throw Error(b.name);
     for (const [label, count] of types)
@@ -162,7 +202,7 @@ for (const [i, b] of banks.entries()) {
       collection: b.name,
       staticPages: paths.size,
       editions,
-      sections: count,
+      sections: count > BigInt(Number.MAX_SAFE_INTEGER) ? String(count) : Number(count),
       byLabel: Object.fromEntries(types),
     });
   } else if (rows >= limit) break;
@@ -171,10 +211,10 @@ if (o.audit) {
   const report = {
     source: o.prerendered ? "SvelteKit prerendered pages" : "build",
     method:
-      "Group by displayed label within each collection and inspect each physical edition path. For fixed-label Pleat, Nightline, Prism, Hadal and Sidera, check the first and last configuration of each path and weight by the number of query configurations. Excludes tools and indexes.",
+      "Group by displayed label within each collection and inspect each physical edition path. For fixed-label Pleat, Nightline, Prism, Hadal, Sidera and Florica, check the first and last configuration of each path and weight by the number of query configurations. Excludes tools and indexes. Totals beyond safe integers use decimal strings.",
     staticPages: results.reduce((a, b) => a + b.staticPages, 0),
     editions: results.reduce((a, b) => a + b.editions, 0),
-    sections: results.reduce((a, b) => a + b.sections, 0),
+    sections: String(results.reduce((a, b) => a + BigInt(b.sections), 0n)),
     results,
   };
   fs.writeFileSync("evidence/sections.csv", examples.join("\n") + "\n");

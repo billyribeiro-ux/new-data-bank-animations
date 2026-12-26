@@ -1,0 +1,64 @@
+{
+  "method": "Default Canvas 2D RGB hashes at 256 × 160 for two animation times and a repeat of the first. Report the first cold canvas round trip separately. For subsequent frames record any differing channels and require summed absolute error below 1% of forward motion. Each control varied on its own, all 24 × 20 family and ink combinations with other controls fixed, plus 4096 distributed IDs including the maximum. Also repeat 20 times each of the maximum ID and the first odd ID above 2^53.",
+  "browser": "159.0.8154.113",
+  "report": {
+    "firstReadback": null,
+    "controls": [
+      {
+        "options": 24,
+        "distinct": 24
+      },
+      {
+        "options": 20,
+        "distinct": 20
+      },
+      {
+        "options": 20,
+        "distinct": 20
+      },
+      {
+        "options": 20,
+        "distinct": 20
+      },
+      {
+        "options": 20,
+        "distinct": 20
+      },
+      {
+        "options": 32,
+        "distinct": 32
+      },
+      {
+        "options": 54,
+        "distinct": 54
+      },
+      {
+        "options": 108,
+        "distinct": 108
+      },
+      {
+        "options": 20,
+        "distinct": 20
+      },
+      {
+        "options": 16,
+        "distinct": 16
+      },
+      {
+        "options": 15,
+        "distinct": 15
+      },
+      {
+        "options": 12,
+        "distinct": 12
+      }
+    ],
+    "familyInkPairs": 480,
+    "distributed": 4096,
+    "stationary": 0,
+    "reverse": 0,
+    "differences": [],
+    "blank": 0
+  },
+  "errors": []
+}

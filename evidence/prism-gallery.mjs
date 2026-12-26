@@ -1,17 +1,22 @@
 import { chromium } from "playwright-core";
 import fs from "node:fs";
 import assert from "node:assert/strict";
-const bank = process.argv.includes("--sidera")
-  ? "sidera"
-  : process.argv.includes("--hadal")
-    ? "hadal"
-    : "prism";
+const bank = process.argv.includes("--florica")
+  ? "florica"
+  : process.argv.includes("--sidera")
+    ? "sidera"
+    : process.argv.includes("--hadal")
+      ? "hadal"
+      : "prism";
 const dir = "evidence/" + bank + "-sections/";
 const files = fs
   .readdirSync(dir)
   .filter((f) => f.endsWith(".csv"))
   .sort();
-assert.equal(files.length, bank === "prism" ? 20 : bank === "sidera" ? 24 : 22);
+assert.equal(
+  files.length,
+  bank === "prism" ? 20 : bank === "florica" ? 26 : bank === "sidera" ? 24 : 22,
+);
 const browser = await chromium.launch({ channel: "chrome" });
 const errors = [];
 try {

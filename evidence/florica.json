@@ -1,0 +1,473 @@
+{
+  "browser": "159.0.8154.113",
+  "method": "Live Chrome at three simulated sizes. 108 editions per size covering all options in the gallery. Check text bounds and choices, download JSON and PNG (2400 × 1600) for all 24 families. Restore highest lab IDs. Reduced motion for the workflow. Separate real-time wheel and simulated touch tests.",
+  "views": [
+    {
+      "width": 768,
+      "height": 1024,
+      "checks": 2808,
+      "downloads": 48,
+      "examples": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "checks": 2808,
+      "downloads": 48,
+      "examples": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "checks": 2808,
+      "downloads": 48,
+      "examples": []
+    }
+  ],
+  "proofs": [
+    {
+      "href": "/florica/lisa/?ink=0&lean=0&garden=0&pollen=0&leaf=0&heart=0&wind=0&job=0",
+      "title": "Lisa · Arcade · 1 — Florica"
+    },
+    {
+      "href": "/florica/maren/?ink=7&lean=13&garden=9&pollen=3&leaf=1&heart=1&wind=1&job=1",
+      "title": "Maren · Brook · 20394827215982 — Florica"
+    },
+    {
+      "href": "/florica/siris/?ink=14&lean=6&garden=18&pollen=6&leaf=2&heart=2&wind=2&job=2",
+      "title": "Siris · Bank · 40700074911963 — Florica"
+    },
+    {
+      "href": "/florica/talum/?ink=1&lean=19&garden=7&pollen=9&leaf=3&heart=3&wind=3&job=3",
+      "title": "Talum · Maze · 59298832751944 — Florica"
+    },
+    {
+      "href": "/florica/ivrea/?ink=8&lean=12&garden=16&pollen=12&leaf=4&heart=4&wind=4&job=4",
+      "title": "Ivrea · Court · 79604080447925 — Florica"
+    },
+    {
+      "href": "/florica/solara/?ink=15&lean=5&garden=5&pollen=15&leaf=5&heart=5&wind=5&job=5",
+      "title": "Solara · Pond · 99904849167906 — Florica"
+    },
+    {
+      "href": "/florica/florine/?ink=2&lean=18&garden=14&pollen=18&leaf=6&heart=6&wind=6&job=6",
+      "title": "Florine · Cliff · 118508085983887 — Florica"
+    },
+    {
+      "href": "/florica/lumetta/?ink=9&lean=11&garden=3&pollen=1&leaf=7&heart=7&wind=7&job=7",
+      "title": "Lumetta · Hill · 138808630755068 — Florica"
+    },
+    {
+      "href": "/florica/rivelle/?ink=16&lean=4&garden=12&pollen=4&leaf=8&heart=8&wind=8&job=8",
+      "title": "Rivelle · Gate · 159113878451049 — Florica"
+    },
+    {
+      "href": "/florica/myrora/?ink=3&lean=17&garden=1&pollen=7&leaf=9&heart=9&wind=9&job=9",
+      "title": "Myrora · Pool · 177712636291030 — Florica"
+    },
+    {
+      "href": "/florica/mela/?ink=10&lean=10&garden=10&pollen=10&leaf=10&heart=10&wind=10&job=10",
+      "title": "Mela · Meadow · 180101979987011 — Florica"
+    },
+    {
+      "href": "/florica/elven/?ink=17&lean=3&garden=19&pollen=13&leaf=11&heart=11&wind=11&job=11",
+      "title": "Elven · Isle · 200407227682992 — Florica"
+    },
+    {
+      "href": "/florica/dovis/?ink=4&lean=16&garden=8&pollen=16&leaf=12&heart=12&wind=12&job=12",
+      "title": "Dovis · Orchard · 219005985522973 — Florica"
+    },
+    {
+      "href": "/florica/cerum/?ink=11&lean=9&garden=17&pollen=19&leaf=13&heart=13&wind=13&job=13",
+      "title": "Cerum · Folly · 239311233218954 — Florica"
+    },
+    {
+      "href": "/florica/rosea/?ink=18&lean=2&garden=6&pollen=2&leaf=14&heart=14&wind=14&job=14",
+      "title": "Rosea · Glade · 259611777990135 — Florica"
+    },
+    {
+      "href": "/florica/valara/?ink=5&lean=15&garden=15&pollen=5&leaf=15&heart=15&wind=15&job=15",
+      "title": "Valara · Dell · 278215014806116 — Florica"
+    },
+    {
+      "href": "/florica/saline/?ink=12&lean=8&garden=4&pollen=8&leaf=16&heart=16&wind=16&job=16",
+      "title": "Saline · Terrace · 298515783526097 — Florica"
+    },
+    {
+      "href": "/florica/beletta/?ink=19&lean=1&garden=13&pollen=11&leaf=17&heart=17&wind=17&job=17",
+      "title": "Beletta · Cabin · 318821031222078 — Florica"
+    },
+    {
+      "href": "/florica/cyrelle/?ink=6&lean=14&garden=2&pollen=14&leaf=18&heart=18&wind=18&job=18",
+      "title": "Cyrelle · Grove · 337419789062059 — Florica"
+    },
+    {
+      "href": "/florica/aldora/?ink=13&lean=7&garden=11&pollen=17&leaf=19&heart=19&wind=19&job=19",
+      "title": "Aldora · Grotto · 357725036758040 — Florica"
+    },
+    {
+      "href": "/florica/nera/?ink=0&lean=0&garden=0&pollen=0&leaf=20&heart=20&wind=20&job=20",
+      "title": "Nera · Arcade · 358318087129221 — Florica"
+    },
+    {
+      "href": "/florica/jasen/?ink=7&lean=13&garden=9&pollen=3&leaf=21&heart=21&wind=21&job=21",
+      "title": "Jasen · Brook · 378712914345202 — Florica"
+    },
+    {
+      "href": "/florica/coris/?ink=14&lean=6&garden=18&pollen=6&leaf=22&heart=22&wind=22&job=22",
+      "title": "Coris · Bank · 399018162041183 — Florica"
+    },
+    {
+      "href": "/florica/zinum/?ink=1&lean=19&garden=7&pollen=9&leaf=23&heart=23&wind=23&job=23",
+      "title": "Zinum · Maze · 417616919881164 — Florica"
+    },
+    {
+      "href": "/florica/lisen/?ink=8&lean=12&garden=16&pollen=12&leaf=24&heart=24&wind=24&job=24",
+      "title": "Lisen · Court · 2565700377145 — Florica"
+    },
+    {
+      "href": "/florica/maris/?ink=15&lean=5&garden=5&pollen=15&leaf=25&heart=25&wind=25&job=25",
+      "title": "Maris · Pond · 22866469097126 — Florica"
+    },
+    {
+      "href": "/florica/sirum/?ink=2&lean=18&garden=14&pollen=18&leaf=26&heart=26&wind=26&job=26",
+      "title": "Sirum · Cliff · 41469705913107 — Florica"
+    },
+    {
+      "href": "/florica/talea/?ink=9&lean=11&garden=3&pollen=1&leaf=27&heart=27&wind=27&job=27",
+      "title": "Talea · Hill · 61770250684288 — Florica"
+    },
+    {
+      "href": "/florica/ivrara/?ink=16&lean=4&garden=12&pollen=4&leaf=28&heart=28&wind=28&job=28",
+      "title": "Ivrara · Gate · 82075498380269 — Florica"
+    },
+    {
+      "href": "/florica/soline/?ink=3&lean=17&garden=1&pollen=7&leaf=29&heart=29&wind=29&job=29",
+      "title": "Soline · Pool · 100674256220250 — Florica"
+    },
+    {
+      "href": "/florica/floretta/?ink=10&lean=10&garden=10&pollen=10&leaf=30&heart=30&wind=30&job=30",
+      "title": "Floretta · Meadow · 120979503916231 — Florica"
+    },
+    {
+      "href": "/florica/lumelle/?ink=17&lean=3&garden=19&pollen=13&leaf=31&heart=31&wind=31&job=31",
+      "title": "Lumelle · Isle · 141284751612212 — Florica"
+    },
+    {
+      "href": "/florica/rivora/?ink=4&lean=16&garden=8&pollen=16&leaf=0&heart=32&wind=32&job=32",
+      "title": "Rivora · Orchard · 159883498254753 — Florica"
+    },
+    {
+      "href": "/florica/myra/?ink=11&lean=9&garden=17&pollen=19&leaf=1&heart=33&wind=33&job=33",
+      "title": "Myra · Folly · 162272841950734 — Florica"
+    },
+    {
+      "href": "/florica/melen/?ink=18&lean=2&garden=6&pollen=2&leaf=2&heart=34&wind=34&job=34",
+      "title": "Melen · Glade · 182573386721915 — Florica"
+    },
+    {
+      "href": "/florica/elvis/?ink=5&lean=15&garden=15&pollen=5&leaf=3&heart=35&wind=35&job=35",
+      "title": "Elvis · Dell · 201176623537896 — Florica"
+    },
+    {
+      "href": "/florica/dovum/?ink=12&lean=8&garden=4&pollen=8&leaf=4&heart=36&wind=36&job=36",
+      "title": "Dovum · Terrace · 221477392257877 — Florica"
+    },
+    {
+      "href": "/florica/cerea/?ink=19&lean=1&garden=13&pollen=11&leaf=5&heart=37&wind=37&job=37",
+      "title": "Cerea · Cabin · 241782639953858 — Florica"
+    },
+    {
+      "href": "/florica/rosara/?ink=6&lean=14&garden=2&pollen=14&leaf=6&heart=38&wind=38&job=38",
+      "title": "Rosara · Grove · 260381397793839 — Florica"
+    },
+    {
+      "href": "/florica/valine/?ink=13&lean=7&garden=11&pollen=17&leaf=7&heart=39&wind=39&job=39",
+      "title": "Valine · Grotto · 280686645489820 — Florica"
+    },
+    {
+      "href": "/florica/saletta/?ink=0&lean=0&garden=0&pollen=0&leaf=8&heart=40&wind=40&job=40",
+      "title": "Saletta · Arcade · 299195599861001 — Florica"
+    },
+    {
+      "href": "/florica/belelle/?ink=7&lean=13&garden=9&pollen=3&leaf=9&heart=41&wind=41&job=41",
+      "title": "Belelle · Brook · 319590427076982 — Florica"
+    },
+    {
+      "href": "/florica/cyrora/?ink=14&lean=6&garden=18&pollen=6&leaf=10&heart=42&wind=42&job=42",
+      "title": "Cyrora · Bank · 339895674772963 — Florica"
+    },
+    {
+      "href": "/florica/alda/?ink=1&lean=19&garden=7&pollen=9&leaf=11&heart=43&wind=43&job=43",
+      "title": "Alda · Maze · 340578528612944 — Florica"
+    },
+    {
+      "href": "/florica/neren/?ink=8&lean=12&garden=16&pollen=12&leaf=12&heart=44&wind=44&job=44",
+      "title": "Neren · Court · 360883776308925 — Florica"
+    },
+    {
+      "href": "/florica/jasis/?ink=15&lean=5&garden=5&pollen=15&leaf=13&heart=45&wind=45&job=45",
+      "title": "Jasis · Pond · 381184545028906 — Florica"
+    },
+    {
+      "href": "/florica/corum/?ink=2&lean=18&garden=14&pollen=18&leaf=14&heart=46&wind=46&job=46",
+      "title": "Corum · Cliff · 399787781844887 — Florica"
+    },
+    {
+      "href": "/florica/zinea/?ink=9&lean=11&garden=3&pollen=1&leaf=15&heart=47&wind=47&job=47",
+      "title": "Zinea · Hill · 420088326616068 — Florica"
+    },
+    {
+      "href": "/florica/lisis/?ink=16&lean=4&garden=12&pollen=4&leaf=16&heart=48&wind=48&job=48",
+      "title": "Lisis · Gate · 5037107112049 — Florica"
+    },
+    {
+      "href": "/florica/marum/?ink=3&lean=17&garden=1&pollen=7&leaf=17&heart=49&wind=49&job=49",
+      "title": "Marum · Pool · 23635864952030 — Florica"
+    },
+    {
+      "href": "/florica/sirea/?ink=10&lean=10&garden=10&pollen=10&leaf=18&heart=50&wind=50&job=50",
+      "title": "Sirea · Meadow · 43941112648011 — Florica"
+    },
+    {
+      "href": "/florica/talara/?ink=17&lean=3&garden=19&pollen=13&leaf=19&heart=51&wind=51&job=51",
+      "title": "Talara · Isle · 64246360343992 — Florica"
+    },
+    {
+      "href": "/florica/ivrine/?ink=4&lean=16&garden=8&pollen=16&leaf=20&heart=52&wind=52&job=52",
+      "title": "Ivrine · Orchard · 82845118183973 — Florica"
+    },
+    {
+      "href": "/florica/soletta/?ink=11&lean=9&garden=17&pollen=19&leaf=21&heart=53&wind=53&job=53",
+      "title": "Soletta · Folly · 103150365879954 — Florica"
+    },
+    {
+      "href": "/florica/florelle/?ink=18&lean=2&garden=6&pollen=2&leaf=22&heart=0&wind=54&job=54",
+      "title": "Florelle · Glade · 123450910301215 — Florica"
+    },
+    {
+      "href": "/florica/lumora/?ink=5&lean=15&garden=15&pollen=5&leaf=23&heart=1&wind=55&job=55",
+      "title": "Lumora · Dell · 142054147117196 — Florica"
+    },
+    {
+      "href": "/florica/riva/?ink=12&lean=8&garden=4&pollen=8&leaf=24&heart=2&wind=56&job=56",
+      "title": "Riva · Terrace · 144439011837177 — Florica"
+    },
+    {
+      "href": "/florica/myren/?ink=19&lean=1&garden=13&pollen=11&leaf=25&heart=3&wind=57&job=57",
+      "title": "Myren · Cabin · 164744259533158 — Florica"
+    },
+    {
+      "href": "/florica/melis/?ink=6&lean=14&garden=2&pollen=14&leaf=26&heart=4&wind=58&job=58",
+      "title": "Melis · Grove · 183343017373139 — Florica"
+    },
+    {
+      "href": "/florica/elvum/?ink=13&lean=7&garden=11&pollen=17&leaf=27&heart=5&wind=59&job=59",
+      "title": "Elvum · Grotto · 203648265069120 — Florica"
+    },
+    {
+      "href": "/florica/dovea/?ink=0&lean=0&garden=0&pollen=0&leaf=28&heart=6&wind=60&job=0",
+      "title": "Dovea · Arcade · 222157219440241 — Florica"
+    },
+    {
+      "href": "/florica/cerara/?ink=7&lean=13&garden=9&pollen=3&leaf=29&heart=7&wind=61&job=1",
+      "title": "Cerara · Brook · 242552046656222 — Florica"
+    },
+    {
+      "href": "/florica/rosine/?ink=14&lean=6&garden=18&pollen=6&leaf=30&heart=8&wind=62&job=2",
+      "title": "Rosine · Bank · 262857294352203 — Florica"
+    },
+    {
+      "href": "/florica/valetta/?ink=1&lean=19&garden=7&pollen=9&leaf=31&heart=9&wind=63&job=3",
+      "title": "Valetta · Maze · 281456052192184 — Florica"
+    },
+    {
+      "href": "/florica/salelle/?ink=8&lean=12&garden=16&pollen=12&leaf=0&heart=10&wind=64&job=4",
+      "title": "Salelle · Court · 301761288690725 — Florica"
+    },
+    {
+      "href": "/florica/belora/?ink=15&lean=5&garden=5&pollen=15&leaf=1&heart=11&wind=65&job=5",
+      "title": "Belora · Pond · 322062057410706 — Florica"
+    },
+    {
+      "href": "/florica/cyra/?ink=2&lean=18&garden=14&pollen=18&leaf=2&heart=12&wind=66&job=6",
+      "title": "Cyra · Cliff · 322749390226687 — Florica"
+    },
+    {
+      "href": "/florica/alden/?ink=9&lean=11&garden=3&pollen=1&leaf=3&heart=13&wind=67&job=7",
+      "title": "Alden · Hill · 343049934997868 — Florica"
+    },
+    {
+      "href": "/florica/neris/?ink=16&lean=4&garden=12&pollen=4&leaf=4&heart=14&wind=68&job=8",
+      "title": "Neris · Gate · 363355182693849 — Florica"
+    },
+    {
+      "href": "/florica/jasum/?ink=3&lean=17&garden=1&pollen=7&leaf=5&heart=15&wind=69&job=9",
+      "title": "Jasum · Pool · 381953940533830 — Florica"
+    },
+    {
+      "href": "/florica/corea/?ink=10&lean=10&garden=10&pollen=10&leaf=6&heart=16&wind=70&job=10",
+      "title": "Corea · Meadow · 402259188229811 — Florica"
+    },
+    {
+      "href": "/florica/zinara/?ink=17&lean=3&garden=19&pollen=13&leaf=7&heart=17&wind=71&job=11",
+      "title": "Zinara · Isle · 422564435925792 — Florica"
+    },
+    {
+      "href": "/florica/lisum/?ink=4&lean=16&garden=8&pollen=16&leaf=8&heart=18&wind=72&job=12",
+      "title": "Lisum · Orchard · 5806726565773 — Florica"
+    },
+    {
+      "href": "/florica/marea/?ink=11&lean=9&garden=17&pollen=19&leaf=9&heart=19&wind=73&job=13",
+      "title": "Marea · Folly · 26111974261754 — Florica"
+    },
+    {
+      "href": "/florica/sirara/?ink=18&lean=2&garden=6&pollen=2&leaf=10&heart=20&wind=74&job=14",
+      "title": "Sirara · Glade · 46412519032935 — Florica"
+    },
+    {
+      "href": "/florica/taline/?ink=5&lean=15&garden=15&pollen=5&leaf=11&heart=21&wind=75&job=15",
+      "title": "Taline · Dell · 65015755848916 — Florica"
+    },
+    {
+      "href": "/florica/ivretta/?ink=12&lean=8&garden=4&pollen=8&leaf=12&heart=22&wind=76&job=16",
+      "title": "Ivretta · Terrace · 85316524568897 — Florica"
+    },
+    {
+      "href": "/florica/solelle/?ink=19&lean=1&garden=13&pollen=11&leaf=13&heart=23&wind=77&job=17",
+      "title": "Solelle · Cabin · 105621772264878 — Florica"
+    },
+    {
+      "href": "/florica/florora/?ink=6&lean=14&garden=2&pollen=14&leaf=14&heart=24&wind=78&job=18",
+      "title": "Florora · Grove · 124220530104859 — Florica"
+    },
+    {
+      "href": "/florica/luma/?ink=13&lean=7&garden=11&pollen=17&leaf=15&heart=25&wind=79&job=19",
+      "title": "Luma · Grotto · 126609873800840 — Florica"
+    },
+    {
+      "href": "/florica/riven/?ink=0&lean=0&garden=0&pollen=0&leaf=16&heart=26&wind=80&job=20",
+      "title": "Riven · Arcade · 145118828172021 — Florica"
+    },
+    {
+      "href": "/florica/myris/?ink=7&lean=13&garden=9&pollen=3&leaf=17&heart=27&wind=81&job=21",
+      "title": "Myris · Brook · 165513655388002 — Florica"
+    },
+    {
+      "href": "/florica/melum/?ink=14&lean=6&garden=18&pollen=6&leaf=18&heart=28&wind=82&job=22",
+      "title": "Melum · Bank · 185818903083983 — Florica"
+    },
+    {
+      "href": "/florica/elvea/?ink=1&lean=19&garden=7&pollen=9&leaf=19&heart=29&wind=83&job=23",
+      "title": "Elvea · Maze · 204417660923964 — Florica"
+    },
+    {
+      "href": "/florica/dovara/?ink=8&lean=12&garden=16&pollen=12&leaf=20&heart=30&wind=84&job=24",
+      "title": "Dovara · Court · 224722908619945 — Florica"
+    },
+    {
+      "href": "/florica/cerine/?ink=15&lean=5&garden=5&pollen=15&leaf=21&heart=31&wind=85&job=25",
+      "title": "Cerine · Pond · 245023677339926 — Florica"
+    },
+    {
+      "href": "/florica/rosetta/?ink=2&lean=18&garden=14&pollen=18&leaf=22&heart=32&wind=86&job=26",
+      "title": "Rosetta · Cliff · 263626914155907 — Florica"
+    },
+    {
+      "href": "/florica/valelle/?ink=9&lean=11&garden=3&pollen=1&leaf=23&heart=33&wind=87&job=27",
+      "title": "Valelle · Hill · 283927458927088 — Florica"
+    },
+    {
+      "href": "/florica/salora/?ink=16&lean=4&garden=12&pollen=4&leaf=24&heart=34&wind=88&job=28",
+      "title": "Salora · Gate · 304232706623069 — Florica"
+    },
+    {
+      "href": "/florica/bela/?ink=3&lean=17&garden=1&pollen=7&leaf=25&heart=35&wind=89&job=29",
+      "title": "Bela · Pool · 304915560463050 — Florica"
+    },
+    {
+      "href": "/florica/cyren/?ink=10&lean=10&garden=10&pollen=10&leaf=26&heart=36&wind=90&job=30",
+      "title": "Cyren · Meadow · 325220808159031 — Florica"
+    },
+    {
+      "href": "/florica/aldis/?ink=17&lean=3&garden=19&pollen=13&leaf=27&heart=37&wind=91&job=31",
+      "title": "Aldis · Isle · 345526055855012 — Florica"
+    },
+    {
+      "href": "/florica/nerum/?ink=4&lean=16&garden=8&pollen=16&leaf=28&heart=38&wind=92&job=32",
+      "title": "Nerum · Orchard · 364124813694993 — Florica"
+    },
+    {
+      "href": "/florica/jasea/?ink=11&lean=9&garden=17&pollen=19&leaf=29&heart=39&wind=93&job=33",
+      "title": "Jasea · Folly · 384430061390974 — Florica"
+    },
+    {
+      "href": "/florica/corara/?ink=18&lean=2&garden=6&pollen=2&leaf=30&heart=40&wind=94&job=34",
+      "title": "Corara · Glade · 404730606162155 — Florica"
+    },
+    {
+      "href": "/florica/zinine/?ink=5&lean=15&garden=15&pollen=5&leaf=31&heart=41&wind=95&job=35",
+      "title": "Zinine · Dell · 423333842978136 — Florica"
+    },
+    {
+      "href": "/florica/lisea/?ink=12&lean=8&garden=4&pollen=8&leaf=0&heart=42&wind=96&job=36",
+      "title": "Lisea · Terrace · 8278133300677 — Florica"
+    },
+    {
+      "href": "/florica/marara/?ink=19&lean=1&garden=13&pollen=11&leaf=1&heart=43&wind=97&job=37",
+      "title": "Marara · Cabin · 28583380996658 — Florica"
+    },
+    {
+      "href": "/florica/sirine/?ink=6&lean=14&garden=2&pollen=14&leaf=2&heart=44&wind=98&job=38",
+      "title": "Sirine · Grove · 47182138836639 — Florica"
+    },
+    {
+      "href": "/florica/taletta/?ink=13&lean=7&garden=11&pollen=17&leaf=3&heart=45&wind=99&job=39",
+      "title": "Taletta · Grotto · 67487386532620 — Florica"
+    },
+    {
+      "href": "/florica/ivrelle/?ink=0&lean=0&garden=0&pollen=0&leaf=4&heart=46&wind=100&job=40",
+      "title": "Ivrelle · Arcade · 85996340903801 — Florica"
+    },
+    {
+      "href": "/florica/solora/?ink=7&lean=13&garden=9&pollen=3&leaf=5&heart=47&wind=101&job=41",
+      "title": "Solora · Brook · 106391168119782 — Florica"
+    },
+    {
+      "href": "/florica/flora/?ink=14&lean=6&garden=18&pollen=6&leaf=6&heart=48&wind=102&job=42",
+      "title": "Flora · Bank · 108780511815763 — Florica"
+    },
+    {
+      "href": "/florica/lumen/?ink=1&lean=19&garden=7&pollen=9&leaf=7&heart=49&wind=103&job=43",
+      "title": "Lumen · Maze · 127379269655744 — Florica"
+    },
+    {
+      "href": "/florica/rivis/?ink=8&lean=12&garden=16&pollen=12&leaf=8&heart=50&wind=104&job=44",
+      "title": "Rivis · Court · 147684517351725 — Florica"
+    },
+    {
+      "href": "/florica/myrum/?ink=15&lean=5&garden=5&pollen=15&leaf=9&heart=51&wind=105&job=45",
+      "title": "Myrum · Pond · 167985286071706 — Florica"
+    },
+    {
+      "href": "/florica/melea/?ink=2&lean=18&garden=14&pollen=18&leaf=10&heart=52&wind=106&job=46",
+      "title": "Melea · Cliff · 186588522887687 — Florica"
+    },
+    {
+      "href": "/florica/elvara/?ink=9&lean=11&garden=3&pollen=1&leaf=11&heart=53&wind=107&job=47",
+      "title": "Elvara · Hill · 206889067658868 — Florica"
+    }
+  ],
+  "link": "http://127.0.0.1:4480/florica/lab/?m=41278242815999999&c=27518828543999&seed=0&time=0.4600&p=0.416",
+  "motion": [
+    {
+      "touch": false,
+      "elapsed": [1917, 1915]
+    },
+    {
+      "touch": true,
+      "elapsed": [2349, 2382]
+    }
+  ],
+  "errors": []
+}

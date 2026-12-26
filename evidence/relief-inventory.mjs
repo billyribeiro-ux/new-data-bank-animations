@@ -13,7 +13,10 @@ const counts = { original: 0, atlas: 0, cinema: 0, relief: 0, tools: 0 };
 let identical = 0;
 function walk(dir) {
   for (const item of fs.readdirSync("build/" + dir, { withFileTypes: true })) {
-    if (!dir && ["pleat", "sections", "line", "prism", "hadal", "sidera"].includes(item.name))
+    if (
+      !dir &&
+      ["pleat", "sections", "line", "prism", "hadal", "sidera", "florica"].includes(item.name)
+    )
       continue;
     if (item.isDirectory()) walk(dir + item.name + "/");
     if (!item.isFile() || item.name !== "index.html") continue;
@@ -46,7 +49,7 @@ fs.writeFileSync(
   JSON.stringify(
     {
       method:
-        "Count legacy index.html files under build (excluding Sidera, Hadal, Prism, Nightline, Pleat and Sections), excluding seven named directory and tool pages from editions. Compare every Relief edition with the prerendered HTML used in the layout audit byte for byte.",
+        "Count legacy index.html files under build (excluding Florica, Sidera, Hadal, Prism, Nightline, Pleat and Sections), excluding seven named directory and tool pages from editions. Compare every Relief edition with the prerendered HTML used in the layout audit byte for byte.",
       counts,
       html,
       editions: html - counts.tools,

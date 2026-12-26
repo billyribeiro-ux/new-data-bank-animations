@@ -50,9 +50,11 @@
 </svelte:head>
 <main class="depot" data-ready={ready}>
   <nav>
-    <a href="/sections/?bank=sidera">Sections ↗</a><a href="/hadal/">Hadal ↗</a><a href="/#sites">
-      Originals ↗
-    </a><a href="/sidera/lab/">Motion lab ↗</a>
+    <a href="/sections/?bank=sidera">Sections ↗</a><a href="/florica/">Florica ↗</a><a
+      href="/hadal/"
+    >
+      Hadal ↗
+    </a><a href="/#sites">Originals ↗</a><a href="/sidera/lab/">Motion lab ↗</a>
   </nav>
   <div class="introline">
     <h1><i>✴</i> Sidera</h1>

@@ -1,9 +1,11 @@
-// Export each section in gallery order for Prism, Hadal or Sidera.
-const collection = process.argv.includes("--sidera")
-  ? "sidera"
-  : process.argv.includes("--hadal")
-    ? "hadal"
-    : "prism";
+// Export each section in gallery order for Prism, Hadal, Sidera or Florica.
+const collection = process.argv.includes("--florica")
+  ? "florica"
+  : process.argv.includes("--sidera")
+    ? "sidera"
+    : process.argv.includes("--hadal")
+      ? "hadal"
+      : "prism";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import { registerHooks } from "node:module";
@@ -30,9 +32,11 @@ for (const [s, label] of labels.entries()) {
   const rows = [
     (collection === "prism"
       ? "Print,Structure"
-      : collection === "sidera"
-        ? "World,Class"
-        : "Specimen,Family") +
+      : collection === "florica"
+        ? "Flower,Family"
+        : collection === "sidera"
+          ? "World,Class"
+          : "Specimen,Family") +
       ",Edition,Section,Label,URL,Sequence key,Motion ID,Next transition ID",
   ];
   for (let n = 0; n < works.length; n++) {
@@ -65,5 +69,14 @@ for (const [s, label] of labels.entries()) {
     rows.join("\n") + "\n",
   );
 }
-assert.equal(seen.size, collection === "prism" ? 4800 : collection === "sidera" ? 5760 : 5280);
+assert.equal(
+  seen.size,
+  collection === "prism"
+    ? 4800
+    : collection === "florica"
+      ? 6240
+      : collection === "sidera"
+        ? 5760
+        : 5280,
+);
 console.log(labels.length, "section files,", seen.size, "distinct gallery links");

@@ -29,9 +29,18 @@ test("catalog dimensions, names and paths", () => {
   expect(pages).toBe(2100000);
   expect(total).toBe(134400000);
   expect(cuts).toBe(138240);
-  expect(sectionCount).toBe(97220864629936);
+  expect(sectionCount).toBe(11276744960629936n);
   expect(banks.map((x) => x.sections)).toEqual([
-    33600000, 2340000, 480000, 48000, 1936, 1244160000, 46080000000, 1622016000000, 95551488000000,
+    33600000,
+    2340000,
+    480000,
+    48000,
+    1936,
+    1244160000,
+    46080000000,
+    1622016000000,
+    95551488000000,
+    11179524096000000n,
   ]);
 });
 test("chapter links, defaults and transition coverage", () => {
@@ -100,5 +109,5 @@ for (const [i, b] of banks.entries())
           j,
         );
     }
-    expect(parse("3-500000-0,9-0-0,0-0-16,garbage")).toEqual([]);
+    expect(parse(`3-500000-0,${banks.length}-0-0,0-0-16,garbage`)).toEqual([]);
   });

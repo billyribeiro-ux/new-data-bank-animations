@@ -7,6 +7,7 @@ import * as line from "./line/atlas";
 import * as prism from "./prism/catalog";
 import * as hadal from "./hadal/catalog";
 import * as sidera from "./sidera/catalog";
+import * as florica from "./florica/catalog";
 export const banks = [
   { name: "Pleat", key: "pleat", count: pleat.pages, size: pleat.chapters.length },
   { name: "Relief", key: "relief", count: relief.pages, size: relief.chapterNames.length },
@@ -17,11 +18,17 @@ export const banks = [
   { name: "Prism", key: "prism", count: prism.pages, size: prism.labels.length },
   { name: "Hadal", key: "hadal", count: hadal.pages, size: hadal.labels.length },
   { name: "Sidera", key: "sidera", count: sidera.pages, size: sidera.labels.length },
+  { name: "Florica", key: "florica", count: florica.pages, size: florica.labels.length },
 ].map((b) => ({
   ...b,
-  sections: b.size ? b.count * b.size : editions.reduce((a, e) => a + e.chapters.length, 0),
+  sections:
+    b.size && b.count > Number.MAX_SAFE_INTEGER / b.size
+      ? BigInt(b.count) * BigInt(b.size)
+      : b.size
+        ? b.count * b.size
+        : editions.reduce((a, e) => a + e.chapters.length, 0),
 }));
-export const total = banks.reduce((a, b) => a + b.sections, 0);
+export const total = banks.reduce((a, b) => a + BigInt(b.sections), 0n);
 export function source(
   bank: number,
   id: number,
@@ -47,6 +54,8 @@ export function source(
       return { url: hadal.link(id), title: hadal.edition(id).title, labels: hadal.labels };
     case 8:
       return { url: sidera.link(id), title: sidera.edition(id).title, labels: sidera.labels };
+    case 9:
+      return { url: florica.link(id), title: florica.edition(id).title, labels: florica.labels };
     default: {
       const e = editions[id];
       return { url: address(e), title: e.name, labels: e.chapters };
@@ -72,7 +81,7 @@ export type Entry = ReturnType<typeof entry>;
 export function parse(text: string): Entry[] {
   const result: Entry[] = [];
   for (const key of text.split(",").slice(0, 64)) {
-    if (!/^\d-\d{1,13}-\d{1,2}$/.test(key)) continue;
+    if (!/^\d-\d{1,15}-\d{1,2}$/.test(key)) continue;
     const [bank, id, s] = key.split("-").map(Number);
     if (!banks[bank] || id >= banks[bank].count || s >= source(bank, id).labels.length) continue;
     result.push(entry(bank, id, s));

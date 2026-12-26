@@ -1,6 +1,10 @@
 import { onMount } from "svelte";
 import { glide } from "../../transitions/stage";
 
+// Preserve exact chapter boundaries so a settled scene unmounts its neighbour.
+export function railPosition(n: number, last: number) {
+  return Math.max(0, Math.min(last, n));
+}
 export function railMotion(options: {
   rail: () => HTMLDivElement;
   pin: () => number;
@@ -10,7 +14,7 @@ export function railMotion(options: {
   frame: (position: number, delta: number, tilt: number, quiet: boolean) => void;
 }) {
   let go: (i: number) => void = () => {};
-  const clamp = (n: number) => Math.min(1, Math.max(0, n));
+
   onMount(() => {
     const rail = options.rail(),
       pin = options.pin(),
@@ -28,7 +32,7 @@ export function railMotion(options: {
       previous = performance.now(),
       timer = 0,
       raf = 0;
-    const bound = (n: number) => last * clamp(n / last),
+    const bound = (n: number) => railPosition(n, last),
       unit = () => Math.max(1, (rail.clientHeight - innerHeight) / last);
     let target = pin >= 0 ? pin : bound(Math.round(scrollY / unit())),
       origin = target;
