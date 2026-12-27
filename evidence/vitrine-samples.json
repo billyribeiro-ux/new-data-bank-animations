@@ -1,0 +1,56 @@
+{
+  "browser": "159.0.8154.113",
+  "method": "For each gallery study, keep its default controls except for all 12 mount and 10 beam combinations. Round-trip the query and render two opening frames at times 0.46 and 2.12 with the studio renderer on a 160 × 100 software canvas. Check for stationary pairs. Count distinct SHA-256 values of the concatenated RGBA frames. Each studio digest hashes its ordered lowercase hex hashes in work and move order. Different pixels do not measure perceived similarity.",
+  "distinctPairs": 172800,
+  "results": [
+    {
+      "studio": "Brio",
+      "studies": 240,
+      "compared": 28800,
+      "different": 28800,
+      "stationary": 0,
+      "digest": "f99897d7c0e6305c7759a41ba956f25e76e75a2ea041b7aba53106285f758f0e"
+    },
+    {
+      "studio": "Halo",
+      "studies": 240,
+      "compared": 28800,
+      "different": 28800,
+      "stationary": 0,
+      "digest": "ce0adee82826b3ed0a8ddf147e7f16f57ba85817a27f69e605eac53dc157cb68"
+    },
+    {
+      "studio": "Strand",
+      "studies": 240,
+      "compared": 28800,
+      "different": 28800,
+      "stationary": 0,
+      "digest": "4a8d938000aaf735e854fef1e9687737f6a42b3c64a832c67307a614b70f25a3"
+    },
+    {
+      "studio": "Dial",
+      "studies": 240,
+      "compared": 28800,
+      "different": 28800,
+      "stationary": 0,
+      "digest": "5a5f50233e1cabc2fa812af5389e0cb168d7b0b2807d923fccce557a522468fa"
+    },
+    {
+      "studio": "Plume",
+      "studies": 240,
+      "compared": 28800,
+      "different": 28800,
+      "stationary": 0,
+      "digest": "e50e4ca71036cb519d3486f9148e68ce0b898bc97a6631759f323046ac7fc2b3"
+    },
+    {
+      "studio": "Fold",
+      "studies": 240,
+      "compared": 28800,
+      "different": 28800,
+      "stationary": 0,
+      "digest": "011ccfe65c53e08263721a1b3b33f8d7437127365ad6e0d43a25e9800acadce0"
+    }
+  ],
+  "errors": []
+}

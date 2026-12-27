@@ -54,7 +54,7 @@ export function filmAddress<
   function edition(r: number, id: bigint) {
     const room = worlds[r],
       d = Number(id / perWork),
-      work = room.works[d],
+      work: W["works"][number] = room.works[d],
       a = address(id);
     return { r, d, id, room, work, a, title: room.name + " · " + work.title + " · " + (id + 1n) };
   }

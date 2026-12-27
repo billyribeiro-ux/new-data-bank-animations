@@ -1,0 +1,66 @@
+{
+  "method": "Check each re-read ZIP member against the export of the first folio per path. In offline Chrome open two archived HTML files per series and the final folio per series, advance one chapter, check each separate chapter and open the final position without a shared player.",
+  "results": [
+    {
+      "key": "brio",
+      "file": "evidence/vitrine-offline-brio.zip",
+      "sha256": "fb1e46c43f30cb952290621e71bfd80546706239a55d4e91e5b5582a456f8b64",
+      "full": 240,
+      "sections": 9600,
+      "folioTested": 3888000,
+      "chapterFilesOpened": 40,
+      "singlePosition": 155520000
+    },
+    {
+      "key": "halo",
+      "file": "evidence/vitrine-offline-halo.zip",
+      "sha256": "b10915a8952f869ddb34b334969dae7dacf96d92d77377381c6aaa6524bb7b0a",
+      "full": 240,
+      "sections": 9600,
+      "folioTested": 7776000,
+      "chapterFilesOpened": 40,
+      "singlePosition": 311040000
+    },
+    {
+      "key": "strand",
+      "file": "evidence/vitrine-offline-strand.zip",
+      "sha256": "91967213f1e53eb4ae59c93ad771707c9ab2c70310e397901202e4fa7f3c533e",
+      "full": 240,
+      "sections": 9600,
+      "folioTested": 11664000,
+      "chapterFilesOpened": 40,
+      "singlePosition": 466560000
+    },
+    {
+      "key": "dial",
+      "file": "evidence/vitrine-offline-dial.zip",
+      "sha256": "9eeaf652af4db8644e9c542e46e54d2c5beb1568adb2b35a3469c81cbbc3102a",
+      "full": 240,
+      "sections": 9600,
+      "folioTested": 15552000,
+      "chapterFilesOpened": 40,
+      "singlePosition": 622080000
+    },
+    {
+      "key": "plume",
+      "file": "evidence/vitrine-offline-plume.zip",
+      "sha256": "8366b12043e754fbf3c1ea917a8b94b361def0a67ebd9f1d38d0e297a7d451df",
+      "full": 240,
+      "sections": 9600,
+      "folioTested": 19440000,
+      "chapterFilesOpened": 40,
+      "singlePosition": 777600000
+    },
+    {
+      "key": "fold",
+      "file": "evidence/vitrine-offline-fold.zip",
+      "sha256": "02730065f13b0519fe019542d49a505b2a6beb8787b624ca7e52e50a38fd8ebd",
+      "full": 240,
+      "sections": 9600,
+      "folioTested": 23328000,
+      "chapterFilesOpened": 40,
+      "singlePosition": 933120000
+    }
+  ],
+  "errors": []
+}

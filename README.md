@@ -1,19 +1,133 @@
 # Sakae motion editions
 
-[Overdrive](http://127.0.0.1:4480/overdrive/) · [Run finder](http://127.0.0.1:4480/overdrive/plans/) · [Cutaway](http://127.0.0.1:4480/cutaway/) · [Plan finder](http://127.0.0.1:4480/cutaway/plans/) · [Nocturne](http://127.0.0.1:4480/nocturne/) · [Light motion lab](http://127.0.0.1:4480/nocturne/lab/) · [Playbill](http://127.0.0.1:4480/playbill/) · [Event motion lab](http://127.0.0.1:4480/playbill/lab/) · [Afterlight](http://127.0.0.1:4480/afterlight/) · [Landscape motion lab](http://127.0.0.1:4480/afterlight/lab/) · [Motif](http://127.0.0.1:4480/motif/) · [Motif motion lab](http://127.0.0.1:4480/motif/lab/) · [Florica](http://127.0.0.1:4480/florica/) · [Botanical motion lab](http://127.0.0.1:4480/florica/lab/) · [Sidera](http://127.0.0.1:4480/sidera/) · [Orbit motion lab](http://127.0.0.1:4480/sidera/lab/) · [Hadal](http://127.0.0.1:4480/hadal/) · [Dive motion lab](http://127.0.0.1:4480/hadal/lab/) · [Prism](http://127.0.0.1:4480/prism/) · [Print motion lab](http://127.0.0.1:4480/prism/lab/) · [Nightline](http://127.0.0.1:4480/line/) · [Rail motion lab](http://127.0.0.1:4480/line/lab/) · [Section library](http://127.0.0.1:4480/sections/) · [Pleat](http://127.0.0.1:4480/pleat/) · [Textile lab](http://127.0.0.1:4480/pleat/lab/) · [Relief](http://127.0.0.1:4480/relief/) · [Landscape lab](http://127.0.0.1:4480/relief/lab/) · [Kinoscope](http://127.0.0.1:4480/cinema/) · [3D motion lab](http://127.0.0.1:4480/cinema/lab/) · [Atlas](http://127.0.0.1:4480/atlas/) · [Composer](http://127.0.0.1:4480/motion/composer/) · [Original sites](http://127.0.0.1:4480/#sites) · [Original motion library](http://127.0.0.1:4480/motion/)
+[Vitrine](http://127.0.0.1:4480/vitrine/) · [Piece finder](http://127.0.0.1:4480/vitrine/plans/) · [Overdrive](http://127.0.0.1:4480/overdrive/) · [Run finder](http://127.0.0.1:4480/overdrive/plans/) · [Cutaway](http://127.0.0.1:4480/cutaway/) · [Plan finder](http://127.0.0.1:4480/cutaway/plans/) · [Nocturne](http://127.0.0.1:4480/nocturne/) · [Light motion lab](http://127.0.0.1:4480/nocturne/lab/) · [Playbill](http://127.0.0.1:4480/playbill/) · [Event motion lab](http://127.0.0.1:4480/playbill/lab/) · [Afterlight](http://127.0.0.1:4480/afterlight/) · [Landscape motion lab](http://127.0.0.1:4480/afterlight/lab/) · [Motif](http://127.0.0.1:4480/motif/) · [Motif motion lab](http://127.0.0.1:4480/motif/lab/) · [Florica](http://127.0.0.1:4480/florica/) · [Botanical motion lab](http://127.0.0.1:4480/florica/lab/) · [Sidera](http://127.0.0.1:4480/sidera/) · [Orbit motion lab](http://127.0.0.1:4480/sidera/lab/) · [Hadal](http://127.0.0.1:4480/hadal/) · [Dive motion lab](http://127.0.0.1:4480/hadal/lab/) · [Prism](http://127.0.0.1:4480/prism/) · [Print motion lab](http://127.0.0.1:4480/prism/lab/) · [Nightline](http://127.0.0.1:4480/line/) · [Rail motion lab](http://127.0.0.1:4480/line/lab/) · [Section library](http://127.0.0.1:4480/sections/) · [Pleat](http://127.0.0.1:4480/pleat/) · [Textile lab](http://127.0.0.1:4480/pleat/lab/) · [Relief](http://127.0.0.1:4480/relief/) · [Landscape lab](http://127.0.0.1:4480/relief/lab/) · [Kinoscope](http://127.0.0.1:4480/cinema/) · [3D motion lab](http://127.0.0.1:4480/cinema/lab/) · [Atlas](http://127.0.0.1:4480/atlas/) · [Composer](http://127.0.0.1:4480/motion/composer/) · [Original sites](http://127.0.0.1:4480/#sites) · [Original motion library](http://127.0.0.1:4480/motion/)
 
-**234,250 physical edition pages** across 46 collections, up from 232,810 (+0.62%). The count excludes tools and directory pages. Overdrive adds 1,440 pages across six series with 38 chapters each. Counting one edition per page gives **3,184,816 section addresses**, up from 3,130,096 (+54,720).
+**235,690 live edition pages across 52 collections**, up from 234,250 (+0.61%). The production count excludes tools and directories. Vitrine adds 1,440 pages of 40 chapters each. One edition per live path gives **3,242,416 chapter addresses**, up from 3,184,816 (+57,600). The [complete index](evidence/sections-physical.zip) has 1,601 CSVs grouped by collection and chapter. It sets every query control to zero. The galleries use their own settings. Compare [index checksums](evidence/sections-physical.json) with the [production audit](evidence/vitrine-summary.json).
 
-[Download the full section index](evidence/sections-physical.zip) to get 1,361 CSVs grouped by collection and chapter number. This index uses one edition per path with all query controls set to zero. Compare the [export digests](evidence/sections-physical.json) with the [production inventory](evidence/overdrive-summary.json). The featured editions in the galleries use their own settings.
+**23,328,000 additional offline HTML documents** are saved in [1,440 compressed archives](evidence/vitrine-books.json). Each document is a numbered variation called a folio. The archives contain 933,120,000 chapter elements and share a player per archive. These documents reuse the Vitrine designs and represent a subset of the settings available online. The six offline ZIPs below also provide the first folio on each path as separate chapter files. These exports overlap with the archives.
 
-The following table measures settings and selectors. Many combinations share the same template, code and assets. The categories overlap and the multiples are rounded to four decimal places. Compare the [previous inventory](evidence/cutaway-summary.json) with the [new settings audit](evidence/overdrive-counts.json).
+### Configuration counts
 
-| Counted item                            |               Baseline at `f49a8d8` |                                   Added |                                   Total |  Multiple |
-| --------------------------------------- | ----------------------------------: | --------------------------------------: | --------------------------------------: | --------: |
-| Website configurations                  |   9,710,307,715,119,245,639,444,200 |   1,155,526,618,093,977,600,000,000,000 |   1,165,236,925,809,096,845,639,444,200 | 120.0000× |
-| Section addresses across configurations | 349,407,879,294,860,228,864,629,936 |  43,910,011,487,571,148,800,000,000,000 |  44,259,419,366,866,009,028,864,629,936 | 126.6698× |
-| Motion settings                         | 932,189,540,651,447,579,983,211,056 | 110,930,555,337,021,849,600,000,000,000 | 111,862,744,877,673,297,179,983,211,056 | 120.0000× |
-| Transition settings                     |     621,459,693,767,631,721,110,440 |      73,953,703,558,014,566,400,000,000 |      74,575,163,251,782,198,121,110,440 | 120.0000× |
+The following counts come from the available control values and chapter selectors. They overlap and share code, artwork and templates. They measure the number of ways to configure the experiences. The [previous audit](evidence/overdrive-summary.json) and [added settings](evidence/vitrine-counts.json) give the inputs. Multiples are rounded to four places.
+
+| Counted item                            |                   Baseline at `f1decb0` |                                      Added |                                      Total |  Multiple |
+| --------------------------------------- | --------------------------------------: | -----------------------------------------: | -----------------------------------------: | --------: |
+| Website configurations                  |   1,165,236,925,809,096,845,639,444,200 |    138,663,194,171,277,312,000,000,000,000 |    139,828,431,097,086,408,845,639,444,200 | 120.0000× |
+| Section addresses across configurations |  44,259,419,366,866,009,028,864,629,936 |  5,546,527,766,851,092,480,000,000,000,000 |  5,590,787,186,217,958,489,028,864,629,936 | 126.3186× |
+| Motion settings                         | 111,862,744,877,673,297,179,983,211,056 | 13,311,666,640,442,621,952,000,000,000,000 | 13,423,529,385,320,295,249,179,983,211,056 | 120.0000× |
+| Transition settings                     |      74,575,163,251,782,198,121,110,440 |      8,874,444,426,961,747,968,000,000,000 |      8,949,019,590,213,530,166,121,110,440 | 120.0000× |
+
+## Vitrine
+
+Start with [Opal Mist](http://127.0.0.1:4480/vitrine/brio/opal-mist/). Scroll through the faces of a cut stone, tilt the view and choose the studio light, mount and finish. Set the pace and angle in chapters 27–29. Frame a triptych, save your poster and notes, then take a transition into the [motion lab](http://127.0.0.1:4480/vitrine/lab/). Combine chapters from different collections in the [section library](http://127.0.0.1:4480/sections/).
+
+[Desktop](evidence/vitrine-home-1440.jpg) · [Phone](evidence/vitrine-home-360.jpg) · [Finder](evidence/vitrine-finder.jpg) · [Production examples](evidence/vitrine.jpg)
+
+| Collection                                      | Subject               | First study                                                    | Covers                            | 40 chapters                          | Live HTML                          | Offline HTML                               | Variant links                                   | First 16,200 folios                                         |
+| ----------------------------------------------- | --------------------- | -------------------------------------------------------------- | --------------------------------- | ------------------------------------ | ---------------------------------- | ------------------------------------------ | ----------------------------------------------- | ----------------------------------------------------------- |
+| [Brio](http://127.0.0.1:4480/vitrine/brio/)     | Precision cut stones  | [Opal Mist](http://127.0.0.1:4480/vitrine/brio/opal-mist/)     | [Art](evidence/vitrine-art-0.jpg) | [Sheet](evidence/vitrine-brio.jpg)   | [ZIP](evidence/vitrine-brio.zip)   | [ZIP](evidence/vitrine-offline-brio.zip)   | [CSV ZIP](evidence/vitrine-variants-brio.zip)   | [tar.zst](evidence/vitrine-books/brio/opal-mist.tar.zst)    |
+| [Halo](http://127.0.0.1:4480/vitrine/halo/)     | Sculpted rings        | [Pure Light](http://127.0.0.1:4480/vitrine/halo/pure-light/)   | [Art](evidence/vitrine-art-1.jpg) | [Sheet](evidence/vitrine-halo.jpg)   | [ZIP](evidence/vitrine-halo.zip)   | [ZIP](evidence/vitrine-offline-halo.zip)   | [CSV ZIP](evidence/vitrine-variants-halo.zip)   | [tar.zst](evidence/vitrine-books/halo/pure-light.tar.zst)   |
+| [Strand](http://127.0.0.1:4480/vitrine/strand/) | Baroque pearls        | [Dark Bloom](http://127.0.0.1:4480/vitrine/strand/dark-bloom/) | [Art](evidence/vitrine-art-2.jpg) | [Sheet](evidence/vitrine-strand.jpg) | [ZIP](evidence/vitrine-strand.zip) | [ZIP](evidence/vitrine-offline-strand.zip) | [CSV ZIP](evidence/vitrine-variants-strand.zip) | [tar.zst](evidence/vitrine-books/strand/dark-bloom.tar.zst) |
+| [Dial](http://127.0.0.1:4480/vitrine/dial/)     | Mechanical pendants   | [Sea Veil](http://127.0.0.1:4480/vitrine/dial/sea-veil/)       | [Art](evidence/vitrine-art-3.jpg) | [Sheet](evidence/vitrine-dial.jpg)   | [ZIP](evidence/vitrine-dial.zip)   | [ZIP](evidence/vitrine-offline-dial.zip)   | [CSV ZIP](evidence/vitrine-variants-dial.zip)   | [tar.zst](evidence/vitrine-books/dial/sea-veil.tar.zst)     |
+| [Plume](http://127.0.0.1:4480/vitrine/plume/)   | Pleated fans          | [Plum Spire](http://127.0.0.1:4480/vitrine/plume/plum-spire/)  | [Art](evidence/vitrine-art-4.jpg) | [Sheet](evidence/vitrine-plume.jpg)  | [ZIP](evidence/vitrine-plume.zip)  | [ZIP](evidence/vitrine-offline-plume.zip)  | [CSV ZIP](evidence/vitrine-variants-plume.zip)  | [tar.zst](evidence/vitrine-books/plume/plum-spire.tar.zst)  |
+| [Fold](http://127.0.0.1:4480/vitrine/fold/)     | Twisted metal ribbons | [Jade Tide](http://127.0.0.1:4480/vitrine/fold/jade-tide/)     | [Art](evidence/vitrine-art-5.jpg) | [Sheet](evidence/vitrine-fold.jpg)   | [ZIP](evidence/vitrine-fold.zip)   | [ZIP](evidence/vitrine-offline-fold.zip)   | [CSV ZIP](evidence/vitrine-variants-fold.zip)   | [tar.zst](evidence/vitrine-books/fold/jade-tide.tar.zst)    |
+
+Each live ZIP has 9,600 HTML files that embed the local site. Each offline ZIP has 240 complete pieces, 9,600 separate chapter files and one shared player. Extract the entire ZIP and keep its folder structure. Offline playback supports keyboard, touch, scrolling and reduced motion. Use the live version for the editing and design controls.
+
+### Find and extract a chapter
+
+The [piece finder](http://127.0.0.1:4480/vitrine/plans/) supports 414,720,000,000 numbered presets and 16,588,800,000,000 chapter positions. Download a ZIP of the full piece and 40 separate files from the finder. [Open the final chapter of the last piece](http://127.0.0.1:4480/vitrine/plans/?piece=414720000000&section=40). The [address test](evidence/vitrine-plans.json) checks 49,536,000 URLs across independent groups of controls and verifies every folio identifier. It calculates the full preset count by multiplication. Each variant ZIP lists 1,152,000 links for the mount and beam combinations. [Frame comparisons](evidence/vitrine-samples.json) found 172,800 distinct moving pairs at 160 × 100. The [control test](evidence/vitrine-controls.json) examines 3,066 frames. Pixel and address differences can be subtle.
+
+From the repository root, use Node 26 and a fresh output folder for each command. A full extraction writes an index, a local player and 40 individual HTML files. A single chapter includes the player in the HTML and can be moved by itself. Positions run from 1 through 933,120,000 in folio order. The extractor verifies the selected archive before reading the document. [Offline test results](evidence/vitrine-offline.json) include the last folio of each collection.
+
+```sh
+node evidence/vitrine-extract.mjs --folio 1 --output-dir ./opal
+node evidence/vitrine-extract.mjs --folio 1 --section 27 --output-dir ./tempo
+node evidence/vitrine-extract.mjs --position 933120000 --output-dir ./last-scene
+```
+
+### Browse each chapter separately
+
+Each CSV contains the 240 gallery links for that chapter in one collection. The [variant index](evidence/vitrine-index.json) records the additional 6,912,000 links in the CSV ZIPs.
+
+| No. | Brio                                                                     | Halo                                                                     | Strand                                                                     | Dial                                                                     | Plume                                                                     | Fold                                                                     |
+| --- | ------------------------------------------------------------------------ | ------------------------------------------------------------------------ | -------------------------------------------------------------------------- | ------------------------------------------------------------------------ | ------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
+| 01  | [Prelude](evidence/vitrine-sections/brio/01-prelude.csv)                 | [Prelude](evidence/vitrine-sections/halo/01-prelude.csv)                 | [Prelude](evidence/vitrine-sections/strand/01-prelude.csv)                 | [Prelude](evidence/vitrine-sections/dial/01-prelude.csv)                 | [Prelude](evidence/vitrine-sections/plume/01-prelude.csv)                 | [Prelude](evidence/vitrine-sections/fold/01-prelude.csv)                 |
+| 02  | [Collection](evidence/vitrine-sections/brio/02-collection.csv)           | [Collection](evidence/vitrine-sections/halo/02-collection.csv)           | [Collection](evidence/vitrine-sections/strand/02-collection.csv)           | [Collection](evidence/vitrine-sections/dial/02-collection.csv)           | [Collection](evidence/vitrine-sections/plume/02-collection.csv)           | [Collection](evidence/vitrine-sections/fold/02-collection.csv)           |
+| 03  | [Series](evidence/vitrine-sections/brio/03-series.csv)                   | [Series](evidence/vitrine-sections/halo/03-series.csv)                   | [Series](evidence/vitrine-sections/strand/03-series.csv)                   | [Series](evidence/vitrine-sections/dial/03-series.csv)                   | [Series](evidence/vitrine-sections/plume/03-series.csv)                   | [Series](evidence/vitrine-sections/fold/03-series.csv)                   |
+| 04  | [Crown](evidence/vitrine-sections/brio/04-crown.csv)                     | [Shank](evidence/vitrine-sections/halo/04-shank.csv)                     | [Nacre](evidence/vitrine-sections/strand/04-nacre.csv)                     | [Rotor](evidence/vitrine-sections/dial/04-rotor.csv)                     | [Ribs](evidence/vitrine-sections/plume/04-ribs.csv)                       | [Spine](evidence/vitrine-sections/fold/04-spine.csv)                     |
+| 05  | [Girdle](evidence/vitrine-sections/brio/05-girdle.csv)                   | [Shoulder](evidence/vitrine-sections/halo/05-shoulder.csv)               | [Thread](evidence/vitrine-sections/strand/05-thread.csv)                   | [Index](evidence/vitrine-sections/dial/05-index.csv)                     | [Leaves](evidence/vitrine-sections/plume/05-leaves.csv)                   | [Twist](evidence/vitrine-sections/fold/05-twist.csv)                     |
+| 06  | [Pavilion](evidence/vitrine-sections/brio/06-pavilion.csv)               | [Bevel](evidence/vitrine-sections/halo/06-bevel.csv)                     | [Clasp](evidence/vitrine-sections/strand/06-clasp.csv)                     | [Hub](evidence/vitrine-sections/dial/06-hub.csv)                         | [Pivot](evidence/vitrine-sections/plume/06-pivot.csv)                     | [Seam](evidence/vitrine-sections/fold/06-seam.csv)                       |
+| 07  | [Colour](evidence/vitrine-sections/brio/07-colour.csv)                   | [Colour](evidence/vitrine-sections/halo/07-colour.csv)                   | [Colour](evidence/vitrine-sections/strand/07-colour.csv)                   | [Colour](evidence/vitrine-sections/dial/07-colour.csv)                   | [Colour](evidence/vitrine-sections/plume/07-colour.csv)                   | [Colour](evidence/vitrine-sections/fold/07-colour.csv)                   |
+| 08  | [Profile](evidence/vitrine-sections/brio/08-profile.csv)                 | [Profile](evidence/vitrine-sections/halo/08-profile.csv)                 | [Profile](evidence/vitrine-sections/strand/08-profile.csv)                 | [Profile](evidence/vitrine-sections/dial/08-profile.csv)                 | [Profile](evidence/vitrine-sections/plume/08-profile.csv)                 | [Profile](evidence/vitrine-sections/fold/08-profile.csv)                 |
+| 09  | [Studio](evidence/vitrine-sections/brio/09-studio.csv)                   | [Studio](evidence/vitrine-sections/halo/09-studio.csv)                   | [Studio](evidence/vitrine-sections/strand/09-studio.csv)                   | [Studio](evidence/vitrine-sections/dial/09-studio.csv)                   | [Studio](evidence/vitrine-sections/plume/09-studio.csv)                   | [Studio](evidence/vitrine-sections/fold/09-studio.csv)                   |
+| 10  | [Grain](evidence/vitrine-sections/brio/10-grain.csv)                     | [Grain](evidence/vitrine-sections/halo/10-grain.csv)                     | [Grain](evidence/vitrine-sections/strand/10-grain.csv)                     | [Grain](evidence/vitrine-sections/dial/10-grain.csv)                     | [Grain](evidence/vitrine-sections/plume/10-grain.csv)                     | [Grain](evidence/vitrine-sections/fold/10-grain.csv)                     |
+| 11  | [Detail](evidence/vitrine-sections/brio/11-detail.csv)                   | [Detail](evidence/vitrine-sections/halo/11-detail.csv)                   | [Detail](evidence/vitrine-sections/strand/11-detail.csv)                   | [Detail](evidence/vitrine-sections/dial/11-detail.csv)                   | [Detail](evidence/vitrine-sections/plume/11-detail.csv)                   | [Detail](evidence/vitrine-sections/fold/11-detail.csv)                   |
+| 12  | [Key light](evidence/vitrine-sections/brio/12-key-light.csv)             | [Key light](evidence/vitrine-sections/halo/12-key-light.csv)             | [Key light](evidence/vitrine-sections/strand/12-key-light.csv)             | [Key light](evidence/vitrine-sections/dial/12-key-light.csv)             | [Key light](evidence/vitrine-sections/plume/12-key-light.csv)             | [Key light](evidence/vitrine-sections/fold/12-key-light.csv)             |
+| 13  | [Spin](evidence/vitrine-sections/brio/13-spin.csv)                       | [Spin](evidence/vitrine-sections/halo/13-spin.csv)                       | [Spin](evidence/vitrine-sections/strand/13-spin.csv)                       | [Spin](evidence/vitrine-sections/dial/13-spin.csv)                       | [Spin](evidence/vitrine-sections/plume/13-spin.csv)                       | [Spin](evidence/vitrine-sections/fold/13-spin.csv)                       |
+| 14  | [Start](evidence/vitrine-sections/brio/14-start.csv)                     | [Start](evidence/vitrine-sections/halo/14-start.csv)                     | [Start](evidence/vitrine-sections/strand/14-start.csv)                     | [Start](evidence/vitrine-sections/dial/14-start.csv)                     | [Start](evidence/vitrine-sections/plume/14-start.csv)                     | [Start](evidence/vitrine-sections/fold/14-start.csv)                     |
+| 15  | [Lens](evidence/vitrine-sections/brio/15-lens.csv)                       | [Lens](evidence/vitrine-sections/halo/15-lens.csv)                       | [Lens](evidence/vitrine-sections/strand/15-lens.csv)                       | [Lens](evidence/vitrine-sections/dial/15-lens.csv)                       | [Lens](evidence/vitrine-sections/plume/15-lens.csv)                       | [Lens](evidence/vitrine-sections/fold/15-lens.csv)                       |
+| 16  | [Metal](evidence/vitrine-sections/brio/16-metal.csv)                     | [Metal](evidence/vitrine-sections/halo/16-metal.csv)                     | [Metal](evidence/vitrine-sections/strand/16-metal.csv)                     | [Metal](evidence/vitrine-sections/dial/16-metal.csv)                     | [Metal](evidence/vitrine-sections/plume/16-metal.csv)                     | [Metal](evidence/vitrine-sections/fold/16-metal.csv)                     |
+| 17  | [Incline](evidence/vitrine-sections/brio/17-incline.csv)                 | [Incline](evidence/vitrine-sections/halo/17-incline.csv)                 | [Incline](evidence/vitrine-sections/strand/17-incline.csv)                 | [Incline](evidence/vitrine-sections/dial/17-incline.csv)                 | [Incline](evidence/vitrine-sections/plume/17-incline.csv)                 | [Incline](evidence/vitrine-sections/fold/17-incline.csv)                 |
+| 18  | [Shade](evidence/vitrine-sections/brio/18-shade.csv)                     | [Shade](evidence/vitrine-sections/halo/18-shade.csv)                     | [Shade](evidence/vitrine-sections/strand/18-shade.csv)                     | [Shade](evidence/vitrine-sections/dial/18-shade.csv)                     | [Shade](evidence/vitrine-sections/plume/18-shade.csv)                     | [Shade](evidence/vitrine-sections/fold/18-shade.csv)                     |
+| 19  | [Camera](evidence/vitrine-sections/brio/19-camera.csv)                   | [Camera](evidence/vitrine-sections/halo/19-camera.csv)                   | [Camera](evidence/vitrine-sections/strand/19-camera.csv)                   | [Camera](evidence/vitrine-sections/dial/19-camera.csv)                   | [Camera](evidence/vitrine-sections/plume/19-camera.csv)                   | [Camera](evidence/vitrine-sections/fold/19-camera.csv)                   |
+| 20  | [Gloss](evidence/vitrine-sections/brio/20-gloss.csv)                     | [Gloss](evidence/vitrine-sections/halo/20-gloss.csv)                     | [Gloss](evidence/vitrine-sections/strand/20-gloss.csv)                     | [Gloss](evidence/vitrine-sections/dial/20-gloss.csv)                     | [Gloss](evidence/vitrine-sections/plume/20-gloss.csv)                     | [Gloss](evidence/vitrine-sections/fold/20-gloss.csv)                     |
+| 21  | [Backdrop](evidence/vitrine-sections/brio/21-backdrop.csv)               | [Backdrop](evidence/vitrine-sections/halo/21-backdrop.csv)               | [Backdrop](evidence/vitrine-sections/strand/21-backdrop.csv)               | [Backdrop](evidence/vitrine-sections/dial/21-backdrop.csv)               | [Backdrop](evidence/vitrine-sections/plume/21-backdrop.csv)               | [Backdrop](evidence/vitrine-sections/fold/21-backdrop.csv)               |
+| 22  | [Dust](evidence/vitrine-sections/brio/22-dust.csv)                       | [Dust](evidence/vitrine-sections/halo/22-dust.csv)                       | [Dust](evidence/vitrine-sections/strand/22-dust.csv)                       | [Dust](evidence/vitrine-sections/dial/22-dust.csv)                       | [Dust](evidence/vitrine-sections/plume/22-dust.csv)                       | [Dust](evidence/vitrine-sections/fold/22-dust.csv)                       |
+| 23  | [Cut](evidence/vitrine-sections/brio/23-cut.csv)                         | [Cut](evidence/vitrine-sections/halo/23-cut.csv)                         | [Cut](evidence/vitrine-sections/strand/23-cut.csv)                         | [Cut](evidence/vitrine-sections/dial/23-cut.csv)                         | [Cut](evidence/vitrine-sections/plume/23-cut.csv)                         | [Cut](evidence/vitrine-sections/fold/23-cut.csv)                         |
+| 24  | [Polish](evidence/vitrine-sections/brio/24-polish.csv)                   | [Polish](evidence/vitrine-sections/halo/24-polish.csv)                   | [Polish](evidence/vitrine-sections/strand/24-polish.csv)                   | [Polish](evidence/vitrine-sections/dial/24-polish.csv)                   | [Polish](evidence/vitrine-sections/plume/24-polish.csv)                   | [Polish](evidence/vitrine-sections/fold/24-polish.csv)                   |
+| 25  | [Mount](evidence/vitrine-sections/brio/25-mount.csv)                     | [Mount](evidence/vitrine-sections/halo/25-mount.csv)                     | [Mount](evidence/vitrine-sections/strand/25-mount.csv)                     | [Mount](evidence/vitrine-sections/dial/25-mount.csv)                     | [Mount](evidence/vitrine-sections/plume/25-mount.csv)                     | [Mount](evidence/vitrine-sections/fold/25-mount.csv)                     |
+| 26  | [Beam](evidence/vitrine-sections/brio/26-beam.csv)                       | [Beam](evidence/vitrine-sections/halo/26-beam.csv)                       | [Beam](evidence/vitrine-sections/strand/26-beam.csv)                       | [Beam](evidence/vitrine-sections/dial/26-beam.csv)                       | [Beam](evidence/vitrine-sections/plume/26-beam.csv)                       | [Beam](evidence/vitrine-sections/fold/26-beam.csv)                       |
+| 27  | [Tempo](evidence/vitrine-sections/brio/27-tempo.csv)                     | [Tempo](evidence/vitrine-sections/halo/27-tempo.csv)                     | [Tempo](evidence/vitrine-sections/strand/27-tempo.csv)                     | [Tempo](evidence/vitrine-sections/dial/27-tempo.csv)                     | [Tempo](evidence/vitrine-sections/plume/27-tempo.csv)                     | [Tempo](evidence/vitrine-sections/fold/27-tempo.csv)                     |
+| 28  | [Scale](evidence/vitrine-sections/brio/28-scale.csv)                     | [Scale](evidence/vitrine-sections/halo/28-scale.csv)                     | [Scale](evidence/vitrine-sections/strand/28-scale.csv)                     | [Scale](evidence/vitrine-sections/dial/28-scale.csv)                     | [Scale](evidence/vitrine-sections/plume/28-scale.csv)                     | [Scale](evidence/vitrine-sections/fold/28-scale.csv)                     |
+| 29  | [Bearing](evidence/vitrine-sections/brio/29-bearing.csv)                 | [Bearing](evidence/vitrine-sections/halo/29-bearing.csv)                 | [Bearing](evidence/vitrine-sections/strand/29-bearing.csv)                 | [Bearing](evidence/vitrine-sections/dial/29-bearing.csv)                 | [Bearing](evidence/vitrine-sections/plume/29-bearing.csv)                 | [Bearing](evidence/vitrine-sections/fold/29-bearing.csv)                 |
+| 30  | [Snapshot](evidence/vitrine-sections/brio/30-snapshot.csv)               | [Snapshot](evidence/vitrine-sections/halo/30-snapshot.csv)               | [Snapshot](evidence/vitrine-sections/strand/30-snapshot.csv)               | [Snapshot](evidence/vitrine-sections/dial/30-snapshot.csv)               | [Snapshot](evidence/vitrine-sections/plume/30-snapshot.csv)               | [Snapshot](evidence/vitrine-sections/fold/30-snapshot.csv)               |
+| 31  | [Opening](evidence/vitrine-sections/brio/31-opening.csv)                 | [Opening](evidence/vitrine-sections/halo/31-opening.csv)                 | [Opening](evidence/vitrine-sections/strand/31-opening.csv)                 | [Opening](evidence/vitrine-sections/dial/31-opening.csv)                 | [Opening](evidence/vitrine-sections/plume/31-opening.csv)                 | [Opening](evidence/vitrine-sections/fold/31-opening.csv)                 |
+| 32  | [Midpoint](evidence/vitrine-sections/brio/32-midpoint.csv)               | [Midpoint](evidence/vitrine-sections/halo/32-midpoint.csv)               | [Midpoint](evidence/vitrine-sections/strand/32-midpoint.csv)               | [Midpoint](evidence/vitrine-sections/dial/32-midpoint.csv)               | [Midpoint](evidence/vitrine-sections/plume/32-midpoint.csv)               | [Midpoint](evidence/vitrine-sections/fold/32-midpoint.csv)               |
+| 33  | [Finale](evidence/vitrine-sections/brio/33-finale.csv)                   | [Finale](evidence/vitrine-sections/halo/33-finale.csv)                   | [Finale](evidence/vitrine-sections/strand/33-finale.csv)                   | [Finale](evidence/vitrine-sections/dial/33-finale.csv)                   | [Finale](evidence/vitrine-sections/plume/33-finale.csv)                   | [Finale](evidence/vitrine-sections/fold/33-finale.csv)                   |
+| 34  | [Triptych](evidence/vitrine-sections/brio/34-triptych.csv)               | [Triptych](evidence/vitrine-sections/halo/34-triptych.csv)               | [Triptych](evidence/vitrine-sections/strand/34-triptych.csv)               | [Triptych](evidence/vitrine-sections/dial/34-triptych.csv)               | [Triptych](evidence/vitrine-sections/plume/34-triptych.csv)               | [Triptych](evidence/vitrine-sections/fold/34-triptych.csv)               |
+| 35  | [Credit](evidence/vitrine-sections/brio/35-credit.csv)                   | [Credit](evidence/vitrine-sections/halo/35-credit.csv)                   | [Credit](evidence/vitrine-sections/strand/35-credit.csv)                   | [Credit](evidence/vitrine-sections/dial/35-credit.csv)                   | [Credit](evidence/vitrine-sections/plume/35-credit.csv)                   | [Credit](evidence/vitrine-sections/fold/35-credit.csv)                   |
+| 36  | [Shot list](evidence/vitrine-sections/brio/36-shot-list.csv)             | [Shot list](evidence/vitrine-sections/halo/36-shot-list.csv)             | [Shot list](evidence/vitrine-sections/strand/36-shot-list.csv)             | [Shot list](evidence/vitrine-sections/dial/36-shot-list.csv)             | [Shot list](evidence/vitrine-sections/plume/36-shot-list.csv)             | [Shot list](evidence/vitrine-sections/fold/36-shot-list.csv)             |
+| 37  | [Motion lab](evidence/vitrine-sections/brio/37-motion-lab.csv)           | [Motion lab](evidence/vitrine-sections/halo/37-motion-lab.csv)           | [Motion lab](evidence/vitrine-sections/strand/37-motion-lab.csv)           | [Motion lab](evidence/vitrine-sections/dial/37-motion-lab.csv)           | [Motion lab](evidence/vitrine-sections/plume/37-motion-lab.csv)           | [Motion lab](evidence/vitrine-sections/fold/37-motion-lab.csv)           |
+| 38  | [Next piece](evidence/vitrine-sections/brio/38-next-piece.csv)           | [Next piece](evidence/vitrine-sections/halo/38-next-piece.csv)           | [Next piece](evidence/vitrine-sections/strand/38-next-piece.csv)           | [Next piece](evidence/vitrine-sections/dial/38-next-piece.csv)           | [Next piece](evidence/vitrine-sections/plume/38-next-piece.csv)           | [Next piece](evidence/vitrine-sections/fold/38-next-piece.csv)           |
+| 39  | [Next collection](evidence/vitrine-sections/brio/39-next-collection.csv) | [Next collection](evidence/vitrine-sections/halo/39-next-collection.csv) | [Next collection](evidence/vitrine-sections/strand/39-next-collection.csv) | [Next collection](evidence/vitrine-sections/dial/39-next-collection.csv) | [Next collection](evidence/vitrine-sections/plume/39-next-collection.csv) | [Next collection](evidence/vitrine-sections/fold/39-next-collection.csv) |
+| 40  | [Directory](evidence/vitrine-sections/brio/40-directory.csv)             | [Directory](evidence/vitrine-sections/halo/40-directory.csv)             | [Directory](evidence/vitrine-sections/strand/40-directory.csv)             | [Directory](evidence/vitrine-sections/dial/40-directory.csv)             | [Directory](evidence/vitrine-sections/plume/40-directory.csv)             | [Directory](evidence/vitrine-sections/fold/40-directory.csv)             |
+
+### Reproduce the Vitrine checks
+
+Use Node 26, Chrome and pnpm. Generate the player first and run the next three scripts with the development server on port 4494. Build, then use the production preview on port 4480. The shared Playbill checks accept `--vitrine` to select the six series.
+
+```sh
+node evidence/vitrine-player.mjs
+node evidence/vitrine-art.mjs
+node evidence/vitrine-controls.mjs
+node evidence/vitrine-samples.mjs
+NODE_OPTIONS=--max-old-space-size=12288 pnpm exec vp build
+# Start pnpm exec vp preview --host 127.0.0.1 --port 4480 --strictPort in another terminal
+node evidence/vitrine-counts.mjs
+node evidence/vitrine-sections.mjs
+node --max-old-space-size=6144 evidence/vitrine-index.mjs
+node evidence/vitrine-plans.mjs
+node evidence/vitrine-archives.mjs
+node evidence/vitrine-embeds.mjs
+node evidence/vitrine-finder.mjs
+node evidence/playbill-gallery.mjs --vitrine
+node evidence/playbill-routes.mjs --vitrine
+node evidence/playbill-playback.mjs --vitrine
+node evidence/vitrine.mjs
+node evidence/playbill-return.mjs --vitrine
+node evidence/playbill-cuts.mjs --vitrine
+node evidence/florica-scroll.mjs --vitrine
+node evidence/sections-browser.mjs
+node evidence/sections-isolation.mjs
+node evidence/section-ranges.mjs
+node evidence/sections.mjs --audit
+node evidence/vitrine-piece-sections.mjs
+node evidence/vitrine-books.mjs
+node --max-old-space-size=6144 evidence/vitrine-offline.mjs
+node --max-old-space-size=6144 evidence/sections-physical.mjs
+node evidence/vitrine-summary.mjs
+```
 
 ## Overdrive
 
@@ -819,60 +933,68 @@ Use the [build and preview commands](#verify) with Chrome installed. The browser
 
 [Choose a collection](http://127.0.0.1:4480/sections/), enter an edition number and select a section. Open the section alone or copy its URL or iframe. To mix collections, add sections to a sequence, move them with the arrows, then play, share or save the JSON. The player supports up to 64 entries. Each entry starts with its own defaults. Sequences use local storage when available. A recipient needs access to the same site origin.
 
-| Collection |                    Website editions | Sections per edition |     Individually addressable sections |
-| ---------- | ----------------------------------: | -------------------: | ------------------------------------: |
-| Originals  |                                 200 |                 5–10 |                                 1,936 |
-| Atlas      |                               4,000 |                   12 |                                48,000 |
-| Kinoscope  |                              40,000 |                   12 |                               480,000 |
-| Relief     |                             180,000 |                   13 |                             2,340,000 |
-| Pleat      |                           2,100,000 |                   16 |                            33,600,000 |
-| Nightline  |                          69,120,000 |                   18 |                         1,244,160,000 |
-| Prism      |                       2,304,000,000 |                   20 |                        46,080,000,000 |
-| Hadal      |                      73,728,000,000 |                   22 |                     1,622,016,000,000 |
-| Sidera     |                   3,981,312,000,000 |                   24 |                    95,551,488,000,000 |
-| Florica    |                 429,981,696,000,000 |                   26 |                11,179,524,096,000,000 |
-| Calibre    |               7,739,670,528,000,000 |                   28 |               216,710,774,784,000,000 |
-| Argile     |               7,739,670,528,000,000 |                   28 |               216,710,774,784,000,000 |
-| Lumen      |               7,739,670,528,000,000 |                   28 |               216,710,774,784,000,000 |
-| Trame      |               7,739,670,528,000,000 |                   28 |               216,710,774,784,000,000 |
-| Strata     |               7,739,670,528,000,000 |                   28 |               216,710,774,784,000,000 |
-| Flux       |               7,739,670,528,000,000 |                   28 |               216,710,774,784,000,000 |
-| Meridian   |             928,760,463,360,000,000 |                   30 |            27,862,813,900,800,000,000 |
-| Shoal      |             928,760,463,360,000,000 |                   30 |            27,862,813,900,800,000,000 |
-| Alpine     |             928,760,463,360,000,000 |                   30 |            27,862,813,900,800,000,000 |
-| Timber     |             928,760,463,360,000,000 |                   30 |            27,862,813,900,800,000,000 |
-| Metro      |             928,760,463,360,000,000 |                   30 |            27,862,813,900,800,000,000 |
-| Zenith     |             928,760,463,360,000,000 |                   30 |            27,862,813,900,800,000,000 |
-| Loop       |         111,451,255,603,200,000,000 |                   32 |         3,566,440,179,302,400,000,000 |
-| Quire      |         111,451,255,603,200,000,000 |                   32 |         3,566,440,179,302,400,000,000 |
-| Rally      |         111,451,255,603,200,000,000 |                   32 |         3,566,440,179,302,400,000,000 |
-| Forma      |         111,451,255,603,200,000,000 |                   32 |         3,566,440,179,302,400,000,000 |
-| Spoke      |         111,451,255,603,200,000,000 |                   32 |         3,566,440,179,302,400,000,000 |
-| Pivot      |         111,451,255,603,200,000,000 |                   32 |         3,566,440,179,302,400,000,000 |
-| Medusa     |      13,374,150,672,384,000,000,000 |                   34 |       454,721,122,861,056,000,000,000 |
-| Echo       |      13,374,150,672,384,000,000,000 |                   34 |       454,721,122,861,056,000,000,000 |
-| Helix      |      13,374,150,672,384,000,000,000 |                   34 |       454,721,122,861,056,000,000,000 |
-| Veil       |      13,374,150,672,384,000,000,000 |                   34 |       454,721,122,861,056,000,000,000 |
-| Corolla    |      13,374,150,672,384,000,000,000 |                   34 |       454,721,122,861,056,000,000,000 |
-| Orrery     |      13,374,150,672,384,000,000,000 |                   34 |       454,721,122,861,056,000,000,000 |
-| Cove       |   1,604,898,080,686,080,000,000,000 |                   36 |    57,776,330,904,698,880,000,000,000 |
-| Pines      |   1,604,898,080,686,080,000,000,000 |                   36 |    57,776,330,904,698,880,000,000,000 |
-| Depot      |   1,604,898,080,686,080,000,000,000 |                   36 |    57,776,330,904,698,880,000,000,000 |
-| Stack      |   1,604,898,080,686,080,000,000,000 |                   36 |    57,776,330,904,698,880,000,000,000 |
-| Quay       |   1,604,898,080,686,080,000,000,000 |                   36 |    57,776,330,904,698,880,000,000,000 |
-| Rotor      |   1,604,898,080,686,080,000,000,000 |                   36 |    57,776,330,904,698,880,000,000,000 |
-| Apex       | 192,587,769,682,329,600,000,000,000 |                   38 | 7,318,335,247,928,524,800,000,000,000 |
-| Spray      | 192,587,769,682,329,600,000,000,000 |                   38 | 7,318,335,247,928,524,800,000,000,000 |
-| Vector     | 192,587,769,682,329,600,000,000,000 |                   38 | 7,318,335,247,928,524,800,000,000,000 |
-| Bolt       | 192,587,769,682,329,600,000,000,000 |                   38 | 7,318,335,247,928,524,800,000,000,000 |
-| Frost      | 192,587,769,682,329,600,000,000,000 |                   38 | 7,318,335,247,928,524,800,000,000,000 |
-| Burn       | 192,587,769,682,329,600,000,000,000 |                   38 | 7,318,335,247,928,524,800,000,000,000 |
+| Collection |                       Website editions | Sections per edition |       Individually addressable sections |
+| ---------- | -------------------------------------: | -------------------: | --------------------------------------: |
+| Originals  |                                    200 |                 5–10 |                                   1,936 |
+| Atlas      |                                  4,000 |                   12 |                                  48,000 |
+| Kinoscope  |                                 40,000 |                   12 |                                 480,000 |
+| Relief     |                                180,000 |                   13 |                               2,340,000 |
+| Pleat      |                              2,100,000 |                   16 |                              33,600,000 |
+| Nightline  |                             69,120,000 |                   18 |                           1,244,160,000 |
+| Prism      |                          2,304,000,000 |                   20 |                          46,080,000,000 |
+| Hadal      |                         73,728,000,000 |                   22 |                       1,622,016,000,000 |
+| Sidera     |                      3,981,312,000,000 |                   24 |                      95,551,488,000,000 |
+| Florica    |                    429,981,696,000,000 |                   26 |                  11,179,524,096,000,000 |
+| Calibre    |                  7,739,670,528,000,000 |                   28 |                 216,710,774,784,000,000 |
+| Argile     |                  7,739,670,528,000,000 |                   28 |                 216,710,774,784,000,000 |
+| Lumen      |                  7,739,670,528,000,000 |                   28 |                 216,710,774,784,000,000 |
+| Trame      |                  7,739,670,528,000,000 |                   28 |                 216,710,774,784,000,000 |
+| Strata     |                  7,739,670,528,000,000 |                   28 |                 216,710,774,784,000,000 |
+| Flux       |                  7,739,670,528,000,000 |                   28 |                 216,710,774,784,000,000 |
+| Meridian   |                928,760,463,360,000,000 |                   30 |              27,862,813,900,800,000,000 |
+| Shoal      |                928,760,463,360,000,000 |                   30 |              27,862,813,900,800,000,000 |
+| Alpine     |                928,760,463,360,000,000 |                   30 |              27,862,813,900,800,000,000 |
+| Timber     |                928,760,463,360,000,000 |                   30 |              27,862,813,900,800,000,000 |
+| Metro      |                928,760,463,360,000,000 |                   30 |              27,862,813,900,800,000,000 |
+| Zenith     |                928,760,463,360,000,000 |                   30 |              27,862,813,900,800,000,000 |
+| Loop       |            111,451,255,603,200,000,000 |                   32 |           3,566,440,179,302,400,000,000 |
+| Quire      |            111,451,255,603,200,000,000 |                   32 |           3,566,440,179,302,400,000,000 |
+| Rally      |            111,451,255,603,200,000,000 |                   32 |           3,566,440,179,302,400,000,000 |
+| Forma      |            111,451,255,603,200,000,000 |                   32 |           3,566,440,179,302,400,000,000 |
+| Spoke      |            111,451,255,603,200,000,000 |                   32 |           3,566,440,179,302,400,000,000 |
+| Pivot      |            111,451,255,603,200,000,000 |                   32 |           3,566,440,179,302,400,000,000 |
+| Medusa     |         13,374,150,672,384,000,000,000 |                   34 |         454,721,122,861,056,000,000,000 |
+| Echo       |         13,374,150,672,384,000,000,000 |                   34 |         454,721,122,861,056,000,000,000 |
+| Helix      |         13,374,150,672,384,000,000,000 |                   34 |         454,721,122,861,056,000,000,000 |
+| Veil       |         13,374,150,672,384,000,000,000 |                   34 |         454,721,122,861,056,000,000,000 |
+| Corolla    |         13,374,150,672,384,000,000,000 |                   34 |         454,721,122,861,056,000,000,000 |
+| Orrery     |         13,374,150,672,384,000,000,000 |                   34 |         454,721,122,861,056,000,000,000 |
+| Cove       |      1,604,898,080,686,080,000,000,000 |                   36 |      57,776,330,904,698,880,000,000,000 |
+| Pines      |      1,604,898,080,686,080,000,000,000 |                   36 |      57,776,330,904,698,880,000,000,000 |
+| Depot      |      1,604,898,080,686,080,000,000,000 |                   36 |      57,776,330,904,698,880,000,000,000 |
+| Stack      |      1,604,898,080,686,080,000,000,000 |                   36 |      57,776,330,904,698,880,000,000,000 |
+| Quay       |      1,604,898,080,686,080,000,000,000 |                   36 |      57,776,330,904,698,880,000,000,000 |
+| Rotor      |      1,604,898,080,686,080,000,000,000 |                   36 |      57,776,330,904,698,880,000,000,000 |
+| Apex       |    192,587,769,682,329,600,000,000,000 |                   38 |   7,318,335,247,928,524,800,000,000,000 |
+| Spray      |    192,587,769,682,329,600,000,000,000 |                   38 |   7,318,335,247,928,524,800,000,000,000 |
+| Vector     |    192,587,769,682,329,600,000,000,000 |                   38 |   7,318,335,247,928,524,800,000,000,000 |
+| Bolt       |    192,587,769,682,329,600,000,000,000 |                   38 |   7,318,335,247,928,524,800,000,000,000 |
+| Frost      |    192,587,769,682,329,600,000,000,000 |                   38 |   7,318,335,247,928,524,800,000,000,000 |
+| Burn       |    192,587,769,682,329,600,000,000,000 |                   38 |   7,318,335,247,928,524,800,000,000,000 |
+| Brio       | 23,110,532,361,879,552,000,000,000,000 |                   40 | 924,421,294,475,182,080,000,000,000,000 |
+| Halo       | 23,110,532,361,879,552,000,000,000,000 |                   40 | 924,421,294,475,182,080,000,000,000,000 |
+| Strand     | 23,110,532,361,879,552,000,000,000,000 |                   40 | 924,421,294,475,182,080,000,000,000,000 |
+| Dial       | 23,110,532,361,879,552,000,000,000,000 |                   40 | 924,421,294,475,182,080,000,000,000,000 |
+| Plume      | 23,110,532,361,879,552,000,000,000,000 |                   40 | 924,421,294,475,182,080,000,000,000,000 |
+| Fold       | 23,110,532,361,879,552,000,000,000,000 |                   40 | 924,421,294,475,182,080,000,000,000,000 |
 
-Each full site and each section has its own link. Append `section=1` through the number of chapters as a query parameter. Examples include [Casa Lume, Sea passage](http://127.0.0.1:4480/?section=3), [Vesper Ice, Light](http://127.0.0.1:4480/relief/000001-vesper-ice-first-light-location-scout/?section=3) and [Pleat, Colour](http://127.0.0.1:4480/pleat/dahlia/?ink=1&print=8&piece=6&section=4). To browse multiple sections together, try [this 46-collection sequence](http://127.0.0.1:4480/sections/?reel=45-192587769682329599999999999-37,44-192587769682329599999999999-37,43-192587769682329599999999999-37,42-192587769682329599999999999-37,41-192587769682329599999999999-37,40-192587769682329599999999999-37,39-1604898080686079999999999-35,38-1604898080686079999999999-35,37-1604898080686079999999999-35,36-1604898080686079999999999-35,35-1604898080686079999999999-35,34-1604898080686079999999999-35,33-13374150672383999999999-33,32-13374150672383999999999-33,31-13374150672383999999999-33,30-13374150672383999999999-33,29-13374150672383999999999-33,28-13374150672383999999999-33,27-111451255603199999999-31,26-111451255603199999999-31,25-111451255603199999999-31,24-111451255603199999999-31,23-111451255603199999999-31,22-111451255603199999999-31,21-928760463359999999-29,20-928760463359999999-29,19-928760463359999999-29,18-928760463359999999-29,17-928760463359999999-29,16-928760463359999999-29,15-7739670527999999-27,14-7739670527999999-27,13-7739670527999999-27,12-7739670527999999-27,11-7739670527999999-27,10-7739670527999999-27,9-429981695999999-25,8-3981311999999-23,7-73727999999-21,6-2303999999-19,5-0-0,0-0-0,1-0-2,2-0-3,3-0-2,4-0-2) and select Play.
+Each full site and each section has its own link. Append `section=1` through the number of chapters as a query parameter. Examples include [Casa Lume, Sea passage](http://127.0.0.1:4480/?section=3), [Vesper Ice, Light](http://127.0.0.1:4480/relief/000001-vesper-ice-first-light-location-scout/?section=3) and [Pleat, Colour](http://127.0.0.1:4480/pleat/dahlia/?ink=1&print=8&piece=6&section=4). To browse multiple sections together, try [this 52-collection sequence](http://127.0.0.1:4480/sections/?reel=51-23110532361879551999999999999-39,50-23110532361879551999999999999-39,49-23110532361879551999999999999-39,48-23110532361879551999999999999-39,47-23110532361879551999999999999-39,46-23110532361879551999999999999-39,45-192587769682329599999999999-37,44-192587769682329599999999999-37,43-192587769682329599999999999-37,42-192587769682329599999999999-37,41-192587769682329599999999999-37,40-192587769682329599999999999-37,39-1604898080686079999999999-35,38-1604898080686079999999999-35,37-1604898080686079999999999-35,36-1604898080686079999999999-35,35-1604898080686079999999999-35,34-1604898080686079999999999-35,33-13374150672383999999999-33,32-13374150672383999999999-33,31-13374150672383999999999-33,30-13374150672383999999999-33,29-13374150672383999999999-33,28-13374150672383999999999-33,27-111451255603199999999-31,26-111451255603199999999-31,25-111451255603199999999-31,24-111451255603199999999-31,23-111451255603199999999-31,22-111451255603199999999-31,21-928760463359999999-29,20-928760463359999999-29,19-928760463359999999-29,18-928760463359999999-29,17-928760463359999999-29,16-928760463359999999-29,15-7739670527999999-27,14-7739670527999999-27,13-7739670527999999-27,12-7739670527999999-27,11-7739670527999999-27,10-7739670527999999-27,9-429981695999999-25,8-3981311999999-23,7-73727999999-21,6-2303999999-19,5-0-0,0-0-0,1-0-2,2-0-3,3-0-2,4-0-2) and select Play.
 
 ![All sixteen Cinder sections](evidence/sections.jpg)
 
 ### Export individual records
+
+Use `--piece` or `--folio` for a Vitrine preset or archived folio. Add `--section` for one chapter. Use `--piece-section` or `--folio-section` for direct access by one-based position. Each piece and each folio has 40 chapters.
 
 Use `--run` for a numbered Overdrive preset, with an optional `--section` to export one scene. Use `--run-section` for a single chapter by position in run order. The first run occupies positions 1–38 and the second occupies 39–76.
 
@@ -885,6 +1007,12 @@ To select an individual section by position, use `--from-section` with a one-bas
 Use Node 26 at the repository root. These commands stream records from the same catalogs as the browser. The default limit is 100 rows. The CLI uses one-based edition and section numbers. Motion IDs, transition IDs and internal sequence keys are zero-based. The CSV and JSONL contain references. The iframe embeds need a running copy of the site. Set `--origin` to its HTTP or HTTPS origin for use outside localhost.
 
 ```sh
+node evidence/sections.mjs --piece 414720000000 --section 40
+node evidence/sections.mjs --piece-section 16588800000000
+node evidence/sections.mjs --folio 23328000 --section 40
+node evidence/sections.mjs --folio-section 933120000
+node evidence/sections.mjs --from-section 5590787186217958489028864629936
+node evidence/sections.mjs --physical --from-section 3242416
 node evidence/sections.mjs --run 3456000000 --output-dir ./burn-scenes
 node evidence/sections.mjs --run-section 131328000000
 node evidence/sections.mjs --from-section 44259419366866009028864629936
@@ -924,7 +1052,7 @@ node evidence/sections.mjs --bank cinema --edition 4 --section 6 --format iframe
 node evidence/sections.mjs --audit
 ```
 
-Use `original`, `atlas`, `cinema`, `relief`, `pleat`, `line`, `prism`, `hadal`, `sidera`, `florica`, `calibre`, `argile`, `lumen`, `trame`, `strata`, `flux`, `meridian`, `shoal`, `alpine`, `timber`, `metro`, `zenith`, `loop`, `quire`, `rally`, `forma`, `spoke`, `pivot`, `medusa`, `echo`, `helix`, `veil`, `corolla`, `orrery`, `cove`, `pines`, `depot`, `stack`, `quay`, `rotor`, `apex`, `spray`, `vector`, `bolt`, `frost` or `burn` as the bank. The [per-label breakdown](evidence/sections.json) counts occurrences by the displayed chapter name within each collection. The same layout can carry different labels.
+Use `original`, `atlas`, `cinema`, `relief`, `pleat`, `line`, `prism`, `hadal`, `sidera`, `florica`, `calibre`, `argile`, `lumen`, `trame`, `strata`, `flux`, `meridian`, `shoal`, `alpine`, `timber`, `metro`, `zenith`, `loop`, `quire`, `rally`, `forma`, `spoke`, `pivot`, `medusa`, `echo`, `helix`, `veil`, `corolla`, `orrery`, `cove`, `pines`, `depot`, `stack`, `quay`, `rotor`, `apex`, `spray`, `vector`, `bolt`, `frost`, `burn`, `brio`, `halo`, `strand`, `dial`, `plume` or `fold` as the bank. The [per-label breakdown](evidence/sections.json) counts occurrences by the displayed chapter name within each collection. The same layout can carry different labels.
 
 ## Pleat
 
@@ -935,7 +1063,7 @@ Open [Cinder](http://127.0.0.1:4480/pleat/cinder/?ink=0&print=0&piece=0) or [Dah
 - `src/lib/pleat/collection.ts` combines 210 designs, 20 inks, 20 print patterns and 25 objects. Each of the 16 section types occurs 2,100,000 times. The individual section URLs point to those same instances and do not add to the count.
 - `silk.ts` maps a rectangular mesh to 21 surfaces and shades the cloth in WebGL 2. `renderer.ts` supplies the camera and light inputs and a simplified Canvas 2D fallback. Explore the [surface contact sheet](evidence/pleat-art.jpg).
 - `motion.ts` combines 21 forms × 20 prints × 20 deformations × 20 camera moves × 10 light positions × 10 pleat profiles × 8 rhythms. The transition controls combine 24 masks × 24 departures × 24 entrances × 10 letter motions. Use the [lab](http://127.0.0.1:4480/pleat/lab/) to scrub or share settings.
-- `Show.svelte` uses native scroll distance, controlled acceleration and braking, and a direct switch when reduced motion is enabled. `src/lib/sections.ts` maps the 46 catalogs to the same section picker and export format.
+- `Show.svelte` uses native scroll distance, controlled acceleration and braking, and a direct switch when reduced motion is enabled. `src/lib/sections.ts` maps the 52 catalogs to the same section picker and export format.
 
 ### Reproduce the checks
 

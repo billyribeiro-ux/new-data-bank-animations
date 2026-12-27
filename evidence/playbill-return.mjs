@@ -1,10 +1,11 @@
 import { chromium } from "playwright-core";
 import fs from "node:fs";
 import assert from "node:assert/strict";
-const race = process.argv.includes("--overdrive"),
+const gem = process.argv.includes("--vitrine"),
+  race = gem || process.argv.includes("--overdrive"),
   town = race || process.argv.includes("--cutaway"),
   night = process.argv.includes("--nocturne"),
-  bank = race ? "overdrive" : town ? "cutaway" : night ? "nocturne" : "playbill";
+  bank = gem ? "vitrine" : race ? "overdrive" : town ? "cutaway" : night ? "nocturne" : "playbill";
 const browser = await chromium.launch({ channel: "chrome" }),
   errors = [],
   results = [];
@@ -47,13 +48,15 @@ try {
 
   for (const id of [
     "9007199254740993",
-    race
-      ? "110930555337021849599999999999"
-      : town
-        ? "924421294475182079999999999"
-        : night
-          ? "7703510787293183999999999"
-          : "64195923227443199999999",
+    gem
+      ? "13311666640442621951999999999999"
+      : race
+        ? "110930555337021849599999999999"
+        : town
+          ? "924421294475182079999999999"
+          : night
+            ? "7703510787293183999999999"
+            : "64195923227443199999999",
   ])
     for (const [width, height] of [
       [390, 844],

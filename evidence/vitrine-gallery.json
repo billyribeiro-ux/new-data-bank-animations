@@ -1,0 +1,968 @@
+{
+  "method": "Read all gallery section CSVs. Follow each link via internal navigation in Chrome at 960 × 600 with reduced motion. Require the expected URL, edition ID, active section, label, one isolated panel, no player navigation or scroll offset and an opaque canvas sample.",
+  "browser": "159.0.8154.113",
+  "checked": 57600,
+  "results": [
+    {
+      "file": "brio/01-prelude.csv",
+      "count": 240
+    },
+    {
+      "file": "brio/02-collection.csv",
+      "count": 240
+    },
+    {
+      "file": "brio/03-series.csv",
+      "count": 240
+    },
+    {
+      "file": "brio/04-crown.csv",
+      "count": 240
+    },
+    {
+      "file": "brio/05-girdle.csv",
+      "count": 240
+    },
+    {
+      "file": "brio/06-pavilion.csv",
+      "count": 240
+    },
+    {
+      "file": "brio/07-colour.csv",
+      "count": 240
+    },
+    {
+      "file": "brio/08-profile.csv",
+      "count": 240
+    },
+    {
+      "file": "brio/09-studio.csv",
+      "count": 240
+    },
+    {
+      "file": "brio/10-grain.csv",
+      "count": 240
+    },
+    {
+      "file": "brio/11-detail.csv",
+      "count": 240
+    },
+    {
+      "file": "brio/12-key-light.csv",
+      "count": 240
+    },
+    {
+      "file": "brio/13-spin.csv",
+      "count": 240
+    },
+    {
+      "file": "brio/14-start.csv",
+      "count": 240
+    },
+    {
+      "file": "brio/15-lens.csv",
+      "count": 240
+    },
+    {
+      "file": "brio/16-metal.csv",
+      "count": 240
+    },
+    {
+      "file": "brio/17-incline.csv",
+      "count": 240
+    },
+    {
+      "file": "brio/18-shade.csv",
+      "count": 240
+    },
+    {
+      "file": "brio/19-camera.csv",
+      "count": 240
+    },
+    {
+      "file": "brio/20-gloss.csv",
+      "count": 240
+    },
+    {
+      "file": "brio/21-backdrop.csv",
+      "count": 240
+    },
+    {
+      "file": "brio/22-dust.csv",
+      "count": 240
+    },
+    {
+      "file": "brio/23-cut.csv",
+      "count": 240
+    },
+    {
+      "file": "brio/24-polish.csv",
+      "count": 240
+    },
+    {
+      "file": "brio/25-mount.csv",
+      "count": 240
+    },
+    {
+      "file": "brio/26-beam.csv",
+      "count": 240
+    },
+    {
+      "file": "brio/27-tempo.csv",
+      "count": 240
+    },
+    {
+      "file": "brio/28-scale.csv",
+      "count": 240
+    },
+    {
+      "file": "brio/29-bearing.csv",
+      "count": 240
+    },
+    {
+      "file": "brio/30-snapshot.csv",
+      "count": 240
+    },
+    {
+      "file": "brio/31-opening.csv",
+      "count": 240
+    },
+    {
+      "file": "brio/32-midpoint.csv",
+      "count": 240
+    },
+    {
+      "file": "brio/33-finale.csv",
+      "count": 240
+    },
+    {
+      "file": "brio/34-triptych.csv",
+      "count": 240
+    },
+    {
+      "file": "brio/35-credit.csv",
+      "count": 240
+    },
+    {
+      "file": "brio/36-shot-list.csv",
+      "count": 240
+    },
+    {
+      "file": "brio/37-motion-lab.csv",
+      "count": 240
+    },
+    {
+      "file": "brio/38-next-piece.csv",
+      "count": 240
+    },
+    {
+      "file": "brio/39-next-collection.csv",
+      "count": 240
+    },
+    {
+      "file": "brio/40-directory.csv",
+      "count": 240
+    },
+    {
+      "file": "dial/01-prelude.csv",
+      "count": 240
+    },
+    {
+      "file": "dial/02-collection.csv",
+      "count": 240
+    },
+    {
+      "file": "dial/03-series.csv",
+      "count": 240
+    },
+    {
+      "file": "dial/04-rotor.csv",
+      "count": 240
+    },
+    {
+      "file": "dial/05-index.csv",
+      "count": 240
+    },
+    {
+      "file": "dial/06-hub.csv",
+      "count": 240
+    },
+    {
+      "file": "dial/07-colour.csv",
+      "count": 240
+    },
+    {
+      "file": "dial/08-profile.csv",
+      "count": 240
+    },
+    {
+      "file": "dial/09-studio.csv",
+      "count": 240
+    },
+    {
+      "file": "dial/10-grain.csv",
+      "count": 240
+    },
+    {
+      "file": "dial/11-detail.csv",
+      "count": 240
+    },
+    {
+      "file": "dial/12-key-light.csv",
+      "count": 240
+    },
+    {
+      "file": "dial/13-spin.csv",
+      "count": 240
+    },
+    {
+      "file": "dial/14-start.csv",
+      "count": 240
+    },
+    {
+      "file": "dial/15-lens.csv",
+      "count": 240
+    },
+    {
+      "file": "dial/16-metal.csv",
+      "count": 240
+    },
+    {
+      "file": "dial/17-incline.csv",
+      "count": 240
+    },
+    {
+      "file": "dial/18-shade.csv",
+      "count": 240
+    },
+    {
+      "file": "dial/19-camera.csv",
+      "count": 240
+    },
+    {
+      "file": "dial/20-gloss.csv",
+      "count": 240
+    },
+    {
+      "file": "dial/21-backdrop.csv",
+      "count": 240
+    },
+    {
+      "file": "dial/22-dust.csv",
+      "count": 240
+    },
+    {
+      "file": "dial/23-cut.csv",
+      "count": 240
+    },
+    {
+      "file": "dial/24-polish.csv",
+      "count": 240
+    },
+    {
+      "file": "dial/25-mount.csv",
+      "count": 240
+    },
+    {
+      "file": "dial/26-beam.csv",
+      "count": 240
+    },
+    {
+      "file": "dial/27-tempo.csv",
+      "count": 240
+    },
+    {
+      "file": "dial/28-scale.csv",
+      "count": 240
+    },
+    {
+      "file": "dial/29-bearing.csv",
+      "count": 240
+    },
+    {
+      "file": "dial/30-snapshot.csv",
+      "count": 240
+    },
+    {
+      "file": "dial/31-opening.csv",
+      "count": 240
+    },
+    {
+      "file": "dial/32-midpoint.csv",
+      "count": 240
+    },
+    {
+      "file": "dial/33-finale.csv",
+      "count": 240
+    },
+    {
+      "file": "dial/34-triptych.csv",
+      "count": 240
+    },
+    {
+      "file": "dial/35-credit.csv",
+      "count": 240
+    },
+    {
+      "file": "dial/36-shot-list.csv",
+      "count": 240
+    },
+    {
+      "file": "dial/37-motion-lab.csv",
+      "count": 240
+    },
+    {
+      "file": "dial/38-next-piece.csv",
+      "count": 240
+    },
+    {
+      "file": "dial/39-next-collection.csv",
+      "count": 240
+    },
+    {
+      "file": "dial/40-directory.csv",
+      "count": 240
+    },
+    {
+      "file": "fold/01-prelude.csv",
+      "count": 240
+    },
+    {
+      "file": "fold/02-collection.csv",
+      "count": 240
+    },
+    {
+      "file": "fold/03-series.csv",
+      "count": 240
+    },
+    {
+      "file": "fold/04-spine.csv",
+      "count": 240
+    },
+    {
+      "file": "fold/05-twist.csv",
+      "count": 240
+    },
+    {
+      "file": "fold/06-seam.csv",
+      "count": 240
+    },
+    {
+      "file": "fold/07-colour.csv",
+      "count": 240
+    },
+    {
+      "file": "fold/08-profile.csv",
+      "count": 240
+    },
+    {
+      "file": "fold/09-studio.csv",
+      "count": 240
+    },
+    {
+      "file": "fold/10-grain.csv",
+      "count": 240
+    },
+    {
+      "file": "fold/11-detail.csv",
+      "count": 240
+    },
+    {
+      "file": "fold/12-key-light.csv",
+      "count": 240
+    },
+    {
+      "file": "fold/13-spin.csv",
+      "count": 240
+    },
+    {
+      "file": "fold/14-start.csv",
+      "count": 240
+    },
+    {
+      "file": "fold/15-lens.csv",
+      "count": 240
+    },
+    {
+      "file": "fold/16-metal.csv",
+      "count": 240
+    },
+    {
+      "file": "fold/17-incline.csv",
+      "count": 240
+    },
+    {
+      "file": "fold/18-shade.csv",
+      "count": 240
+    },
+    {
+      "file": "fold/19-camera.csv",
+      "count": 240
+    },
+    {
+      "file": "fold/20-gloss.csv",
+      "count": 240
+    },
+    {
+      "file": "fold/21-backdrop.csv",
+      "count": 240
+    },
+    {
+      "file": "fold/22-dust.csv",
+      "count": 240
+    },
+    {
+      "file": "fold/23-cut.csv",
+      "count": 240
+    },
+    {
+      "file": "fold/24-polish.csv",
+      "count": 240
+    },
+    {
+      "file": "fold/25-mount.csv",
+      "count": 240
+    },
+    {
+      "file": "fold/26-beam.csv",
+      "count": 240
+    },
+    {
+      "file": "fold/27-tempo.csv",
+      "count": 240
+    },
+    {
+      "file": "fold/28-scale.csv",
+      "count": 240
+    },
+    {
+      "file": "fold/29-bearing.csv",
+      "count": 240
+    },
+    {
+      "file": "fold/30-snapshot.csv",
+      "count": 240
+    },
+    {
+      "file": "fold/31-opening.csv",
+      "count": 240
+    },
+    {
+      "file": "fold/32-midpoint.csv",
+      "count": 240
+    },
+    {
+      "file": "fold/33-finale.csv",
+      "count": 240
+    },
+    {
+      "file": "fold/34-triptych.csv",
+      "count": 240
+    },
+    {
+      "file": "fold/35-credit.csv",
+      "count": 240
+    },
+    {
+      "file": "fold/36-shot-list.csv",
+      "count": 240
+    },
+    {
+      "file": "fold/37-motion-lab.csv",
+      "count": 240
+    },
+    {
+      "file": "fold/38-next-piece.csv",
+      "count": 240
+    },
+    {
+      "file": "fold/39-next-collection.csv",
+      "count": 240
+    },
+    {
+      "file": "fold/40-directory.csv",
+      "count": 240
+    },
+    {
+      "file": "halo/01-prelude.csv",
+      "count": 240
+    },
+    {
+      "file": "halo/02-collection.csv",
+      "count": 240
+    },
+    {
+      "file": "halo/03-series.csv",
+      "count": 240
+    },
+    {
+      "file": "halo/04-shank.csv",
+      "count": 240
+    },
+    {
+      "file": "halo/05-shoulder.csv",
+      "count": 240
+    },
+    {
+      "file": "halo/06-bevel.csv",
+      "count": 240
+    },
+    {
+      "file": "halo/07-colour.csv",
+      "count": 240
+    },
+    {
+      "file": "halo/08-profile.csv",
+      "count": 240
+    },
+    {
+      "file": "halo/09-studio.csv",
+      "count": 240
+    },
+    {
+      "file": "halo/10-grain.csv",
+      "count": 240
+    },
+    {
+      "file": "halo/11-detail.csv",
+      "count": 240
+    },
+    {
+      "file": "halo/12-key-light.csv",
+      "count": 240
+    },
+    {
+      "file": "halo/13-spin.csv",
+      "count": 240
+    },
+    {
+      "file": "halo/14-start.csv",
+      "count": 240
+    },
+    {
+      "file": "halo/15-lens.csv",
+      "count": 240
+    },
+    {
+      "file": "halo/16-metal.csv",
+      "count": 240
+    },
+    {
+      "file": "halo/17-incline.csv",
+      "count": 240
+    },
+    {
+      "file": "halo/18-shade.csv",
+      "count": 240
+    },
+    {
+      "file": "halo/19-camera.csv",
+      "count": 240
+    },
+    {
+      "file": "halo/20-gloss.csv",
+      "count": 240
+    },
+    {
+      "file": "halo/21-backdrop.csv",
+      "count": 240
+    },
+    {
+      "file": "halo/22-dust.csv",
+      "count": 240
+    },
+    {
+      "file": "halo/23-cut.csv",
+      "count": 240
+    },
+    {
+      "file": "halo/24-polish.csv",
+      "count": 240
+    },
+    {
+      "file": "halo/25-mount.csv",
+      "count": 240
+    },
+    {
+      "file": "halo/26-beam.csv",
+      "count": 240
+    },
+    {
+      "file": "halo/27-tempo.csv",
+      "count": 240
+    },
+    {
+      "file": "halo/28-scale.csv",
+      "count": 240
+    },
+    {
+      "file": "halo/29-bearing.csv",
+      "count": 240
+    },
+    {
+      "file": "halo/30-snapshot.csv",
+      "count": 240
+    },
+    {
+      "file": "halo/31-opening.csv",
+      "count": 240
+    },
+    {
+      "file": "halo/32-midpoint.csv",
+      "count": 240
+    },
+    {
+      "file": "halo/33-finale.csv",
+      "count": 240
+    },
+    {
+      "file": "halo/34-triptych.csv",
+      "count": 240
+    },
+    {
+      "file": "halo/35-credit.csv",
+      "count": 240
+    },
+    {
+      "file": "halo/36-shot-list.csv",
+      "count": 240
+    },
+    {
+      "file": "halo/37-motion-lab.csv",
+      "count": 240
+    },
+    {
+      "file": "halo/38-next-piece.csv",
+      "count": 240
+    },
+    {
+      "file": "halo/39-next-collection.csv",
+      "count": 240
+    },
+    {
+      "file": "halo/40-directory.csv",
+      "count": 240
+    },
+    {
+      "file": "plume/01-prelude.csv",
+      "count": 240
+    },
+    {
+      "file": "plume/02-collection.csv",
+      "count": 240
+    },
+    {
+      "file": "plume/03-series.csv",
+      "count": 240
+    },
+    {
+      "file": "plume/04-ribs.csv",
+      "count": 240
+    },
+    {
+      "file": "plume/05-leaves.csv",
+      "count": 240
+    },
+    {
+      "file": "plume/06-pivot.csv",
+      "count": 240
+    },
+    {
+      "file": "plume/07-colour.csv",
+      "count": 240
+    },
+    {
+      "file": "plume/08-profile.csv",
+      "count": 240
+    },
+    {
+      "file": "plume/09-studio.csv",
+      "count": 240
+    },
+    {
+      "file": "plume/10-grain.csv",
+      "count": 240
+    },
+    {
+      "file": "plume/11-detail.csv",
+      "count": 240
+    },
+    {
+      "file": "plume/12-key-light.csv",
+      "count": 240
+    },
+    {
+      "file": "plume/13-spin.csv",
+      "count": 240
+    },
+    {
+      "file": "plume/14-start.csv",
+      "count": 240
+    },
+    {
+      "file": "plume/15-lens.csv",
+      "count": 240
+    },
+    {
+      "file": "plume/16-metal.csv",
+      "count": 240
+    },
+    {
+      "file": "plume/17-incline.csv",
+      "count": 240
+    },
+    {
+      "file": "plume/18-shade.csv",
+      "count": 240
+    },
+    {
+      "file": "plume/19-camera.csv",
+      "count": 240
+    },
+    {
+      "file": "plume/20-gloss.csv",
+      "count": 240
+    },
+    {
+      "file": "plume/21-backdrop.csv",
+      "count": 240
+    },
+    {
+      "file": "plume/22-dust.csv",
+      "count": 240
+    },
+    {
+      "file": "plume/23-cut.csv",
+      "count": 240
+    },
+    {
+      "file": "plume/24-polish.csv",
+      "count": 240
+    },
+    {
+      "file": "plume/25-mount.csv",
+      "count": 240
+    },
+    {
+      "file": "plume/26-beam.csv",
+      "count": 240
+    },
+    {
+      "file": "plume/27-tempo.csv",
+      "count": 240
+    },
+    {
+      "file": "plume/28-scale.csv",
+      "count": 240
+    },
+    {
+      "file": "plume/29-bearing.csv",
+      "count": 240
+    },
+    {
+      "file": "plume/30-snapshot.csv",
+      "count": 240
+    },
+    {
+      "file": "plume/31-opening.csv",
+      "count": 240
+    },
+    {
+      "file": "plume/32-midpoint.csv",
+      "count": 240
+    },
+    {
+      "file": "plume/33-finale.csv",
+      "count": 240
+    },
+    {
+      "file": "plume/34-triptych.csv",
+      "count": 240
+    },
+    {
+      "file": "plume/35-credit.csv",
+      "count": 240
+    },
+    {
+      "file": "plume/36-shot-list.csv",
+      "count": 240
+    },
+    {
+      "file": "plume/37-motion-lab.csv",
+      "count": 240
+    },
+    {
+      "file": "plume/38-next-piece.csv",
+      "count": 240
+    },
+    {
+      "file": "plume/39-next-collection.csv",
+      "count": 240
+    },
+    {
+      "file": "plume/40-directory.csv",
+      "count": 240
+    },
+    {
+      "file": "strand/01-prelude.csv",
+      "count": 240
+    },
+    {
+      "file": "strand/02-collection.csv",
+      "count": 240
+    },
+    {
+      "file": "strand/03-series.csv",
+      "count": 240
+    },
+    {
+      "file": "strand/04-nacre.csv",
+      "count": 240
+    },
+    {
+      "file": "strand/05-thread.csv",
+      "count": 240
+    },
+    {
+      "file": "strand/06-clasp.csv",
+      "count": 240
+    },
+    {
+      "file": "strand/07-colour.csv",
+      "count": 240
+    },
+    {
+      "file": "strand/08-profile.csv",
+      "count": 240
+    },
+    {
+      "file": "strand/09-studio.csv",
+      "count": 240
+    },
+    {
+      "file": "strand/10-grain.csv",
+      "count": 240
+    },
+    {
+      "file": "strand/11-detail.csv",
+      "count": 240
+    },
+    {
+      "file": "strand/12-key-light.csv",
+      "count": 240
+    },
+    {
+      "file": "strand/13-spin.csv",
+      "count": 240
+    },
+    {
+      "file": "strand/14-start.csv",
+      "count": 240
+    },
+    {
+      "file": "strand/15-lens.csv",
+      "count": 240
+    },
+    {
+      "file": "strand/16-metal.csv",
+      "count": 240
+    },
+    {
+      "file": "strand/17-incline.csv",
+      "count": 240
+    },
+    {
+      "file": "strand/18-shade.csv",
+      "count": 240
+    },
+    {
+      "file": "strand/19-camera.csv",
+      "count": 240
+    },
+    {
+      "file": "strand/20-gloss.csv",
+      "count": 240
+    },
+    {
+      "file": "strand/21-backdrop.csv",
+      "count": 240
+    },
+    {
+      "file": "strand/22-dust.csv",
+      "count": 240
+    },
+    {
+      "file": "strand/23-cut.csv",
+      "count": 240
+    },
+    {
+      "file": "strand/24-polish.csv",
+      "count": 240
+    },
+    {
+      "file": "strand/25-mount.csv",
+      "count": 240
+    },
+    {
+      "file": "strand/26-beam.csv",
+      "count": 240
+    },
+    {
+      "file": "strand/27-tempo.csv",
+      "count": 240
+    },
+    {
+      "file": "strand/28-scale.csv",
+      "count": 240
+    },
+    {
+      "file": "strand/29-bearing.csv",
+      "count": 240
+    },
+    {
+      "file": "strand/30-snapshot.csv",
+      "count": 240
+    },
+    {
+      "file": "strand/31-opening.csv",
+      "count": 240
+    },
+    {
+      "file": "strand/32-midpoint.csv",
+      "count": 240
+    },
+    {
+      "file": "strand/33-finale.csv",
+      "count": 240
+    },
+    {
+      "file": "strand/34-triptych.csv",
+      "count": 240
+    },
+    {
+      "file": "strand/35-credit.csv",
+      "count": 240
+    },
+    {
+      "file": "strand/36-shot-list.csv",
+      "count": 240
+    },
+    {
+      "file": "strand/37-motion-lab.csv",
+      "count": 240
+    },
+    {
+      "file": "strand/38-next-piece.csv",
+      "count": 240
+    },
+    {
+      "file": "strand/39-next-collection.csv",
+      "count": 240
+    },
+    {
+      "file": "strand/40-directory.csv",
+      "count": 240
+    }
+  ],
+  "errors": []
+}

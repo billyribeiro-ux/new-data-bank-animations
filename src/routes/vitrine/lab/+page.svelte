@@ -1,0 +1,51 @@
+<script lang="ts">
+  import FilmLab from "#lib/FilmLab.svelte";
+  import * as config from "#lib/vitrine/motion";
+  import View from "#lib/vitrine/View.svelte";
+  const names = [
+    "Collection",
+    "Form",
+    "Colour",
+    "Profile",
+    "Studio",
+    "Grain",
+    "Detail",
+    "Key light",
+    "Spin",
+    "Start",
+    "Lens",
+    "Metal",
+    "Incline",
+    "Shade",
+    "Camera",
+    "Gloss",
+    "Backdrop",
+    "Dust",
+    "Cut",
+    "Polish",
+    "Mount",
+    "Beam",
+    "Distance",
+    "Rotation",
+    "Speed",
+    "Bloom",
+    "Wipe",
+    "Outgoing",
+    "Incoming",
+    "Letters",
+    "Timing",
+    "Screen",
+    "Flare",
+    "Streak",
+    "Fan",
+    "Slats",
+    "Light leak",
+    "Rays",
+    "Slit",
+    "Hatch",
+    "Pulse",
+    "Prism",
+  ];
+</script>
+
+<FilmLab {config} {View} label="Vitrine" path="/vitrine/" {names} chapters={40} />

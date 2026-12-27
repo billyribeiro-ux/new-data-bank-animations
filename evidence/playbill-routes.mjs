@@ -8,11 +8,12 @@ const hooks = registerHooks({
   },
 });
 const { editions, address } = await import("../src/lib/catalog.ts");
-const race = process.argv.includes("--overdrive"),
+const gem = process.argv.includes("--vitrine"),
+  race = gem || process.argv.includes("--overdrive"),
   town = race || process.argv.includes("--cutaway"),
   night = process.argv.includes("--nocturne"),
-  bank = race ? "overdrive" : town ? "cutaway" : night ? "nocturne" : "playbill",
-  title = race ? "Overdrive" : town ? "Cutaway" : night ? "Nocturne" : "Playbill",
+  bank = gem ? "vitrine" : race ? "overdrive" : town ? "cutaway" : night ? "nocturne" : "playbill",
+  title = gem ? "Vitrine" : race ? "Overdrive" : town ? "Cutaway" : night ? "Nocturne" : "Playbill",
   root = "/" + bank + "/";
 const { worlds, edition, link, sample } = await import("../src/lib/" + bank + "/catalog.ts");
 hooks.deregister();
@@ -25,16 +26,29 @@ const expected = [
       edition(r, sample(r, d)).title + " — " + title,
     ]),
   ]),
-  ...(town ? [[root + "plans/", race ? "Overdrive — Run finder" : "Cutaway — Plan finder"]] : []),
+  ...(town
+    ? [
+        [
+          root + "plans/",
+          gem
+            ? "Vitrine — Piece finder"
+            : race
+              ? "Overdrive — Run finder"
+              : "Cutaway — Plan finder",
+        ],
+      ]
+    : []),
   [
     root,
-    race
-      ? "Overdrive — Six races"
-      : town
-        ? "Cutaway — Six districts"
-        : night
-          ? "Nocturne — Six studies"
-          : "Playbill — Six events",
+    gem
+      ? "Vitrine — Six collections"
+      : race
+        ? "Overdrive — Six races"
+        : town
+          ? "Cutaway — Six districts"
+          : night
+            ? "Nocturne — Six studies"
+            : "Playbill — Six events",
   ],
   [root + "lab/", title + " — Motion lab"],
 ];

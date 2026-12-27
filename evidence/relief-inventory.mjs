@@ -29,6 +29,7 @@ function walk(dir) {
         "nocturne",
         "cutaway",
         "overdrive",
+        "vitrine",
       ].includes(item.name)
     )
       continue;

@@ -142,8 +142,8 @@ export function paint(c: CanvasRenderingContext2D, f: Frame) {
   }
   if (r === 5) {
     glow(323, -170, 340, edge + "57");
-    oval(323, -170, 194, edge);
-    oval(329, -176, 193, paint.base);
+    oval(323, -170, 194, 194, edge);
+    oval(329, -176, 193, 193, paint.base);
     glow(255, -64, 143, body + "95");
   }
   if (r === 2)

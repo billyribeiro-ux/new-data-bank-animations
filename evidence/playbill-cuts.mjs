@@ -7,13 +7,19 @@ const hooks = registerHooks({
     return next(key.startsWith(".") && !key.endsWith(".ts") ? key + ".ts" : key, context);
   },
 });
-const race = process.argv.includes("--overdrive"),
+const gem = process.argv.includes("--vitrine"),
+  race = gem || process.argv.includes("--overdrive"),
   town = race || process.argv.includes("--cutaway"),
   night = process.argv.includes("--nocturne"),
-  bank = race ? "overdrive" : town ? "cutaway" : night ? "nocturne" : "playbill",
+  bank = gem ? "vitrine" : race ? "overdrive" : town ? "cutaway" : night ? "nocturne" : "playbill",
   examples = 120,
   stride =
-    55296n * 108n * 108n * 120n * 120n * (race ? 1728000n : town ? 14400n : night ? 120n : 1n);
+    55296n *
+    108n *
+    108n *
+    120n *
+    120n *
+    (gem ? 207360000n : race ? 1728000n : town ? 14400n : night ? 120n : 1n);
 const { travel, typeMove, gates, cuts, encode, decode } = await import(
   "../src/lib/" + bank + "/motion.ts"
 );
@@ -75,6 +81,7 @@ const screens = [
   "slit",
   "hatch",
   "pulse",
+  "prism",
 ].slice(0, gates.length - 5);
 function overlay(id, key) {
   return [0.306, 0.704].map((p) => travel(id, p, true)[key]).join("/");
@@ -171,9 +178,10 @@ try {
     for (let j = 0; j < gates.length; j++)
       await p
         .locator("select")
-        .nth((race ? 24 : town ? 22 : night ? 20 : 18) + j)
+        .nth((gem ? 26 : race ? 24 : town ? 22 : night ? 20 : 18) + j)
         .selectOption({
-          index: (i * [1, 7, 11, 7, 1, 1, 9, 5, 5, 7, 7, 11, 13, 17, 19][j] + j) % gates[j].length,
+          index:
+            (i * [1, 7, 11, 7, 1, 1, 9, 5, 5, 7, 7, 11, 13, 17, 19, 23][j] + j) % gates[j].length,
         });
     const a = await frame(0.306),
       b = await frame(0.704),
@@ -186,6 +194,8 @@ try {
         .evaluate(
           (e) =>
             getComputedStyle(e).backgroundImage !== "none" &&
+            (!location.pathname.startsWith("/vitrine/") ||
+              getComputedStyle(e).backgroundImage.startsWith("conic-gradient")) &&
             (!location.pathname.startsWith("/overdrive/") ||
               getComputedStyle(e).backgroundImage.startsWith("radial-gradient")) &&
             (!location.pathname.startsWith("/cutaway/") ||

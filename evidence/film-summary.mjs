@@ -13,7 +13,8 @@ export async function verify({ collection, previous, baseline, labelsExpected, i
   const { worlds, pages, perWork } = await import("../src/lib/" + collection + "/catalog.ts");
   const { source, sectionFor, banks: allBanks } = await import("../src/lib/sections.ts");
   hooks.deregister();
-  const race = collection === "overdrive",
+  const gem = collection === "vitrine",
+    race = gem || collection === "overdrive",
     isTown = collection === "cutaway" || race;
   const read = (n) => JSON.parse(fs.readFileSync("evidence/" + n + ".json", "utf8"));
   const prev = read(previous + "-summary"),
@@ -240,9 +241,9 @@ export async function verify({ collection, previous, baseline, labelsExpected, i
     const controls = read(collection + "-controls"),
       embeds = read(collection + "-embeds");
     assert.equal(controls.result.length, 6);
-    assert.equal(controls.frames, race ? 2934 : isTown ? 2802 : 2670);
+    assert.equal(controls.frames, gem ? 3066 : race ? 2934 : isTown ? 2802 : 2670);
     for (const group of controls.result) {
-      assert.equal(group.checks.length, race ? 23 : isTown ? 21 : 19);
+      assert.equal(group.checks.length, gem ? 25 : race ? 23 : isTown ? 21 : 19);
       for (const a of group.checks) assert.equal(a.images, a.settings);
     }
     assert.deepEqual(embeds.errors, []);
@@ -261,7 +262,10 @@ export async function verify({ collection, previous, baseline, labelsExpected, i
       collections: pathSections,
     };
     assert.equal(checks.physicalSectionIndex.added, gallery.checked);
-    assert.equal(checks.physicalSectionIndex.total, race ? 3184816 : isTown ? 3130096 : 3078256);
+    assert.equal(
+      checks.physicalSectionIndex.total,
+      gem ? 3242416 : race ? 3184816 : isTown ? 3130096 : 3078256,
+    );
     checks.controlFrames = controls.frames;
     checks.htmlEmbeds = embeds.results.reduce((n, v) => n + v.checked, 0);
   }
@@ -287,11 +291,11 @@ export async function verify({ collection, previous, baseline, labelsExpected, i
     const plans = read(collection + "-plans"),
       finder = read(collection + "-finder"),
       archives = read(collection + "-archives");
-    assert.equal(plans.count, race ? 3456000000 : 28800000);
+    assert.equal(plans.count, gem ? 414720000000 : race ? 3456000000 : 28800000);
     if (race) {
-      assert.equal(plans.urlChecks, 28972800);
+      assert.equal(plans.urlChecks, gem ? 49536000 : 28972800);
       assert.equal(plans.count, prev.checks.numberedPlans * 120);
-      assert.equal(plans.sections, 131328000000);
+      assert.equal(plans.sections, gem ? 16588800000000 : 131328000000);
       checks.runUrlChecks = plans.urlChecks;
       assert.deepEqual(
         indexed.archives.map((x) => x.key),
@@ -303,8 +307,8 @@ export async function verify({ collection, previous, baseline, labelsExpected, i
         assert.equal(digest(a.filename), a.sha256);
       }
       checks.variantCSVFiles = indexed.archives.reduce((n, a) => n + a.files, 0);
-      assert.equal(physical.csvFiles, 1361);
-      const exported = read("overdrive-run-sections");
+      assert.equal(physical.csvFiles, gem ? 1601 : 1361);
+      const exported = read(gem ? "vitrine-piece-sections" : "overdrive-run-sections");
       assert.equal(exported.last, plans.sections);
       assert.equal(exported.boundaries, 12);
       checks.testedRunPositions = exported.checked;
@@ -334,6 +338,41 @@ export async function verify({ collection, previous, baseline, labelsExpected, i
     checks.numberedPlanSections = plans.sections;
     checks.archivedHTML = archives.total;
     checks.finderChecks = finder.views.reduce((s, v) => s + v.verified, 0);
+  }
+  if (gem) {
+    const books = read("vitrine-books"),
+      offline = read("vitrine-offline");
+    assert.deepEqual(pathSections.slice(0, offset), prev.checks.physicalSectionIndex.collections);
+    assert.equal(books.player, digest("static/vitrine/player.js"));
+    assert.equal(books.files.length, 1440);
+    let count = 0,
+      bytes = 0;
+    for (const book of books.files) {
+      assert.equal(book.first, count + 1);
+      assert.equal(book.last, count + 16200);
+      assert.equal(book.sha256, digest(book.filename));
+      count = book.last;
+      bytes += fs.statSync(book.filename).size;
+    }
+    assert.equal(count, books.documents);
+    assert.equal(bytes, books.bytes);
+    assert.equal(count * size, books.sections);
+    assert.deepEqual(offline.errors, []);
+    assert.deepEqual(
+      offline.results.map((x) => x.key),
+      worlds.map((w) => w.key),
+    );
+    for (const z of offline.results) {
+      assert.equal(z.sha256, digest(z.file));
+      assert.equal(z.sections, 240 * size);
+      assert.equal(z.chapterFilesOpened, size);
+    }
+    checks.offlineDocuments = count;
+    checks.offlineChapterElements = books.sections;
+    checks.offlineChapterFiles = offline.results.reduce((s, z) => s + z.sections, 0);
+    checks.liveAndPackedDocuments = unique.size + count;
+    checks.documentsPerPreviousLivePage = checks.liveAndPackedDocuments / prev.physicalPages;
+    assert(checks.liveAndPackedDocuments >= 100 * prev.physicalPages);
   }
   assert.equal(checks.labelsAcrossCollections, labelsExpected);
   const title = (s) => s[0].toUpperCase() + s.slice(1);

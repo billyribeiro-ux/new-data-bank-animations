@@ -93,6 +93,12 @@ try {
       "bolt",
       "frost",
       "burn",
+      "brio",
+      "halo",
+      "strand",
+      "dial",
+      "plume",
+      "fold",
     ];
     const cases = [
       [2099999, 15],
@@ -111,6 +117,7 @@ try {
       ...Array.from({ length: 6 }, () => [13374150672383999999999n, 33]),
       ...Array.from({ length: 6 }, () => [1604898080686079999999999n, 35]),
       ...Array.from({ length: 6 }, () => [192587769682329599999999999n, 37]),
+      ...Array.from({ length: 6 }, () => [23110532361879551999999999999n, 39]),
     ];
     for (const [i, [id, j]] of cases.entries()) {
       await p.locator("aside select").first().selectOption(String(i));
@@ -147,7 +154,7 @@ try {
     await p.goto("about:blank");
     await p.goto(url);
     await p.locator(".row").last().waitFor();
-    assert.equal(await p.locator(".row").count(), 46);
+    assert.equal(await p.locator(".row").count(), 52);
     const [d] = await Promise.all([p.waitForEvent("download"), p.getByText("Save JSON").click()]);
     const items = JSON.parse(fs.readFileSync(await d.path(), "utf8"));
     assert.deepEqual(
@@ -166,17 +173,17 @@ try {
         await p.waitForTimeout(850);
         await p.mouse.move(width / 2, height / 2);
         await p.mouse.wheel(0, 350);
-      } else if (i < 45) await p.getByRole("button", { name: "↓", exact: true }).click();
+      } else if (i < 51) await p.getByRole("button", { name: "↓", exact: true }).click();
     }
     await p.getByText("Exit", { exact: true }).click();
     await p.getByLabel("Remove", { exact: true }).last().click();
-    assert.equal(await p.locator(".row").count(), 45);
+    assert.equal(await p.locator(".row").count(), 51);
     assert.equal(await p.evaluate(() => document.documentElement.scrollWidth - innerWidth), 0);
     runs.push({
       width,
       height,
-      isolated: 46,
-      embeds: 46,
+      isolated: 52,
+      embeds: 52,
       sequence: items.map((e) => e.key),
       json: true,
     });

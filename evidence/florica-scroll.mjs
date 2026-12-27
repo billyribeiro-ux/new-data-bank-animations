@@ -10,7 +10,8 @@ const hooks = registerHooks({
 });
 const { source, banks } = await import("../src/lib/sections.ts");
 hooks.deregister();
-const race = process.argv.includes("--overdrive");
+const gem = process.argv.includes("--vitrine");
+const race = gem || process.argv.includes("--overdrive");
 const town = race || process.argv.includes("--cutaway");
 const night = town || process.argv.includes("--nocturne");
 const playbill = night || process.argv.includes("--playbill");
@@ -102,15 +103,17 @@ async function check(bank) {
 try {
   if (after) {
     const report = await Promise.all(
-      (race
-        ? ["apex", "spray", "vector", "bolt", "frost", "burn"]
-        : town
-          ? ["cove", "pines", "depot", "stack", "quay", "rotor"]
-          : night
-            ? ["medusa", "echo", "helix", "veil", "corolla", "orrery"]
-            : playbill
-              ? ["loop", "quire", "rally", "forma", "spoke", "pivot"]
-              : ["meridian", "shoal", "alpine", "timber", "metro", "zenith"]
+      (gem
+        ? ["brio", "halo", "strand", "dial", "plume", "fold"]
+        : race
+          ? ["apex", "spray", "vector", "bolt", "frost", "burn"]
+          : town
+            ? ["cove", "pines", "depot", "stack", "quay", "rotor"]
+            : night
+              ? ["medusa", "echo", "helix", "veil", "corolla", "orrery"]
+              : playbill
+                ? ["loop", "quire", "rally", "forma", "spoke", "pivot"]
+                : ["meridian", "shoal", "alpine", "timber", "metro", "zenith"]
       ).map(check),
     );
     if (!dev)
@@ -119,7 +122,9 @@ try {
           ? night
             ? town
               ? race
-                ? "evidence/overdrive-scroll.json"
+                ? gem
+                  ? "evidence/vitrine-scroll.json"
+                  : "evidence/overdrive-scroll.json"
                 : "evidence/cutaway-scroll.json"
               : "evidence/nocturne-scroll.json"
             : "evidence/playbill-scroll.json"

@@ -34,7 +34,7 @@
     />
   </div>
   <nav>
-    <a href="/cutaway/">← Cutaway</a><a href="/overdrive/plans/">Run finder</a><a
+    <a href="/vitrine/">Vitrine ↗</a><a href="/overdrive/plans/">Run finder</a><a
       href="/overdrive/lab/"
     >
       Motion lab
@@ -57,7 +57,7 @@
     <div class="grid">
       {#each worlds as world, i}
         <a
-          class:current={r === i}
+          class={{ current: r === i }}
           onpointerenter={() => (r = i)}
           onfocus={() => (r = i)}
           href={"/overdrive/" + world.key + "/"}

@@ -1,6 +1,6 @@
 {
   "method": "One-based inclusive ranges in collection, edition and section order. Verify direct CLI access at each boundary and across 2^53 and stream all variable-length originals.",
-  "total": "44259419366866009028864629936",
+  "total": "5590787186217958489028864629936",
   "ranges": [
     {
       "bank": "pleat",
@@ -369,6 +369,54 @@
       "count": "7318335247928524800000000000",
       "firstURL": "http://127.0.0.1:4480/overdrive/burn/red-peak/?ink=0&width=0&surface=0&grain=0&detail=0&beacon=0&velocity=0&start=0&lens=0&stripe=0&bank=0&shade=0&camera=0&finish=0&gate=0&weather=0&course=0&trail=0&score=0&section=1",
       "lastURL": "http://127.0.0.1:4480/overdrive/burn/zero-pulse/?ink=19&width=19&surface=19&grain=19&detail=31&beacon=53&velocity=107&start=17&lens=11&stripe=9&bank=11&shade=9&camera=11&finish=9&gate=11&weather=9&course=11&trail=9&score=59&section=38"
+    },
+    {
+      "bank": "brio",
+      "first": "44259419366866009028864629937",
+      "last": "968680713842048089028864629936",
+      "count": "924421294475182080000000000000",
+      "firstURL": "http://127.0.0.1:4480/vitrine/brio/opal-mist/?ink=0&profile=0&studio=0&grain=0&detail=0&key=0&spin=0&start=0&lens=0&metal=0&incline=0&shade=0&camera=0&gloss=0&backdrop=0&dust=0&cut=0&polish=0&mount=0&beam=0&score=0&section=1",
+      "lastURL": "http://127.0.0.1:4480/vitrine/brio/mauve-veil/?ink=19&profile=19&studio=19&grain=19&detail=31&key=53&spin=107&start=17&lens=11&metal=9&incline=11&shade=9&camera=11&gloss=9&backdrop=11&dust=9&cut=11&polish=9&mount=11&beam=9&score=59&section=40"
+    },
+    {
+      "bank": "halo",
+      "first": "968680713842048089028864629937",
+      "last": "1893102008317230169028864629936",
+      "count": "924421294475182080000000000000",
+      "firstURL": "http://127.0.0.1:4480/vitrine/halo/pure-light/?ink=0&profile=0&studio=0&grain=0&detail=0&key=0&spin=0&start=0&lens=0&metal=0&incline=0&shade=0&camera=0&gloss=0&backdrop=0&dust=0&cut=0&polish=0&mount=0&beam=0&score=0&section=1",
+      "lastURL": "http://127.0.0.1:4480/vitrine/halo/pink-spire/?ink=19&profile=19&studio=19&grain=19&detail=31&key=53&spin=107&start=17&lens=11&metal=9&incline=11&shade=9&camera=11&gloss=9&backdrop=11&dust=9&cut=11&polish=9&mount=11&beam=9&score=59&section=40"
+    },
+    {
+      "bank": "strand",
+      "first": "1893102008317230169028864629937",
+      "last": "2817523302792412249028864629936",
+      "count": "924421294475182080000000000000",
+      "firstURL": "http://127.0.0.1:4480/vitrine/strand/dark-bloom/?ink=0&profile=0&studio=0&grain=0&detail=0&key=0&spin=0&start=0&lens=0&metal=0&incline=0&shade=0&camera=0&gloss=0&backdrop=0&dust=0&cut=0&polish=0&mount=0&beam=0&score=0&section=1",
+      "lastURL": "http://127.0.0.1:4480/vitrine/strand/rose-tide/?ink=19&profile=19&studio=19&grain=19&detail=31&key=53&spin=107&start=17&lens=11&metal=9&incline=11&shade=9&camera=11&gloss=9&backdrop=11&dust=9&cut=11&polish=9&mount=11&beam=9&score=59&section=40"
+    },
+    {
+      "bank": "dial",
+      "first": "2817523302792412249028864629937",
+      "last": "3741944597267594329028864629936",
+      "count": "924421294475182080000000000000",
+      "firstURL": "http://127.0.0.1:4480/vitrine/dial/sea-veil/?ink=0&profile=0&studio=0&grain=0&detail=0&key=0&spin=0&start=0&lens=0&metal=0&incline=0&shade=0&camera=0&gloss=0&backdrop=0&dust=0&cut=0&polish=0&mount=0&beam=0&score=0&section=1",
+      "lastURL": "http://127.0.0.1:4480/vitrine/dial/amber-facet/?ink=19&profile=19&studio=19&grain=19&detail=31&key=53&spin=107&start=17&lens=11&metal=9&incline=11&shade=9&camera=11&gloss=9&backdrop=11&dust=9&cut=11&polish=9&mount=11&beam=9&score=59&section=40"
+    },
+    {
+      "bank": "plume",
+      "first": "3741944597267594329028864629937",
+      "last": "4666365891742776409028864629936",
+      "count": "924421294475182080000000000000",
+      "firstURL": "http://127.0.0.1:4480/vitrine/plume/plum-spire/?ink=0&profile=0&studio=0&grain=0&detail=0&key=0&spin=0&start=0&lens=0&metal=0&incline=0&shade=0&camera=0&gloss=0&backdrop=0&dust=0&cut=0&polish=0&mount=0&beam=0&score=0&section=1",
+      "lastURL": "http://127.0.0.1:4480/vitrine/plume/pale-glow/?ink=19&profile=19&studio=19&grain=19&detail=31&key=53&spin=107&start=17&lens=11&metal=9&incline=11&shade=9&camera=11&gloss=9&backdrop=11&dust=9&cut=11&polish=9&mount=11&beam=9&score=59&section=40"
+    },
+    {
+      "bank": "fold",
+      "first": "4666365891742776409028864629937",
+      "last": "5590787186217958489028864629936",
+      "count": "924421294475182080000000000000",
+      "firstURL": "http://127.0.0.1:4480/vitrine/fold/jade-tide/?ink=0&profile=0&studio=0&grain=0&detail=0&key=0&spin=0&start=0&lens=0&metal=0&incline=0&shade=0&camera=0&gloss=0&backdrop=0&dust=0&cut=0&polish=0&mount=0&beam=0&score=0&section=1",
+      "lastURL": "http://127.0.0.1:4480/vitrine/fold/opal-arc/?ink=19&profile=19&studio=19&grain=19&detail=31&key=53&spin=107&start=17&lens=11&metal=9&incline=11&shade=9&camera=11&gloss=9&backdrop=11&dust=9&cut=11&polish=9&mount=11&beam=9&score=59&section=40"
     }
   ]
 }

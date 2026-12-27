@@ -1,6 +1,6 @@
 {
-  "sha256": "0649ba431badf3055e6f132158c3e0bfb3f017b1ad10cf54cf3e49206dd9915a",
-  "csvFiles": 1361,
+  "sha256": "b725cf5943a3d16b8280a79fdbc9607eb3c0b167284e58600d6cd4f9d7fe28cc",
+  "csvFiles": 1601,
   "physicalSectionIndex": [
     {
       "bank": "pleat",
@@ -277,11 +277,47 @@
       "pages": 240,
       "sections": 9120,
       "urlDigest": "75a27d30c60ebfbff6ba3f3a9a4746636e74da127317fdadf115daea4be18b82"
+    },
+    {
+      "bank": "brio",
+      "pages": 240,
+      "sections": 9600,
+      "urlDigest": "f17117cbdfd19cbef8bb293e31fccaa80114b2cf9d2e7ce2483bdc2b6916901b"
+    },
+    {
+      "bank": "halo",
+      "pages": 240,
+      "sections": 9600,
+      "urlDigest": "255d8fa137e4b0c8fef30e58bba1d00798417653cfa4f91432ef8523e8c43904"
+    },
+    {
+      "bank": "strand",
+      "pages": 240,
+      "sections": 9600,
+      "urlDigest": "33711b8eee3812e3db1b6521b12eb6a534ef71c6a7423e89590528621db16afc"
+    },
+    {
+      "bank": "dial",
+      "pages": 240,
+      "sections": 9600,
+      "urlDigest": "fc359efc1fb384dc9b905037bfa3f078654b5218607ccc6ce2ac46806f7fdd38"
+    },
+    {
+      "bank": "plume",
+      "pages": 240,
+      "sections": 9600,
+      "urlDigest": "c22796155e995373f8172e2fc67229c6adf7ef0da4c52439e533156d727fec34"
+    },
+    {
+      "bank": "fold",
+      "pages": 240,
+      "sections": 9600,
+      "urlDigest": "07ecc7d9ed2968ddd1e51efd8549c738a735c2bb98956b5a2613e276c6612612"
     }
   ],
-  "method": "Stream physical section records through the CLI, hash ordered relative URLs by collection and verify decompressed CSVs by chapter position. The Overdrive summary checks the URL hashes against the build inventory. Read the first and last section of every collection by position and match the complete JSON record.",
-  "sections": 3184816,
-  "collections": 46,
-  "boundaries": 92,
+  "method": "Stream physical section records through the CLI, hash ordered relative URLs by collection and verify decompressed CSVs by chapter position. The Vitrine summary checks the URL hashes against the build inventory. Read the first and last section of every collection by position and match the complete JSON record.",
+  "sections": 3242416,
+  "collections": 52,
+  "boundaries": 104,
   "filteredCSV": 240
 }

@@ -1,0 +1,2876 @@
+[
+  {
+    "bank": "brio",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1747,
+    "median": 1779.5,
+    "max": 2157,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "Collection",
+        "elapsed": 2157
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Series",
+        "elapsed": 1767
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Crown",
+        "elapsed": 1761
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Girdle",
+        "elapsed": 1770
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Pavilion",
+        "elapsed": 1764
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Colour",
+        "elapsed": 1768
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Profile",
+        "elapsed": 1789
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Studio",
+        "elapsed": 1773
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Grain",
+        "elapsed": 1761
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Detail",
+        "elapsed": 1768
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Key light",
+        "elapsed": 1761
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Spin",
+        "elapsed": 1781
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Start",
+        "elapsed": 1763
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1747
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Metal",
+        "elapsed": 1770
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Incline",
+        "elapsed": 1772
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Shade",
+        "elapsed": 1777
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "label": "Camera",
+        "elapsed": 1815
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "label": "Gloss",
+        "elapsed": 1764
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "label": "Backdrop",
+        "elapsed": 1769
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "label": "Dust",
+        "elapsed": 1778
+      },
+      {
+        "from": 22,
+        "to": 23,
+        "label": "Cut",
+        "elapsed": 1818
+      },
+      {
+        "from": 23,
+        "to": 24,
+        "label": "Polish",
+        "elapsed": 1758
+      },
+      {
+        "from": 24,
+        "to": 25,
+        "label": "Mount",
+        "elapsed": 1769
+      },
+      {
+        "from": 25,
+        "to": 26,
+        "label": "Beam",
+        "elapsed": 1765
+      },
+      {
+        "from": 26,
+        "to": 27,
+        "label": "Tempo",
+        "elapsed": 1800
+      },
+      {
+        "from": 27,
+        "to": 28,
+        "label": "Scale",
+        "elapsed": 1786
+      },
+      {
+        "from": 28,
+        "to": 29,
+        "label": "Bearing",
+        "elapsed": 1755
+      },
+      {
+        "from": 29,
+        "to": 30,
+        "label": "Snapshot",
+        "elapsed": 1761
+      },
+      {
+        "from": 30,
+        "to": 31,
+        "label": "Opening",
+        "elapsed": 1835
+      },
+      {
+        "from": 31,
+        "to": 32,
+        "label": "Midpoint",
+        "elapsed": 1777
+      },
+      {
+        "from": 32,
+        "to": 33,
+        "label": "Finale",
+        "elapsed": 1987
+      },
+      {
+        "from": 33,
+        "to": 34,
+        "label": "Triptych",
+        "elapsed": 1821
+      },
+      {
+        "from": 34,
+        "to": 35,
+        "label": "Credit",
+        "elapsed": 1747
+      },
+      {
+        "from": 35,
+        "to": 36,
+        "label": "Shot list",
+        "elapsed": 1760
+      },
+      {
+        "from": 36,
+        "to": 37,
+        "label": "Motion lab",
+        "elapsed": 1758
+      },
+      {
+        "from": 37,
+        "to": 38,
+        "label": "Next piece",
+        "elapsed": 1778
+      },
+      {
+        "from": 38,
+        "to": 39,
+        "label": "Next collection",
+        "elapsed": 1773
+      },
+      {
+        "from": 39,
+        "to": 40,
+        "label": "Directory",
+        "elapsed": 1769
+      },
+      {
+        "from": 40,
+        "to": 39,
+        "label": "Next collection",
+        "elapsed": 1773
+      },
+      {
+        "from": 39,
+        "to": 38,
+        "label": "Next piece",
+        "elapsed": 1779
+      },
+      {
+        "from": 38,
+        "to": 37,
+        "label": "Motion lab",
+        "elapsed": 1779
+      },
+      {
+        "from": 37,
+        "to": 36,
+        "label": "Shot list",
+        "elapsed": 1785
+      },
+      {
+        "from": 36,
+        "to": 35,
+        "label": "Credit",
+        "elapsed": 1791
+      },
+      {
+        "from": 35,
+        "to": 34,
+        "label": "Triptych",
+        "elapsed": 1769
+      },
+      {
+        "from": 34,
+        "to": 33,
+        "label": "Finale",
+        "elapsed": 1771
+      },
+      {
+        "from": 33,
+        "to": 32,
+        "label": "Midpoint",
+        "elapsed": 1772
+      },
+      {
+        "from": 32,
+        "to": 31,
+        "label": "Opening",
+        "elapsed": 1791
+      },
+      {
+        "from": 31,
+        "to": 30,
+        "label": "Snapshot",
+        "elapsed": 1781
+      },
+      {
+        "from": 30,
+        "to": 29,
+        "label": "Bearing",
+        "elapsed": 1780
+      },
+      {
+        "from": 29,
+        "to": 28,
+        "label": "Scale",
+        "elapsed": 1781
+      },
+      {
+        "from": 28,
+        "to": 27,
+        "label": "Tempo",
+        "elapsed": 1788
+      },
+      {
+        "from": 27,
+        "to": 26,
+        "label": "Beam",
+        "elapsed": 1784
+      },
+      {
+        "from": 26,
+        "to": 25,
+        "label": "Mount",
+        "elapsed": 1768
+      },
+      {
+        "from": 25,
+        "to": 24,
+        "label": "Polish",
+        "elapsed": 1847
+      },
+      {
+        "from": 24,
+        "to": 23,
+        "label": "Cut",
+        "elapsed": 1806
+      },
+      {
+        "from": 23,
+        "to": 22,
+        "label": "Dust",
+        "elapsed": 1942
+      },
+      {
+        "from": 22,
+        "to": 21,
+        "label": "Backdrop",
+        "elapsed": 1782
+      },
+      {
+        "from": 21,
+        "to": 20,
+        "label": "Gloss",
+        "elapsed": 1780
+      },
+      {
+        "from": 20,
+        "to": 19,
+        "label": "Camera",
+        "elapsed": 1815
+      },
+      {
+        "from": 19,
+        "to": 18,
+        "label": "Shade",
+        "elapsed": 1782
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Incline",
+        "elapsed": 1782
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Metal",
+        "elapsed": 1774
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1782
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Start",
+        "elapsed": 1782
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Spin",
+        "elapsed": 1891
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Key light",
+        "elapsed": 1771
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Detail",
+        "elapsed": 1804
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Grain",
+        "elapsed": 1790
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Studio",
+        "elapsed": 1781
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Profile",
+        "elapsed": 1780
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Colour",
+        "elapsed": 1782
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Pavilion",
+        "elapsed": 1780
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Girdle",
+        "elapsed": 1783
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Crown",
+        "elapsed": 1784
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Series",
+        "elapsed": 1777
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "Collection",
+        "elapsed": 1826
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Prelude",
+        "elapsed": 1824
+      }
+    ],
+    "errors": []
+  },
+  {
+    "bank": "halo",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1749,
+    "median": 1776.5,
+    "max": 2129,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "Collection",
+        "elapsed": 2129
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Series",
+        "elapsed": 1766
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Shank",
+        "elapsed": 1775
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Shoulder",
+        "elapsed": 1754
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Bevel",
+        "elapsed": 1749
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Colour",
+        "elapsed": 1774
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Profile",
+        "elapsed": 1768
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Studio",
+        "elapsed": 1767
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Grain",
+        "elapsed": 1776
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Detail",
+        "elapsed": 1764
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Key light",
+        "elapsed": 1769
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Spin",
+        "elapsed": 1775
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Start",
+        "elapsed": 1761
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1750
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Metal",
+        "elapsed": 1759
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Incline",
+        "elapsed": 1784
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Shade",
+        "elapsed": 1763
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "label": "Camera",
+        "elapsed": 1801
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "label": "Gloss",
+        "elapsed": 1757
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "label": "Backdrop",
+        "elapsed": 1762
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "label": "Dust",
+        "elapsed": 1770
+      },
+      {
+        "from": 22,
+        "to": 23,
+        "label": "Cut",
+        "elapsed": 1803
+      },
+      {
+        "from": 23,
+        "to": 24,
+        "label": "Polish",
+        "elapsed": 1773
+      },
+      {
+        "from": 24,
+        "to": 25,
+        "label": "Mount",
+        "elapsed": 1771
+      },
+      {
+        "from": 25,
+        "to": 26,
+        "label": "Beam",
+        "elapsed": 1769
+      },
+      {
+        "from": 26,
+        "to": 27,
+        "label": "Tempo",
+        "elapsed": 1803
+      },
+      {
+        "from": 27,
+        "to": 28,
+        "label": "Scale",
+        "elapsed": 1763
+      },
+      {
+        "from": 28,
+        "to": 29,
+        "label": "Bearing",
+        "elapsed": 1757
+      },
+      {
+        "from": 29,
+        "to": 30,
+        "label": "Snapshot",
+        "elapsed": 1766
+      },
+      {
+        "from": 30,
+        "to": 31,
+        "label": "Opening",
+        "elapsed": 1821
+      },
+      {
+        "from": 31,
+        "to": 32,
+        "label": "Midpoint",
+        "elapsed": 1761
+      },
+      {
+        "from": 32,
+        "to": 33,
+        "label": "Finale",
+        "elapsed": 1996
+      },
+      {
+        "from": 33,
+        "to": 34,
+        "label": "Triptych",
+        "elapsed": 1833
+      },
+      {
+        "from": 34,
+        "to": 35,
+        "label": "Credit",
+        "elapsed": 1749
+      },
+      {
+        "from": 35,
+        "to": 36,
+        "label": "Shot list",
+        "elapsed": 1763
+      },
+      {
+        "from": 36,
+        "to": 37,
+        "label": "Motion lab",
+        "elapsed": 1762
+      },
+      {
+        "from": 37,
+        "to": 38,
+        "label": "Next piece",
+        "elapsed": 1768
+      },
+      {
+        "from": 38,
+        "to": 39,
+        "label": "Next collection",
+        "elapsed": 1779
+      },
+      {
+        "from": 39,
+        "to": 40,
+        "label": "Directory",
+        "elapsed": 1767
+      },
+      {
+        "from": 40,
+        "to": 39,
+        "label": "Next collection",
+        "elapsed": 1776
+      },
+      {
+        "from": 39,
+        "to": 38,
+        "label": "Next piece",
+        "elapsed": 1774
+      },
+      {
+        "from": 38,
+        "to": 37,
+        "label": "Motion lab",
+        "elapsed": 1780
+      },
+      {
+        "from": 37,
+        "to": 36,
+        "label": "Shot list",
+        "elapsed": 1782
+      },
+      {
+        "from": 36,
+        "to": 35,
+        "label": "Credit",
+        "elapsed": 1789
+      },
+      {
+        "from": 35,
+        "to": 34,
+        "label": "Triptych",
+        "elapsed": 1767
+      },
+      {
+        "from": 34,
+        "to": 33,
+        "label": "Finale",
+        "elapsed": 1755
+      },
+      {
+        "from": 33,
+        "to": 32,
+        "label": "Midpoint",
+        "elapsed": 1779
+      },
+      {
+        "from": 32,
+        "to": 31,
+        "label": "Opening",
+        "elapsed": 1777
+      },
+      {
+        "from": 31,
+        "to": 30,
+        "label": "Snapshot",
+        "elapsed": 1781
+      },
+      {
+        "from": 30,
+        "to": 29,
+        "label": "Bearing",
+        "elapsed": 1783
+      },
+      {
+        "from": 29,
+        "to": 28,
+        "label": "Scale",
+        "elapsed": 1775
+      },
+      {
+        "from": 28,
+        "to": 27,
+        "label": "Tempo",
+        "elapsed": 1783
+      },
+      {
+        "from": 27,
+        "to": 26,
+        "label": "Beam",
+        "elapsed": 1776
+      },
+      {
+        "from": 26,
+        "to": 25,
+        "label": "Mount",
+        "elapsed": 1784
+      },
+      {
+        "from": 25,
+        "to": 24,
+        "label": "Polish",
+        "elapsed": 1824
+      },
+      {
+        "from": 24,
+        "to": 23,
+        "label": "Cut",
+        "elapsed": 1782
+      },
+      {
+        "from": 23,
+        "to": 22,
+        "label": "Dust",
+        "elapsed": 1964
+      },
+      {
+        "from": 22,
+        "to": 21,
+        "label": "Backdrop",
+        "elapsed": 1783
+      },
+      {
+        "from": 21,
+        "to": 20,
+        "label": "Gloss",
+        "elapsed": 1777
+      },
+      {
+        "from": 20,
+        "to": 19,
+        "label": "Camera",
+        "elapsed": 1798
+      },
+      {
+        "from": 19,
+        "to": 18,
+        "label": "Shade",
+        "elapsed": 1779
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Incline",
+        "elapsed": 1781
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Metal",
+        "elapsed": 1782
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1780
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Start",
+        "elapsed": 1780
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Spin",
+        "elapsed": 1896
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Key light",
+        "elapsed": 1766
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Detail",
+        "elapsed": 1801
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Grain",
+        "elapsed": 1768
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Studio",
+        "elapsed": 1766
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Profile",
+        "elapsed": 1778
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Colour",
+        "elapsed": 1781
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Bevel",
+        "elapsed": 1782
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Shoulder",
+        "elapsed": 1782
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Shank",
+        "elapsed": 1780
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Series",
+        "elapsed": 1780
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "Collection",
+        "elapsed": 1849
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Prelude",
+        "elapsed": 1834
+      }
+    ],
+    "errors": []
+  },
+  {
+    "bank": "strand",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1697,
+    "median": 1777,
+    "max": 2113,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "Collection",
+        "elapsed": 2113
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Series",
+        "elapsed": 1765
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Nacre",
+        "elapsed": 1759
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Thread",
+        "elapsed": 1748
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Clasp",
+        "elapsed": 1755
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Colour",
+        "elapsed": 1762
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Profile",
+        "elapsed": 1793
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Studio",
+        "elapsed": 1770
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Grain",
+        "elapsed": 1770
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Detail",
+        "elapsed": 1769
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Key light",
+        "elapsed": 1770
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Spin",
+        "elapsed": 1773
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Start",
+        "elapsed": 1752
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1749
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Metal",
+        "elapsed": 1776
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Incline",
+        "elapsed": 1752
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Shade",
+        "elapsed": 1766
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "label": "Camera",
+        "elapsed": 1758
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "label": "Gloss",
+        "elapsed": 1773
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "label": "Backdrop",
+        "elapsed": 1780
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "label": "Dust",
+        "elapsed": 1748
+      },
+      {
+        "from": 22,
+        "to": 23,
+        "label": "Cut",
+        "elapsed": 1821
+      },
+      {
+        "from": 23,
+        "to": 24,
+        "label": "Polish",
+        "elapsed": 1743
+      },
+      {
+        "from": 24,
+        "to": 25,
+        "label": "Mount",
+        "elapsed": 1746
+      },
+      {
+        "from": 25,
+        "to": 26,
+        "label": "Beam",
+        "elapsed": 1769
+      },
+      {
+        "from": 26,
+        "to": 27,
+        "label": "Tempo",
+        "elapsed": 1745
+      },
+      {
+        "from": 27,
+        "to": 28,
+        "label": "Scale",
+        "elapsed": 1759
+      },
+      {
+        "from": 28,
+        "to": 29,
+        "label": "Bearing",
+        "elapsed": 1776
+      },
+      {
+        "from": 29,
+        "to": 30,
+        "label": "Snapshot",
+        "elapsed": 1761
+      },
+      {
+        "from": 30,
+        "to": 31,
+        "label": "Opening",
+        "elapsed": 1789
+      },
+      {
+        "from": 31,
+        "to": 32,
+        "label": "Midpoint",
+        "elapsed": 1768
+      },
+      {
+        "from": 32,
+        "to": 33,
+        "label": "Finale",
+        "elapsed": 1989
+      },
+      {
+        "from": 33,
+        "to": 34,
+        "label": "Triptych",
+        "elapsed": 1802
+      },
+      {
+        "from": 34,
+        "to": 35,
+        "label": "Credit",
+        "elapsed": 1697
+      },
+      {
+        "from": 35,
+        "to": 36,
+        "label": "Shot list",
+        "elapsed": 1777
+      },
+      {
+        "from": 36,
+        "to": 37,
+        "label": "Motion lab",
+        "elapsed": 1758
+      },
+      {
+        "from": 37,
+        "to": 38,
+        "label": "Next piece",
+        "elapsed": 1768
+      },
+      {
+        "from": 38,
+        "to": 39,
+        "label": "Next collection",
+        "elapsed": 1769
+      },
+      {
+        "from": 39,
+        "to": 40,
+        "label": "Directory",
+        "elapsed": 1792
+      },
+      {
+        "from": 40,
+        "to": 39,
+        "label": "Next collection",
+        "elapsed": 1772
+      },
+      {
+        "from": 39,
+        "to": 38,
+        "label": "Next piece",
+        "elapsed": 1783
+      },
+      {
+        "from": 38,
+        "to": 37,
+        "label": "Motion lab",
+        "elapsed": 1777
+      },
+      {
+        "from": 37,
+        "to": 36,
+        "label": "Shot list",
+        "elapsed": 1782
+      },
+      {
+        "from": 36,
+        "to": 35,
+        "label": "Credit",
+        "elapsed": 1783
+      },
+      {
+        "from": 35,
+        "to": 34,
+        "label": "Triptych",
+        "elapsed": 1758
+      },
+      {
+        "from": 34,
+        "to": 33,
+        "label": "Finale",
+        "elapsed": 1758
+      },
+      {
+        "from": 33,
+        "to": 32,
+        "label": "Midpoint",
+        "elapsed": 1777
+      },
+      {
+        "from": 32,
+        "to": 31,
+        "label": "Opening",
+        "elapsed": 1779
+      },
+      {
+        "from": 31,
+        "to": 30,
+        "label": "Snapshot",
+        "elapsed": 1777
+      },
+      {
+        "from": 30,
+        "to": 29,
+        "label": "Bearing",
+        "elapsed": 1780
+      },
+      {
+        "from": 29,
+        "to": 28,
+        "label": "Scale",
+        "elapsed": 1777
+      },
+      {
+        "from": 28,
+        "to": 27,
+        "label": "Tempo",
+        "elapsed": 1782
+      },
+      {
+        "from": 27,
+        "to": 26,
+        "label": "Beam",
+        "elapsed": 1781
+      },
+      {
+        "from": 26,
+        "to": 25,
+        "label": "Mount",
+        "elapsed": 1782
+      },
+      {
+        "from": 25,
+        "to": 24,
+        "label": "Polish",
+        "elapsed": 1812
+      },
+      {
+        "from": 24,
+        "to": 23,
+        "label": "Cut",
+        "elapsed": 1781
+      },
+      {
+        "from": 23,
+        "to": 22,
+        "label": "Dust",
+        "elapsed": 1946
+      },
+      {
+        "from": 22,
+        "to": 21,
+        "label": "Backdrop",
+        "elapsed": 1782
+      },
+      {
+        "from": 21,
+        "to": 20,
+        "label": "Gloss",
+        "elapsed": 1782
+      },
+      {
+        "from": 20,
+        "to": 19,
+        "label": "Camera",
+        "elapsed": 1799
+      },
+      {
+        "from": 19,
+        "to": 18,
+        "label": "Shade",
+        "elapsed": 1778
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Incline",
+        "elapsed": 1782
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Metal",
+        "elapsed": 1782
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1781
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Start",
+        "elapsed": 1781
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Spin",
+        "elapsed": 1914
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Key light",
+        "elapsed": 1762
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Detail",
+        "elapsed": 1732
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Grain",
+        "elapsed": 1794
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Studio",
+        "elapsed": 1764
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Profile",
+        "elapsed": 1780
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Colour",
+        "elapsed": 1784
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Clasp",
+        "elapsed": 1782
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Thread",
+        "elapsed": 1781
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Nacre",
+        "elapsed": 1782
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Series",
+        "elapsed": 1779
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "Collection",
+        "elapsed": 1782
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Prelude",
+        "elapsed": 1834
+      }
+    ],
+    "errors": []
+  },
+  {
+    "bank": "dial",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1729,
+    "median": 1777.5,
+    "max": 2117,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "Collection",
+        "elapsed": 2117
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Series",
+        "elapsed": 1762
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Rotor",
+        "elapsed": 1758
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Index",
+        "elapsed": 1750
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Hub",
+        "elapsed": 1757
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Colour",
+        "elapsed": 1764
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Profile",
+        "elapsed": 1793
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Studio",
+        "elapsed": 1768
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Grain",
+        "elapsed": 1773
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Detail",
+        "elapsed": 1749
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Key light",
+        "elapsed": 1770
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Spin",
+        "elapsed": 1774
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Start",
+        "elapsed": 1752
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1749
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Metal",
+        "elapsed": 1778
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Incline",
+        "elapsed": 1748
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Shade",
+        "elapsed": 1765
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "label": "Camera",
+        "elapsed": 1768
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "label": "Gloss",
+        "elapsed": 1767
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "label": "Backdrop",
+        "elapsed": 1762
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "label": "Dust",
+        "elapsed": 1769
+      },
+      {
+        "from": 22,
+        "to": 23,
+        "label": "Cut",
+        "elapsed": 1818
+      },
+      {
+        "from": 23,
+        "to": 24,
+        "label": "Polish",
+        "elapsed": 1743
+      },
+      {
+        "from": 24,
+        "to": 25,
+        "label": "Mount",
+        "elapsed": 1752
+      },
+      {
+        "from": 25,
+        "to": 26,
+        "label": "Beam",
+        "elapsed": 1749
+      },
+      {
+        "from": 26,
+        "to": 27,
+        "label": "Tempo",
+        "elapsed": 1763
+      },
+      {
+        "from": 27,
+        "to": 28,
+        "label": "Scale",
+        "elapsed": 1761
+      },
+      {
+        "from": 28,
+        "to": 29,
+        "label": "Bearing",
+        "elapsed": 1770
+      },
+      {
+        "from": 29,
+        "to": 30,
+        "label": "Snapshot",
+        "elapsed": 1768
+      },
+      {
+        "from": 30,
+        "to": 31,
+        "label": "Opening",
+        "elapsed": 1783
+      },
+      {
+        "from": 31,
+        "to": 32,
+        "label": "Midpoint",
+        "elapsed": 1766
+      },
+      {
+        "from": 32,
+        "to": 33,
+        "label": "Finale",
+        "elapsed": 1992
+      },
+      {
+        "from": 33,
+        "to": 34,
+        "label": "Triptych",
+        "elapsed": 1796
+      },
+      {
+        "from": 34,
+        "to": 35,
+        "label": "Credit",
+        "elapsed": 1729
+      },
+      {
+        "from": 35,
+        "to": 36,
+        "label": "Shot list",
+        "elapsed": 1771
+      },
+      {
+        "from": 36,
+        "to": 37,
+        "label": "Motion lab",
+        "elapsed": 1758
+      },
+      {
+        "from": 37,
+        "to": 38,
+        "label": "Next piece",
+        "elapsed": 1766
+      },
+      {
+        "from": 38,
+        "to": 39,
+        "label": "Next collection",
+        "elapsed": 1769
+      },
+      {
+        "from": 39,
+        "to": 40,
+        "label": "Directory",
+        "elapsed": 1812
+      },
+      {
+        "from": 40,
+        "to": 39,
+        "label": "Next collection",
+        "elapsed": 1769
+      },
+      {
+        "from": 39,
+        "to": 38,
+        "label": "Next piece",
+        "elapsed": 1780
+      },
+      {
+        "from": 38,
+        "to": 37,
+        "label": "Motion lab",
+        "elapsed": 1778
+      },
+      {
+        "from": 37,
+        "to": 36,
+        "label": "Shot list",
+        "elapsed": 1785
+      },
+      {
+        "from": 36,
+        "to": 35,
+        "label": "Credit",
+        "elapsed": 1779
+      },
+      {
+        "from": 35,
+        "to": 34,
+        "label": "Triptych",
+        "elapsed": 1751
+      },
+      {
+        "from": 34,
+        "to": 33,
+        "label": "Finale",
+        "elapsed": 1761
+      },
+      {
+        "from": 33,
+        "to": 32,
+        "label": "Midpoint",
+        "elapsed": 1778
+      },
+      {
+        "from": 32,
+        "to": 31,
+        "label": "Opening",
+        "elapsed": 1781
+      },
+      {
+        "from": 31,
+        "to": 30,
+        "label": "Snapshot",
+        "elapsed": 1780
+      },
+      {
+        "from": 30,
+        "to": 29,
+        "label": "Bearing",
+        "elapsed": 1780
+      },
+      {
+        "from": 29,
+        "to": 28,
+        "label": "Scale",
+        "elapsed": 1778
+      },
+      {
+        "from": 28,
+        "to": 27,
+        "label": "Tempo",
+        "elapsed": 1783
+      },
+      {
+        "from": 27,
+        "to": 26,
+        "label": "Beam",
+        "elapsed": 1782
+      },
+      {
+        "from": 26,
+        "to": 25,
+        "label": "Mount",
+        "elapsed": 1784
+      },
+      {
+        "from": 25,
+        "to": 24,
+        "label": "Polish",
+        "elapsed": 1846
+      },
+      {
+        "from": 24,
+        "to": 23,
+        "label": "Cut",
+        "elapsed": 1777
+      },
+      {
+        "from": 23,
+        "to": 22,
+        "label": "Dust",
+        "elapsed": 1947
+      },
+      {
+        "from": 22,
+        "to": 21,
+        "label": "Backdrop",
+        "elapsed": 1781
+      },
+      {
+        "from": 21,
+        "to": 20,
+        "label": "Gloss",
+        "elapsed": 1781
+      },
+      {
+        "from": 20,
+        "to": 19,
+        "label": "Camera",
+        "elapsed": 1796
+      },
+      {
+        "from": 19,
+        "to": 18,
+        "label": "Shade",
+        "elapsed": 1782
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Incline",
+        "elapsed": 1780
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Metal",
+        "elapsed": 1782
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1782
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Start",
+        "elapsed": 1781
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Spin",
+        "elapsed": 1899
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Key light",
+        "elapsed": 1763
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Detail",
+        "elapsed": 1750
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Grain",
+        "elapsed": 1789
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Studio",
+        "elapsed": 1775
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Profile",
+        "elapsed": 1780
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Colour",
+        "elapsed": 1777
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Hub",
+        "elapsed": 1778
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Index",
+        "elapsed": 1783
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Rotor",
+        "elapsed": 1781
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Series",
+        "elapsed": 1780
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "Collection",
+        "elapsed": 1781
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Prelude",
+        "elapsed": 1858
+      }
+    ],
+    "errors": []
+  },
+  {
+    "bank": "plume",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1727,
+    "median": 1779,
+    "max": 2115,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "Collection",
+        "elapsed": 2115
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Series",
+        "elapsed": 1767
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Ribs",
+        "elapsed": 1775
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Leaves",
+        "elapsed": 1769
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Pivot",
+        "elapsed": 1757
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Colour",
+        "elapsed": 1762
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Profile",
+        "elapsed": 1772
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Studio",
+        "elapsed": 1771
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Grain",
+        "elapsed": 1770
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Detail",
+        "elapsed": 1753
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Key light",
+        "elapsed": 1766
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Spin",
+        "elapsed": 1774
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Start",
+        "elapsed": 1759
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1727
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Metal",
+        "elapsed": 1781
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Incline",
+        "elapsed": 1775
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Shade",
+        "elapsed": 1765
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "label": "Camera",
+        "elapsed": 1770
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "label": "Gloss",
+        "elapsed": 1747
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "label": "Backdrop",
+        "elapsed": 1763
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "label": "Dust",
+        "elapsed": 1782
+      },
+      {
+        "from": 22,
+        "to": 23,
+        "label": "Cut",
+        "elapsed": 1821
+      },
+      {
+        "from": 23,
+        "to": 24,
+        "label": "Polish",
+        "elapsed": 1772
+      },
+      {
+        "from": 24,
+        "to": 25,
+        "label": "Mount",
+        "elapsed": 1773
+      },
+      {
+        "from": 25,
+        "to": 26,
+        "label": "Beam",
+        "elapsed": 1769
+      },
+      {
+        "from": 26,
+        "to": 27,
+        "label": "Tempo",
+        "elapsed": 1783
+      },
+      {
+        "from": 27,
+        "to": 28,
+        "label": "Scale",
+        "elapsed": 1783
+      },
+      {
+        "from": 28,
+        "to": 29,
+        "label": "Bearing",
+        "elapsed": 1771
+      },
+      {
+        "from": 29,
+        "to": 30,
+        "label": "Snapshot",
+        "elapsed": 1752
+      },
+      {
+        "from": 30,
+        "to": 31,
+        "label": "Opening",
+        "elapsed": 1804
+      },
+      {
+        "from": 31,
+        "to": 32,
+        "label": "Midpoint",
+        "elapsed": 1760
+      },
+      {
+        "from": 32,
+        "to": 33,
+        "label": "Finale",
+        "elapsed": 1981
+      },
+      {
+        "from": 33,
+        "to": 34,
+        "label": "Triptych",
+        "elapsed": 1828
+      },
+      {
+        "from": 34,
+        "to": 35,
+        "label": "Credit",
+        "elapsed": 1735
+      },
+      {
+        "from": 35,
+        "to": 36,
+        "label": "Shot list",
+        "elapsed": 1780
+      },
+      {
+        "from": 36,
+        "to": 37,
+        "label": "Motion lab",
+        "elapsed": 1745
+      },
+      {
+        "from": 37,
+        "to": 38,
+        "label": "Next piece",
+        "elapsed": 1769
+      },
+      {
+        "from": 38,
+        "to": 39,
+        "label": "Next collection",
+        "elapsed": 1778
+      },
+      {
+        "from": 39,
+        "to": 40,
+        "label": "Directory",
+        "elapsed": 1778
+      },
+      {
+        "from": 40,
+        "to": 39,
+        "label": "Next collection",
+        "elapsed": 1765
+      },
+      {
+        "from": 39,
+        "to": 38,
+        "label": "Next piece",
+        "elapsed": 1780
+      },
+      {
+        "from": 38,
+        "to": 37,
+        "label": "Motion lab",
+        "elapsed": 1781
+      },
+      {
+        "from": 37,
+        "to": 36,
+        "label": "Shot list",
+        "elapsed": 1775
+      },
+      {
+        "from": 36,
+        "to": 35,
+        "label": "Credit",
+        "elapsed": 1801
+      },
+      {
+        "from": 35,
+        "to": 34,
+        "label": "Triptych",
+        "elapsed": 1771
+      },
+      {
+        "from": 34,
+        "to": 33,
+        "label": "Finale",
+        "elapsed": 1753
+      },
+      {
+        "from": 33,
+        "to": 32,
+        "label": "Midpoint",
+        "elapsed": 1780
+      },
+      {
+        "from": 32,
+        "to": 31,
+        "label": "Opening",
+        "elapsed": 1779
+      },
+      {
+        "from": 31,
+        "to": 30,
+        "label": "Snapshot",
+        "elapsed": 1781
+      },
+      {
+        "from": 30,
+        "to": 29,
+        "label": "Bearing",
+        "elapsed": 1783
+      },
+      {
+        "from": 29,
+        "to": 28,
+        "label": "Scale",
+        "elapsed": 1779
+      },
+      {
+        "from": 28,
+        "to": 27,
+        "label": "Tempo",
+        "elapsed": 1782
+      },
+      {
+        "from": 27,
+        "to": 26,
+        "label": "Beam",
+        "elapsed": 1782
+      },
+      {
+        "from": 26,
+        "to": 25,
+        "label": "Mount",
+        "elapsed": 1783
+      },
+      {
+        "from": 25,
+        "to": 24,
+        "label": "Polish",
+        "elapsed": 1827
+      },
+      {
+        "from": 24,
+        "to": 23,
+        "label": "Cut",
+        "elapsed": 1780
+      },
+      {
+        "from": 23,
+        "to": 22,
+        "label": "Dust",
+        "elapsed": 1981
+      },
+      {
+        "from": 22,
+        "to": 21,
+        "label": "Backdrop",
+        "elapsed": 1784
+      },
+      {
+        "from": 21,
+        "to": 20,
+        "label": "Gloss",
+        "elapsed": 1779
+      },
+      {
+        "from": 20,
+        "to": 19,
+        "label": "Camera",
+        "elapsed": 1797
+      },
+      {
+        "from": 19,
+        "to": 18,
+        "label": "Shade",
+        "elapsed": 1781
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Incline",
+        "elapsed": 1781
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Metal",
+        "elapsed": 1783
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1779
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Start",
+        "elapsed": 1781
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Spin",
+        "elapsed": 1899
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Key light",
+        "elapsed": 1765
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Detail",
+        "elapsed": 1783
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Grain",
+        "elapsed": 1776
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Studio",
+        "elapsed": 1772
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Profile",
+        "elapsed": 1777
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Colour",
+        "elapsed": 1783
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Pivot",
+        "elapsed": 1781
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Leaves",
+        "elapsed": 1782
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Ribs",
+        "elapsed": 1782
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Series",
+        "elapsed": 1781
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "Collection",
+        "elapsed": 1782
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Prelude",
+        "elapsed": 1935
+      }
+    ],
+    "errors": []
+  },
+  {
+    "bank": "fold",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1716,
+    "median": 1779,
+    "max": 2110,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "Collection",
+        "elapsed": 2110
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Series",
+        "elapsed": 1763
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Spine",
+        "elapsed": 1776
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Twist",
+        "elapsed": 1757
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Seam",
+        "elapsed": 1744
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Colour",
+        "elapsed": 1770
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Profile",
+        "elapsed": 1762
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Studio",
+        "elapsed": 1764
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Grain",
+        "elapsed": 1772
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Detail",
+        "elapsed": 1750
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Key light",
+        "elapsed": 1770
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Spin",
+        "elapsed": 1774
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Start",
+        "elapsed": 1749
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1748
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Metal",
+        "elapsed": 1781
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Incline",
+        "elapsed": 1771
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Shade",
+        "elapsed": 1764
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "label": "Camera",
+        "elapsed": 1801
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "label": "Gloss",
+        "elapsed": 1755
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "label": "Backdrop",
+        "elapsed": 1756
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "label": "Dust",
+        "elapsed": 1766
+      },
+      {
+        "from": 22,
+        "to": 23,
+        "label": "Cut",
+        "elapsed": 1823
+      },
+      {
+        "from": 23,
+        "to": 24,
+        "label": "Polish",
+        "elapsed": 1773
+      },
+      {
+        "from": 24,
+        "to": 25,
+        "label": "Mount",
+        "elapsed": 1756
+      },
+      {
+        "from": 25,
+        "to": 26,
+        "label": "Beam",
+        "elapsed": 1767
+      },
+      {
+        "from": 26,
+        "to": 27,
+        "label": "Tempo",
+        "elapsed": 1780
+      },
+      {
+        "from": 27,
+        "to": 28,
+        "label": "Scale",
+        "elapsed": 1782
+      },
+      {
+        "from": 28,
+        "to": 29,
+        "label": "Bearing",
+        "elapsed": 1771
+      },
+      {
+        "from": 29,
+        "to": 30,
+        "label": "Snapshot",
+        "elapsed": 1752
+      },
+      {
+        "from": 30,
+        "to": 31,
+        "label": "Opening",
+        "elapsed": 1804
+      },
+      {
+        "from": 31,
+        "to": 32,
+        "label": "Midpoint",
+        "elapsed": 1762
+      },
+      {
+        "from": 32,
+        "to": 33,
+        "label": "Finale",
+        "elapsed": 1982
+      },
+      {
+        "from": 33,
+        "to": 34,
+        "label": "Triptych",
+        "elapsed": 1824
+      },
+      {
+        "from": 34,
+        "to": 35,
+        "label": "Credit",
+        "elapsed": 1716
+      },
+      {
+        "from": 35,
+        "to": 36,
+        "label": "Shot list",
+        "elapsed": 1772
+      },
+      {
+        "from": 36,
+        "to": 37,
+        "label": "Motion lab",
+        "elapsed": 1756
+      },
+      {
+        "from": 37,
+        "to": 38,
+        "label": "Next piece",
+        "elapsed": 1770
+      },
+      {
+        "from": 38,
+        "to": 39,
+        "label": "Next collection",
+        "elapsed": 1810
+      },
+      {
+        "from": 39,
+        "to": 40,
+        "label": "Directory",
+        "elapsed": 1772
+      },
+      {
+        "from": 40,
+        "to": 39,
+        "label": "Next collection",
+        "elapsed": 1773
+      },
+      {
+        "from": 39,
+        "to": 38,
+        "label": "Next piece",
+        "elapsed": 1783
+      },
+      {
+        "from": 38,
+        "to": 37,
+        "label": "Motion lab",
+        "elapsed": 1784
+      },
+      {
+        "from": 37,
+        "to": 36,
+        "label": "Shot list",
+        "elapsed": 1792
+      },
+      {
+        "from": 36,
+        "to": 35,
+        "label": "Credit",
+        "elapsed": 1782
+      },
+      {
+        "from": 35,
+        "to": 34,
+        "label": "Triptych",
+        "elapsed": 1772
+      },
+      {
+        "from": 34,
+        "to": 33,
+        "label": "Finale",
+        "elapsed": 1763
+      },
+      {
+        "from": 33,
+        "to": 32,
+        "label": "Midpoint",
+        "elapsed": 1775
+      },
+      {
+        "from": 32,
+        "to": 31,
+        "label": "Opening",
+        "elapsed": 1779
+      },
+      {
+        "from": 31,
+        "to": 30,
+        "label": "Snapshot",
+        "elapsed": 1785
+      },
+      {
+        "from": 30,
+        "to": 29,
+        "label": "Bearing",
+        "elapsed": 1778
+      },
+      {
+        "from": 29,
+        "to": 28,
+        "label": "Scale",
+        "elapsed": 1780
+      },
+      {
+        "from": 28,
+        "to": 27,
+        "label": "Tempo",
+        "elapsed": 1784
+      },
+      {
+        "from": 27,
+        "to": 26,
+        "label": "Beam",
+        "elapsed": 1780
+      },
+      {
+        "from": 26,
+        "to": 25,
+        "label": "Mount",
+        "elapsed": 1775
+      },
+      {
+        "from": 25,
+        "to": 24,
+        "label": "Polish",
+        "elapsed": 1828
+      },
+      {
+        "from": 24,
+        "to": 23,
+        "label": "Cut",
+        "elapsed": 1783
+      },
+      {
+        "from": 23,
+        "to": 22,
+        "label": "Dust",
+        "elapsed": 1929
+      },
+      {
+        "from": 22,
+        "to": 21,
+        "label": "Backdrop",
+        "elapsed": 1781
+      },
+      {
+        "from": 21,
+        "to": 20,
+        "label": "Gloss",
+        "elapsed": 1781
+      },
+      {
+        "from": 20,
+        "to": 19,
+        "label": "Camera",
+        "elapsed": 1798
+      },
+      {
+        "from": 19,
+        "to": 18,
+        "label": "Shade",
+        "elapsed": 1784
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Incline",
+        "elapsed": 1779
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Metal",
+        "elapsed": 1784
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1781
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Start",
+        "elapsed": 1781
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Spin",
+        "elapsed": 1876
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Key light",
+        "elapsed": 1770
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Detail",
+        "elapsed": 1766
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Grain",
+        "elapsed": 1780
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Studio",
+        "elapsed": 1782
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Profile",
+        "elapsed": 1782
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Colour",
+        "elapsed": 1782
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Seam",
+        "elapsed": 1784
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Twist",
+        "elapsed": 1776
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Spine",
+        "elapsed": 1782
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Series",
+        "elapsed": 1781
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "Collection",
+        "elapsed": 1782
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Prelude",
+        "elapsed": 2026
+      }
+    ],
+    "errors": []
+  }
+]

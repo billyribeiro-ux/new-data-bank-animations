@@ -1,0 +1,48 @@
+{
+  "method": "Check every URL in the gallery CSVs against its catalog entry. Build one live HTML file per section, then decompress each ZIP and compare all files with their inputs. Chrome navigation is tested separately.",
+  "total": 57600,
+  "results": [
+    {
+      "key": "brio",
+      "sites": 240,
+      "files": 9600,
+      "filename": "evidence/vitrine-brio.zip",
+      "sha256": "345f9d7b088ac88ac45b159dbf1dc5054bfc7a608bc7329619951a67344a1ba4"
+    },
+    {
+      "key": "halo",
+      "sites": 240,
+      "files": 9600,
+      "filename": "evidence/vitrine-halo.zip",
+      "sha256": "ab637cf4e7f3b2a676292d7aff483f72a4988cdb44fd0730ece7bf5517a6296b"
+    },
+    {
+      "key": "strand",
+      "sites": 240,
+      "files": 9600,
+      "filename": "evidence/vitrine-strand.zip",
+      "sha256": "625cb8248ec8528da071ec917de925947ebcca2b13892b8fab3d6d24d44b8a32"
+    },
+    {
+      "key": "dial",
+      "sites": 240,
+      "files": 9600,
+      "filename": "evidence/vitrine-dial.zip",
+      "sha256": "7acf75622a51ebd67ffdc1168d68e0ced3ee2e8291415c9c571f723f27c8c0ff"
+    },
+    {
+      "key": "plume",
+      "sites": 240,
+      "files": 9600,
+      "filename": "evidence/vitrine-plume.zip",
+      "sha256": "3562004114c1ea17a80934dc0da569ebf2dd9d5f6aa22b4676f897b6b068793f"
+    },
+    {
+      "key": "fold",
+      "sites": 240,
+      "files": 9600,
+      "filename": "evidence/vitrine-fold.zip",
+      "sha256": "4174f23338081e42341db2b1866056c5668ccdf74a77d7b7485fa0243c360e86"
+    }
+  ]
+}

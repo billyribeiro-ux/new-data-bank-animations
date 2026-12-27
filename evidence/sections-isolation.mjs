@@ -77,8 +77,15 @@ await sheet.evaluate(
     "bolt",
     "frost",
     "burn",
+    "brio",
+    "halo",
+    "strand",
+    "dial",
+    "plume",
+    "fold",
   ],
 );
+const gem = ["brio", "halo", "strand", "dial", "plume", "fold"];
 const race = ["apex", "spray", "vector", "bolt", "frost", "burn"];
 const town = ["cove", "pines", "depot", "stack", "quay", "rotor"];
 const night = ["medusa", "echo", "helix", "veil", "corolla", "orrery"];
@@ -86,6 +93,10 @@ const events = ["loop", "quire", "rally", "forma", "spoke", "pivot"];
 const landscapes = ["meridian", "shoal", "alpine", "timber", "metro", "zenith"];
 const studios = ["calibre", "argile", "lumen", "trame", "strata", "flux"];
 const cases = [
+  ...gem.flatMap((k) => [
+    [k, 1],
+    [k, "23110532361879552000000000000"],
+  ]),
   ...race.flatMap((k) => [
     [k, 1],
     [k, "192587769682329600000000000"],
@@ -158,7 +169,7 @@ async function check(width, height, shard) {
   });
   const counts = {};
   let checked = 0;
-  for (const group of groups.filter((_, j) => j % 2 === shard))
+  for (const group of groups.filter((_, j) => Math.floor(j / 2) % 2 === shard))
     for (const entry of group) {
       const { bank, section, url } = entry;
       if (section === 1) console.log(width, url);
@@ -175,6 +186,7 @@ async function check(width, height, shard) {
                   main.dataset.afterlight !== undefined ||
                   main.dataset.playbill !== undefined ||
                   main.dataset.nocturne !== undefined ||
+                  main.dataset.vitrine !== undefined ||
                   main.dataset.overdrive !== undefined ||
                   main.dataset.cutaway !== undefined) &&
                 active?.querySelector("canvas")?.width > 300
@@ -216,6 +228,7 @@ async function check(width, height, shard) {
         width === 1440 &&
         (bank === "pleat" ||
           ([
+            ...gem,
             ...race,
             ...town,
             ...night,
@@ -287,9 +300,9 @@ try {
     }),
   );
   assert.deepEqual(errors, []);
-  for (const key of race)
+  for (const key of gem)
     fs.writeFileSync(
-      "evidence/overdrive-" + key + ".jpg",
+      "evidence/vitrine-" + key + ".jpg",
       Buffer.from(
         await sheet.evaluate(
           (key) => window.sheets[key].toDataURL("image/jpeg", 0.94).split(",")[1],
@@ -303,7 +316,7 @@ try {
     JSON.stringify(
       {
         method:
-          "Export JSONL, CSV and iframe code for each section in 92 editions. Load each individual URL in Chrome with reduced motion, then PageDown and wheel. Check the chosen section stays active, visible, with no horizontal overflow or page movement.",
+          "Export JSONL, CSV and iframe code for each section in 104 editions. Load each individual URL in Chrome with reduced motion, then PageDown and wheel. Check the chosen section stays active, visible, with no horizontal overflow or page movement.",
         browser: b.version(),
         cases,
         views,

@@ -1,0 +1,521 @@
+{
+  "browser": "159.0.8154.113",
+  "method": "Live Chrome at three simulated sizes. 120 editions per size spanning six series and all individual query values. Check text bounds and choices, download JSON, text notes and two PNGs (2400 × 1600) for 24 editions per size. Restore highest lab IDs. Reduced motion for the workflow. Separate real-time wheel and simulated touch tests.",
+  "views": [
+    {
+      "width": 768,
+      "height": 1024,
+      "checks": 4800,
+      "downloads": 96,
+      "examples": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "checks": 4800,
+      "downloads": 96,
+      "examples": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "checks": 4800,
+      "downloads": 96,
+      "examples": []
+    }
+  ],
+  "proofs": [
+    {
+      "href": "/vitrine/brio/opal-mist/?ink=0&profile=0&studio=0&grain=0&detail=0&key=0&spin=0&start=0&lens=0&metal=0&incline=0&shade=0&camera=0&gloss=0&backdrop=0&dust=0&cut=0&polish=0&mount=0&beam=0&score=0",
+      "title": "Brio · Opal Mist · 1 — Vitrine"
+    },
+    {
+      "href": "/vitrine/halo/pure-light/?ink=1&profile=1&studio=1&grain=1&detail=1&key=1&spin=1&start=1&lens=1&metal=1&incline=1&shade=1&camera=1&gloss=1&backdrop=1&dust=1&cut=1&polish=1&mount=1&beam=1&score=1",
+      "title": "Halo · Pure Light · 5068086685651694359663862 — Vitrine"
+    },
+    {
+      "href": "/vitrine/strand/dark-bloom/?ink=2&profile=2&studio=2&grain=2&detail=2&key=2&spin=2&start=2&lens=2&metal=2&incline=2&shade=2&camera=2&gloss=2&backdrop=2&dust=2&cut=2&polish=2&mount=2&beam=2&score=2",
+      "title": "Strand · Dark Bloom · 10136173371303388719327723 — Vitrine"
+    },
+    {
+      "href": "/vitrine/dial/sea-veil/?ink=3&profile=3&studio=3&grain=3&detail=3&key=3&spin=3&start=3&lens=3&metal=3&incline=3&shade=3&camera=3&gloss=3&backdrop=3&dust=3&cut=3&polish=3&mount=3&beam=3&score=3",
+      "title": "Dial · Sea Veil · 15204260056955083078991584 — Vitrine"
+    },
+    {
+      "href": "/vitrine/plume/plum-spire/?ink=4&profile=4&studio=4&grain=4&detail=4&key=4&spin=4&start=4&lens=4&metal=4&incline=4&shade=4&camera=4&gloss=4&backdrop=4&dust=4&cut=4&polish=4&mount=4&beam=4&score=4",
+      "title": "Plume · Plum Spire · 20272346742606777438655445 — Vitrine"
+    },
+    {
+      "href": "/vitrine/fold/jade-tide/?ink=5&profile=5&studio=5&grain=5&detail=5&key=5&spin=5&start=5&lens=5&metal=5&incline=5&shade=5&camera=5&gloss=5&backdrop=5&dust=5&cut=5&polish=5&mount=5&beam=5&score=5",
+      "title": "Fold · Jade Tide · 25340433428258471798319306 — Vitrine"
+    },
+    {
+      "href": "/vitrine/brio/gold-glow/?ink=6&profile=6&studio=6&grain=6&detail=6&key=6&spin=6&start=6&lens=6&metal=6&incline=6&shade=6&camera=6&gloss=6&backdrop=6&dust=6&cut=6&polish=6&mount=6&beam=6&score=6",
+      "title": "Brio · Gold Glow · 10719029737483202966157983167 — Vitrine"
+    },
+    {
+      "href": "/vitrine/halo/silk-arc/?ink=7&profile=7&studio=7&grain=7&detail=7&key=7&spin=7&start=7&lens=7&metal=7&incline=7&shade=7&camera=7&gloss=7&backdrop=7&dust=7&cut=7&polish=7&mount=7&beam=7&score=7",
+      "title": "Halo · Silk Arc · 10724097824168854660517647028 — Vitrine"
+    },
+    {
+      "href": "/vitrine/strand/sun-drop/?ink=8&profile=8&studio=8&grain=8&detail=8&key=8&spin=8&start=8&lens=8&metal=8&incline=8&shade=8&camera=8&gloss=8&backdrop=8&dust=8&cut=8&polish=8&mount=8&beam=8&score=8",
+      "title": "Strand · Sun Drop · 10729165910854506354877310889 — Vitrine"
+    },
+    {
+      "href": "/vitrine/dial/sand-mist/?ink=9&profile=9&studio=9&grain=9&detail=9&key=9&spin=9&start=9&lens=9&metal=9&incline=9&shade=9&camera=9&gloss=9&backdrop=9&dust=9&cut=9&polish=9&mount=9&beam=9&score=9",
+      "title": "Dial · Sand Mist · 10734233997540158049236974750 — Vitrine"
+    },
+    {
+      "href": "/vitrine/plume/moon-light/?ink=10&profile=10&studio=10&grain=10&detail=10&key=10&spin=10&start=10&lens=10&metal=0&incline=10&shade=0&camera=10&gloss=0&backdrop=10&dust=0&cut=10&polish=0&mount=10&beam=0&score=10",
+      "title": "Plume · Moon Light · 10739302084225794688215126011 — Vitrine"
+    },
+    {
+      "href": "/vitrine/fold/snow-bloom/?ink=11&profile=11&studio=11&grain=11&detail=11&key=11&spin=11&start=11&lens=11&metal=1&incline=11&shade=1&camera=11&gloss=1&backdrop=11&dust=1&cut=11&polish=1&mount=11&beam=1&score=11",
+      "title": "Fold · Snow Bloom · 10744370170911446382574789872 — Vitrine"
+    },
+    {
+      "href": "/vitrine/brio/ice-spire/?ink=12&profile=12&studio=12&grain=12&detail=12&key=12&spin=12&start=12&lens=0&metal=2&incline=0&shade=2&camera=0&gloss=2&backdrop=0&dust=2&cut=0&polish=2&mount=0&beam=2&score=12",
+      "title": "Brio · Ice Spire · 21438059474966210212356302533 — Vitrine"
+    },
+    {
+      "href": "/vitrine/halo/blue-tide/?ink=13&profile=13&studio=13&grain=13&detail=13&key=13&spin=13&start=13&lens=1&metal=3&incline=1&shade=3&camera=1&gloss=3&backdrop=1&dust=3&cut=1&polish=3&mount=1&beam=3&score=13",
+      "title": "Halo · Blue Tide · 21443127561651861906715966394 — Vitrine"
+    },
+    {
+      "href": "/vitrine/strand/pearl-facet/?ink=14&profile=14&studio=14&grain=14&detail=14&key=14&spin=14&start=14&lens=2&metal=4&incline=2&shade=4&camera=2&gloss=4&backdrop=2&dust=4&cut=2&polish=4&mount=2&beam=4&score=14",
+      "title": "Strand · Pearl Facet · 21448195648337513601075630255 — Vitrine"
+    },
+    {
+      "href": "/vitrine/dial/grey-glow/?ink=15&profile=15&studio=15&grain=15&detail=15&key=15&spin=15&start=15&lens=3&metal=5&incline=3&shade=5&camera=3&gloss=5&backdrop=3&dust=5&cut=3&polish=5&mount=3&beam=5&score=15",
+      "title": "Dial · Grey Glow · 21453263735023165295435294116 — Vitrine"
+    },
+    {
+      "href": "/vitrine/plume/soft-arc/?ink=16&profile=16&studio=16&grain=16&detail=16&key=16&spin=16&start=16&lens=4&metal=6&incline=4&shade=6&camera=4&gloss=6&backdrop=4&dust=6&cut=4&polish=6&mount=4&beam=6&score=16",
+      "title": "Plume · Soft Arc · 21458331821708816989794957977 — Vitrine"
+    },
+    {
+      "href": "/vitrine/fold/mauve-drop/?ink=17&profile=17&studio=17&grain=17&detail=17&key=17&spin=17&start=17&lens=5&metal=7&incline=5&shade=7&camera=5&gloss=7&backdrop=5&dust=7&cut=5&polish=7&mount=5&beam=7&score=17",
+      "title": "Fold · Mauve Drop · 21463399908394468684154621838 — Vitrine"
+    },
+    {
+      "href": "/vitrine/brio/rose-mist/?ink=18&profile=18&studio=18&grain=18&detail=18&key=18&spin=18&start=0&lens=6&metal=8&incline=6&shade=8&camera=6&gloss=8&backdrop=6&dust=8&cut=6&polish=8&mount=6&beam=8&score=18",
+      "title": "Brio · Rose Mist · 8757675196043141915794285699 — Vitrine"
+    },
+    {
+      "href": "/vitrine/halo/amber-light/?ink=19&profile=19&studio=19&grain=19&detail=19&key=19&spin=19&start=1&lens=7&metal=9&incline=7&shade=9&camera=7&gloss=9&backdrop=7&dust=9&cut=7&polish=9&mount=7&beam=9&score=19",
+      "title": "Halo · Amber Light · 8762743282728793610153949560 — Vitrine"
+    },
+    {
+      "href": "/vitrine/strand/pale-bloom/?ink=0&profile=0&studio=0&grain=0&detail=20&key=20&spin=20&start=2&lens=8&metal=0&incline=8&shade=0&camera=8&gloss=0&backdrop=8&dust=0&cut=8&polish=0&mount=8&beam=0&score=20",
+      "title": "Strand · Pale Bloom · 8666450018883499151532100821 — Vitrine"
+    },
+    {
+      "href": "/vitrine/dial/opal-veil/?ink=1&profile=1&studio=1&grain=1&detail=21&key=21&spin=21&start=3&lens=9&metal=1&incline=9&shade=1&camera=9&gloss=1&backdrop=9&dust=1&cut=9&polish=1&mount=9&beam=1&score=21",
+      "title": "Dial · Opal Veil · 8671518105569150845891764682 — Vitrine"
+    },
+    {
+      "href": "/vitrine/plume/pure-spire/?ink=2&profile=2&studio=2&grain=2&detail=22&key=22&spin=22&start=4&lens=10&metal=2&incline=10&shade=2&camera=10&gloss=2&backdrop=10&dust=2&cut=10&polish=2&mount=10&beam=2&score=22",
+      "title": "Plume · Pure Spire · 8676586192254802540251428543 — Vitrine"
+    },
+    {
+      "href": "/vitrine/fold/dark-tide/?ink=3&profile=3&studio=3&grain=3&detail=23&key=23&spin=23&start=5&lens=11&metal=3&incline=11&shade=3&camera=11&gloss=3&backdrop=11&dust=3&cut=11&polish=3&mount=11&beam=3&score=23",
+      "title": "Fold · Dark Tide · 8681654278940454234611092404 — Vitrine"
+    },
+    {
+      "href": "/vitrine/brio/plum-glow/?ink=4&profile=4&studio=4&grain=4&detail=24&key=24&spin=24&start=6&lens=0&metal=4&incline=0&shade=4&camera=0&gloss=4&backdrop=0&dust=4&cut=0&polish=4&mount=0&beam=4&score=24",
+      "title": "Brio · Plum Glow · 19375343582995218064392605065 — Vitrine"
+    },
+    {
+      "href": "/vitrine/halo/jade-arc/?ink=5&profile=5&studio=5&grain=5&detail=25&key=25&spin=25&start=7&lens=1&metal=5&incline=1&shade=5&camera=1&gloss=5&backdrop=1&dust=5&cut=1&polish=5&mount=1&beam=5&score=25",
+      "title": "Halo · Jade Arc · 19380411669680869758752268926 — Vitrine"
+    },
+    {
+      "href": "/vitrine/strand/wild-drop/?ink=6&profile=6&studio=6&grain=6&detail=26&key=26&spin=26&start=8&lens=2&metal=6&incline=2&shade=6&camera=2&gloss=6&backdrop=2&dust=6&cut=2&polish=6&mount=2&beam=6&score=26",
+      "title": "Strand · Wild Drop · 19385479756366521453111932787 — Vitrine"
+    },
+    {
+      "href": "/vitrine/dial/gold-mist/?ink=7&profile=7&studio=7&grain=7&detail=27&key=27&spin=27&start=9&lens=3&metal=7&incline=3&shade=7&camera=3&gloss=7&backdrop=3&dust=7&cut=3&polish=7&mount=3&beam=7&score=27",
+      "title": "Dial · Gold Mist · 19390547843052173147471596648 — Vitrine"
+    },
+    {
+      "href": "/vitrine/plume/silk-light/?ink=8&profile=8&studio=8&grain=8&detail=28&key=28&spin=28&start=10&lens=4&metal=8&incline=4&shade=8&camera=4&gloss=8&backdrop=4&dust=8&cut=4&polish=8&mount=4&beam=8&score=28",
+      "title": "Plume · Silk Light · 19395615929737824841831260509 — Vitrine"
+    },
+    {
+      "href": "/vitrine/fold/sun-bloom/?ink=9&profile=9&studio=9&grain=9&detail=29&key=29&spin=29&start=11&lens=5&metal=9&incline=5&shade=9&camera=5&gloss=9&backdrop=5&dust=9&cut=5&polish=9&mount=5&beam=9&score=29",
+      "title": "Fold · Sun Bloom · 19400684016423476536190924370 — Vitrine"
+    },
+    {
+      "href": "/vitrine/brio/moon-veil/?ink=10&profile=10&studio=10&grain=10&detail=30&key=30&spin=30&start=12&lens=6&metal=0&incline=6&shade=0&camera=6&gloss=0&backdrop=6&dust=0&cut=6&polish=0&mount=6&beam=0&score=30",
+      "title": "Brio · Moon Veil · 7657898152487007575169075631 — Vitrine"
+    },
+    {
+      "href": "/vitrine/halo/snow-spire/?ink=11&profile=11&studio=11&grain=11&detail=31&key=31&spin=31&start=13&lens=7&metal=1&incline=7&shade=1&camera=7&gloss=1&backdrop=7&dust=1&cut=7&polish=1&mount=7&beam=1&score=31",
+      "title": "Halo · Snow Spire · 7662966239172659269528739492 — Vitrine"
+    },
+    {
+      "href": "/vitrine/strand/dawn-tide/?ink=12&profile=12&studio=12&grain=12&detail=0&key=32&spin=32&start=14&lens=8&metal=2&incline=8&shade=2&camera=8&gloss=2&backdrop=8&dust=2&cut=8&polish=2&mount=8&beam=2&score=32",
+      "title": "Strand · Dawn Tide · 7668033724021530706608403353 — Vitrine"
+    },
+    {
+      "href": "/vitrine/dial/ice-facet/?ink=13&profile=13&studio=13&grain=13&detail=1&key=33&spin=33&start=15&lens=9&metal=3&incline=9&shade=3&camera=9&gloss=3&backdrop=9&dust=3&cut=9&polish=3&mount=9&beam=3&score=33",
+      "title": "Dial · Ice Facet · 7673101810707182400968067214 — Vitrine"
+    },
+    {
+      "href": "/vitrine/plume/blue-glow/?ink=14&profile=14&studio=14&grain=14&detail=2&key=34&spin=34&start=16&lens=10&metal=4&incline=10&shade=4&camera=10&gloss=4&backdrop=10&dust=4&cut=10&polish=4&mount=10&beam=4&score=34",
+      "title": "Plume · Blue Glow · 7678169897392834095327731075 — Vitrine"
+    },
+    {
+      "href": "/vitrine/fold/pearl-arc/?ink=15&profile=15&studio=15&grain=15&detail=3&key=35&spin=35&start=17&lens=11&metal=5&incline=11&shade=5&camera=11&gloss=5&backdrop=11&dust=5&cut=11&polish=5&mount=11&beam=5&score=35",
+      "title": "Fold · Pearl Arc · 7683237984078485789687394936 — Vitrine"
+    },
+    {
+      "href": "/vitrine/brio/soft-mist/?ink=16&profile=16&studio=16&grain=16&detail=4&key=36&spin=36&start=0&lens=0&metal=6&incline=0&shade=6&camera=0&gloss=6&backdrop=0&dust=6&cut=0&polish=6&mount=0&beam=6&score=36",
+      "title": "Brio · Soft Mist · 17413988439718376756748907597 — Vitrine"
+    },
+    {
+      "href": "/vitrine/halo/mauve-light/?ink=17&profile=17&studio=17&grain=17&detail=5&key=37&spin=37&start=1&lens=1&metal=7&incline=1&shade=7&camera=1&gloss=7&backdrop=1&dust=7&cut=1&polish=7&mount=1&beam=7&score=37",
+      "title": "Halo · Mauve Light · 17419056526404028451108571458 — Vitrine"
+    },
+    {
+      "href": "/vitrine/strand/pink-bloom/?ink=18&profile=18&studio=18&grain=18&detail=6&key=38&spin=38&start=2&lens=2&metal=8&incline=2&shade=8&camera=2&gloss=8&backdrop=2&dust=8&cut=2&polish=8&mount=2&beam=8&score=38",
+      "title": "Strand · Pink Bloom · 17424124613089680145468235319 — Vitrine"
+    },
+    {
+      "href": "/vitrine/dial/rose-veil/?ink=19&profile=19&studio=19&grain=19&detail=7&key=39&spin=39&start=3&lens=3&metal=9&incline=3&shade=9&camera=3&gloss=9&backdrop=3&dust=9&cut=3&polish=9&mount=3&beam=9&score=39",
+      "title": "Dial · Rose Veil · 17429192699775331839827899180 — Vitrine"
+    },
+    {
+      "href": "/vitrine/plume/amber-spire/?ink=0&profile=0&studio=0&grain=0&detail=8&key=40&spin=40&start=4&lens=4&metal=0&incline=4&shade=0&camera=4&gloss=0&backdrop=4&dust=0&cut=4&polish=0&mount=4&beam=0&score=40",
+      "title": "Plume · Amber Spire · 17332899435930037381206050441 — Vitrine"
+    },
+    {
+      "href": "/vitrine/fold/pale-tide/?ink=1&profile=1&studio=1&grain=1&detail=9&key=41&spin=41&start=5&lens=5&metal=1&incline=5&shade=1&camera=5&gloss=1&backdrop=5&dust=1&cut=5&polish=1&mount=5&beam=1&score=41",
+      "title": "Fold · Pale Tide · 17337967522615689075565714302 — Vitrine"
+    },
+    {
+      "href": "/vitrine/brio/pure-facet/?ink=2&profile=2&studio=2&grain=2&detail=10&key=42&spin=42&start=6&lens=6&metal=2&incline=6&shade=2&camera=6&gloss=2&backdrop=6&dust=2&cut=6&polish=2&mount=6&beam=2&score=42",
+      "title": "Brio · Pure Facet · 5595181658679235169925378163 — Vitrine"
+    },
+    {
+      "href": "/vitrine/halo/dark-glow/?ink=3&profile=3&studio=3&grain=3&detail=11&key=43&spin=43&start=7&lens=7&metal=3&incline=7&shade=3&camera=7&gloss=3&backdrop=7&dust=3&cut=7&polish=3&mount=7&beam=3&score=43",
+      "title": "Halo · Dark Glow · 5600249745364886864285042024 — Vitrine"
+    },
+    {
+      "href": "/vitrine/strand/sea-arc/?ink=4&profile=4&studio=4&grain=4&detail=12&key=44&spin=44&start=8&lens=8&metal=4&incline=8&shade=4&camera=8&gloss=4&backdrop=8&dust=4&cut=8&polish=4&mount=8&beam=4&score=44",
+      "title": "Strand · Sea Arc · 5605317832050538558644705885 — Vitrine"
+    },
+    {
+      "href": "/vitrine/dial/plum-drop/?ink=5&profile=5&studio=5&grain=5&detail=13&key=45&spin=45&start=9&lens=9&metal=5&incline=9&shade=5&camera=9&gloss=5&backdrop=9&dust=5&cut=9&polish=5&mount=9&beam=5&score=45",
+      "title": "Dial · Plum Drop · 5610385918736190253004369746 — Vitrine"
+    },
+    {
+      "href": "/vitrine/plume/jade-mist/?ink=6&profile=6&studio=6&grain=6&detail=14&key=46&spin=46&start=10&lens=10&metal=6&incline=10&shade=6&camera=10&gloss=6&backdrop=10&dust=6&cut=10&polish=6&mount=10&beam=6&score=46",
+      "title": "Plume · Jade Mist · 5615454005421841947364033607 — Vitrine"
+    },
+    {
+      "href": "/vitrine/fold/wild-light/?ink=7&profile=7&studio=7&grain=7&detail=15&key=47&spin=47&start=11&lens=11&metal=7&incline=11&shade=7&camera=11&gloss=7&backdrop=11&dust=7&cut=11&polish=7&mount=11&beam=7&score=47",
+      "title": "Fold · Wild Light · 5620522092107493641723697468 — Vitrine"
+    },
+    {
+      "href": "/vitrine/brio/silk-veil/?ink=8&profile=8&studio=8&grain=8&detail=16&key=48&spin=48&start=12&lens=0&metal=8&incline=0&shade=8&camera=0&gloss=8&backdrop=0&dust=8&cut=0&polish=8&mount=0&beam=8&score=48",
+      "title": "Brio · Silk Veil · 16314211396162257471505210129 — Vitrine"
+    },
+    {
+      "href": "/vitrine/halo/sun-spire/?ink=9&profile=9&studio=9&grain=9&detail=17&key=49&spin=49&start=13&lens=1&metal=9&incline=1&shade=9&camera=1&gloss=9&backdrop=1&dust=9&cut=1&polish=9&mount=1&beam=9&score=49",
+      "title": "Halo · Sun Spire · 16319279482847909165864873990 — Vitrine"
+    },
+    {
+      "href": "/vitrine/strand/sand-tide/?ink=10&profile=10&studio=10&grain=10&detail=18&key=50&spin=50&start=14&lens=2&metal=0&incline=2&shade=0&camera=2&gloss=0&backdrop=2&dust=0&cut=2&polish=0&mount=2&beam=0&score=50",
+      "title": "Strand · Sand Tide · 16324347569533545804843025251 — Vitrine"
+    },
+    {
+      "href": "/vitrine/dial/moon-facet/?ink=11&profile=11&studio=11&grain=11&detail=19&key=51&spin=51&start=15&lens=3&metal=1&incline=3&shade=1&camera=3&gloss=1&backdrop=3&dust=1&cut=3&polish=1&mount=3&beam=1&score=51",
+      "title": "Dial · Moon Facet · 16329415656219197499202689112 — Vitrine"
+    },
+    {
+      "href": "/vitrine/plume/snow-glow/?ink=12&profile=12&studio=12&grain=12&detail=20&key=52&spin=52&start=16&lens=4&metal=2&incline=4&shade=2&camera=4&gloss=2&backdrop=4&dust=2&cut=4&polish=2&mount=4&beam=2&score=52",
+      "title": "Plume · Snow Glow · 16334483742904849193562352973 — Vitrine"
+    },
+    {
+      "href": "/vitrine/fold/dawn-arc/?ink=13&profile=13&studio=13&grain=13&detail=21&key=53&spin=53&start=17&lens=5&metal=3&incline=5&shade=3&camera=5&gloss=3&backdrop=5&dust=3&cut=5&polish=3&mount=5&beam=3&score=53",
+      "title": "Fold · Dawn Arc · 16339551829590500887922016834 — Vitrine"
+    },
+    {
+      "href": "/vitrine/brio/blue-drop/?ink=14&profile=14&studio=14&grain=14&detail=22&key=0&spin=54&start=0&lens=6&metal=4&incline=6&shade=4&camera=6&gloss=4&backdrop=6&dust=4&cut=6&polish=4&mount=6&beam=4&score=54",
+      "title": "Brio · Blue Drop · 3633827098431774736521680695 — Vitrine"
+    },
+    {
+      "href": "/vitrine/halo/pearl-mist/?ink=15&profile=15&studio=15&grain=15&detail=23&key=1&spin=55&start=1&lens=7&metal=5&incline=7&shade=5&camera=7&gloss=5&backdrop=7&dust=5&cut=7&polish=5&mount=7&beam=5&score=55",
+      "title": "Halo · Pearl Mist · 3638895185117426430881344556 — Vitrine"
+    },
+    {
+      "href": "/vitrine/strand/grey-light/?ink=16&profile=16&studio=16&grain=16&detail=24&key=2&spin=56&start=2&lens=8&metal=6&incline=8&shade=6&camera=8&gloss=6&backdrop=8&dust=6&cut=8&polish=6&mount=8&beam=6&score=56",
+      "title": "Strand · Grey Light · 3643963271803078125241008417 — Vitrine"
+    },
+    {
+      "href": "/vitrine/dial/soft-bloom/?ink=17&profile=17&studio=17&grain=17&detail=25&key=3&spin=57&start=3&lens=9&metal=7&incline=9&shade=7&camera=9&gloss=7&backdrop=9&dust=7&cut=9&polish=7&mount=9&beam=7&score=57",
+      "title": "Dial · Soft Bloom · 3649031358488729819600672278 — Vitrine"
+    },
+    {
+      "href": "/vitrine/plume/mauve-veil/?ink=18&profile=18&studio=18&grain=18&detail=26&key=4&spin=58&start=4&lens=10&metal=8&incline=10&shade=8&camera=10&gloss=8&backdrop=10&dust=8&cut=10&polish=8&mount=10&beam=8&score=58",
+      "title": "Plume · Mauve Veil · 3654099445174381513960336139 — Vitrine"
+    },
+    {
+      "href": "/vitrine/fold/pink-spire/?ink=19&profile=19&studio=19&grain=19&detail=27&key=5&spin=59&start=5&lens=11&metal=9&incline=11&shade=9&camera=11&gloss=9&backdrop=11&dust=9&cut=11&polish=9&mount=11&beam=9&score=59",
+      "title": "Fold · Pink Spire · 3659167531860033208320000000 — Vitrine"
+    },
+    {
+      "href": "/vitrine/brio/amber-facet/?ink=0&profile=0&studio=0&grain=0&detail=28&key=6&spin=60&start=6&lens=0&metal=0&incline=0&shade=0&camera=0&gloss=0&backdrop=0&dust=0&cut=0&polish=0&mount=0&beam=0&score=0",
+      "title": "Brio · Amber Facet · 14251495485383850885120000001 — Vitrine"
+    },
+    {
+      "href": "/vitrine/halo/pale-glow/?ink=1&profile=1&studio=1&grain=1&detail=29&key=7&spin=61&start=7&lens=1&metal=1&incline=1&shade=1&camera=1&gloss=1&backdrop=1&dust=1&cut=1&polish=1&mount=1&beam=1&score=1",
+      "title": "Halo · Pale Glow · 14256563572069502579479663862 — Vitrine"
+    },
+    {
+      "href": "/vitrine/strand/opal-arc/?ink=2&profile=2&studio=2&grain=2&detail=30&key=8&spin=62&start=8&lens=2&metal=2&incline=2&shade=2&camera=2&gloss=2&backdrop=2&dust=2&cut=2&polish=2&mount=2&beam=2&score=2",
+      "title": "Strand · Opal Arc · 14261631658755154273839327723 — Vitrine"
+    },
+    {
+      "href": "/vitrine/dial/pure-drop/?ink=3&profile=3&studio=3&grain=3&detail=31&key=9&spin=63&start=9&lens=3&metal=3&incline=3&shade=3&camera=3&gloss=3&backdrop=3&dust=3&cut=3&polish=3&mount=3&beam=3&score=3",
+      "title": "Dial · Pure Drop · 14266699745440805968198991584 — Vitrine"
+    },
+    {
+      "href": "/vitrine/plume/dark-mist/?ink=4&profile=4&studio=4&grain=4&detail=0&key=10&spin=64&start=10&lens=4&metal=4&incline=4&shade=4&camera=4&gloss=4&backdrop=4&dust=4&cut=4&polish=4&mount=4&beam=4&score=4",
+      "title": "Plume · Dark Mist · 14271767230289677405278655445 — Vitrine"
+    },
+    {
+      "href": "/vitrine/fold/sea-light/?ink=5&profile=5&studio=5&grain=5&detail=1&key=11&spin=65&start=11&lens=5&metal=5&incline=5&shade=5&camera=5&gloss=5&backdrop=5&dust=5&cut=5&polish=5&mount=5&beam=5&score=5",
+      "title": "Fold · Sea Light · 14276835316975329099638319306 — Vitrine"
+    },
+    {
+      "href": "/vitrine/brio/jade-bloom/?ink=6&profile=6&studio=6&grain=6&detail=2&key=12&spin=66&start=12&lens=6&metal=6&incline=6&shade=6&camera=6&gloss=6&backdrop=6&dust=6&cut=6&polish=6&mount=6&beam=6&score=6",
+      "title": "Brio · Jade Bloom · 1571110604627227193997983167 — Vitrine"
+    },
+    {
+      "href": "/vitrine/halo/wild-veil/?ink=7&profile=7&studio=7&grain=7&detail=3&key=13&spin=67&start=13&lens=7&metal=7&incline=7&shade=7&camera=7&gloss=7&backdrop=7&dust=7&cut=7&polish=7&mount=7&beam=7&score=7",
+      "title": "Halo · Wild Veil · 1576178691312878888357647028 — Vitrine"
+    },
+    {
+      "href": "/vitrine/strand/gold-spire/?ink=8&profile=8&studio=8&grain=8&detail=4&key=14&spin=68&start=14&lens=8&metal=8&incline=8&shade=8&camera=8&gloss=8&backdrop=8&dust=8&cut=8&polish=8&mount=8&beam=8&score=8",
+      "title": "Strand · Gold Spire · 1581246777998530582717310889 — Vitrine"
+    },
+    {
+      "href": "/vitrine/dial/silk-tide/?ink=9&profile=9&studio=9&grain=9&detail=5&key=15&spin=69&start=15&lens=9&metal=9&incline=9&shade=9&camera=9&gloss=9&backdrop=9&dust=9&cut=9&polish=9&mount=9&beam=9&score=9",
+      "title": "Dial · Silk Tide · 1586314864684182277076974750 — Vitrine"
+    },
+    {
+      "href": "/vitrine/plume/sun-facet/?ink=10&profile=10&studio=10&grain=10&detail=6&key=16&spin=70&start=16&lens=10&metal=0&incline=10&shade=0&camera=10&gloss=0&backdrop=10&dust=0&cut=10&polish=0&mount=10&beam=0&score=10",
+      "title": "Plume · Sun Facet · 1591382951369818916055126011 — Vitrine"
+    },
+    {
+      "href": "/vitrine/fold/sand-glow/?ink=11&profile=11&studio=11&grain=11&detail=7&key=17&spin=71&start=17&lens=11&metal=1&incline=11&shade=1&camera=11&gloss=1&backdrop=11&dust=1&cut=11&polish=1&mount=11&beam=1&score=11",
+      "title": "Fold · Sand Glow · 1596451038055470610414789872 — Vitrine"
+    },
+    {
+      "href": "/vitrine/brio/snow-drop/?ink=12&profile=12&studio=12&grain=12&detail=8&key=18&spin=72&start=0&lens=0&metal=2&incline=0&shade=2&camera=0&gloss=2&backdrop=0&dust=2&cut=0&polish=2&mount=0&beam=2&score=12",
+      "title": "Brio · Snow Drop · 12290140342107009577476302533 — Vitrine"
+    },
+    {
+      "href": "/vitrine/halo/dawn-mist/?ink=13&profile=13&studio=13&grain=13&detail=9&key=19&spin=73&start=1&lens=1&metal=3&incline=1&shade=3&camera=1&gloss=3&backdrop=1&dust=3&cut=1&polish=3&mount=1&beam=3&score=13",
+      "title": "Halo · Dawn Mist · 12295208428792661271835966394 — Vitrine"
+    },
+    {
+      "href": "/vitrine/strand/ice-light/?ink=14&profile=14&studio=14&grain=14&detail=10&key=20&spin=74&start=2&lens=2&metal=4&incline=2&shade=4&camera=2&gloss=4&backdrop=2&dust=4&cut=2&polish=4&mount=2&beam=4&score=14",
+      "title": "Strand · Ice Light · 12300276515478312966195630255 — Vitrine"
+    },
+    {
+      "href": "/vitrine/dial/blue-bloom/?ink=15&profile=15&studio=15&grain=15&detail=11&key=21&spin=75&start=3&lens=3&metal=5&incline=3&shade=5&camera=3&gloss=5&backdrop=3&dust=5&cut=3&polish=5&mount=3&beam=5&score=15",
+      "title": "Dial · Blue Bloom · 12305344602163964660555294116 — Vitrine"
+    },
+    {
+      "href": "/vitrine/plume/pearl-veil/?ink=16&profile=16&studio=16&grain=16&detail=12&key=22&spin=76&start=4&lens=4&metal=6&incline=4&shade=6&camera=4&gloss=6&backdrop=4&dust=6&cut=4&polish=6&mount=4&beam=6&score=16",
+      "title": "Plume · Pearl Veil · 12310412688849616354914957977 — Vitrine"
+    },
+    {
+      "href": "/vitrine/fold/grey-spire/?ink=17&profile=17&studio=17&grain=17&detail=13&key=23&spin=77&start=5&lens=5&metal=7&incline=5&shade=7&camera=5&gloss=7&backdrop=5&dust=7&cut=5&polish=7&mount=5&beam=7&score=17",
+      "title": "Fold · Grey Spire · 12315480775535268049274621838 — Vitrine"
+    },
+    {
+      "href": "/vitrine/brio/mauve-facet/?ink=18&profile=18&studio=18&grain=18&detail=14&key=24&spin=78&start=6&lens=6&metal=8&incline=6&shade=8&camera=6&gloss=8&backdrop=6&dust=8&cut=6&polish=8&mount=6&beam=8&score=18",
+      "title": "Brio · Mauve Facet · 23009170079590212543634285699 — Vitrine"
+    },
+    {
+      "href": "/vitrine/halo/pink-glow/?ink=19&profile=19&studio=19&grain=19&detail=15&key=25&spin=79&start=7&lens=7&metal=9&incline=7&shade=9&camera=7&gloss=9&backdrop=7&dust=9&cut=7&polish=9&mount=7&beam=9&score=19",
+      "title": "Halo · Pink Glow · 23014238166275864237993949560 — Vitrine"
+    },
+    {
+      "href": "/vitrine/strand/rose-arc/?ink=0&profile=0&studio=0&grain=0&detail=16&key=26&spin=80&start=8&lens=8&metal=0&incline=8&shade=0&camera=8&gloss=0&backdrop=8&dust=0&cut=8&polish=0&mount=8&beam=0&score=20",
+      "title": "Strand · Rose Arc · 22917944902430569779372100821 — Vitrine"
+    },
+    {
+      "href": "/vitrine/dial/amber-drop/?ink=1&profile=1&studio=1&grain=1&detail=17&key=27&spin=81&start=9&lens=9&metal=1&incline=9&shade=1&camera=9&gloss=1&backdrop=9&dust=1&cut=9&polish=1&mount=9&beam=1&score=21",
+      "title": "Dial · Amber Drop · 22923012989116221473731764682 — Vitrine"
+    },
+    {
+      "href": "/vitrine/plume/pale-mist/?ink=2&profile=2&studio=2&grain=2&detail=18&key=28&spin=82&start=10&lens=10&metal=2&incline=10&shade=2&camera=10&gloss=2&backdrop=10&dust=2&cut=10&polish=2&mount=10&beam=2&score=22",
+      "title": "Plume · Pale Mist · 22928081075801873168091428543 — Vitrine"
+    },
+    {
+      "href": "/vitrine/fold/opal-light/?ink=3&profile=3&studio=3&grain=3&detail=19&key=29&spin=83&start=11&lens=11&metal=3&incline=11&shade=3&camera=11&gloss=3&backdrop=11&dust=3&cut=11&polish=3&mount=11&beam=3&score=23",
+      "title": "Fold · Opal Light · 22933149162487524862451092404 — Vitrine"
+    },
+    {
+      "href": "/vitrine/brio/dark-bloom/?ink=4&profile=4&studio=4&grain=4&detail=20&key=30&spin=84&start=12&lens=0&metal=4&incline=0&shade=4&camera=0&gloss=4&backdrop=0&dust=4&cut=0&polish=4&mount=0&beam=4&score=24",
+      "title": "Brio · Dark Bloom · 10227424450139242292232605065 — Vitrine"
+    },
+    {
+      "href": "/vitrine/halo/sea-veil/?ink=5&profile=5&studio=5&grain=5&detail=21&key=31&spin=85&start=13&lens=1&metal=5&incline=1&shade=5&camera=1&gloss=5&backdrop=1&dust=5&cut=1&polish=5&mount=1&beam=5&score=25",
+      "title": "Halo · Sea Veil · 10232492536824893986592268926 — Vitrine"
+    },
+    {
+      "href": "/vitrine/strand/plum-spire/?ink=6&profile=6&studio=6&grain=6&detail=22&key=32&spin=86&start=14&lens=2&metal=6&incline=2&shade=6&camera=2&gloss=6&backdrop=2&dust=6&cut=2&polish=6&mount=2&beam=6&score=26",
+      "title": "Strand · Plum Spire · 10237560623510545680951932787 — Vitrine"
+    },
+    {
+      "href": "/vitrine/dial/jade-tide/?ink=7&profile=7&studio=7&grain=7&detail=23&key=33&spin=87&start=15&lens=3&metal=7&incline=3&shade=7&camera=3&gloss=7&backdrop=3&dust=7&cut=3&polish=7&mount=3&beam=7&score=27",
+      "title": "Dial · Jade Tide · 10242628710196197375311596648 — Vitrine"
+    },
+    {
+      "href": "/vitrine/plume/wild-facet/?ink=8&profile=8&studio=8&grain=8&detail=24&key=34&spin=88&start=16&lens=4&metal=8&incline=4&shade=8&camera=4&gloss=8&backdrop=4&dust=8&cut=4&polish=8&mount=4&beam=8&score=28",
+      "title": "Plume · Wild Facet · 10247696796881849069671260509 — Vitrine"
+    },
+    {
+      "href": "/vitrine/fold/gold-glow/?ink=9&profile=9&studio=9&grain=9&detail=25&key=35&spin=89&start=17&lens=5&metal=9&incline=5&shade=9&camera=5&gloss=9&backdrop=5&dust=9&cut=5&polish=9&mount=5&beam=9&score=29",
+      "title": "Fold · Gold Glow · 10252764883567500764030924370 — Vitrine"
+    },
+    {
+      "href": "/vitrine/brio/sun-drop/?ink=10&profile=10&studio=10&grain=10&detail=26&key=36&spin=90&start=0&lens=6&metal=0&incline=6&shade=0&camera=6&gloss=0&backdrop=6&dust=0&cut=6&polish=0&mount=6&beam=0&score=30",
+      "title": "Brio · Sun Drop · 20946454187619205340289075631 — Vitrine"
+    },
+    {
+      "href": "/vitrine/halo/sand-mist/?ink=11&profile=11&studio=11&grain=11&detail=27&key=37&spin=91&start=1&lens=7&metal=1&incline=7&shade=1&camera=7&gloss=1&backdrop=7&dust=1&cut=7&polish=1&mount=7&beam=1&score=31",
+      "title": "Halo · Sand Mist · 20951522274304857034648739492 — Vitrine"
+    },
+    {
+      "href": "/vitrine/strand/moon-light/?ink=12&profile=12&studio=12&grain=12&detail=28&key=38&spin=92&start=2&lens=8&metal=2&incline=8&shade=2&camera=8&gloss=2&backdrop=8&dust=2&cut=8&polish=2&mount=8&beam=2&score=32",
+      "title": "Strand · Moon Light · 20956590360990508729008403353 — Vitrine"
+    },
+    {
+      "href": "/vitrine/dial/snow-bloom/?ink=13&profile=13&studio=13&grain=13&detail=29&key=39&spin=93&start=3&lens=9&metal=3&incline=9&shade=3&camera=9&gloss=3&backdrop=9&dust=3&cut=9&polish=3&mount=9&beam=3&score=33",
+      "title": "Dial · Snow Bloom · 20961658447676160423368067214 — Vitrine"
+    },
+    {
+      "href": "/vitrine/plume/dawn-veil/?ink=14&profile=14&studio=14&grain=14&detail=30&key=40&spin=94&start=4&lens=10&metal=4&incline=10&shade=4&camera=10&gloss=4&backdrop=10&dust=4&cut=10&polish=4&mount=10&beam=4&score=34",
+      "title": "Plume · Dawn Veil · 20966726534361812117727731075 — Vitrine"
+    },
+    {
+      "href": "/vitrine/fold/ice-spire/?ink=15&profile=15&studio=15&grain=15&detail=31&key=41&spin=95&start=5&lens=11&metal=5&incline=11&shade=5&camera=11&gloss=5&backdrop=11&dust=5&cut=11&polish=5&mount=11&beam=5&score=35",
+      "title": "Fold · Ice Spire · 20971794621047463812087394936 — Vitrine"
+    },
+    {
+      "href": "/vitrine/brio/pearl-tide/?ink=16&profile=16&studio=16&grain=16&detail=0&key=42&spin=96&start=6&lens=0&metal=6&incline=0&shade=6&camera=0&gloss=6&backdrop=0&dust=6&cut=0&polish=6&mount=0&beam=6&score=36",
+      "title": "Brio · Pearl Tide · 8266069306862400984588907597 — Vitrine"
+    },
+    {
+      "href": "/vitrine/halo/grey-facet/?ink=17&profile=17&studio=17&grain=17&detail=1&key=43&spin=97&start=7&lens=1&metal=7&incline=1&shade=7&camera=1&gloss=7&backdrop=1&dust=7&cut=1&polish=7&mount=1&beam=7&score=37",
+      "title": "Halo · Grey Facet · 8271137393548052678948571458 — Vitrine"
+    },
+    {
+      "href": "/vitrine/strand/soft-glow/?ink=18&profile=18&studio=18&grain=18&detail=2&key=44&spin=98&start=8&lens=2&metal=8&incline=2&shade=8&camera=2&gloss=8&backdrop=2&dust=8&cut=2&polish=8&mount=2&beam=8&score=38",
+      "title": "Strand · Soft Glow · 8276205480233704373308235319 — Vitrine"
+    },
+    {
+      "href": "/vitrine/dial/mauve-arc/?ink=19&profile=19&studio=19&grain=19&detail=3&key=45&spin=99&start=9&lens=3&metal=9&incline=3&shade=9&camera=3&gloss=9&backdrop=3&dust=9&cut=3&polish=9&mount=3&beam=9&score=39",
+      "title": "Dial · Mauve Arc · 8281273566919356067667899180 — Vitrine"
+    },
+    {
+      "href": "/vitrine/plume/pink-drop/?ink=0&profile=0&studio=0&grain=0&detail=4&key=46&spin=100&start=10&lens=4&metal=0&incline=4&shade=0&camera=4&gloss=0&backdrop=4&dust=0&cut=4&polish=0&mount=4&beam=0&score=40",
+      "title": "Plume · Pink Drop · 8184980303074061609046050441 — Vitrine"
+    },
+    {
+      "href": "/vitrine/fold/rose-mist/?ink=1&profile=1&studio=1&grain=1&detail=5&key=47&spin=101&start=11&lens=5&metal=1&incline=5&shade=1&camera=5&gloss=1&backdrop=5&dust=1&cut=5&polish=1&mount=5&beam=1&score=41",
+      "title": "Fold · Rose Mist · 8190048389759713303405714302 — Vitrine"
+    },
+    {
+      "href": "/vitrine/brio/pale-bloom/?ink=2&profile=2&studio=2&grain=2&detail=6&key=48&spin=102&start=12&lens=6&metal=2&incline=6&shade=2&camera=6&gloss=2&backdrop=6&dust=2&cut=6&polish=2&mount=6&beam=2&score=42",
+      "title": "Brio · Pale Bloom · 18883737693814657797765378163 — Vitrine"
+    },
+    {
+      "href": "/vitrine/halo/opal-veil/?ink=3&profile=3&studio=3&grain=3&detail=7&key=49&spin=103&start=13&lens=7&metal=3&incline=7&shade=3&camera=7&gloss=3&backdrop=7&dust=3&cut=7&polish=3&mount=7&beam=3&score=43",
+      "title": "Halo · Opal Veil · 18888805780500309492125042024 — Vitrine"
+    },
+    {
+      "href": "/vitrine/strand/pure-spire/?ink=4&profile=4&studio=4&grain=4&detail=8&key=50&spin=104&start=14&lens=8&metal=4&incline=8&shade=4&camera=8&gloss=4&backdrop=8&dust=4&cut=8&polish=4&mount=8&beam=4&score=44",
+      "title": "Strand · Pure Spire · 18893873867185961186484705885 — Vitrine"
+    },
+    {
+      "href": "/vitrine/dial/dark-tide/?ink=5&profile=5&studio=5&grain=5&detail=9&key=51&spin=105&start=15&lens=9&metal=5&incline=9&shade=5&camera=9&gloss=5&backdrop=9&dust=5&cut=9&polish=5&mount=9&beam=5&score=45",
+      "title": "Dial · Dark Tide · 18898941953871612880844369746 — Vitrine"
+    },
+    {
+      "href": "/vitrine/plume/sea-facet/?ink=6&profile=6&studio=6&grain=6&detail=10&key=52&spin=106&start=16&lens=10&metal=6&incline=10&shade=6&camera=10&gloss=6&backdrop=10&dust=6&cut=10&polish=6&mount=10&beam=6&score=46",
+      "title": "Plume · Sea Facet · 18904010040557264575204033607 — Vitrine"
+    },
+    {
+      "href": "/vitrine/fold/plum-glow/?ink=7&profile=7&studio=7&grain=7&detail=11&key=53&spin=107&start=17&lens=11&metal=7&incline=11&shade=7&camera=11&gloss=7&backdrop=11&dust=7&cut=11&polish=7&mount=11&beam=7&score=47",
+      "title": "Fold · Plum Glow · 18909078127242916269563697468 — Vitrine"
+    },
+    {
+      "href": "/vitrine/brio/wild-arc/?ink=8&profile=8&studio=8&grain=8&detail=12&key=0&spin=0&start=0&lens=0&metal=8&incline=0&shade=8&camera=0&gloss=8&backdrop=0&dust=8&cut=0&polish=8&mount=0&beam=8&score=48",
+      "title": "Brio · Wild Arc · 6203353395735724279825210129 — Vitrine"
+    },
+    {
+      "href": "/vitrine/halo/gold-drop/?ink=9&profile=9&studio=9&grain=9&detail=13&key=1&spin=1&start=1&lens=1&metal=9&incline=1&shade=9&camera=1&gloss=9&backdrop=1&dust=9&cut=1&polish=9&mount=1&beam=9&score=49",
+      "title": "Halo · Gold Drop · 6208421482421375974184873990 — Vitrine"
+    },
+    {
+      "href": "/vitrine/strand/silk-mist/?ink=10&profile=10&studio=10&grain=10&detail=14&key=2&spin=2&start=2&lens=2&metal=0&incline=2&shade=0&camera=2&gloss=0&backdrop=2&dust=0&cut=2&polish=0&mount=2&beam=0&score=50",
+      "title": "Strand · Silk Mist · 6213489569107012613163025251 — Vitrine"
+    },
+    {
+      "href": "/vitrine/dial/sun-light/?ink=11&profile=11&studio=11&grain=11&detail=15&key=3&spin=3&start=3&lens=3&metal=1&incline=3&shade=1&camera=3&gloss=1&backdrop=3&dust=1&cut=3&polish=1&mount=3&beam=1&score=51",
+      "title": "Dial · Sun Light · 6218557655792664307522689112 — Vitrine"
+    },
+    {
+      "href": "/vitrine/plume/sand-bloom/?ink=12&profile=12&studio=12&grain=12&detail=16&key=4&spin=4&start=4&lens=4&metal=2&incline=4&shade=2&camera=4&gloss=2&backdrop=4&dust=2&cut=4&polish=2&mount=4&beam=2&score=52",
+      "title": "Plume · Sand Bloom · 6223625742478316001882352973 — Vitrine"
+    },
+    {
+      "href": "/vitrine/fold/moon-veil/?ink=13&profile=13&studio=13&grain=13&detail=17&key=5&spin=5&start=5&lens=5&metal=3&incline=5&shade=3&camera=5&gloss=3&backdrop=5&dust=3&cut=5&polish=3&mount=5&beam=3&score=53",
+      "title": "Fold · Moon Veil · 6228693829163967696242016834 — Vitrine"
+    },
+    {
+      "href": "/vitrine/brio/dawn-tide/?ink=14&profile=14&studio=14&grain=14&detail=18&key=6&spin=6&start=6&lens=6&metal=4&incline=6&shade=4&camera=6&gloss=4&backdrop=6&dust=4&cut=6&polish=4&mount=6&beam=4&score=54",
+      "title": "Brio · Dawn Tide · 16922383133218912190601680695 — Vitrine"
+    },
+    {
+      "href": "/vitrine/halo/ice-facet/?ink=15&profile=15&studio=15&grain=15&detail=19&key=7&spin=7&start=7&lens=7&metal=5&incline=7&shade=5&camera=7&gloss=5&backdrop=7&dust=5&cut=7&polish=5&mount=7&beam=5&score=55",
+      "title": "Halo · Ice Facet · 16927451219904563884961344556 — Vitrine"
+    },
+    {
+      "href": "/vitrine/strand/blue-glow/?ink=16&profile=16&studio=16&grain=16&detail=20&key=8&spin=8&start=8&lens=8&metal=6&incline=8&shade=6&camera=8&gloss=6&backdrop=8&dust=6&cut=8&polish=6&mount=8&beam=6&score=56",
+      "title": "Strand · Blue Glow · 16932519306590215579321008417 — Vitrine"
+    },
+    {
+      "href": "/vitrine/dial/pearl-arc/?ink=17&profile=17&studio=17&grain=17&detail=21&key=9&spin=9&start=9&lens=9&metal=7&incline=9&shade=7&camera=9&gloss=7&backdrop=9&dust=7&cut=9&polish=7&mount=9&beam=7&score=57",
+      "title": "Dial · Pearl Arc · 16937587393275867273680672278 — Vitrine"
+    },
+    {
+      "href": "/vitrine/plume/grey-drop/?ink=18&profile=18&studio=18&grain=18&detail=22&key=10&spin=10&start=10&lens=10&metal=8&incline=10&shade=8&camera=10&gloss=8&backdrop=10&dust=8&cut=10&polish=8&mount=10&beam=8&score=58",
+      "title": "Plume · Grey Drop · 16942655479961518968040336139 — Vitrine"
+    },
+    {
+      "href": "/vitrine/fold/soft-mist/?ink=19&profile=19&studio=19&grain=19&detail=23&key=11&spin=11&start=11&lens=11&metal=9&incline=11&shade=9&camera=11&gloss=9&backdrop=11&dust=9&cut=11&polish=9&mount=11&beam=9&score=59",
+      "title": "Fold · Soft Mist · 16947723566647170662400000000 — Vitrine"
+    }
+  ],
+  "link": "http://127.0.0.1:4480/vitrine/lab/?m=13311666640442621951999999999999&c=8874444426961747967999999999&chapter=0&seed=0&time=0.4600&p=0.416",
+  "motion": [
+    {
+      "touch": false,
+      "elapsed": [1901, 1916]
+    },
+    {
+      "touch": true,
+      "elapsed": [2324, 2400]
+    }
+  ],
+  "errors": []
+}
