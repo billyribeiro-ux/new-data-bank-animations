@@ -1,3 +1,4 @@
+import { filmAddress } from "../filmAddress";
 import { two, inks } from "../motif/catalog";
 import { product } from "../afterlight/catalog";
 export { two, inks, product };
@@ -126,69 +127,12 @@ export const options = [
     (_, i) => two(1 + (i % 20)) + " " + ["May", "June", "July"][Math.floor(i / 20)] + " 2027",
   ),
 ];
-export const perWork = product(options),
-  pages = 240n * perWork;
-export function index(d: number, a: number[]) {
-  if (
-    !Number.isInteger(d) ||
-    d < 0 ||
-    d >= 240 ||
-    a.length !== options.length ||
-    a.some((n, i) => !Number.isInteger(n) || n < 0 || n >= options[i].length)
-  )
-    throw RangeError("Invalid scene controls");
-  return a.reduce((v, n, i) => v * BigInt(options[i].length) + BigInt(n), BigInt(d));
-}
-export function address(id: bigint) {
-  if (id < 0n || id >= pages) throw RangeError("Invalid edition");
-  const a: number[] = [];
-  for (let i = options.length - 1; i >= 0; i--) {
-    const n = BigInt(options[i].length);
-    a[i] = Number(id % n);
-    id /= n;
-  }
-  return a;
-}
-export function sample(r: number, d: number) {
-  const n = d + 11 * r;
-  return index(
-    d,
-    options.map(
-      (o, i) =>
-        (n * [7, 13, 3, 11, 5, 17, 47, 7, 5, 3, 7, 9, 19][i] +
-          [4, 9, 4, 5, 16, 22, 6, 7, 1, 0, 1, 0, 13][i] +
-          Math.floor(d / 12)) %
-        o.length,
-    ),
-  );
-}
-export function read(r: number, d: number, q: URLSearchParams) {
-  const a = address(sample(r, d));
-  return index(
-    d,
-    keys.map((k, i) => {
-      const v = q.get(k) ?? "";
-      return /^\d{1,3}$/.test(v) && Number(v) < options[i].length ? Number(v) : a[i];
-    }),
-  );
-}
-export function edition(r: number, id: bigint) {
-  const room = worlds[r],
-    d = Number(id / perWork),
-    work = room.works[d],
-    a = address(id);
-  return { r, d, id, room, work, a, title: room.name + " · " + work.title + " · " + (id + 1n) };
-}
+export const { index, read, sample, link, edition, address, perWork, pages } = filmAddress(
+  worlds,
+  options,
+  keys,
+  [7, 13, 3, 11, 5, 17, 47, 7, 5, 3, 7, 9, 19],
+  [4, 9, 4, 5, 16, 22, 6, 7, 1, 0, 1, 0, 13],
+  "/playbill/",
+);
 export type Site = ReturnType<typeof edition>;
-export function link(r: number, id: bigint, s?: number) {
-  const { a, room, work } = edition(r, id);
-  return (
-    "/playbill/" +
-    room.key +
-    "/" +
-    work.slug +
-    "/?" +
-    keys.map((k, i) => k + "=" + a[i]).join("&") +
-    (s === undefined ? "" : "&section=" + (s + 1))
-  );
-}

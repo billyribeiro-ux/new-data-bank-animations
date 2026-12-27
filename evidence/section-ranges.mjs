@@ -49,13 +49,15 @@ for (const [i, b] of banks.entries()) {
   position = end + 1n;
 }
 assert.equal(position, total + 1n);
-const tail = run(total - 63n, 64);
-assert.equal(tail.length, 64);
-assert.equal(new Set(tail.map((x) => x.motion)).size, 64);
+const final = banks.at(-1),
+  length = 2 * final.size;
+const tail = run(total - BigInt(length - 1), length);
+assert.equal(tail.length, length);
+assert.equal(new Set(tail.map((x) => x.motion)).size, length);
 for (const [j, item] of tail.entries()) {
-  assert.equal(item.sectionId, String(total - 63n + BigInt(j)));
-  assert.equal(item.edition, String(111451255603199999999n + BigInt(Math.floor(j / 32))));
-  assert.equal(item.section, (j % 32) + 1);
+  assert.equal(item.sectionId, String(total - BigInt(length - 1) + BigInt(j)));
+  assert.equal(item.edition, String(BigInt(final.count) - 1n + BigInt(Math.floor(j / final.size))));
+  assert.equal(item.section, (j % final.size) + 1);
 }
 const originals = ranges.find((r) => r.bank === "original");
 const all = run(originals.first, Number(originals.count));

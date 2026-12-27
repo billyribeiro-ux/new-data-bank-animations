@@ -9,6 +9,7 @@ import * as hadal from "./hadal/catalog";
 import * as sidera from "./sidera/catalog";
 import * as florica from "./florica/catalog";
 import * as motif from "./motif/catalog";
+import * as night from "./nocturne/catalog";
 import * as bill from "./playbill/catalog";
 import * as after from "./afterlight/catalog";
 const originalBanks = [
@@ -46,13 +47,15 @@ export const banks = [
     size: w.labels.length,
     sections: after.pages * BigInt(w.labels.length),
   })),
-  ...bill.worlds.map((w) => ({
-    key: w.key,
-    name: w.name,
-    count: bill.pages,
-    size: w.labels.length,
-    sections: bill.pages * BigInt(w.labels.length),
-  })),
+  ...[bill, night].flatMap((lib) =>
+    lib.worlds.map((w) => ({
+      key: w.key,
+      name: w.name,
+      count: lib.pages,
+      size: w.labels.length,
+      sections: lib.pages * BigInt(w.labels.length),
+    })),
+  ),
 ];
 export const total = banks.reduce((a, b) => a + BigInt(b.sections), 0n);
 export function source(
@@ -66,13 +69,14 @@ export function source(
     value >= banks[bank].count
   )
     throw RangeError("Unknown edition");
-  const event = bill.worlds.findIndex((w) => w.key === banks[bank].key);
+  const lib = night.worlds.some((w) => w.key === banks[bank].key) ? night : bill;
+  const event = lib.worlds.findIndex((w) => w.key === banks[bank].key);
   if (event >= 0) {
     const id = BigInt(value);
     return {
-      url: bill.link(event, id),
-      title: bill.edition(event, id).title,
-      labels: bill.worlds[event].labels,
+      url: lib.link(event, id),
+      title: lib.edition(event, id).title,
+      labels: lib.worlds[event].labels,
     };
   }
   const j = after.worlds.findIndex((w) => w.key === banks[bank].key);
@@ -143,7 +147,7 @@ export type Entry = ReturnType<typeof entry>;
 export function parse(text: string): Entry[] {
   const result: Entry[] = [];
   for (const key of text.split(",").slice(0, 64)) {
-    if (!/^\d{1,2}-\d{1,21}-\d{1,2}$/.test(key)) continue;
+    if (!/^\d{1,2}-\d{1,23}-\d{1,2}$/.test(key)) continue;
     const [b, raw, chapter] = key.split("-"),
       bank = Number(b),
       s = Number(chapter),

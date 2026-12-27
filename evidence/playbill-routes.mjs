@@ -8,26 +8,30 @@ const hooks = registerHooks({
   },
 });
 const { editions, address } = await import("../src/lib/catalog.ts");
-const { worlds, edition, link, sample } = await import("../src/lib/playbill/catalog.ts");
+const night = process.argv.includes("--nocturne"),
+  bank = night ? "nocturne" : "playbill",
+  title = night ? "Nocturne" : "Playbill",
+  root = "/" + bank + "/";
+const { worlds, edition, link, sample } = await import("../src/lib/" + bank + "/catalog.ts");
 hooks.deregister();
 const expected = [
   ...editions.map((site) => [address(site), site.name + " — " + site.subject]),
   ...worlds.flatMap(({ r, key, name, works }) => [
-    ["/playbill/" + key + "/", name + " — Playbill"],
+    [root + key + "/", name + " — " + title],
     ...works.map((_, d) => [
       link(r, sample(r, d)).split("?")[0],
-      edition(r, sample(r, d)).title + " — Playbill",
+      edition(r, sample(r, d)).title + " — " + title,
     ]),
   ]),
-  ["/playbill/", "Playbill — Six events"],
-  ["/playbill/lab/", "Playbill — Motion lab"],
+  [root, night ? "Nocturne — Six studies" : "Playbill — Six events"],
+  [root + "lab/", title + " — Motion lab"],
 ];
 const dev = process.argv.includes("--dev");
 const base = dev ? "http://127.0.0.1:4494" : "http://127.0.0.1:4480";
 const browser = await chromium.launch({ channel: "chrome" });
 try {
   const p = await browser.newPage({ reducedMotion: "reduce" });
-  await p.goto(base + "/playbill/");
+  await p.goto(base + root);
   const paths = new Set(expected.map(([path]) => path));
   assert.equal(paths.size, 1648);
   const result = await p.evaluate(async (entries) => {
@@ -65,11 +69,13 @@ try {
   }
   if (!dev)
     fs.writeFileSync(
-      "evidence/playbill-routes.json",
+      "evidence/" + bank + "-routes.json",
       JSON.stringify(
         {
           method:
-            "Fetch every original and Playbill HTML page, reject redirects, and compare each document title against the respective catalog. Load all five legacy Pelagic selectors in Chrome and verify the active panel.",
+            "Fetch every original and " +
+            title +
+            " HTML page, reject redirects, and compare each document title against the respective catalog. Load all five legacy Pelagic selectors in Chrome and verify the active panel.",
           browser: browser.version(),
           originals: editions.length,
           studies: 1440,

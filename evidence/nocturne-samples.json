@@ -1,0 +1,56 @@
+{
+  "browser": "159.0.8154.113",
+  "method": "For each gallery study, keep its default controls except for all 12 trajectories and 10 swarm combinations. Round-trip the query and render two opening frames at times 0.46 and 2.12 with the studio renderer on a 160 × 100 software canvas. Check for stationary pairs. Count distinct SHA-256 values of the concatenated RGBA frames. Each studio digest hashes its ordered lowercase hex hashes in work and move order. Different pixels do not measure perceived similarity.",
+  "distinctPairs": 172800,
+  "results": [
+    {
+      "studio": "Medusa",
+      "studies": 240,
+      "compared": 28800,
+      "different": 28800,
+      "stationary": 0,
+      "digest": "cd9aaaa88c3ba2f772ea8b554c9051df2a1be16abcbfd3c19f759ea192be4fef"
+    },
+    {
+      "studio": "Echo",
+      "studies": 240,
+      "compared": 28800,
+      "different": 28800,
+      "stationary": 0,
+      "digest": "7b1007b246d4ebb5e13daca3cb35090cd2829c7cee09cb82b663c1919f2c95e7"
+    },
+    {
+      "studio": "Helix",
+      "studies": 240,
+      "compared": 28800,
+      "different": 28800,
+      "stationary": 0,
+      "digest": "ea580db1f7e69a0f25dfadae7be7b3fb44924f759d903d9643af871ac14c1591"
+    },
+    {
+      "studio": "Veil",
+      "studies": 240,
+      "compared": 28800,
+      "different": 28800,
+      "stationary": 0,
+      "digest": "ba4bcf0810b06d7bdde5f848142f30af402398f5b6616fa6d980bca1c95a7e89"
+    },
+    {
+      "studio": "Corolla",
+      "studies": 240,
+      "compared": 28800,
+      "different": 28800,
+      "stationary": 0,
+      "digest": "2d2f3aef68f1db56243569d622ebc6e9e0c075f7bdfc7d11f2b714ecfe3a9212"
+    },
+    {
+      "studio": "Orrery",
+      "studies": 240,
+      "compared": 28800,
+      "different": 28800,
+      "stationary": 0,
+      "digest": "9f5ce0d9ab004ebb01cc9d2d5f59325b942d68492564e1968d9a6e3500c7c7cc"
+    }
+  ],
+  "errors": []
+}

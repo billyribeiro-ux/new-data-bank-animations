@@ -10,7 +10,8 @@ const hooks = registerHooks({
 });
 const { source, banks } = await import("../src/lib/sections.ts");
 hooks.deregister();
-const playbill = process.argv.includes("--playbill");
+const night = process.argv.includes("--nocturne");
+const playbill = night || process.argv.includes("--playbill");
 const after = playbill || process.argv.includes("--afterlight");
 const motif = process.argv.includes("--motif");
 const shared = process.argv.includes("--shared");
@@ -99,14 +100,20 @@ async function check(bank) {
 try {
   if (after) {
     const report = await Promise.all(
-      (playbill
-        ? ["loop", "quire", "rally", "forma", "spoke", "pivot"]
-        : ["meridian", "shoal", "alpine", "timber", "metro", "zenith"]
+      (night
+        ? ["medusa", "echo", "helix", "veil", "corolla", "orrery"]
+        : playbill
+          ? ["loop", "quire", "rally", "forma", "spoke", "pivot"]
+          : ["meridian", "shoal", "alpine", "timber", "metro", "zenith"]
       ).map(check),
     );
     if (!dev)
       fs.writeFileSync(
-        playbill ? "evidence/playbill-scroll.json" : "evidence/afterlight-scroll.json",
+        playbill
+          ? night
+            ? "evidence/nocturne-scroll.json"
+            : "evidence/playbill-scroll.json"
+          : "evidence/afterlight-scroll.json",
         JSON.stringify(report, null, 2) + "\n",
       );
   } else if (motif) {

@@ -1,17 +1,109 @@
 # Sakae motion editions
 
-[Playbill](http://127.0.0.1:4480/playbill/) · [Event motion lab](http://127.0.0.1:4480/playbill/lab/) · [Afterlight](http://127.0.0.1:4480/afterlight/) · [Landscape motion lab](http://127.0.0.1:4480/afterlight/lab/) · [Motif](http://127.0.0.1:4480/motif/) · [Motif motion lab](http://127.0.0.1:4480/motif/lab/) · [Florica](http://127.0.0.1:4480/florica/) · [Botanical motion lab](http://127.0.0.1:4480/florica/lab/) · [Sidera](http://127.0.0.1:4480/sidera/) · [Orbit motion lab](http://127.0.0.1:4480/sidera/lab/) · [Hadal](http://127.0.0.1:4480/hadal/) · [Dive motion lab](http://127.0.0.1:4480/hadal/lab/) · [Prism](http://127.0.0.1:4480/prism/) · [Print motion lab](http://127.0.0.1:4480/prism/lab/) · [Nightline](http://127.0.0.1:4480/line/) · [Rail motion lab](http://127.0.0.1:4480/line/lab/) · [Section library](http://127.0.0.1:4480/sections/) · [Pleat](http://127.0.0.1:4480/pleat/) · [Textile lab](http://127.0.0.1:4480/pleat/lab/) · [Relief](http://127.0.0.1:4480/relief/) · [Landscape lab](http://127.0.0.1:4480/relief/lab/) · [Kinoscope](http://127.0.0.1:4480/cinema/) · [3D motion lab](http://127.0.0.1:4480/cinema/lab/) · [Atlas](http://127.0.0.1:4480/atlas/) · [Composer](http://127.0.0.1:4480/motion/composer/) · [Original sites](http://127.0.0.1:4480/#sites) · [Original motion library](http://127.0.0.1:4480/motion/)
+[Nocturne](http://127.0.0.1:4480/nocturne/) · [Light motion lab](http://127.0.0.1:4480/nocturne/lab/) · [Playbill](http://127.0.0.1:4480/playbill/) · [Event motion lab](http://127.0.0.1:4480/playbill/lab/) · [Afterlight](http://127.0.0.1:4480/afterlight/) · [Landscape motion lab](http://127.0.0.1:4480/afterlight/lab/) · [Motif](http://127.0.0.1:4480/motif/) · [Motif motion lab](http://127.0.0.1:4480/motif/lab/) · [Florica](http://127.0.0.1:4480/florica/) · [Botanical motion lab](http://127.0.0.1:4480/florica/lab/) · [Sidera](http://127.0.0.1:4480/sidera/) · [Orbit motion lab](http://127.0.0.1:4480/sidera/lab/) · [Hadal](http://127.0.0.1:4480/hadal/) · [Dive motion lab](http://127.0.0.1:4480/hadal/lab/) · [Prism](http://127.0.0.1:4480/prism/) · [Print motion lab](http://127.0.0.1:4480/prism/lab/) · [Nightline](http://127.0.0.1:4480/line/) · [Rail motion lab](http://127.0.0.1:4480/line/lab/) · [Section library](http://127.0.0.1:4480/sections/) · [Pleat](http://127.0.0.1:4480/pleat/) · [Textile lab](http://127.0.0.1:4480/pleat/lab/) · [Relief](http://127.0.0.1:4480/relief/) · [Landscape lab](http://127.0.0.1:4480/relief/lab/) · [Kinoscope](http://127.0.0.1:4480/cinema/) · [3D motion lab](http://127.0.0.1:4480/cinema/lab/) · [Atlas](http://127.0.0.1:4480/atlas/) · [Composer](http://127.0.0.1:4480/motion/composer/) · [Original sites](http://127.0.0.1:4480/#sites) · [Original motion library](http://127.0.0.1:4480/motion/)
 
-**229,930 physical edition pages** across 28 collections. Playbill adds 1,440 pages to the previous 228,490, an increase of 0.63%. The build count excludes directories and tools. Playbill uses six illustrated event themes and a shared 32-section structure. The 46,080 default sections can be opened individually.
+**231,370 physical edition pages** across 34 collections. Nocturne adds 1,440 pages to the previous 229,930, an increase of 0.63%. The count excludes tools and directory pages. Six new rooms share a 34-chapter sequence and have separate animated forms. The new galleries provide 48,960 default sections. The complete library has 3,078,256 section addresses when counting one edition per physical page, up from 3,029,296. The build inventory lists the per-collection URL digests under `physicalSectionIndex`.
 
-| Counted item                      |       Baseline at `24badfb` |                          Added |                          Total |  Multiple |
-| --------------------------------- | --------------------------: | -----------------------------: | -----------------------------: | --------: |
-| Website configurations            |   5,619,434,842,439,444,200 |    668,707,533,619,200,000,000 |    674,326,968,461,639,444,200 | 119.9991× |
-| Individually addressable sections | 168,488,424,798,464,629,936 | 21,398,641,075,814,400,000,000 | 21,567,129,500,612,864,629,936 | 128.0036× |
-| Motion settings                   | 539,465,744,872,783,211,056 | 64,195,923,227,443,200,000,000 | 64,735,388,972,315,983,211,056 | 119.9991× |
-| Transition settings               |     359,643,829,916,310,440 |     42,797,282,151,628,800,000 |     43,156,925,981,545,110,440 | 119.9991× |
+| Counted item                      |          Baseline at `dbd3ca0` |                             Added |                             Total |  Multiple |
+| --------------------------------- | -----------------------------: | --------------------------------: | --------------------------------: | --------: |
+| Website configurations            |    674,326,968,461,639,444,200 |    80,244,904,034,304,000,000,000 |    80,919,231,002,765,639,444,200 | 120.0000× |
+| Individually addressable sections | 21,567,129,500,612,864,629,936 | 2,728,326,737,166,336,000,000,000 | 2,749,893,866,666,948,864,629,936 | 127.5039× |
+| Motion settings                   | 64,735,388,972,315,983,211,056 | 7,703,510,787,293,184,000,000,000 | 7,768,246,176,265,499,983,211,056 | 120.0000× |
+| Transition settings               |     43,156,925,981,545,110,440 |     5,135,673,858,195,456,000,000 |     5,178,830,784,177,001,110,440 | 120.0000× |
 
-The [build audit](evidence/playbill-summary.json) compares this inventory with [Afterlight](evidence/afterlight-summary.json). The multipliers count combinations of controls, routes and selectors. The categories overlap. Many settings share the same code and layout. The scale of the address space alone says little about visual diversity.
+The [build inventory](evidence/nocturne-summary.json) compares the latest counts to [Playbill](evidence/playbill-summary.json). The multipliers describe combinations of controls and selectors, rounded to four places. Many combinations use the same page layout and code. The categories overlap. Browser tests cover the gallery defaults and samples of the larger address space.
+
+## Nocturne
+
+Start in [Blue Hour](http://127.0.0.1:4480/nocturne/medusa/blue-hour/) and scroll through the bell and filaments of a jellyfish. Use the pointer to turn the form. Chapters 21–24 set the speed, scale, angle and still frame. Set three cue times in chapters 25–27 and download a triptych in chapter 28. Add a credit, save the notes and export a JSON shot list with all 34 section links. The [motion lab](http://127.0.0.1:4480/nocturne/lab/) lets you scrub transitions and share a camera setup. The [section library](http://127.0.0.1:4480/sections/) can combine sections from any collection.
+
+| Room                                               | Study               | Start                                                           | Sample of 24 covers                          | All 34 sections                                 |
+| -------------------------------------------------- | ------------------- | --------------------------------------------------------------- | -------------------------------------------- | ----------------------------------------------- |
+| [Medusa](http://127.0.0.1:4480/nocturne/medusa/)   | Drifting light      | [Blue Hour](http://127.0.0.1:4480/nocturne/medusa/blue-hour/)   | [Contact sheet](evidence/nocturne-art-0.jpg) | [Story sequence](evidence/nocturne-medusa.jpg)  |
+| [Echo](http://127.0.0.1:4480/nocturne/echo/)       | Signal landscapes   | [Pale Trace](http://127.0.0.1:4480/nocturne/echo/pale-trace/)   | [Contact sheet](evidence/nocturne-art-1.jpg) | [Story sequence](evidence/nocturne-echo.jpg)    |
+| [Helix](http://127.0.0.1:4480/nocturne/helix/)     | Elastic structures  | [Dark Rain](http://127.0.0.1:4480/nocturne/helix/dark-rain/)    | [Contact sheet](evidence/nocturne-art-2.jpg) | [Story sequence](evidence/nocturne-helix.jpg)   |
+| [Veil](http://127.0.0.1:4480/nocturne/veil/)       | Polar curtains      | [Quiet Light](http://127.0.0.1:4480/nocturne/veil/quiet-light/) | [Contact sheet](evidence/nocturne-art-3.jpg) | [Story sequence](evidence/nocturne-veil.jpg)    |
+| [Corolla](http://127.0.0.1:4480/nocturne/corolla/) | Clockwork gardens   | [Black Arc](http://127.0.0.1:4480/nocturne/corolla/black-arc/)  | [Contact sheet](evidence/nocturne-art-4.jpg) | [Story sequence](evidence/nocturne-corolla.jpg) |
+| [Orrery](http://127.0.0.1:4480/nocturne/orrery/)   | Celestial mechanics | [Glass Air](http://127.0.0.1:4480/nocturne/orrery/glass-air/)   | [Contact sheet](evidence/nocturne-art-5.jpg) | [Story sequence](evidence/nocturne-orrery.jpg)  |
+
+![Nocturne light studies at desktop and phone sizes](evidence/nocturne.jpg)
+
+### Separate chapters
+
+[Download the HTML examples](evidence/nocturne-embeds.zip) for 204 individually playable chapters, one complete study per room. The HTML files embed live scenes from the preview at `http://127.0.0.1:4480`. Keep it running while viewing the files. Each room includes a JSONL manifest. To generate the same files for any other edition or server, use the [section exporter](#export-individual-records).
+
+Each of the 204 CSVs below contains 240 individual chapter links, sequence keys, motion IDs and outgoing transition IDs where applicable. Import large identifiers as text. The tables use one-based edition and chapter numbers.
+
+| No. | Medusa                                                                  | Echo                                                                  | Helix                                                                  | Veil                                                                  | Corolla                                                                  | Orrery                                                                  |
+| --- | ----------------------------------------------------------------------- | --------------------------------------------------------------------- | ---------------------------------------------------------------------- | --------------------------------------------------------------------- | ------------------------------------------------------------------------ | ----------------------------------------------------------------------- |
+| 01  | [Prelude](evidence/nocturne-sections/medusa/01-prelude.csv)             | [Prelude](evidence/nocturne-sections/echo/01-prelude.csv)             | [Prelude](evidence/nocturne-sections/helix/01-prelude.csv)             | [Prelude](evidence/nocturne-sections/veil/01-prelude.csv)             | [Prelude](evidence/nocturne-sections/corolla/01-prelude.csv)             | [Prelude](evidence/nocturne-sections/orrery/01-prelude.csv)             |
+| 02  | [Study](evidence/nocturne-sections/medusa/02-study.csv)                 | [Study](evidence/nocturne-sections/echo/02-study.csv)                 | [Study](evidence/nocturne-sections/helix/02-study.csv)                 | [Study](evidence/nocturne-sections/veil/02-study.csv)                 | [Study](evidence/nocturne-sections/corolla/02-study.csv)                 | [Study](evidence/nocturne-sections/orrery/02-study.csv)                 |
+| 03  | [Structure](evidence/nocturne-sections/medusa/03-structure.csv)         | [Structure](evidence/nocturne-sections/echo/03-structure.csv)         | [Structure](evidence/nocturne-sections/helix/03-structure.csv)         | [Structure](evidence/nocturne-sections/veil/03-structure.csv)         | [Structure](evidence/nocturne-sections/corolla/03-structure.csv)         | [Structure](evidence/nocturne-sections/orrery/03-structure.csv)         |
+| 04  | [Bell](evidence/nocturne-sections/medusa/04-bell.csv)                   | [Carrier](evidence/nocturne-sections/echo/04-carrier.csv)             | [Coils](evidence/nocturne-sections/helix/04-coils.csv)                 | [Horizon](evidence/nocturne-sections/veil/04-horizon.csv)             | [Whorl](evidence/nocturne-sections/corolla/04-whorl.csv)                 | [Orbit](evidence/nocturne-sections/orrery/04-orbit.csv)                 |
+| 05  | [Pulse](evidence/nocturne-sections/medusa/05-pulse.csv)                 | [Amplitude](evidence/nocturne-sections/echo/05-amplitude.csv)         | [Bridges](evidence/nocturne-sections/helix/05-bridges.csv)             | [Fold](evidence/nocturne-sections/veil/05-fold.csv)                   | [Petals](evidence/nocturne-sections/corolla/05-petals.csv)               | [Inclination](evidence/nocturne-sections/orrery/05-inclination.csv)     |
+| 06  | [Filaments](evidence/nocturne-sections/medusa/06-filaments.csv)         | [Afterimage](evidence/nocturne-sections/echo/06-afterimage.csv)       | [Torque](evidence/nocturne-sections/helix/06-torque.csv)               | [Radiance](evidence/nocturne-sections/veil/06-radiance.csv)           | [Bloom](evidence/nocturne-sections/corolla/06-bloom.csv)                 | [Transit](evidence/nocturne-sections/orrery/06-transit.csv)             |
+| 07  | [Palette](evidence/nocturne-sections/medusa/07-palette.csv)             | [Palette](evidence/nocturne-sections/echo/07-palette.csv)             | [Palette](evidence/nocturne-sections/helix/07-palette.csv)             | [Palette](evidence/nocturne-sections/veil/07-palette.csv)             | [Palette](evidence/nocturne-sections/corolla/07-palette.csv)             | [Palette](evidence/nocturne-sections/orrery/07-palette.csv)             |
+| 08  | [Incline](evidence/nocturne-sections/medusa/08-incline.csv)             | [Incline](evidence/nocturne-sections/echo/08-incline.csv)             | [Incline](evidence/nocturne-sections/helix/08-incline.csv)             | [Incline](evidence/nocturne-sections/veil/08-incline.csv)             | [Incline](evidence/nocturne-sections/corolla/08-incline.csv)             | [Incline](evidence/nocturne-sections/orrery/08-incline.csv)             |
+| 09  | [Backdrop](evidence/nocturne-sections/medusa/09-backdrop.csv)           | [Backdrop](evidence/nocturne-sections/echo/09-backdrop.csv)           | [Backdrop](evidence/nocturne-sections/helix/09-backdrop.csv)           | [Backdrop](evidence/nocturne-sections/veil/09-backdrop.csv)           | [Backdrop](evidence/nocturne-sections/corolla/09-backdrop.csv)           | [Backdrop](evidence/nocturne-sections/orrery/09-backdrop.csv)           |
+| 10  | [Dust](evidence/nocturne-sections/medusa/10-dust.csv)                   | [Dust](evidence/nocturne-sections/echo/10-dust.csv)                   | [Dust](evidence/nocturne-sections/helix/10-dust.csv)                   | [Dust](evidence/nocturne-sections/veil/10-dust.csv)                   | [Dust](evidence/nocturne-sections/corolla/10-dust.csv)                   | [Dust](evidence/nocturne-sections/orrery/10-dust.csv)                   |
+| 11  | [Density](evidence/nocturne-sections/medusa/11-density.csv)             | [Density](evidence/nocturne-sections/echo/11-density.csv)             | [Density](evidence/nocturne-sections/helix/11-density.csv)             | [Density](evidence/nocturne-sections/veil/11-density.csv)             | [Density](evidence/nocturne-sections/corolla/11-density.csv)             | [Density](evidence/nocturne-sections/orrery/11-density.csv)             |
+| 12  | [Key light](evidence/nocturne-sections/medusa/12-key-light.csv)         | [Key light](evidence/nocturne-sections/echo/12-key-light.csv)         | [Key light](evidence/nocturne-sections/helix/12-key-light.csv)         | [Key light](evidence/nocturne-sections/veil/12-key-light.csv)         | [Key light](evidence/nocturne-sections/corolla/12-key-light.csv)         | [Key light](evidence/nocturne-sections/orrery/12-key-light.csv)         |
+| 13  | [Oscillation](evidence/nocturne-sections/medusa/13-oscillation.csv)     | [Oscillation](evidence/nocturne-sections/echo/13-oscillation.csv)     | [Oscillation](evidence/nocturne-sections/helix/13-oscillation.csv)     | [Oscillation](evidence/nocturne-sections/veil/13-oscillation.csv)     | [Oscillation](evidence/nocturne-sections/corolla/13-oscillation.csv)     | [Oscillation](evidence/nocturne-sections/orrery/13-oscillation.csv)     |
+| 14  | [Origin](evidence/nocturne-sections/medusa/14-origin.csv)               | [Origin](evidence/nocturne-sections/echo/14-origin.csv)               | [Origin](evidence/nocturne-sections/helix/14-origin.csv)               | [Origin](evidence/nocturne-sections/veil/14-origin.csv)               | [Origin](evidence/nocturne-sections/corolla/14-origin.csv)               | [Origin](evidence/nocturne-sections/orrery/14-origin.csv)               |
+| 15  | [Lens](evidence/nocturne-sections/medusa/15-lens.csv)                   | [Lens](evidence/nocturne-sections/echo/15-lens.csv)                   | [Lens](evidence/nocturne-sections/helix/15-lens.csv)                   | [Lens](evidence/nocturne-sections/veil/15-lens.csv)                   | [Lens](evidence/nocturne-sections/corolla/15-lens.csv)                   | [Lens](evidence/nocturne-sections/orrery/15-lens.csv)                   |
+| 16  | [Surface](evidence/nocturne-sections/medusa/16-surface.csv)             | [Surface](evidence/nocturne-sections/echo/16-surface.csv)             | [Surface](evidence/nocturne-sections/helix/16-surface.csv)             | [Surface](evidence/nocturne-sections/veil/16-surface.csv)             | [Surface](evidence/nocturne-sections/corolla/16-surface.csv)             | [Surface](evidence/nocturne-sections/orrery/16-surface.csv)             |
+| 17  | [Distortion](evidence/nocturne-sections/medusa/17-distortion.csv)       | [Distortion](evidence/nocturne-sections/echo/17-distortion.csv)       | [Distortion](evidence/nocturne-sections/helix/17-distortion.csv)       | [Distortion](evidence/nocturne-sections/veil/17-distortion.csv)       | [Distortion](evidence/nocturne-sections/corolla/17-distortion.csv)       | [Distortion](evidence/nocturne-sections/orrery/17-distortion.csv)       |
+| 18  | [Shutter](evidence/nocturne-sections/medusa/18-shutter.csv)             | [Shutter](evidence/nocturne-sections/echo/18-shutter.csv)             | [Shutter](evidence/nocturne-sections/helix/18-shutter.csv)             | [Shutter](evidence/nocturne-sections/veil/18-shutter.csv)             | [Shutter](evidence/nocturne-sections/corolla/18-shutter.csv)             | [Shutter](evidence/nocturne-sections/orrery/18-shutter.csv)             |
+| 19  | [Trajectory](evidence/nocturne-sections/medusa/19-trajectory.csv)       | [Trajectory](evidence/nocturne-sections/echo/19-trajectory.csv)       | [Trajectory](evidence/nocturne-sections/helix/19-trajectory.csv)       | [Trajectory](evidence/nocturne-sections/veil/19-trajectory.csv)       | [Trajectory](evidence/nocturne-sections/corolla/19-trajectory.csv)       | [Trajectory](evidence/nocturne-sections/orrery/19-trajectory.csv)       |
+| 20  | [Constellation](evidence/nocturne-sections/medusa/20-constellation.csv) | [Constellation](evidence/nocturne-sections/echo/20-constellation.csv) | [Constellation](evidence/nocturne-sections/helix/20-constellation.csv) | [Constellation](evidence/nocturne-sections/veil/20-constellation.csv) | [Constellation](evidence/nocturne-sections/corolla/20-constellation.csv) | [Constellation](evidence/nocturne-sections/orrery/20-constellation.csv) |
+| 21  | [Tempo](evidence/nocturne-sections/medusa/21-tempo.csv)                 | [Tempo](evidence/nocturne-sections/echo/21-tempo.csv)                 | [Tempo](evidence/nocturne-sections/helix/21-tempo.csv)                 | [Tempo](evidence/nocturne-sections/veil/21-tempo.csv)                 | [Tempo](evidence/nocturne-sections/corolla/21-tempo.csv)                 | [Tempo](evidence/nocturne-sections/orrery/21-tempo.csv)                 |
+| 22  | [Scale](evidence/nocturne-sections/medusa/22-scale.csv)                 | [Scale](evidence/nocturne-sections/echo/22-scale.csv)                 | [Scale](evidence/nocturne-sections/helix/22-scale.csv)                 | [Scale](evidence/nocturne-sections/veil/22-scale.csv)                 | [Scale](evidence/nocturne-sections/corolla/22-scale.csv)                 | [Scale](evidence/nocturne-sections/orrery/22-scale.csv)                 |
+| 23  | [Viewpoint](evidence/nocturne-sections/medusa/23-viewpoint.csv)         | [Viewpoint](evidence/nocturne-sections/echo/23-viewpoint.csv)         | [Viewpoint](evidence/nocturne-sections/helix/23-viewpoint.csv)         | [Viewpoint](evidence/nocturne-sections/veil/23-viewpoint.csv)         | [Viewpoint](evidence/nocturne-sections/corolla/23-viewpoint.csv)         | [Viewpoint](evidence/nocturne-sections/orrery/23-viewpoint.csv)         |
+| 24  | [Exposure](evidence/nocturne-sections/medusa/24-exposure.csv)           | [Exposure](evidence/nocturne-sections/echo/24-exposure.csv)           | [Exposure](evidence/nocturne-sections/helix/24-exposure.csv)           | [Exposure](evidence/nocturne-sections/veil/24-exposure.csv)           | [Exposure](evidence/nocturne-sections/corolla/24-exposure.csv)           | [Exposure](evidence/nocturne-sections/orrery/24-exposure.csv)           |
+| 25  | [Cue one](evidence/nocturne-sections/medusa/25-cue-one.csv)             | [Cue one](evidence/nocturne-sections/echo/25-cue-one.csv)             | [Cue one](evidence/nocturne-sections/helix/25-cue-one.csv)             | [Cue one](evidence/nocturne-sections/veil/25-cue-one.csv)             | [Cue one](evidence/nocturne-sections/corolla/25-cue-one.csv)             | [Cue one](evidence/nocturne-sections/orrery/25-cue-one.csv)             |
+| 26  | [Cue two](evidence/nocturne-sections/medusa/26-cue-two.csv)             | [Cue two](evidence/nocturne-sections/echo/26-cue-two.csv)             | [Cue two](evidence/nocturne-sections/helix/26-cue-two.csv)             | [Cue two](evidence/nocturne-sections/veil/26-cue-two.csv)             | [Cue two](evidence/nocturne-sections/corolla/26-cue-two.csv)             | [Cue two](evidence/nocturne-sections/orrery/26-cue-two.csv)             |
+| 27  | [Cue three](evidence/nocturne-sections/medusa/27-cue-three.csv)         | [Cue three](evidence/nocturne-sections/echo/27-cue-three.csv)         | [Cue three](evidence/nocturne-sections/helix/27-cue-three.csv)         | [Cue three](evidence/nocturne-sections/veil/27-cue-three.csv)         | [Cue three](evidence/nocturne-sections/corolla/27-cue-three.csv)         | [Cue three](evidence/nocturne-sections/orrery/27-cue-three.csv)         |
+| 28  | [Contact sheet](evidence/nocturne-sections/medusa/28-contact-sheet.csv) | [Contact sheet](evidence/nocturne-sections/echo/28-contact-sheet.csv) | [Contact sheet](evidence/nocturne-sections/helix/28-contact-sheet.csv) | [Contact sheet](evidence/nocturne-sections/veil/28-contact-sheet.csv) | [Contact sheet](evidence/nocturne-sections/corolla/28-contact-sheet.csv) | [Contact sheet](evidence/nocturne-sections/orrery/28-contact-sheet.csv) |
+| 29  | [Notes](evidence/nocturne-sections/medusa/29-notes.csv)                 | [Notes](evidence/nocturne-sections/echo/29-notes.csv)                 | [Notes](evidence/nocturne-sections/helix/29-notes.csv)                 | [Notes](evidence/nocturne-sections/veil/29-notes.csv)                 | [Notes](evidence/nocturne-sections/corolla/29-notes.csv)                 | [Notes](evidence/nocturne-sections/orrery/29-notes.csv)                 |
+| 30  | [Shot list](evidence/nocturne-sections/medusa/30-shot-list.csv)         | [Shot list](evidence/nocturne-sections/echo/30-shot-list.csv)         | [Shot list](evidence/nocturne-sections/helix/30-shot-list.csv)         | [Shot list](evidence/nocturne-sections/veil/30-shot-list.csv)         | [Shot list](evidence/nocturne-sections/corolla/30-shot-list.csv)         | [Shot list](evidence/nocturne-sections/orrery/30-shot-list.csv)         |
+| 31  | [Motion lab](evidence/nocturne-sections/medusa/31-motion-lab.csv)       | [Motion lab](evidence/nocturne-sections/echo/31-motion-lab.csv)       | [Motion lab](evidence/nocturne-sections/helix/31-motion-lab.csv)       | [Motion lab](evidence/nocturne-sections/veil/31-motion-lab.csv)       | [Motion lab](evidence/nocturne-sections/corolla/31-motion-lab.csv)       | [Motion lab](evidence/nocturne-sections/orrery/31-motion-lab.csv)       |
+| 32  | [Next study](evidence/nocturne-sections/medusa/32-next-study.csv)       | [Next study](evidence/nocturne-sections/echo/32-next-study.csv)       | [Next study](evidence/nocturne-sections/helix/32-next-study.csv)       | [Next study](evidence/nocturne-sections/veil/32-next-study.csv)       | [Next study](evidence/nocturne-sections/corolla/32-next-study.csv)       | [Next study](evidence/nocturne-sections/orrery/32-next-study.csv)       |
+| 33  | [Next room](evidence/nocturne-sections/medusa/33-next-room.csv)         | [Next room](evidence/nocturne-sections/echo/33-next-room.csv)         | [Next room](evidence/nocturne-sections/helix/33-next-room.csv)         | [Next room](evidence/nocturne-sections/veil/33-next-room.csv)         | [Next room](evidence/nocturne-sections/corolla/33-next-room.csv)         | [Next room](evidence/nocturne-sections/orrery/33-next-room.csv)         |
+| 34  | [Credits](evidence/nocturne-sections/medusa/34-credits.csv)             | [Credits](evidence/nocturne-sections/echo/34-credits.csv)             | [Credits](evidence/nocturne-sections/helix/34-credits.csv)             | [Credits](evidence/nocturne-sections/veil/34-credits.csv)             | [Credits](evidence/nocturne-sections/corolla/34-credits.csv)             | [Credits](evidence/nocturne-sections/orrery/34-credits.csv)             |
+
+### Evidence and limits
+
+- The [catalog](src/lib/nocturne/catalog.ts) exposes 15 parameters per page with 20 × 20 × 20 × 20 × 32 × 54 × 108 × 18 × 12 × 10 × 12 × 10 × 12 × 10 × 60 settings. The [address audit](evidence/nocturne-counts.json) checks 146,880 section selectors and 356,104 query combinations in groups. Each [motion prefix](src/lib/nocturne/motion.ts) has 57,600 possible endings, with 20,400 assigned to site chapters. The lab can select the others. The [transition test](evidence/nocturne-cuts.json) checks five common controls and eight independent layers including a moving slit of light.
+- The [renderer](src/lib/nocturne/render.ts) projects points in three dimensions onto Canvas. The [control test](evidence/nocturne-controls.json) changes each of 19 motion controls through its full range in the first study of each room. At 400 × 250 pixels, 2,670 frames were checked for distinctness within each control. The [opening frame test](evidence/nocturne-samples.json) compares 172,800 pairs at 160 × 100, covering 12 camera paths and ten particle arrangements for every page. A pixel difference can be subtle. The [section index](evidence/nocturne-index.json) checks 5,875,200 addresses for those editions and stores a digest for each chapter.
+- Chrome follows every [default section URL](evidence/nocturne-gallery.json), validates the [HTML examples](evidence/nocturne-embeds.json), and checks [cover playback](evidence/nocturne-playback.json), [downloads and layout](evidence/nocturne.json), [normal scroll timing](evidence/nocturne-scroll.json), [lab playback](evidence/nocturne-return.json), [page titles](evidence/nocturne-routes.json), [section isolation](evidence/sections-isolation.json) and [sequence sharing](evidence/sections-browser.json). Reversal tests allow a mean pixel error below 1% of the measured forward change.
+
+### Reproduce the Nocturne checks
+
+Use Node 26, Chrome, zip and unzip. Run the first three scripts with the development server on port 4494. Build, then use the production preview on port 4480. The shared Playbill checks accept `--nocturne` to select the new rooms.
+
+```sh
+node evidence/nocturne-art.mjs
+node evidence/nocturne-controls.mjs
+node evidence/nocturne-samples.mjs
+NODE_OPTIONS=--max-old-space-size=12288 pnpm exec vp build
+# Start pnpm exec vp preview --host 127.0.0.1 --port 4480 --strictPort in another terminal
+node evidence/nocturne-counts.mjs
+node evidence/nocturne-sections.mjs
+node evidence/nocturne-index.mjs
+node evidence/nocturne-embeds.mjs
+node evidence/playbill-gallery.mjs --nocturne
+node evidence/playbill-routes.mjs --nocturne
+node evidence/playbill-playback.mjs --nocturne
+node evidence/nocturne.mjs
+node evidence/playbill-return.mjs --nocturne
+node evidence/playbill-cuts.mjs --nocturne
+node evidence/florica-scroll.mjs --nocturne
+node evidence/sections-browser.mjs
+node evidence/sections-isolation.mjs
+node evidence/section-ranges.mjs
+node evidence/sections.mjs --audit
+node evidence/nocturne-summary.mjs
+```
 
 ## Playbill
 
@@ -518,48 +610,60 @@ Use the [build and preview commands](#verify) with Chrome installed. The browser
 
 [Choose a collection](http://127.0.0.1:4480/sections/), enter an edition number and select a section. Open the section alone or copy its URL or iframe. To mix collections, add sections to a sequence, move them with the arrows, then play, share or save the JSON. The player supports up to 64 entries. Each entry starts with its own defaults. Sequences use local storage when available. A recipient needs access to the same site origin.
 
-| Collection |            Website editions | Sections per edition | Individually addressable sections |
-| ---------- | --------------------------: | -------------------: | --------------------------------: |
-| Originals  |                         200 |                 5–10 |                             1,936 |
-| Atlas      |                       4,000 |                   12 |                            48,000 |
-| Kinoscope  |                      40,000 |                   12 |                           480,000 |
-| Relief     |                     180,000 |                   13 |                         2,340,000 |
-| Pleat      |                   2,100,000 |                   16 |                        33,600,000 |
-| Nightline  |                  69,120,000 |                   18 |                     1,244,160,000 |
-| Prism      |               2,304,000,000 |                   20 |                    46,080,000,000 |
-| Hadal      |              73,728,000,000 |                   22 |                 1,622,016,000,000 |
-| Sidera     |           3,981,312,000,000 |                   24 |                95,551,488,000,000 |
-| Florica    |         429,981,696,000,000 |                   26 |            11,179,524,096,000,000 |
-| Calibre    |       7,739,670,528,000,000 |                   28 |           216,710,774,784,000,000 |
-| Argile     |       7,739,670,528,000,000 |                   28 |           216,710,774,784,000,000 |
-| Lumen      |       7,739,670,528,000,000 |                   28 |           216,710,774,784,000,000 |
-| Trame      |       7,739,670,528,000,000 |                   28 |           216,710,774,784,000,000 |
-| Strata     |       7,739,670,528,000,000 |                   28 |           216,710,774,784,000,000 |
-| Flux       |       7,739,670,528,000,000 |                   28 |           216,710,774,784,000,000 |
-| Meridian   |     928,760,463,360,000,000 |                   30 |        27,862,813,900,800,000,000 |
-| Shoal      |     928,760,463,360,000,000 |                   30 |        27,862,813,900,800,000,000 |
-| Alpine     |     928,760,463,360,000,000 |                   30 |        27,862,813,900,800,000,000 |
-| Timber     |     928,760,463,360,000,000 |                   30 |        27,862,813,900,800,000,000 |
-| Metro      |     928,760,463,360,000,000 |                   30 |        27,862,813,900,800,000,000 |
-| Zenith     |     928,760,463,360,000,000 |                   30 |        27,862,813,900,800,000,000 |
-| Loop       | 111,451,255,603,200,000,000 |                   32 |     3,566,440,179,302,400,000,000 |
-| Quire      | 111,451,255,603,200,000,000 |                   32 |     3,566,440,179,302,400,000,000 |
-| Rally      | 111,451,255,603,200,000,000 |                   32 |     3,566,440,179,302,400,000,000 |
-| Forma      | 111,451,255,603,200,000,000 |                   32 |     3,566,440,179,302,400,000,000 |
-| Spoke      | 111,451,255,603,200,000,000 |                   32 |     3,566,440,179,302,400,000,000 |
-| Pivot      | 111,451,255,603,200,000,000 |                   32 |     3,566,440,179,302,400,000,000 |
+| Collection |               Website editions | Sections per edition | Individually addressable sections |
+| ---------- | -----------------------------: | -------------------: | --------------------------------: |
+| Originals  |                            200 |                 5–10 |                             1,936 |
+| Atlas      |                          4,000 |                   12 |                            48,000 |
+| Kinoscope  |                         40,000 |                   12 |                           480,000 |
+| Relief     |                        180,000 |                   13 |                         2,340,000 |
+| Pleat      |                      2,100,000 |                   16 |                        33,600,000 |
+| Nightline  |                     69,120,000 |                   18 |                     1,244,160,000 |
+| Prism      |                  2,304,000,000 |                   20 |                    46,080,000,000 |
+| Hadal      |                 73,728,000,000 |                   22 |                 1,622,016,000,000 |
+| Sidera     |              3,981,312,000,000 |                   24 |                95,551,488,000,000 |
+| Florica    |            429,981,696,000,000 |                   26 |            11,179,524,096,000,000 |
+| Calibre    |          7,739,670,528,000,000 |                   28 |           216,710,774,784,000,000 |
+| Argile     |          7,739,670,528,000,000 |                   28 |           216,710,774,784,000,000 |
+| Lumen      |          7,739,670,528,000,000 |                   28 |           216,710,774,784,000,000 |
+| Trame      |          7,739,670,528,000,000 |                   28 |           216,710,774,784,000,000 |
+| Strata     |          7,739,670,528,000,000 |                   28 |           216,710,774,784,000,000 |
+| Flux       |          7,739,670,528,000,000 |                   28 |           216,710,774,784,000,000 |
+| Meridian   |        928,760,463,360,000,000 |                   30 |        27,862,813,900,800,000,000 |
+| Shoal      |        928,760,463,360,000,000 |                   30 |        27,862,813,900,800,000,000 |
+| Alpine     |        928,760,463,360,000,000 |                   30 |        27,862,813,900,800,000,000 |
+| Timber     |        928,760,463,360,000,000 |                   30 |        27,862,813,900,800,000,000 |
+| Metro      |        928,760,463,360,000,000 |                   30 |        27,862,813,900,800,000,000 |
+| Zenith     |        928,760,463,360,000,000 |                   30 |        27,862,813,900,800,000,000 |
+| Loop       |    111,451,255,603,200,000,000 |                   32 |     3,566,440,179,302,400,000,000 |
+| Quire      |    111,451,255,603,200,000,000 |                   32 |     3,566,440,179,302,400,000,000 |
+| Rally      |    111,451,255,603,200,000,000 |                   32 |     3,566,440,179,302,400,000,000 |
+| Forma      |    111,451,255,603,200,000,000 |                   32 |     3,566,440,179,302,400,000,000 |
+| Spoke      |    111,451,255,603,200,000,000 |                   32 |     3,566,440,179,302,400,000,000 |
+| Pivot      |    111,451,255,603,200,000,000 |                   32 |     3,566,440,179,302,400,000,000 |
+| Medusa     | 13,374,150,672,384,000,000,000 |                   34 |   454,721,122,861,056,000,000,000 |
+| Echo       | 13,374,150,672,384,000,000,000 |                   34 |   454,721,122,861,056,000,000,000 |
+| Helix      | 13,374,150,672,384,000,000,000 |                   34 |   454,721,122,861,056,000,000,000 |
+| Veil       | 13,374,150,672,384,000,000,000 |                   34 |   454,721,122,861,056,000,000,000 |
+| Corolla    | 13,374,150,672,384,000,000,000 |                   34 |   454,721,122,861,056,000,000,000 |
+| Orrery     | 13,374,150,672,384,000,000,000 |                   34 |   454,721,122,861,056,000,000,000 |
 
-Each full site and each section has its own link. Append `section=1` through the number of chapters as a query parameter. Examples include [Casa Lume, Sea passage](http://127.0.0.1:4480/?section=3), [Vesper Ice, Light](http://127.0.0.1:4480/relief/000001-vesper-ice-first-light-location-scout/?section=3) and [Pleat, Colour](http://127.0.0.1:4480/pleat/dahlia/?ink=1&print=8&piece=6&section=4). To browse multiple sections together, try [this 28-collection sequence](http://127.0.0.1:4480/sections/?reel=27-111451255603199999999-31,26-111451255603199999999-31,25-111451255603199999999-31,24-111451255603199999999-31,23-111451255603199999999-31,22-111451255603199999999-31,21-928760463359999999-29,20-928760463359999999-29,19-928760463359999999-29,18-928760463359999999-29,17-928760463359999999-29,16-928760463359999999-29,15-7739670527999999-27,14-7739670527999999-27,13-7739670527999999-27,12-7739670527999999-27,11-7739670527999999-27,10-7739670527999999-27,9-429981695999999-25,8-3981311999999-23,7-73727999999-21,6-2303999999-19,5-0-0,0-0-0,1-0-2,2-0-3,3-0-2,4-0-2) and select Play.
+Each full site and each section has its own link. Append `section=1` through the number of chapters as a query parameter. Examples include [Casa Lume, Sea passage](http://127.0.0.1:4480/?section=3), [Vesper Ice, Light](http://127.0.0.1:4480/relief/000001-vesper-ice-first-light-location-scout/?section=3) and [Pleat, Colour](http://127.0.0.1:4480/pleat/dahlia/?ink=1&print=8&piece=6&section=4). To browse multiple sections together, try [this 34-collection sequence](http://127.0.0.1:4480/sections/?reel=33-13374150672383999999999-33,32-13374150672383999999999-33,31-13374150672383999999999-33,30-13374150672383999999999-33,29-13374150672383999999999-33,28-13374150672383999999999-33,27-111451255603199999999-31,26-111451255603199999999-31,25-111451255603199999999-31,24-111451255603199999999-31,23-111451255603199999999-31,22-111451255603199999999-31,21-928760463359999999-29,20-928760463359999999-29,19-928760463359999999-29,18-928760463359999999-29,17-928760463359999999-29,16-928760463359999999-29,15-7739670527999999-27,14-7739670527999999-27,13-7739670527999999-27,12-7739670527999999-27,11-7739670527999999-27,10-7739670527999999-27,9-429981695999999-25,8-3981311999999-23,7-73727999999-21,6-2303999999-19,5-0-0,0-0-0,1-0-2,2-0-3,3-0-2,4-0-2) and select Play.
 
 ![All sixteen Cinder sections](evidence/sections.jpg)
 
 ### Export individual records
+
+Use `--output-dir` with a new folder name to write one HTML file per selected section. Each file contains an iframe and depends on the specified site origin. Standard output lists the corresponding file and section details as JSONL. Use it with a bank and edition, or address a range across banks with `--from-section` and `--limit`.
 
 To select an individual section by position, use `--from-section` with a one-based integer from the [section ranges](evidence/section-ranges.json). The default is one section in this mode. Add `--limit` to continue in collection, edition and chapter order. This positional index describes this inventory. Use the URL or sequence key for saved selections.
 
 Use Node 26 at the repository root. These commands stream records from the same catalogs as the browser. The default limit is 100 rows. The CLI uses one-based edition and section numbers. Motion IDs, transition IDs and internal sequence keys are zero-based. The CSV and JSONL contain references. The iframe embeds need a running copy of the site. Set `--origin` to its HTTP or HTTPS origin for use outside localhost.
 
 ```sh
+node evidence/sections.mjs --bank medusa --edition 1 --output-dir ./medusa-frames
+node evidence/sections.mjs --from-section 2749893866666948864629936
+node evidence/sections.mjs --from-section 21567129500612864629937 --limit 34 --format csv
+node evidence/sections.mjs --bank orrery --edition 13374150672384000000000 --section 34
 node evidence/sections.mjs --from-section 21567129500612864629936
 node evidence/sections.mjs --from-section 168488424798464629937 --limit 32 --format csv
 node evidence/sections.mjs --bank pivot --edition 111451255603200000000 --section 32
@@ -583,7 +687,7 @@ node evidence/sections.mjs --bank cinema --edition 4 --section 6 --format iframe
 node evidence/sections.mjs --audit
 ```
 
-Use `original`, `atlas`, `cinema`, `relief`, `pleat`, `line`, `prism`, `hadal`, `sidera`, `florica`, `calibre`, `argile`, `lumen`, `trame`, `strata`, `flux`, `meridian`, `shoal`, `alpine`, `timber`, `metro`, `zenith`, `loop`, `quire`, `rally`, `forma`, `spoke` or `pivot` as the bank. The [per-label breakdown](evidence/sections.json) counts occurrences by the displayed chapter name within each collection. The same layout can carry different labels.
+Use `original`, `atlas`, `cinema`, `relief`, `pleat`, `line`, `prism`, `hadal`, `sidera`, `florica`, `calibre`, `argile`, `lumen`, `trame`, `strata`, `flux`, `meridian`, `shoal`, `alpine`, `timber`, `metro`, `zenith`, `loop`, `quire`, `rally`, `forma`, `spoke`, `pivot`, `medusa`, `echo`, `helix`, `veil`, `corolla` or `orrery` as the bank. The [per-label breakdown](evidence/sections.json) counts occurrences by the displayed chapter name within each collection. The same layout can carry different labels.
 
 ## Pleat
 
@@ -594,7 +698,7 @@ Open [Cinder](http://127.0.0.1:4480/pleat/cinder/?ink=0&print=0&piece=0) or [Dah
 - `src/lib/pleat/collection.ts` combines 210 designs, 20 inks, 20 print patterns and 25 objects. Each of the 16 section types occurs 2,100,000 times. The individual section URLs point to those same instances and do not add to the count.
 - `silk.ts` maps a rectangular mesh to 21 surfaces and shades the cloth in WebGL 2. `renderer.ts` supplies the camera and light inputs and a simplified Canvas 2D fallback. Explore the [surface contact sheet](evidence/pleat-art.jpg).
 - `motion.ts` combines 21 forms × 20 prints × 20 deformations × 20 camera moves × 10 light positions × 10 pleat profiles × 8 rhythms. The transition controls combine 24 masks × 24 departures × 24 entrances × 10 letter motions. Use the [lab](http://127.0.0.1:4480/pleat/lab/) to scrub or share settings.
-- `Show.svelte` uses native scroll distance, controlled acceleration and braking, and a direct switch when reduced motion is enabled. `src/lib/sections.ts` maps the 28 catalogs to the same section picker and export format.
+- `Show.svelte` uses native scroll distance, controlled acceleration and braking, and a direct switch when reduced motion is enabled. `src/lib/sections.ts` maps the 34 catalogs to the same section picker and export format.
 
 ### Reproduce the checks
 

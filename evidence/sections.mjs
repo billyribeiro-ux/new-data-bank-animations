@@ -27,6 +27,8 @@ const hadal = await import("../src/lib/hadal/motion.ts");
 const { perWork: perDive } = await import("../src/lib/hadal/catalog.ts");
 const after = await import("../src/lib/afterlight/catalog.ts");
 const film = await import("../src/lib/afterlight/motion.ts");
+const night = await import("../src/lib/nocturne/catalog.ts"),
+  light = await import("../src/lib/nocturne/motion.ts");
 const pb = await import("../src/lib/playbill/catalog.ts");
 const show = await import("../src/lib/playbill/motion.ts");
 hooks.deregister();
@@ -34,6 +36,7 @@ const exact = (n) => (n > BigInt(Number.MAX_SAFE_INTEGER) ? String(n) : Number(n
 const { values: o } = parseArgs({
   options: {
     bank: { type: "string" },
+    "output-dir": { type: "string" },
     "from-section": { type: "string" },
     edition: { type: "string" },
     section: { type: "string" },
@@ -51,11 +54,11 @@ let skip = 0n;
 if (from !== undefined) {
   if (o.audit || o.bank !== undefined || o.edition !== undefined || o.section !== undefined)
     throw Error("Use --from-section without edition, bank, section or audit filters");
-  if (!/^[1-9]\d{0,22}$/.test(from)) throw Error("Expected a positive whole section number");
+  if (!/^[1-9]\d{0,24}$/.test(from)) throw Error("Expected a positive whole section number");
   skip = BigInt(from) - 1n;
 }
 const limit = Number(o.limit ?? (from === undefined ? 100 : 1));
-if (o.edition !== undefined && !/^[1-9]\d{0,20}$/.test(o.edition))
+if (o.edition !== undefined && !/^[1-9]\d{0,22}$/.test(o.edition))
   throw Error("Use a positive whole edition number");
 for (const value of [o.section, limit])
   if (value !== undefined && (!Number.isSafeInteger(Number(value)) || Number(value) < 1))
@@ -96,6 +99,34 @@ function row(item) {
   }
   return JSON.stringify(item);
 }
+const folder = o["output-dir"];
+if (folder !== undefined) {
+  if (o.audit || o.format !== "jsonl" || (!from && (!o.bank || !o.edition)))
+    throw Error("Use --output-dir with --bank and --edition, or --from-section");
+  if (!folder || fs.existsSync(folder)) throw Error("Choose a new directory for the section files");
+}
+function saveEmbed(item) {
+  const name =
+    String(item.section).padStart(2, "0") +
+    "-" +
+    item.label
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, "-")
+      .replace(/-$/, "");
+  const title = attr(item.title + " — " + item.label);
+  const html =
+    '<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>' +
+    title +
+    '</title><style>body{margin:0;background:#050910}iframe{display:block;width:100%;height:100dvh;border:0}</style></head><body><iframe title="' +
+    title +
+    '" src="' +
+    attr(item.url) +
+    '"></iframe></body></html>\n';
+  if (!rows) fs.mkdirSync(folder);
+  const filename = [item.bank, item.edition, name].join("-") + ".html";
+  fs.writeFileSync(folder + "/" + filename, html, { flag: "wx" });
+  return filename;
+}
 let rows = 0;
 const results = [];
 const examples = ["Collection,Section label,Instances,Example edition,Section number,Example URL"];
@@ -120,9 +151,10 @@ for (const [i, b] of banks.entries()) {
     editions = 0n;
   // These collections share constant labels across all configurations of a path.
   const studio = rooms.findIndex((room) => room.key === b.key);
-  const event = pb.worlds.findIndex((w) => w.key === b.key),
-    catalog = event >= 0 ? pb : after,
-    engine = event >= 0 ? show : film;
+  const newRoom = night.worlds.some((w) => w.key === b.key),
+    event = pb.worlds.findIndex((w) => w.key === b.key),
+    catalog = newRoom ? night : event >= 0 ? pb : after,
+    engine = newRoom ? light : event >= 0 ? show : film;
   const world = catalog.worlds.findIndex((w) => w.key === b.key);
   const batch = BigInt(
     o.audit
@@ -207,6 +239,7 @@ for (const [i, b] of banks.entries()) {
         data.motion = motion.shot(id, j);
         data.nextTransition = j === book.labels.length - 1 ? null : motion.cut(id, j);
       }
+      if (folder) data.file = saveEmbed(data);
       if (!process.stdout.write(row(data) + "\n")) await once(process.stdout, "drain");
       if (++rows >= limit) break;
     }
@@ -241,7 +274,7 @@ if (o.audit) {
   const report = {
     source: o.prerendered ? "SvelteKit prerendered pages" : "build",
     method:
-      "Group by displayed label within each collection and inspect each physical edition path. For fixed-label Pleat, Nightline, Prism, Hadal, Sidera, Florica, Motif, Afterlight and Playbill, check the first and last configuration of each path and weight by the number of query configurations. Excludes tools and indexes. Totals beyond safe integers use decimal strings.",
+      "Group by displayed label within each collection and inspect each physical edition path. For fixed-label Pleat, Nightline, Prism, Hadal, Sidera, Florica, Motif, Afterlight, Playbill and Nocturne, check the first and last configuration of each path and weight by the number of query configurations. Excludes tools and indexes. Totals beyond safe integers use decimal strings.",
     staticPages: results.reduce((a, b) => a + b.staticPages, 0),
     editions: String(results.reduce((a, b) => a + BigInt(b.editions), 0n)),
     sections: String(results.reduce((a, b) => a + BigInt(b.sections), 0n)),

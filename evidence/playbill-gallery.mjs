@@ -1,13 +1,15 @@
 import { chromium } from "playwright-core";
 import fs from "node:fs";
 import assert from "node:assert/strict";
-const bank = "playbill",
-  dir = "evidence/playbill-sections/";
+const night = process.argv.includes("--nocturne"),
+  bank = night ? "nocturne" : "playbill",
+  size = night ? 34 : 32,
+  dir = "evidence/" + bank + "-sections/";
 const files = fs
   .readdirSync(dir, { recursive: true })
   .filter((f) => f.endsWith(".csv"))
   .sort();
-assert.equal(files.length, 192);
+assert.equal(files.length, 6 * size);
 const browser = await chromium.launch({ channel: "chrome" });
 const errors = [];
 try {
@@ -18,7 +20,7 @@ try {
     });
     const counts = [];
     page.on("pageerror", (e) => errors.push(e.message));
-    await page.goto("http://127.0.0.1:4480/" + bank + "/loop/");
+    await page.goto("http://127.0.0.1:4480/" + bank + (night ? "/medusa/" : "/loop/"));
     await page.waitForSelector("main[data-ready=true]");
     for (let s = start; s < files.length; s += 12) {
       const file = files[s];
@@ -29,8 +31,8 @@ try {
         .slice(1)
         .map((line) => {
           const [, , edition, section, label, href] = line.slice(1, -1).split('","');
-          assert.equal(Number(section), (s % 32) + 1);
-          return { id: String(BigInt(edition) - 1n), s: s % 32, label, href };
+          assert.equal(Number(section), (s % size) + 1);
+          return { id: String(BigInt(edition) - 1n), s: s % size, label, href };
         });
       assert.equal(rows.length, 240);
       const count = await page.evaluate(

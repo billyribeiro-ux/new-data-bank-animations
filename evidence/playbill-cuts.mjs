@@ -7,9 +7,10 @@ const hooks = registerHooks({
     return next(key.startsWith(".") && !key.endsWith(".ts") ? key + ".ts" : key, context);
   },
 });
-const bank = "playbill",
+const night = process.argv.includes("--nocturne"),
+  bank = night ? "nocturne" : "playbill",
   examples = 120,
-  stride = 55296n * 108n * 108n * 120n * 120n;
+  stride = 55296n * 108n * 108n * 120n * 120n * (night ? 120n : 1n);
 const { travel, typeMove, gates, cuts, encode, decode } = await import(
   "../src/lib/" + bank + "/motion.ts"
 );
@@ -60,7 +61,7 @@ for (let i = 0n; i < cuts; i += stride) {
 assert.ok(dictionary.size ** 4 < Number.MAX_SAFE_INTEGER);
 // Each screen layer reads only its own digit. Compare both sampled phases
 // independently, then verify the composition at distributed full IDs.
-const screens = ["pattern", "flare", "streak", "petals", "slats", "band", "rays"].slice(
+const screens = ["pattern", "flare", "streak", "petals", "slats", "band", "rays", "slit"].slice(
   0,
   gates.length - 5,
 );
@@ -159,9 +160,9 @@ try {
     for (let j = 0; j < gates.length; j++)
       await p
         .locator("select")
-        .nth(18 + j)
+        .nth((night ? 20 : 18) + j)
         .selectOption({
-          index: (i * [1, 7, 11, 7, 1, 1, 9, 5, 5, 7, 7, 11][j] + j) % gates[j].length,
+          index: (i * [1, 7, 11, 7, 1, 1, 9, 5, 5, 7, 7, 11, 13][j] + j) % gates[j].length,
         });
     const a = await frame(0.306),
       b = await frame(0.704),
@@ -174,6 +175,8 @@ try {
         .evaluate(
           (e) =>
             getComputedStyle(e).backgroundImage !== "none" &&
+            (!location.pathname.startsWith("/nocturne/") ||
+              getComputedStyle(e).backgroundImage.startsWith("linear-gradient")) &&
             (!location.pathname.startsWith("/playbill/") ||
               getComputedStyle(e).backgroundImage.includes("repeating-linear-gradient")) &&
             (!location.pathname.startsWith("/florica/") ||

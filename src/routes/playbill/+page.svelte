@@ -8,11 +8,9 @@
 </svelte:head>
 <main>
   <nav>
-    <a href="/afterlight/">← Afterlight</a><a href="/sections/">Sections ↗</a><a
-      href="/playbill/lab/"
-    >
-      Motion lab ↗
-    </a>
+    <a href="/nocturne/">Nocturne ↗</a> <a href="/afterlight/">← Afterlight</a><a href="/sections/">
+      Sections ↗
+    </a><a href="/playbill/lab/">Motion lab ↗</a>
   </nav>
   <article>
     <h1>Playbill<span>✳</span></h1>

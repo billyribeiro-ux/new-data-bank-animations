@@ -11,7 +11,7 @@ await sheet.evaluate(
     for (const key of keys) {
       const c = document.createElement("canvas");
       c.width = 1440;
-      c.height = keys.indexOf(key) >= 6 ? 1800 : 1575;
+      c.height = keys.indexOf(key) >= 18 ? 2025 : keys.indexOf(key) >= 6 ? 1800 : 1575;
       window.sheets[key] = c;
     }
     window.c = document.createElement("canvas");
@@ -52,12 +52,23 @@ await sheet.evaluate(
     "forma",
     "spoke",
     "pivot",
+    "medusa",
+    "echo",
+    "helix",
+    "veil",
+    "corolla",
+    "orrery",
   ],
 );
+const night = ["medusa", "echo", "helix", "veil", "corolla", "orrery"];
 const events = ["loop", "quire", "rally", "forma", "spoke", "pivot"];
 const landscapes = ["meridian", "shoal", "alpine", "timber", "metro", "zenith"];
 const studios = ["calibre", "argile", "lumen", "trame", "strata", "flux"];
 const cases = [
+  ...night.flatMap((k) => [
+    [k, 1],
+    [k, "13374150672384000000000"],
+  ]),
   ...events.flatMap((k) => [
     [k, 1],
     [k, "111451255603200000000"],
@@ -133,7 +144,8 @@ async function check(width, height) {
             (main?.dataset.room === bank
               ? (main.dataset.motif !== undefined ||
                   main.dataset.afterlight !== undefined ||
-                  main.dataset.playbill !== undefined) &&
+                  main.dataset.playbill !== undefined ||
+                  main.dataset.nocturne !== undefined) &&
                 active?.querySelector("canvas")?.width > 300
               : ["florica", "sidera", "hadal", "prism"].includes(bank)
                 ? !!main?.dataset[bank] && active?.querySelector("canvas")?.width > 300
@@ -173,6 +185,7 @@ async function check(width, height) {
         width === 1440 &&
         (bank === "pleat" ||
           ([
+            ...night,
             ...events,
             ...landscapes,
             ...studios,
@@ -235,9 +248,9 @@ try {
     ].map(([w, h]) => check(w, h)),
   );
   assert.deepEqual(errors, []);
-  for (const key of events)
+  for (const key of night)
     fs.writeFileSync(
-      "evidence/playbill-" + key + ".jpg",
+      "evidence/nocturne-" + key + ".jpg",
       Buffer.from(
         await sheet.evaluate(
           (key) => window.sheets[key].toDataURL("image/jpeg", 0.94).split(",")[1],
@@ -251,7 +264,7 @@ try {
     JSON.stringify(
       {
         method:
-          "Export JSONL, CSV and iframe code for each section in fifty-six editions. Load each individual URL in Chrome with reduced motion, then PageDown and wheel. Check the chosen section stays active, visible, with no horizontal overflow or page movement.",
+          "Export JSONL, CSV and iframe code for each section in sixty-eight editions. Load each individual URL in Chrome with reduced motion, then PageDown and wheel. Check the chosen section stays active, visible, with no horizontal overflow or page movement.",
         browser: b.version(),
         cases,
         views,

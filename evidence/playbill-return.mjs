@@ -1,6 +1,8 @@
 import { chromium } from "playwright-core";
 import fs from "node:fs";
 import assert from "node:assert/strict";
+const night = process.argv.includes("--nocturne"),
+  bank = night ? "nocturne" : "playbill";
 const browser = await chromium.launch({ channel: "chrome" }),
   errors = [],
   results = [];
@@ -41,14 +43,17 @@ try {
     );
   }
 
-  for (const id of ["9007199254740993", "64195923227443199999999"])
+  for (const id of [
+    "9007199254740993",
+    night ? "7703510787293183999999999" : "64195923227443199999999",
+  ])
     for (const [width, height] of [
       [390, 844],
       [1440, 900],
     ]) {
       const p = await browser.newPage({ viewport: { width, height } });
       p.on("pageerror", (e) => errors.push(e.message));
-      await p.goto("http://127.0.0.1:4480/playbill/lab/?m=" + id + "&seed=3&time=0.46&p=0");
+      await p.goto("http://127.0.0.1:4480/" + bank + "/lab/?m=" + id + "&seed=3&time=0.46&p=0");
       await p.getByText("Motion " + (BigInt(id) + 1n) + " / Cut").waitFor();
       await p.waitForFunction(() => document.querySelector("canvas").width > 300);
       await p.evaluate(() => document.fonts.ready);
@@ -76,7 +81,7 @@ try {
   assert.deepEqual(errors, []);
   assert.ok(results.every((x) => x.forward.mean > 1 && x.ratio < 0.01));
   fs.writeFileSync(
-    "evidence/playbill-return.json",
+    "evidence/" + bank + "-return.json",
     JSON.stringify(
       {
         method:
