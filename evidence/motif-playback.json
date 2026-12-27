@@ -1,0 +1,169 @@
+{
+  "method": "Navigate to each of 1440 gallery entries at each size via internal links. Compare 64 × 64 canvas samples, title bounds and canvas removal on route changes.",
+  "browser": "159.0.8154.113",
+  "views": [
+    {
+      "width": 390,
+      "height": 844,
+      "room": "calibre",
+      "moving": 240,
+      "detached": 240,
+      "covers": 240,
+      "edges": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "room": "calibre",
+      "moving": 240,
+      "detached": 240,
+      "covers": 240,
+      "edges": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "room": "calibre",
+      "moving": 240,
+      "detached": 240,
+      "covers": 240,
+      "edges": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "room": "argile",
+      "moving": 240,
+      "detached": 240,
+      "covers": 240,
+      "edges": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "room": "argile",
+      "moving": 240,
+      "detached": 240,
+      "covers": 240,
+      "edges": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "room": "argile",
+      "moving": 240,
+      "detached": 240,
+      "covers": 240,
+      "edges": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "room": "lumen",
+      "moving": 240,
+      "detached": 240,
+      "covers": 240,
+      "edges": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "room": "lumen",
+      "moving": 240,
+      "detached": 240,
+      "covers": 240,
+      "edges": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "room": "lumen",
+      "moving": 240,
+      "detached": 240,
+      "covers": 240,
+      "edges": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "room": "trame",
+      "moving": 240,
+      "detached": 240,
+      "covers": 240,
+      "edges": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "room": "trame",
+      "moving": 240,
+      "detached": 240,
+      "covers": 240,
+      "edges": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "room": "trame",
+      "moving": 240,
+      "detached": 240,
+      "covers": 240,
+      "edges": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "room": "strata",
+      "moving": 240,
+      "detached": 240,
+      "covers": 240,
+      "edges": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "room": "strata",
+      "moving": 240,
+      "detached": 240,
+      "covers": 240,
+      "edges": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "room": "strata",
+      "moving": 240,
+      "detached": 240,
+      "covers": 240,
+      "edges": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "room": "flux",
+      "moving": 240,
+      "detached": 240,
+      "covers": 240,
+      "edges": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "room": "flux",
+      "moving": 240,
+      "detached": 240,
+      "covers": 240,
+      "edges": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "room": "flux",
+      "moving": 240,
+      "detached": 240,
+      "covers": 240,
+      "edges": 0
+    }
+  ],
+  "errors": []
+}

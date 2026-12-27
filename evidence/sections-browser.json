@@ -1,12 +1,12 @@
 {
   "browser": "159.0.8154.113",
-  "method": "Select one isolated chapter per collection. Check that only one section is active, navigation is hidden and embed URLs match. Add, reorder, share, reload, save JSON and play all ten, including a wheel step.",
+  "method": "Select one isolated chapter per collection. Check that only one section is active, navigation is hidden and embed URLs match. Add, reorder, share, reload, save JSON and play all sixteen, including a wheel step.",
   "runs": [
     {
       "width": 390,
       "height": 844,
-      "isolated": 10,
-      "embeds": 10,
+      "isolated": 16,
+      "embeds": 16,
       "sequence": [
         "0-2099999-15",
         "1-179999-4",
@@ -17,15 +17,21 @@
         "6-2303999999-19",
         "7-73727999999-21",
         "8-3981311999999-23",
-        "9-429981695999999-25"
+        "9-429981695999999-25",
+        "10-7739670527999999-27",
+        "11-7739670527999999-27",
+        "12-7739670527999999-27",
+        "13-7739670527999999-27",
+        "14-7739670527999999-27",
+        "15-7739670527999999-27"
       ],
       "json": true
     },
     {
       "width": 768,
       "height": 1024,
-      "isolated": 10,
-      "embeds": 10,
+      "isolated": 16,
+      "embeds": 16,
       "sequence": [
         "0-2099999-15",
         "1-179999-4",
@@ -36,15 +42,21 @@
         "6-2303999999-19",
         "7-73727999999-21",
         "8-3981311999999-23",
-        "9-429981695999999-25"
+        "9-429981695999999-25",
+        "10-7739670527999999-27",
+        "11-7739670527999999-27",
+        "12-7739670527999999-27",
+        "13-7739670527999999-27",
+        "14-7739670527999999-27",
+        "15-7739670527999999-27"
       ],
       "json": true
     },
     {
       "width": 1440,
       "height": 900,
-      "isolated": 10,
-      "embeds": 10,
+      "isolated": 16,
+      "embeds": 16,
       "sequence": [
         "0-2099999-15",
         "1-179999-4",
@@ -55,7 +67,13 @@
         "6-2303999999-19",
         "7-73727999999-21",
         "8-3981311999999-23",
-        "9-429981695999999-25"
+        "9-429981695999999-25",
+        "10-7739670527999999-27",
+        "11-7739670527999999-27",
+        "12-7739670527999999-27",
+        "13-7739670527999999-27",
+        "14-7739670527999999-27",
+        "15-7739670527999999-27"
       ],
       "json": true
     }

@@ -17,6 +17,8 @@ const prism = await import("../src/lib/prism/motion.ts");
 const { perWork } = await import("../src/lib/prism/catalog.ts");
 const { perCity } = await import("../src/lib/line/atlas.ts");
 const { perDesign } = await import("../src/lib/pleat/collection.ts");
+const motif = await import("../src/lib/motif/motion.ts");
+const { rooms, perWork: perModel } = await import("../src/lib/motif/catalog.ts");
 const florica = await import("../src/lib/florica/motion.ts");
 const { perWork: perFlower } = await import("../src/lib/florica/catalog.ts");
 const sidera = await import("../src/lib/sidera/motion.ts");
@@ -44,7 +46,7 @@ let skip = 0n;
 if (from !== undefined) {
   if (o.audit || o.bank !== undefined || o.edition !== undefined || o.section !== undefined)
     throw Error("Use --from-section without edition, bank, section or audit filters");
-  if (!/^[1-9]\d{0,16}$/.test(from)) throw Error("Expected a positive whole section number");
+  if (!/^[1-9]\d{0,18}$/.test(from)) throw Error("Expected a positive whole section number");
   skip = BigInt(from) - 1n;
 }
 const limit = Number(o.limit ?? (from === undefined ? 100 : 1));
@@ -110,15 +112,18 @@ for (const [i, b] of banks.entries()) {
   let count = 0n,
     editions = 0;
   // These collections share constant labels across all configurations of a path.
+  const studio = rooms.findIndex((room) => room.key === b.key);
   const batch = o.audit
-    ? ({
-        line: perCity,
-        prism: perWork,
-        florica: perFlower,
-        sidera: perWorld,
-        hadal: perDive,
-        pleat: perDesign,
-      }[b.key] ?? 1)
+    ? studio >= 0
+      ? perModel
+      : ({
+          line: perCity,
+          prism: perWork,
+          florica: perFlower,
+          sidera: perWorld,
+          hadal: perDive,
+          pleat: perDesign,
+        }[b.key] ?? 1)
     : 1;
   if (!o.audit && b.size && Number(o.section) > b.size) continue;
   for (let id = start; id < b.count; id += batch) {
@@ -163,7 +168,10 @@ for (const [i, b] of banks.entries()) {
         label: item.name,
         url: origin + item.url,
       };
-      if (i === 0 || ["line", "prism", "hadal", "sidera", "florica"].includes(b.key)) {
+      if (studio >= 0) {
+        data.motion = motif.shot(studio, id, j);
+        data.nextTransition = j === book.labels.length - 1 ? null : motif.cut(studio, id, j);
+      } else if (i === 0 || ["line", "prism", "hadal", "sidera", "florica"].includes(b.key)) {
         const motion =
           b.key === "florica"
             ? florica
@@ -191,7 +199,7 @@ for (const [i, b] of banks.entries()) {
       paths.size !==
         (i === 0
           ? 210
-          : ["line", "prism", "hadal", "sidera", "florica"].includes(b.key)
+          : studio >= 0 || ["line", "prism", "hadal", "sidera", "florica"].includes(b.key)
             ? 240
             : b.count)
     )
@@ -211,9 +219,9 @@ if (o.audit) {
   const report = {
     source: o.prerendered ? "SvelteKit prerendered pages" : "build",
     method:
-      "Group by displayed label within each collection and inspect each physical edition path. For fixed-label Pleat, Nightline, Prism, Hadal, Sidera and Florica, check the first and last configuration of each path and weight by the number of query configurations. Excludes tools and indexes. Totals beyond safe integers use decimal strings.",
+      "Group by displayed label within each collection and inspect each physical edition path. For fixed-label Pleat, Nightline, Prism, Hadal, Sidera, Florica and the Motif studios, check the first and last configuration of each path and weight by the number of query configurations. Excludes tools and indexes. Totals beyond safe integers use decimal strings.",
     staticPages: results.reduce((a, b) => a + b.staticPages, 0),
-    editions: results.reduce((a, b) => a + b.editions, 0),
+    editions: String(results.reduce((a, b) => a + BigInt(b.editions), 0n)),
     sections: String(results.reduce((a, b) => a + BigInt(b.sections), 0n)),
     results,
   };

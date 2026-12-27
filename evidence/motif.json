@@ -1,0 +1,521 @@
+{
+  "browser": "159.0.8154.113",
+  "method": "Live Chrome at three simulated sizes. 120 editions per size spanning six studios and all individual query values. Check text bounds and choices, download JSON and PNG (2400 × 1600) for 24 editions per size. Restore highest lab IDs. Reduced motion for the workflow. Separate real-time wheel and simulated touch tests.",
+  "views": [
+    {
+      "width": 768,
+      "height": 1024,
+      "checks": 3360,
+      "downloads": 48,
+      "examples": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "checks": 3360,
+      "downloads": 48,
+      "examples": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "checks": 3360,
+      "downloads": 48,
+      "examples": []
+    }
+  ],
+  "proofs": [
+    {
+      "href": "/motif/calibre/ara/?finish=0&pitch=0&set=0&mist=0&grain=0&light=0&move=0&offset=0&brief=0",
+      "title": "Calibre · Ara · 1 — Motif"
+    },
+    {
+      "href": "/motif/argile/finen/?finish=7&pitch=13&set=9&mist=3&grain=1&light=1&move=1&offset=1&brief=1",
+      "title": "Argile · Finen · 12371990687702 — Motif"
+    },
+    {
+      "href": "/motif/lumen/koris/?finish=14&pitch=6&set=18&mist=6&grain=2&light=2&move=2&offset=2&brief=2",
+      "title": "Lumen · Koris · 23131550015403 — Motif"
+    },
+    {
+      "href": "/motif/trame/parum/?finish=1&pitch=19&set=7&mist=9&grain=3&light=3&move=3&offset=3&brief=3",
+      "title": "Trame · Parum · 3174291935104 — Motif"
+    },
+    {
+      "href": "/motif/strata/urea/?finish=8&pitch=12&set=16&mist=12&grain=4&light=4&move=4&offset=4&brief=4",
+      "title": "Strata · Urea · 13933851262805 — Motif"
+    },
+    {
+      "href": "/motif/flux/belo/?finish=15&pitch=5&set=5&mist=15&grain=5&light=5&move=5&offset=5&brief=5",
+      "title": "Flux · Belo · 24612789022506 — Motif"
+    },
+    {
+      "href": "/motif/calibre/linen/?finish=2&pitch=18&set=14&mist=18&grain=6&light=6&move=6&offset=6&brief=6",
+      "title": "Calibre · Linen · 3584333771710207 — Motif"
+    },
+    {
+      "href": "/motif/argile/quinis/?finish=9&pitch=11&set=3&mist=1&grain=7&light=7&move=7&offset=7&brief=7",
+      "title": "Argile · Quinis · 3595008678391508 — Motif"
+    },
+    {
+      "href": "/motif/lumen/valum/?finish=16&pitch=4&set=12&mist=4&grain=8&light=8&move=8&offset=8&brief=8",
+      "title": "Lumen · Valum · 3605768237719209 — Motif"
+    },
+    {
+      "href": "/motif/trame/casea/?finish=3&pitch=17&set=1&mist=7&grain=9&light=9&move=9&offset=9&brief=9",
+      "title": "Trame · Casea · 3585810979638910 — Motif"
+    },
+    {
+      "href": "/motif/strata/helo/?finish=10&pitch=10&set=10&mist=10&grain=10&light=10&move=10&offset=10&brief=10",
+      "title": "Strata · Helo · 3596570538966611 — Motif"
+    },
+    {
+      "href": "/motif/flux/mirine/?finish=17&pitch=3&set=19&mist=13&grain=11&light=11&move=11&offset=11&brief=11",
+      "title": "Flux · Mirine · 3607330098294312 — Motif"
+    },
+    {
+      "href": "/motif/calibre/wenis/?finish=4&pitch=16&set=8&mist=16&grain=12&light=12&move=12&offset=12&brief=12",
+      "title": "Calibre · Wenis · 7166970459414013 — Motif"
+    },
+    {
+      "href": "/motif/argile/dorum/?finish=11&pitch=9&set=17&mist=19&grain=13&light=13&move=13&offset=13&brief=13",
+      "title": "Argile · Dorum · 7177730018741714 — Motif"
+    },
+    {
+      "href": "/motif/lumen/ionea/?finish=18&pitch=2&set=6&mist=2&grain=14&light=14&move=14&offset=14&brief=14",
+      "title": "Lumen · Ionea · 7188404925423015 — Motif"
+    },
+    {
+      "href": "/motif/trame/novo/?finish=5&pitch=15&set=15&mist=5&grain=15&light=15&move=15&offset=15&brief=15",
+      "title": "Trame · Novo · 7168528288910716 — Motif"
+    },
+    {
+      "href": "/motif/strata/soline/?finish=12&pitch=8&set=4&mist=8&grain=16&light=16&move=16&offset=16&brief=16",
+      "title": "Strata · Soline · 7179207226670417 — Motif"
+    },
+    {
+      "href": "/motif/flux/zeretta/?finish=19&pitch=1&set=13&mist=11&grain=17&light=17&move=17&offset=17&brief=17",
+      "title": "Flux · Zeretta · 7189966785998118 — Motif"
+    },
+    {
+      "href": "/motif/calibre/juna/?finish=6&pitch=14&set=2&mist=14&grain=18&light=18&move=18&offset=0&brief=18",
+      "title": "Calibre · Juna · 2913190737516739 — Motif"
+    },
+    {
+      "href": "/motif/argile/oren/?finish=13&pitch=7&set=11&mist=17&grain=19&light=19&move=19&offset=1&brief=19",
+      "title": "Argile · Oren · 2923950296844440 — Motif"
+    },
+    {
+      "href": "/motif/lumen/toris/?finish=0&pitch=0&set=0&mist=0&grain=20&light=20&move=20&offset=2&brief=20",
+      "title": "Lumen · Toris · 2902376576325741 — Motif"
+    },
+    {
+      "href": "/motif/trame/arum/?finish=7&pitch=13&set=9&mist=3&grain=21&light=21&move=21&offset=3&brief=21",
+      "title": "Trame · Arum · 2914748567013442 — Motif"
+    },
+    {
+      "href": "/motif/strata/finea/?finish=14&pitch=6&set=18&mist=6&grain=22&light=22&move=22&offset=4&brief=22",
+      "title": "Strata · Finea · 2925508126341143 — Motif"
+    },
+    {
+      "href": "/motif/flux/koro/?finish=1&pitch=19&set=7&mist=9&grain=23&light=23&move=23&offset=5&brief=23",
+      "title": "Flux · Koro · 2905550868260844 — Motif"
+    },
+    {
+      "href": "/motif/calibre/uren/?finish=8&pitch=12&set=16&mist=12&grain=24&light=24&move=24&offset=6&brief=24",
+      "title": "Calibre · Uren · 6495908046788545 — Motif"
+    },
+    {
+      "href": "/motif/argile/belis/?finish=15&pitch=5&set=5&mist=15&grain=25&light=25&move=25&offset=7&brief=25",
+      "title": "Argile · Belis · 6506586984548246 — Motif"
+    },
+    {
+      "href": "/motif/lumen/galum/?finish=2&pitch=18&set=14&mist=18&grain=26&light=26&move=26&offset=8&brief=26",
+      "title": "Lumen · Galum · 6486710348035947 — Motif"
+    },
+    {
+      "href": "/motif/trame/linea/?finish=9&pitch=11&set=3&mist=1&grain=27&light=27&move=27&offset=9&brief=27",
+      "title": "Trame · Linea · 6497385254717248 — Motif"
+    },
+    {
+      "href": "/motif/strata/quino/?finish=16&pitch=4&set=12&mist=4&grain=28&light=28&move=28&offset=10&brief=28",
+      "title": "Strata · Quino · 6508144814044949 — Motif"
+    },
+    {
+      "href": "/motif/flux/valine/?finish=3&pitch=17&set=1&mist=7&grain=29&light=29&move=29&offset=11&brief=29",
+      "title": "Flux · Valine · 6488187555964650 — Motif"
+    },
+    {
+      "href": "/motif/calibre/helora/?finish=10&pitch=10&set=10&mist=10&grain=30&light=30&move=30&offset=12&brief=30",
+      "title": "Calibre · Helora · 2564614596892351 — Motif"
+    },
+    {
+      "href": "/motif/argile/mira/?finish=17&pitch=3&set=19&mist=13&grain=31&light=31&move=31&offset=13&brief=31",
+      "title": "Argile · Mira · 2575374156220052 — Motif"
+    },
+    {
+      "href": "/motif/lumen/renen/?finish=4&pitch=16&set=8&mist=16&grain=0&light=32&move=32&offset=14&brief=32",
+      "title": "Lumen · Renen · 2555416696585833 — Motif"
+    },
+    {
+      "href": "/motif/trame/wenis/?finish=11&pitch=9&set=17&mist=19&grain=1&light=33&move=33&offset=15&brief=33",
+      "title": "Trame · Wenis · 2566176255913534 — Motif"
+    },
+    {
+      "href": "/motif/strata/dorum/?finish=18&pitch=2&set=6&mist=2&grain=2&light=34&move=34&offset=16&brief=34",
+      "title": "Strata · Dorum · 2576851162594835 — Motif"
+    },
+    {
+      "href": "/motif/flux/ionea/?finish=5&pitch=15&set=15&mist=5&grain=3&light=35&move=35&offset=17&brief=35",
+      "title": "Flux · Ionea · 2556974526082536 — Motif"
+    },
+    {
+      "href": "/motif/calibre/sola/?finish=12&pitch=8&set=4&mist=8&grain=4&light=36&move=36&offset=0&brief=36",
+      "title": "Calibre · Sola · 5824764811041157 — Motif"
+    },
+    {
+      "href": "/motif/argile/zeren/?finish=19&pitch=1&set=13&mist=11&grain=5&light=37&move=37&offset=1&brief=37",
+      "title": "Argile · Zeren · 5835524370368858 — Motif"
+    },
+    {
+      "href": "/motif/lumen/elis/?finish=6&pitch=14&set=2&mist=14&grain=6&light=38&move=38&offset=2&brief=38",
+      "title": "Lumen · Elis · 5815567112288559 — Motif"
+    },
+    {
+      "href": "/motif/trame/junum/?finish=13&pitch=7&set=11&mist=17&grain=7&light=39&move=39&offset=3&brief=39",
+      "title": "Trame · Junum · 5826326671616260 — Motif"
+    },
+    {
+      "href": "/motif/strata/orea/?finish=0&pitch=0&set=0&mist=0&grain=8&light=40&move=40&offset=4&brief=40",
+      "title": "Strata · Orea · 5804752951097561 — Motif"
+    },
+    {
+      "href": "/motif/flux/toro/?finish=7&pitch=13&set=9&mist=3&grain=9&light=41&move=41&offset=5&brief=41",
+      "title": "Flux · Toro · 5817124941785262 — Motif"
+    },
+    {
+      "href": "/motif/calibre/finelle/?finish=14&pitch=6&set=18&mist=6&grain=10&light=42&move=42&offset=6&brief=42",
+      "title": "Calibre · Finelle · 1893551982712963 — Motif"
+    },
+    {
+      "href": "/motif/argile/korora/?finish=1&pitch=19&set=7&mist=9&grain=11&light=43&move=43&offset=7&brief=43",
+      "title": "Argile · Korora · 1873594724632664 — Motif"
+    },
+    {
+      "href": "/motif/lumen/para/?finish=8&pitch=12&set=16&mist=12&grain=12&light=44&move=44&offset=8&brief=44",
+      "title": "Lumen · Para · 1884354283960365 — Motif"
+    },
+    {
+      "href": "/motif/trame/uren/?finish=15&pitch=5&set=5&mist=15&grain=13&light=45&move=45&offset=9&brief=45",
+      "title": "Trame · Uren · 1895033221720066 — Motif"
+    },
+    {
+      "href": "/motif/strata/belis/?finish=2&pitch=18&set=14&mist=18&grain=14&light=46&move=46&offset=10&brief=46",
+      "title": "Strata · Belis · 1875156585207767 — Motif"
+    },
+    {
+      "href": "/motif/flux/galum/?finish=9&pitch=11&set=3&mist=1&grain=15&light=47&move=47&offset=11&brief=47",
+      "title": "Flux · Galum · 1885831491889068 — Motif"
+    },
+    {
+      "href": "/motif/calibre/quinora/?finish=16&pitch=4&set=12&mist=4&grain=16&light=48&move=48&offset=12&brief=48",
+      "title": "Calibre · Quinora · 5476188670416769 — Motif"
+    },
+    {
+      "href": "/motif/argile/vala/?finish=3&pitch=17&set=1&mist=7&grain=17&light=49&move=49&offset=13&brief=49",
+      "title": "Argile · Vala · 5456231412336470 — Motif"
+    },
+    {
+      "href": "/motif/lumen/casen/?finish=10&pitch=10&set=10&mist=10&grain=18&light=50&move=50&offset=14&brief=50",
+      "title": "Lumen · Casen · 5466990971664171 — Motif"
+    },
+    {
+      "href": "/motif/trame/helis/?finish=17&pitch=3&set=19&mist=13&grain=19&light=51&move=51&offset=15&brief=51",
+      "title": "Trame · Helis · 5477750530991872 — Motif"
+    },
+    {
+      "href": "/motif/strata/mirum/?finish=4&pitch=16&set=8&mist=16&grain=20&light=52&move=52&offset=16&brief=52",
+      "title": "Strata · Mirum · 5457793272911573 — Motif"
+    },
+    {
+      "href": "/motif/flux/renea/?finish=11&pitch=9&set=17&mist=19&grain=21&light=53&move=53&offset=17&brief=53",
+      "title": "Flux · Renea · 5468552832239274 — Motif"
+    },
+    {
+      "href": "/motif/calibre/doretta/?finish=18&pitch=2&set=6&mist=2&grain=22&light=0&move=54&offset=0&brief=54",
+      "title": "Calibre · Doretta · 1222408942220935 — Motif"
+    },
+    {
+      "href": "/motif/argile/ionelle/?finish=5&pitch=15&set=15&mist=5&grain=23&light=1&move=55&offset=1&brief=55",
+      "title": "Argile · Ionelle · 1202532305708636 — Motif"
+    },
+    {
+      "href": "/motif/lumen/novora/?finish=12&pitch=8&set=4&mist=8&grain=24&light=2&move=56&offset=2&brief=56",
+      "title": "Lumen · Novora · 1213211243468337 — Motif"
+    },
+    {
+      "href": "/motif/trame/sola/?finish=19&pitch=1&set=13&mist=11&grain=25&light=3&move=57&offset=3&brief=57",
+      "title": "Trame · Sola · 1223970802796038 — Motif"
+    },
+    {
+      "href": "/motif/strata/zeren/?finish=6&pitch=14&set=2&mist=14&grain=26&light=4&move=58&offset=4&brief=58",
+      "title": "Strata · Zeren · 1204013544715739 — Motif"
+    },
+    {
+      "href": "/motif/flux/elis/?finish=13&pitch=7&set=11&mist=17&grain=27&light=5&move=59&offset=5&brief=59",
+      "title": "Flux · Elis · 1214773104043440 — Motif"
+    },
+    {
+      "href": "/motif/calibre/orelle/?finish=0&pitch=0&set=0&mist=0&grain=28&light=6&move=60&offset=6&brief=0",
+      "title": "Calibre · Orelle · 4772797002724681 — Motif"
+    },
+    {
+      "href": "/motif/argile/torora/?finish=7&pitch=13&set=9&mist=3&grain=29&light=7&move=61&offset=7&brief=1",
+      "title": "Argile · Torora · 4785168993412382 — Motif"
+    },
+    {
+      "href": "/motif/lumen/ara/?finish=14&pitch=6&set=18&mist=6&grain=30&light=8&move=62&offset=8&brief=2",
+      "title": "Lumen · Ara · 4795928552740083 — Motif"
+    },
+    {
+      "href": "/motif/trame/finen/?finish=1&pitch=19&set=7&mist=9&grain=31&light=9&move=63&offset=9&brief=3",
+      "title": "Trame · Finen · 4775971294659784 — Motif"
+    },
+    {
+      "href": "/motif/strata/koris/?finish=8&pitch=12&set=16&mist=12&grain=0&light=10&move=64&offset=10&brief=4",
+      "title": "Strata · Koris · 4786730652433565 — Motif"
+    },
+    {
+      "href": "/motif/flux/parum/?finish=15&pitch=5&set=5&mist=15&grain=1&light=11&move=65&offset=11&brief=5",
+      "title": "Flux · Parum · 4797409590193266 — Motif"
+    },
+    {
+      "href": "/motif/calibre/beline/?finish=2&pitch=18&set=14&mist=18&grain=2&light=12&move=66&offset=12&brief=6",
+      "title": "Calibre · Beline · 520714163280967 — Motif"
+    },
+    {
+      "href": "/motif/argile/galetta/?finish=9&pitch=11&set=3&mist=1&grain=3&light=13&move=67&offset=13&brief=7",
+      "title": "Argile · Galetta · 531389069962268 — Motif"
+    },
+    {
+      "href": "/motif/lumen/linelle/?finish=16&pitch=4&set=12&mist=4&grain=4&light=14&move=68&offset=14&brief=8",
+      "title": "Lumen · Linelle · 542148629289969 — Motif"
+    },
+    {
+      "href": "/motif/trame/quinora/?finish=3&pitch=17&set=1&mist=7&grain=5&light=15&move=69&offset=15&brief=9",
+      "title": "Trame · Quinora · 522191371209670 — Motif"
+    },
+    {
+      "href": "/motif/strata/vala/?finish=10&pitch=10&set=10&mist=10&grain=6&light=16&move=70&offset=16&brief=10",
+      "title": "Strata · Vala · 532950930537371 — Motif"
+    },
+    {
+      "href": "/motif/flux/casen/?finish=17&pitch=3&set=19&mist=13&grain=7&light=17&move=71&offset=17&brief=11",
+      "title": "Flux · Casen · 543710489865072 — Motif"
+    },
+    {
+      "href": "/motif/calibre/miretta/?finish=4&pitch=16&set=8&mist=16&grain=8&light=18&move=72&offset=0&brief=12",
+      "title": "Calibre · Miretta · 4103350850983693 — Motif"
+    },
+    {
+      "href": "/motif/argile/renelle/?finish=11&pitch=9&set=17&mist=19&grain=9&light=19&move=73&offset=1&brief=13",
+      "title": "Argile · Renelle · 4114110410311394 — Motif"
+    },
+    {
+      "href": "/motif/lumen/wenora/?finish=18&pitch=2&set=6&mist=2&grain=10&light=20&move=74&offset=2&brief=14",
+      "title": "Lumen · Wenora · 4124785316992695 — Motif"
+    },
+    {
+      "href": "/motif/trame/dora/?finish=5&pitch=15&set=15&mist=5&grain=11&light=21&move=75&offset=3&brief=15",
+      "title": "Trame · Dora · 4104908680480396 — Motif"
+    },
+    {
+      "href": "/motif/strata/ionen/?finish=12&pitch=8&set=4&mist=8&grain=12&light=22&move=76&offset=4&brief=16",
+      "title": "Strata · Ionen · 4115587618240097 — Motif"
+    },
+    {
+      "href": "/motif/flux/novis/?finish=19&pitch=1&set=13&mist=11&grain=13&light=23&move=77&offset=5&brief=17",
+      "title": "Flux · Novis · 4126347177567798 — Motif"
+    },
+    {
+      "href": "/motif/calibre/zerelle/?finish=6&pitch=14&set=2&mist=14&grain=14&light=24&move=78&offset=6&brief=18",
+      "title": "Calibre · Zerelle · 7685987538687499 — Motif"
+    },
+    {
+      "href": "/motif/argile/elora/?finish=13&pitch=7&set=11&mist=17&grain=15&light=25&move=79&offset=7&brief=19",
+      "title": "Argile · Elora · 7696747098015200 — Motif"
+    },
+    {
+      "href": "/motif/lumen/juna/?finish=0&pitch=0&set=0&mist=0&grain=16&light=26&move=80&offset=8&brief=20",
+      "title": "Lumen · Juna · 7675173377496501 — Motif"
+    },
+    {
+      "href": "/motif/trame/oren/?finish=7&pitch=13&set=9&mist=3&grain=17&light=27&move=81&offset=9&brief=21",
+      "title": "Trame · Oren · 7687545368184202 — Motif"
+    },
+    {
+      "href": "/motif/strata/toris/?finish=14&pitch=6&set=18&mist=6&grain=18&light=28&move=82&offset=10&brief=22",
+      "title": "Strata · Toris · 7698304927511903 — Motif"
+    },
+    {
+      "href": "/motif/flux/arum/?finish=1&pitch=19&set=7&mist=9&grain=19&light=29&move=83&offset=11&brief=23",
+      "title": "Flux · Arum · 7678347669431604 — Motif"
+    },
+    {
+      "href": "/motif/calibre/korine/?finish=8&pitch=12&set=16&mist=12&grain=20&light=30&move=84&offset=12&brief=24",
+      "title": "Calibre · Korine · 3432288438359305 — Motif"
+    },
+    {
+      "href": "/motif/argile/paretta/?finish=15&pitch=5&set=5&mist=15&grain=21&light=31&move=85&offset=13&brief=25",
+      "title": "Argile · Paretta · 3442967376119006 — Motif"
+    },
+    {
+      "href": "/motif/lumen/urelle/?finish=2&pitch=18&set=14&mist=18&grain=22&light=32&move=86&offset=14&brief=26",
+      "title": "Lumen · Urelle · 3423090739606707 — Motif"
+    },
+    {
+      "href": "/motif/trame/belora/?finish=9&pitch=11&set=3&mist=1&grain=23&light=33&move=87&offset=15&brief=27",
+      "title": "Trame · Belora · 3433765646288008 — Motif"
+    },
+    {
+      "href": "/motif/strata/gala/?finish=16&pitch=4&set=12&mist=4&grain=24&light=34&move=88&offset=16&brief=28",
+      "title": "Strata · Gala · 3444525205615709 — Motif"
+    },
+    {
+      "href": "/motif/flux/linen/?finish=3&pitch=17&set=1&mist=7&grain=25&light=35&move=89&offset=17&brief=29",
+      "title": "Flux · Linen · 3424567947535410 — Motif"
+    },
+    {
+      "href": "/motif/calibre/valetta/?finish=10&pitch=10&set=10&mist=10&grain=26&light=36&move=90&offset=0&brief=30",
+      "title": "Calibre · Valetta · 7014925126062031 — Motif"
+    },
+    {
+      "href": "/motif/argile/caselle/?finish=17&pitch=3&set=19&mist=13&grain=27&light=37&move=91&offset=1&brief=31",
+      "title": "Argile · Caselle · 7025684685389732 — Motif"
+    },
+    {
+      "href": "/motif/lumen/helora/?finish=4&pitch=16&set=8&mist=16&grain=28&light=38&move=92&offset=2&brief=32",
+      "title": "Lumen · Helora · 7005727427309433 — Motif"
+    },
+    {
+      "href": "/motif/trame/mira/?finish=11&pitch=9&set=17&mist=19&grain=29&light=39&move=93&offset=3&brief=33",
+      "title": "Trame · Mira · 7016486986637134 — Motif"
+    },
+    {
+      "href": "/motif/strata/renen/?finish=18&pitch=2&set=6&mist=2&grain=30&light=40&move=94&offset=4&brief=34",
+      "title": "Strata · Renen · 7027161893318435 — Motif"
+    },
+    {
+      "href": "/motif/flux/wenis/?finish=5&pitch=15&set=15&mist=5&grain=31&light=41&move=95&offset=5&brief=35",
+      "title": "Flux · Wenis · 7007285256806136 — Motif"
+    },
+    {
+      "href": "/motif/calibre/iono/?finish=12&pitch=8&set=4&mist=8&grain=0&light=42&move=96&offset=6&brief=36",
+      "title": "Calibre · Iono · 2761145202611917 — Motif"
+    },
+    {
+      "href": "/motif/argile/novine/?finish=19&pitch=1&set=13&mist=11&grain=1&light=43&move=97&offset=7&brief=37",
+      "title": "Argile · Novine · 2771904761939618 — Motif"
+    },
+    {
+      "href": "/motif/lumen/soletta/?finish=6&pitch=14&set=2&mist=14&grain=2&light=44&move=98&offset=8&brief=38",
+      "title": "Lumen · Soletta · 2751947503859319 — Motif"
+    },
+    {
+      "href": "/motif/trame/zerelle/?finish=13&pitch=7&set=11&mist=17&grain=3&light=45&move=99&offset=9&brief=39",
+      "title": "Trame · Zerelle · 2762707063187020 — Motif"
+    },
+    {
+      "href": "/motif/strata/elora/?finish=0&pitch=0&set=0&mist=0&grain=4&light=46&move=100&offset=10&brief=40",
+      "title": "Strata · Elora · 2741133342668321 — Motif"
+    },
+    {
+      "href": "/motif/flux/juna/?finish=7&pitch=13&set=9&mist=3&grain=5&light=47&move=101&offset=11&brief=41",
+      "title": "Flux · Juna · 2753505333356022 — Motif"
+    },
+    {
+      "href": "/motif/calibre/torine/?finish=14&pitch=6&set=18&mist=6&grain=6&light=48&move=102&offset=12&brief=42",
+      "title": "Calibre · Torine · 6343862511883723 — Motif"
+    },
+    {
+      "href": "/motif/argile/aretta/?finish=1&pitch=19&set=7&mist=9&grain=7&light=49&move=103&offset=13&brief=43",
+      "title": "Argile · Aretta · 6323905253803424 — Motif"
+    },
+    {
+      "href": "/motif/lumen/finelle/?finish=8&pitch=12&set=16&mist=12&grain=8&light=50&move=104&offset=14&brief=44",
+      "title": "Lumen · Finelle · 6334664813131125 — Motif"
+    },
+    {
+      "href": "/motif/trame/korora/?finish=15&pitch=5&set=5&mist=15&grain=9&light=51&move=105&offset=15&brief=45",
+      "title": "Trame · Korora · 6345343750890826 — Motif"
+    },
+    {
+      "href": "/motif/strata/para/?finish=2&pitch=18&set=14&mist=18&grain=10&light=52&move=106&offset=16&brief=46",
+      "title": "Strata · Para · 6325467114378527 — Motif"
+    },
+    {
+      "href": "/motif/flux/uren/?finish=9&pitch=11&set=3&mist=1&grain=11&light=53&move=107&offset=17&brief=47",
+      "title": "Flux · Uren · 6336142021059828 — Motif"
+    },
+    {
+      "href": "/motif/calibre/galea/?finish=16&pitch=4&set=12&mist=4&grain=12&light=0&move=0&offset=0&brief=48",
+      "title": "Calibre · Galea · 2090082783571249 — Motif"
+    },
+    {
+      "href": "/motif/argile/lino/?finish=3&pitch=17&set=1&mist=7&grain=13&light=1&move=1&offset=1&brief=49",
+      "title": "Argile · Lino · 2070125525490950 — Motif"
+    },
+    {
+      "href": "/motif/lumen/quinine/?finish=10&pitch=10&set=10&mist=10&grain=14&light=2&move=2&offset=2&brief=50",
+      "title": "Lumen · Quinine · 2080885084818651 — Motif"
+    },
+    {
+      "href": "/motif/trame/valetta/?finish=17&pitch=3&set=19&mist=13&grain=15&light=3&move=3&offset=3&brief=51",
+      "title": "Trame · Valetta · 2091644644146352 — Motif"
+    },
+    {
+      "href": "/motif/strata/caselle/?finish=4&pitch=16&set=8&mist=16&grain=16&light=4&move=4&offset=4&brief=52",
+      "title": "Strata · Caselle · 2071687386066053 — Motif"
+    },
+    {
+      "href": "/motif/flux/helora/?finish=11&pitch=9&set=17&mist=19&grain=17&light=5&move=5&offset=5&brief=53",
+      "title": "Flux · Helora · 2082446945393754 — Motif"
+    },
+    {
+      "href": "/motif/calibre/reno/?finish=18&pitch=2&set=6&mist=2&grain=18&light=6&move=6&offset=6&brief=54",
+      "title": "Calibre · Reno · 5672719471275055 — Motif"
+    },
+    {
+      "href": "/motif/argile/wenine/?finish=5&pitch=15&set=15&mist=5&grain=19&light=7&move=7&offset=7&brief=55",
+      "title": "Argile · Wenine · 5652842834762756 — Motif"
+    },
+    {
+      "href": "/motif/lumen/doretta/?finish=12&pitch=8&set=4&mist=8&grain=20&light=8&move=8&offset=8&brief=56",
+      "title": "Lumen · Doretta · 5663521772522457 — Motif"
+    },
+    {
+      "href": "/motif/trame/ionelle/?finish=19&pitch=1&set=13&mist=11&grain=21&light=9&move=9&offset=9&brief=57",
+      "title": "Trame · Ionelle · 5674281331850158 — Motif"
+    },
+    {
+      "href": "/motif/strata/novora/?finish=6&pitch=14&set=2&mist=14&grain=22&light=10&move=10&offset=10&brief=58",
+      "title": "Strata · Novora · 5654324073769859 — Motif"
+    },
+    {
+      "href": "/motif/flux/sola/?finish=13&pitch=7&set=11&mist=17&grain=23&light=11&move=11&offset=11&brief=59",
+      "title": "Flux · Sola · 5665083633097560 — Motif"
+    }
+  ],
+  "link": "http://127.0.0.1:4480/motif/lab/?m=4458050224127999999&c=2972033482751999&seed=0&time=0.4600&p=0.416",
+  "motion": [
+    {
+      "touch": false,
+      "elapsed": [1908, 1916]
+    },
+    {
+      "touch": true,
+      "elapsed": [2345, 2349]
+    }
+  ],
+  "errors": []
+}

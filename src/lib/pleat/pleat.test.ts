@@ -29,7 +29,7 @@ test("catalog dimensions, names and paths", () => {
   expect(pages).toBe(2100000);
   expect(total).toBe(134400000);
   expect(cuts).toBe(138240);
-  expect(sectionCount).toBe(11276744960629936n);
+  expect(sectionCount).toBe(1311541393664629936n);
   expect(banks.map((x) => x.sections)).toEqual([
     33600000,
     2340000,
@@ -41,6 +41,7 @@ test("catalog dimensions, names and paths", () => {
     1622016000000,
     95551488000000,
     11179524096000000n,
+    ...Array(6).fill(216710774784000000n),
   ]);
 });
 test("chapter links, defaults and transition coverage", () => {

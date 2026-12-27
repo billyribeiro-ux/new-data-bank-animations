@@ -1,0 +1,2012 @@
+[
+  {
+    "bank": "calibre",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1766,
+    "median": 1783,
+    "max": 2504,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "Brief",
+        "elapsed": 2504
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Studio",
+        "elapsed": 1783
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Finish",
+        "elapsed": 1830
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Family",
+        "elapsed": 1783
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Movement",
+        "elapsed": 2114
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Pitch",
+        "elapsed": 1781
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Hand length",
+        "elapsed": 1789
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Bezel",
+        "elapsed": 1772
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Key light",
+        "elapsed": 1783
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Atmosphere",
+        "elapsed": 1780
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Alignment",
+        "elapsed": 1795
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Direction",
+        "elapsed": 1800
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Lens",
+        "elapsed": 1857
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Exposure",
+        "elapsed": 1931
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Tempo",
+        "elapsed": 1774
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Swatches",
+        "elapsed": 1781
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Capture",
+        "elapsed": 1780
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "label": "Caption",
+        "elapsed": 1781
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "label": "Credit",
+        "elapsed": 1783
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "label": "Proof",
+        "elapsed": 1781
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "label": "Poster",
+        "elapsed": 1787
+      },
+      {
+        "from": 22,
+        "to": 23,
+        "label": "Project file",
+        "elapsed": 2021
+      },
+      {
+        "from": 23,
+        "to": 24,
+        "label": "Reflection",
+        "elapsed": 1781
+      },
+      {
+        "from": 24,
+        "to": 25,
+        "label": "Motion path",
+        "elapsed": 1785
+      },
+      {
+        "from": 25,
+        "to": 26,
+        "label": "Companion",
+        "elapsed": 1799
+      },
+      {
+        "from": 26,
+        "to": 27,
+        "label": "Next studio",
+        "elapsed": 1782
+      },
+      {
+        "from": 27,
+        "to": 28,
+        "label": "Index",
+        "elapsed": 1783
+      },
+      {
+        "from": 28,
+        "to": 27,
+        "label": "Next studio",
+        "elapsed": 1780
+      },
+      {
+        "from": 27,
+        "to": 26,
+        "label": "Companion",
+        "elapsed": 1781
+      },
+      {
+        "from": 26,
+        "to": 25,
+        "label": "Motion path",
+        "elapsed": 1812
+      },
+      {
+        "from": 25,
+        "to": 24,
+        "label": "Reflection",
+        "elapsed": 1786
+      },
+      {
+        "from": 24,
+        "to": 23,
+        "label": "Project file",
+        "elapsed": 1782
+      },
+      {
+        "from": 23,
+        "to": 22,
+        "label": "Poster",
+        "elapsed": 1782
+      },
+      {
+        "from": 22,
+        "to": 21,
+        "label": "Proof",
+        "elapsed": 1785
+      },
+      {
+        "from": 21,
+        "to": 20,
+        "label": "Credit",
+        "elapsed": 1774
+      },
+      {
+        "from": 20,
+        "to": 19,
+        "label": "Caption",
+        "elapsed": 1798
+      },
+      {
+        "from": 19,
+        "to": 18,
+        "label": "Capture",
+        "elapsed": 1854
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Swatches",
+        "elapsed": 1782
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Tempo",
+        "elapsed": 1867
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Exposure",
+        "elapsed": 1800
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Lens",
+        "elapsed": 1780
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Direction",
+        "elapsed": 1815
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Alignment",
+        "elapsed": 1781
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Atmosphere",
+        "elapsed": 1766
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Key light",
+        "elapsed": 1782
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Bezel",
+        "elapsed": 1780
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Hand length",
+        "elapsed": 1782
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Pitch",
+        "elapsed": 1786
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Movement",
+        "elapsed": 1775
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Family",
+        "elapsed": 1782
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Finish",
+        "elapsed": 1782
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Studio",
+        "elapsed": 1781
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "Brief",
+        "elapsed": 1867
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Overture",
+        "elapsed": 2327
+      }
+    ],
+    "errors": []
+  },
+  {
+    "bank": "argile",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1758,
+    "median": 1783,
+    "max": 2499,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "Brief",
+        "elapsed": 2499
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Studio",
+        "elapsed": 1787
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Finish",
+        "elapsed": 1845
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Family",
+        "elapsed": 1783
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Glaze",
+        "elapsed": 2062
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Pitch",
+        "elapsed": 1803
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Shoulder",
+        "elapsed": 1888
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Ribs",
+        "elapsed": 1785
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Key light",
+        "elapsed": 1785
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Atmosphere",
+        "elapsed": 1784
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Alignment",
+        "elapsed": 1815
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Direction",
+        "elapsed": 1794
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Lens",
+        "elapsed": 1830
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Exposure",
+        "elapsed": 1936
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Tempo",
+        "elapsed": 1774
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Swatches",
+        "elapsed": 1783
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Capture",
+        "elapsed": 1776
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "label": "Caption",
+        "elapsed": 1781
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "label": "Credit",
+        "elapsed": 1782
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "label": "Proof",
+        "elapsed": 1780
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "label": "Poster",
+        "elapsed": 1784
+      },
+      {
+        "from": 22,
+        "to": 23,
+        "label": "Project file",
+        "elapsed": 2061
+      },
+      {
+        "from": 23,
+        "to": 24,
+        "label": "Reflection",
+        "elapsed": 1778
+      },
+      {
+        "from": 24,
+        "to": 25,
+        "label": "Motion path",
+        "elapsed": 1780
+      },
+      {
+        "from": 25,
+        "to": 26,
+        "label": "Companion",
+        "elapsed": 1797
+      },
+      {
+        "from": 26,
+        "to": 27,
+        "label": "Next studio",
+        "elapsed": 1780
+      },
+      {
+        "from": 27,
+        "to": 28,
+        "label": "Index",
+        "elapsed": 1776
+      },
+      {
+        "from": 28,
+        "to": 27,
+        "label": "Next studio",
+        "elapsed": 1782
+      },
+      {
+        "from": 27,
+        "to": 26,
+        "label": "Companion",
+        "elapsed": 1782
+      },
+      {
+        "from": 26,
+        "to": 25,
+        "label": "Motion path",
+        "elapsed": 1793
+      },
+      {
+        "from": 25,
+        "to": 24,
+        "label": "Reflection",
+        "elapsed": 1758
+      },
+      {
+        "from": 24,
+        "to": 23,
+        "label": "Project file",
+        "elapsed": 1781
+      },
+      {
+        "from": 23,
+        "to": 22,
+        "label": "Poster",
+        "elapsed": 1799
+      },
+      {
+        "from": 22,
+        "to": 21,
+        "label": "Proof",
+        "elapsed": 1781
+      },
+      {
+        "from": 21,
+        "to": 20,
+        "label": "Credit",
+        "elapsed": 1781
+      },
+      {
+        "from": 20,
+        "to": 19,
+        "label": "Caption",
+        "elapsed": 1813
+      },
+      {
+        "from": 19,
+        "to": 18,
+        "label": "Capture",
+        "elapsed": 1818
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Swatches",
+        "elapsed": 1783
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Tempo",
+        "elapsed": 1863
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Exposure",
+        "elapsed": 1794
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Lens",
+        "elapsed": 1780
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Direction",
+        "elapsed": 1834
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Alignment",
+        "elapsed": 1779
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Atmosphere",
+        "elapsed": 1768
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Key light",
+        "elapsed": 1780
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Ribs",
+        "elapsed": 1783
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Shoulder",
+        "elapsed": 1782
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Pitch",
+        "elapsed": 1784
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Glaze",
+        "elapsed": 1780
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Family",
+        "elapsed": 1780
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Finish",
+        "elapsed": 1782
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Studio",
+        "elapsed": 1782
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "Brief",
+        "elapsed": 1884
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Overture",
+        "elapsed": 2300
+      }
+    ],
+    "errors": []
+  },
+  {
+    "bank": "lumen",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1727,
+    "median": 1782,
+    "max": 2519,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "Brief",
+        "elapsed": 2519
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Studio",
+        "elapsed": 1772
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Finish",
+        "elapsed": 1727
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Family",
+        "elapsed": 1784
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Diffuser",
+        "elapsed": 2018
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Pitch",
+        "elapsed": 1787
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Spread",
+        "elapsed": 1792
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Filament",
+        "elapsed": 1782
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Key light",
+        "elapsed": 1782
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Atmosphere",
+        "elapsed": 1778
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Alignment",
+        "elapsed": 1821
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Direction",
+        "elapsed": 1779
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Lens",
+        "elapsed": 1805
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Exposure",
+        "elapsed": 1910
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Tempo",
+        "elapsed": 1778
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Swatches",
+        "elapsed": 1800
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Capture",
+        "elapsed": 1775
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "label": "Caption",
+        "elapsed": 1782
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "label": "Credit",
+        "elapsed": 1782
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "label": "Proof",
+        "elapsed": 1790
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "label": "Poster",
+        "elapsed": 1782
+      },
+      {
+        "from": 22,
+        "to": 23,
+        "label": "Project file",
+        "elapsed": 2063
+      },
+      {
+        "from": 23,
+        "to": 24,
+        "label": "Reflection",
+        "elapsed": 1777
+      },
+      {
+        "from": 24,
+        "to": 25,
+        "label": "Motion path",
+        "elapsed": 1778
+      },
+      {
+        "from": 25,
+        "to": 26,
+        "label": "Companion",
+        "elapsed": 1800
+      },
+      {
+        "from": 26,
+        "to": 27,
+        "label": "Next studio",
+        "elapsed": 1779
+      },
+      {
+        "from": 27,
+        "to": 28,
+        "label": "Index",
+        "elapsed": 1778
+      },
+      {
+        "from": 28,
+        "to": 27,
+        "label": "Next studio",
+        "elapsed": 1783
+      },
+      {
+        "from": 27,
+        "to": 26,
+        "label": "Companion",
+        "elapsed": 1779
+      },
+      {
+        "from": 26,
+        "to": 25,
+        "label": "Motion path",
+        "elapsed": 1796
+      },
+      {
+        "from": 25,
+        "to": 24,
+        "label": "Reflection",
+        "elapsed": 1782
+      },
+      {
+        "from": 24,
+        "to": 23,
+        "label": "Project file",
+        "elapsed": 1782
+      },
+      {
+        "from": 23,
+        "to": 22,
+        "label": "Poster",
+        "elapsed": 1780
+      },
+      {
+        "from": 22,
+        "to": 21,
+        "label": "Proof",
+        "elapsed": 1795
+      },
+      {
+        "from": 21,
+        "to": 20,
+        "label": "Credit",
+        "elapsed": 1789
+      },
+      {
+        "from": 20,
+        "to": 19,
+        "label": "Caption",
+        "elapsed": 1802
+      },
+      {
+        "from": 19,
+        "to": 18,
+        "label": "Capture",
+        "elapsed": 1818
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Swatches",
+        "elapsed": 1787
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Tempo",
+        "elapsed": 1871
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Exposure",
+        "elapsed": 1798
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Lens",
+        "elapsed": 1779
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Direction",
+        "elapsed": 1802
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Alignment",
+        "elapsed": 1778
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Atmosphere",
+        "elapsed": 1767
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Key light",
+        "elapsed": 1776
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Filament",
+        "elapsed": 1782
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Spread",
+        "elapsed": 1781
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Pitch",
+        "elapsed": 1782
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Diffuser",
+        "elapsed": 1781
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Family",
+        "elapsed": 1783
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Finish",
+        "elapsed": 1786
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Studio",
+        "elapsed": 1780
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "Brief",
+        "elapsed": 1864
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Overture",
+        "elapsed": 2330
+      }
+    ],
+    "errors": []
+  },
+  {
+    "bank": "trame",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1764,
+    "median": 1783,
+    "max": 2495,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "Brief",
+        "elapsed": 2495
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Studio",
+        "elapsed": 1787
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Finish",
+        "elapsed": 1843
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Family",
+        "elapsed": 1780
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Facade",
+        "elapsed": 2066
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Pitch",
+        "elapsed": 1798
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Floor gap",
+        "elapsed": 1880
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Slabs",
+        "elapsed": 1777
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Key light",
+        "elapsed": 1776
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Atmosphere",
+        "elapsed": 1775
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Alignment",
+        "elapsed": 1792
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Direction",
+        "elapsed": 1823
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Lens",
+        "elapsed": 1824
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Exposure",
+        "elapsed": 1929
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Tempo",
+        "elapsed": 1773
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Swatches",
+        "elapsed": 1779
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Capture",
+        "elapsed": 1778
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "label": "Caption",
+        "elapsed": 1780
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "label": "Credit",
+        "elapsed": 1783
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "label": "Proof",
+        "elapsed": 1780
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "label": "Poster",
+        "elapsed": 1784
+      },
+      {
+        "from": 22,
+        "to": 23,
+        "label": "Project file",
+        "elapsed": 2038
+      },
+      {
+        "from": 23,
+        "to": 24,
+        "label": "Reflection",
+        "elapsed": 1794
+      },
+      {
+        "from": 24,
+        "to": 25,
+        "label": "Motion path",
+        "elapsed": 1783
+      },
+      {
+        "from": 25,
+        "to": 26,
+        "label": "Companion",
+        "elapsed": 1795
+      },
+      {
+        "from": 26,
+        "to": 27,
+        "label": "Next studio",
+        "elapsed": 1782
+      },
+      {
+        "from": 27,
+        "to": 28,
+        "label": "Index",
+        "elapsed": 1780
+      },
+      {
+        "from": 28,
+        "to": 27,
+        "label": "Next studio",
+        "elapsed": 1781
+      },
+      {
+        "from": 27,
+        "to": 26,
+        "label": "Companion",
+        "elapsed": 1777
+      },
+      {
+        "from": 26,
+        "to": 25,
+        "label": "Motion path",
+        "elapsed": 1819
+      },
+      {
+        "from": 25,
+        "to": 24,
+        "label": "Reflection",
+        "elapsed": 1816
+      },
+      {
+        "from": 24,
+        "to": 23,
+        "label": "Project file",
+        "elapsed": 1783
+      },
+      {
+        "from": 23,
+        "to": 22,
+        "label": "Poster",
+        "elapsed": 1781
+      },
+      {
+        "from": 22,
+        "to": 21,
+        "label": "Proof",
+        "elapsed": 1781
+      },
+      {
+        "from": 21,
+        "to": 20,
+        "label": "Credit",
+        "elapsed": 1784
+      },
+      {
+        "from": 20,
+        "to": 19,
+        "label": "Caption",
+        "elapsed": 1787
+      },
+      {
+        "from": 19,
+        "to": 18,
+        "label": "Capture",
+        "elapsed": 1818
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Swatches",
+        "elapsed": 1783
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Tempo",
+        "elapsed": 1886
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Exposure",
+        "elapsed": 1770
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Lens",
+        "elapsed": 1782
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Direction",
+        "elapsed": 1818
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Alignment",
+        "elapsed": 1775
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Atmosphere",
+        "elapsed": 1764
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Key light",
+        "elapsed": 1779
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Slabs",
+        "elapsed": 1778
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Floor gap",
+        "elapsed": 1782
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Pitch",
+        "elapsed": 1786
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Facade",
+        "elapsed": 1776
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Family",
+        "elapsed": 1782
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Finish",
+        "elapsed": 1784
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Studio",
+        "elapsed": 1775
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "Brief",
+        "elapsed": 1863
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Overture",
+        "elapsed": 2333
+      }
+    ],
+    "errors": []
+  },
+  {
+    "bank": "strata",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1756,
+    "median": 1783,
+    "max": 2497,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "Brief",
+        "elapsed": 2497
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Studio",
+        "elapsed": 1783
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Finish",
+        "elapsed": 1845
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Family",
+        "elapsed": 1783
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Contours",
+        "elapsed": 2053
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Pitch",
+        "elapsed": 1806
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Relief",
+        "elapsed": 1886
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Grid",
+        "elapsed": 1782
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Key light",
+        "elapsed": 1778
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Atmosphere",
+        "elapsed": 1775
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Alignment",
+        "elapsed": 1816
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Direction",
+        "elapsed": 1795
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Lens",
+        "elapsed": 1826
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Exposure",
+        "elapsed": 1937
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Tempo",
+        "elapsed": 1786
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Swatches",
+        "elapsed": 1788
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Capture",
+        "elapsed": 1771
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "label": "Caption",
+        "elapsed": 1781
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "label": "Credit",
+        "elapsed": 1782
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "label": "Proof",
+        "elapsed": 1780
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "label": "Poster",
+        "elapsed": 1785
+      },
+      {
+        "from": 22,
+        "to": 23,
+        "label": "Project file",
+        "elapsed": 2027
+      },
+      {
+        "from": 23,
+        "to": 24,
+        "label": "Reflection",
+        "elapsed": 1784
+      },
+      {
+        "from": 24,
+        "to": 25,
+        "label": "Motion path",
+        "elapsed": 1786
+      },
+      {
+        "from": 25,
+        "to": 26,
+        "label": "Companion",
+        "elapsed": 1814
+      },
+      {
+        "from": 26,
+        "to": 27,
+        "label": "Next studio",
+        "elapsed": 1781
+      },
+      {
+        "from": 27,
+        "to": 28,
+        "label": "Index",
+        "elapsed": 1782
+      },
+      {
+        "from": 28,
+        "to": 27,
+        "label": "Next studio",
+        "elapsed": 1781
+      },
+      {
+        "from": 27,
+        "to": 26,
+        "label": "Companion",
+        "elapsed": 1781
+      },
+      {
+        "from": 26,
+        "to": 25,
+        "label": "Motion path",
+        "elapsed": 1805
+      },
+      {
+        "from": 25,
+        "to": 24,
+        "label": "Reflection",
+        "elapsed": 1818
+      },
+      {
+        "from": 24,
+        "to": 23,
+        "label": "Project file",
+        "elapsed": 1783
+      },
+      {
+        "from": 23,
+        "to": 22,
+        "label": "Poster",
+        "elapsed": 1799
+      },
+      {
+        "from": 22,
+        "to": 21,
+        "label": "Proof",
+        "elapsed": 1782
+      },
+      {
+        "from": 21,
+        "to": 20,
+        "label": "Credit",
+        "elapsed": 1779
+      },
+      {
+        "from": 20,
+        "to": 19,
+        "label": "Caption",
+        "elapsed": 1808
+      },
+      {
+        "from": 19,
+        "to": 18,
+        "label": "Capture",
+        "elapsed": 1815
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Swatches",
+        "elapsed": 1783
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Tempo",
+        "elapsed": 1855
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Exposure",
+        "elapsed": 1795
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Lens",
+        "elapsed": 1779
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Direction",
+        "elapsed": 1831
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Alignment",
+        "elapsed": 1780
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Atmosphere",
+        "elapsed": 1765
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Key light",
+        "elapsed": 1779
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Grid",
+        "elapsed": 1782
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Relief",
+        "elapsed": 1782
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Pitch",
+        "elapsed": 1783
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Contours",
+        "elapsed": 1778
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Family",
+        "elapsed": 1780
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Finish",
+        "elapsed": 1756
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Studio",
+        "elapsed": 1775
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "Brief",
+        "elapsed": 1863
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Overture",
+        "elapsed": 2349
+      }
+    ],
+    "errors": []
+  },
+  {
+    "bank": "flux",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1727,
+    "median": 1783.5,
+    "max": 2514,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "Brief",
+        "elapsed": 2514
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Studio",
+        "elapsed": 1776
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Finish",
+        "elapsed": 1727
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Family",
+        "elapsed": 1785
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Crossings",
+        "elapsed": 2112
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Pitch",
+        "elapsed": 1790
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Tube width",
+        "elapsed": 1789
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Segments",
+        "elapsed": 1786
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Key light",
+        "elapsed": 1781
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Atmosphere",
+        "elapsed": 1775
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Alignment",
+        "elapsed": 1817
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Direction",
+        "elapsed": 1789
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Lens",
+        "elapsed": 1792
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Exposure",
+        "elapsed": 1930
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Tempo",
+        "elapsed": 1780
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Swatches",
+        "elapsed": 1785
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Capture",
+        "elapsed": 1775
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "label": "Caption",
+        "elapsed": 1778
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "label": "Credit",
+        "elapsed": 1784
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "label": "Proof",
+        "elapsed": 1777
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "label": "Poster",
+        "elapsed": 1783
+      },
+      {
+        "from": 22,
+        "to": 23,
+        "label": "Project file",
+        "elapsed": 2063
+      },
+      {
+        "from": 23,
+        "to": 24,
+        "label": "Reflection",
+        "elapsed": 1777
+      },
+      {
+        "from": 24,
+        "to": 25,
+        "label": "Motion path",
+        "elapsed": 1777
+      },
+      {
+        "from": 25,
+        "to": 26,
+        "label": "Companion",
+        "elapsed": 1801
+      },
+      {
+        "from": 26,
+        "to": 27,
+        "label": "Next studio",
+        "elapsed": 1779
+      },
+      {
+        "from": 27,
+        "to": 28,
+        "label": "Index",
+        "elapsed": 1777
+      },
+      {
+        "from": 28,
+        "to": 27,
+        "label": "Next studio",
+        "elapsed": 1784
+      },
+      {
+        "from": 27,
+        "to": 26,
+        "label": "Companion",
+        "elapsed": 1779
+      },
+      {
+        "from": 26,
+        "to": 25,
+        "label": "Motion path",
+        "elapsed": 1796
+      },
+      {
+        "from": 25,
+        "to": 24,
+        "label": "Reflection",
+        "elapsed": 1787
+      },
+      {
+        "from": 24,
+        "to": 23,
+        "label": "Project file",
+        "elapsed": 1781
+      },
+      {
+        "from": 23,
+        "to": 22,
+        "label": "Poster",
+        "elapsed": 1782
+      },
+      {
+        "from": 22,
+        "to": 21,
+        "label": "Proof",
+        "elapsed": 1788
+      },
+      {
+        "from": 21,
+        "to": 20,
+        "label": "Credit",
+        "elapsed": 1786
+      },
+      {
+        "from": 20,
+        "to": 19,
+        "label": "Caption",
+        "elapsed": 1804
+      },
+      {
+        "from": 19,
+        "to": 18,
+        "label": "Capture",
+        "elapsed": 1834
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Swatches",
+        "elapsed": 1783
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Tempo",
+        "elapsed": 1882
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Exposure",
+        "elapsed": 1796
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Lens",
+        "elapsed": 1777
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Direction",
+        "elapsed": 1802
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Alignment",
+        "elapsed": 1778
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Atmosphere",
+        "elapsed": 1766
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Key light",
+        "elapsed": 1777
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Segments",
+        "elapsed": 1781
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Tube width",
+        "elapsed": 1782
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Pitch",
+        "elapsed": 1783
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Crossings",
+        "elapsed": 1780
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Family",
+        "elapsed": 1782
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Finish",
+        "elapsed": 1786
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Studio",
+        "elapsed": 1780
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "Brief",
+        "elapsed": 1864
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Overture",
+        "elapsed": 2328
+      }
+    ],
+    "errors": []
+  }
+]

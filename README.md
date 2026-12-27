@@ -1,17 +1,102 @@
 # Sakae motion editions
 
-[Florica](http://127.0.0.1:4480/florica/) · [Botanical motion lab](http://127.0.0.1:4480/florica/lab/) · [Sidera](http://127.0.0.1:4480/sidera/) · [Orbit motion lab](http://127.0.0.1:4480/sidera/lab/) · [Hadal](http://127.0.0.1:4480/hadal/) · [Dive motion lab](http://127.0.0.1:4480/hadal/lab/) · [Prism](http://127.0.0.1:4480/prism/) · [Print motion lab](http://127.0.0.1:4480/prism/lab/) · [Nightline](http://127.0.0.1:4480/line/) · [Rail motion lab](http://127.0.0.1:4480/line/lab/) · [Section library](http://127.0.0.1:4480/sections/) · [Pleat](http://127.0.0.1:4480/pleat/) · [Textile lab](http://127.0.0.1:4480/pleat/lab/) · [Relief](http://127.0.0.1:4480/relief/) · [Landscape lab](http://127.0.0.1:4480/relief/lab/) · [Kinoscope](http://127.0.0.1:4480/cinema/) · [3D motion lab](http://127.0.0.1:4480/cinema/lab/) · [Atlas](http://127.0.0.1:4480/atlas/) · [Composer](http://127.0.0.1:4480/motion/composer/) · [Original sites](http://127.0.0.1:4480/#sites) · [Original motion library](http://127.0.0.1:4480/motion/)
+[Motif](http://127.0.0.1:4480/motif/) · [Motif motion lab](http://127.0.0.1:4480/motif/lab/) · [Florica](http://127.0.0.1:4480/florica/) · [Botanical motion lab](http://127.0.0.1:4480/florica/lab/) · [Sidera](http://127.0.0.1:4480/sidera/) · [Orbit motion lab](http://127.0.0.1:4480/sidera/lab/) · [Hadal](http://127.0.0.1:4480/hadal/) · [Dive motion lab](http://127.0.0.1:4480/hadal/lab/) · [Prism](http://127.0.0.1:4480/prism/) · [Print motion lab](http://127.0.0.1:4480/prism/lab/) · [Nightline](http://127.0.0.1:4480/line/) · [Rail motion lab](http://127.0.0.1:4480/line/lab/) · [Section library](http://127.0.0.1:4480/sections/) · [Pleat](http://127.0.0.1:4480/pleat/) · [Textile lab](http://127.0.0.1:4480/pleat/lab/) · [Relief](http://127.0.0.1:4480/relief/) · [Landscape lab](http://127.0.0.1:4480/relief/lab/) · [Kinoscope](http://127.0.0.1:4480/cinema/) · [3D motion lab](http://127.0.0.1:4480/cinema/lab/) · [Atlas](http://127.0.0.1:4480/atlas/) · [Composer](http://127.0.0.1:4480/motion/composer/) · [Original sites](http://127.0.0.1:4480/#sites) · [Original motion library](http://127.0.0.1:4480/motion/)
 
-| Counted item                                | Baseline at `794b2d3` |                  Added |                  Total | Multiple |
-| ------------------------------------------- | --------------------: | ---------------------: | ---------------------: | -------: |
-| Website configurations                      |     4,057,415,444,200 |    429,981,696,000,000 |    434,039,111,444,200 |  106.97× |
-| Section instances including closing screens |    97,220,864,629,936 | 11,179,524,096,000,000 | 11,276,744,960,629,936 |  115.99× |
-| Playable motion settings                    |   389,510,479,211,056 | 41,278,242,816,000,000 | 41,667,753,295,211,056 |  106.97× |
-| Transition settings                         |       259,674,774,440 |     27,518,828,544,000 |     27,778,503,318,440 |  106.97× |
+| Counted item                                |  Baseline at `a0562ee` |                     Added |                     Total | Multiple |
+| ------------------------------------------- | ---------------------: | ------------------------: | ------------------------: | -------: |
+| Website configurations                      |    434,039,111,444,200 |    46,438,023,168,000,000 |    46,872,062,279,444,200 |  107.99× |
+| Section instances including closing screens | 11,276,744,960,629,936 | 1,300,264,648,704,000,000 | 1,311,541,393,664,629,936 |  116.30× |
+| Playable motion settings                    | 41,667,753,295,211,056 | 4,458,050,224,128,000,000 | 4,499,717,977,423,211,056 |  107.99× |
+| Transition settings                         |     27,778,503,318,440 |     2,972,033,482,752,000 |     2,999,811,986,070,440 |  107.99× |
 
-The [build inventory](evidence/florica-summary.json) compares the [previous nine collections](evidence/sidera-summary.json) with the current ten. Counts measure combinations of URL and control settings. A website contains sections and uses motions and transitions, so the four rows overlap. Configurations share designs, layouts, rendering code and assets. Browser checks cover the gallery and a sample of the wider space.
+The [build inventory](evidence/motif-summary.json) compares [the previous ten collections](evidence/florica-summary.json) with the current sixteen. These totals count combinations of controls and URL parameters. They share layouts, artwork, code and animation techniques. A website includes sections and uses motions and transitions, so the four rows overlap. The address audit checks how those combinations map to IDs. Visual tests sample the wider space.
 
-The build has **225,610 physical edition pages**, up from 225,370, excluding directories and tools. The first 224,200 have individual HTML files. Pleat has 210 pages and 10,000 configurations per page. Nightline, Prism, Hadal, Sidera and Florica have 240 pages each, with 288,000, 9,600,000, 307,200,000, 16,588,800,000 and 1,791,590,400,000 configurations per page respectively.
+The build contains **227,050 physical edition pages**, up from 225,610 (+1,440, or 0.64%). This excludes directories and tools. The first 224,200 have individual HTML files. Pleat has 210 pages and 10,000 configurations per page. Nightline, Prism, Hadal, Sidera and Florica have 240 pages each, with 288,000, 9,600,000, 307,200,000, 16,588,800,000 and 1,791,590,400,000 configurations per page respectively. Each of the 1,440 new pages supports 32,248,627,200,000 configurations.
+
+## Motif
+
+Open the [six studios](http://127.0.0.1:4480/motif/), [compose a motion](http://127.0.0.1:4480/motif/lab/) or [build a sequence](http://127.0.0.1:4480/sections/). Scroll, swipe or use the arrow keys to travel through 28 full-screen scenes. A chapter menu jumps directly to a control. Reduced motion switches scenes directly. You can set the camera, change the lighting, add a credit and save a 2400 × 1600 poster or a project file.
+
+| Studio                                          | Subject            | First study                                       | Sheet of sections                       | Gallery covers                         |
+| ----------------------------------------------- | ------------------ | ------------------------------------------------- | --------------------------------------- | -------------------------------------- |
+| [Calibre](http://127.0.0.1:4480/motif/calibre/) | Mechanical watches | [Play](http://127.0.0.1:4480/motif/calibre/ara/)  | [28 scenes](evidence/motif-calibre.jpg) | [240 covers](evidence/motif-art-0.jpg) |
+| [Argile](http://127.0.0.1:4480/motif/argile/)   | Studio ceramics    | [Play](http://127.0.0.1:4480/motif/argile/finen/) | [28 scenes](evidence/motif-argile.jpg)  | [240 covers](evidence/motif-art-1.jpg) |
+| [Lumen](http://127.0.0.1:4480/motif/lumen/)     | Pendant lighting   | [Play](http://127.0.0.1:4480/motif/lumen/koris/)  | [28 scenes](evidence/motif-lumen.jpg)   | [240 covers](evidence/motif-art-2.jpg) |
+| [Trame](http://127.0.0.1:4480/motif/trame/)     | Tower studies      | [Play](http://127.0.0.1:4480/motif/trame/parum/)  | [28 scenes](evidence/motif-trame.jpg)   | [240 covers](evidence/motif-art-3.jpg) |
+| [Strata](http://127.0.0.1:4480/motif/strata/)   | Terrain models     | [Play](http://127.0.0.1:4480/motif/strata/urea/)  | [28 scenes](evidence/motif-strata.jpg)  | [240 covers](evidence/motif-art-4.jpg) |
+| [Flux](http://127.0.0.1:4480/motif/flux/)       | Kinetic sculpture  | [Play](http://127.0.0.1:4480/motif/flux/belo/)    | [28 scenes](evidence/motif-flux.jpg)    | [240 covers](evidence/motif-art-5.jpg) |
+
+![Motif on desktop and mobile](evidence/motif.jpg)
+
+### Download sections separately
+
+Each CSV below contains the 240 gallery examples for one studio and section. Together they provide **40,320** directly playable links, sequence keys, motion IDs and outgoing transition IDs. The last scene has no outgoing transition. Open CSV identifier columns as text to preserve every digit. Use the [section library](#section-library) for other configurations, JSONL and iframe embeds.
+
+| No. | Calibre                                                             | Argile                                                             | Lumen                                                             | Trame                                                             | Strata                                                             | Flux                                                             |
+| --: | ------------------------------------------------------------------- | ------------------------------------------------------------------ | ----------------------------------------------------------------- | ----------------------------------------------------------------- | ------------------------------------------------------------------ | ---------------------------------------------------------------- |
+|  01 | [Overture](evidence/motif-sections/calibre/01-overture.csv)         | [Overture](evidence/motif-sections/argile/01-overture.csv)         | [Overture](evidence/motif-sections/lumen/01-overture.csv)         | [Overture](evidence/motif-sections/trame/01-overture.csv)         | [Overture](evidence/motif-sections/strata/01-overture.csv)         | [Overture](evidence/motif-sections/flux/01-overture.csv)         |
+|  02 | [Brief](evidence/motif-sections/calibre/02-brief.csv)               | [Brief](evidence/motif-sections/argile/02-brief.csv)               | [Brief](evidence/motif-sections/lumen/02-brief.csv)               | [Brief](evidence/motif-sections/trame/02-brief.csv)               | [Brief](evidence/motif-sections/strata/02-brief.csv)               | [Brief](evidence/motif-sections/flux/02-brief.csv)               |
+|  03 | [Studio](evidence/motif-sections/calibre/03-studio.csv)             | [Studio](evidence/motif-sections/argile/03-studio.csv)             | [Studio](evidence/motif-sections/lumen/03-studio.csv)             | [Studio](evidence/motif-sections/trame/03-studio.csv)             | [Studio](evidence/motif-sections/strata/03-studio.csv)             | [Studio](evidence/motif-sections/flux/03-studio.csv)             |
+|  04 | [Finish](evidence/motif-sections/calibre/04-finish.csv)             | [Finish](evidence/motif-sections/argile/04-finish.csv)             | [Finish](evidence/motif-sections/lumen/04-finish.csv)             | [Finish](evidence/motif-sections/trame/04-finish.csv)             | [Finish](evidence/motif-sections/strata/04-finish.csv)             | [Finish](evidence/motif-sections/flux/04-finish.csv)             |
+|  05 | [Family](evidence/motif-sections/calibre/05-family.csv)             | [Family](evidence/motif-sections/argile/05-family.csv)             | [Family](evidence/motif-sections/lumen/05-family.csv)             | [Family](evidence/motif-sections/trame/05-family.csv)             | [Family](evidence/motif-sections/strata/05-family.csv)             | [Family](evidence/motif-sections/flux/05-family.csv)             |
+|  06 | [Movement](evidence/motif-sections/calibre/06-movement.csv)         | [Glaze](evidence/motif-sections/argile/06-glaze.csv)               | [Diffuser](evidence/motif-sections/lumen/06-diffuser.csv)         | [Facade](evidence/motif-sections/trame/06-facade.csv)             | [Contours](evidence/motif-sections/strata/06-contours.csv)         | [Crossings](evidence/motif-sections/flux/06-crossings.csv)       |
+|  07 | [Pitch](evidence/motif-sections/calibre/07-pitch.csv)               | [Pitch](evidence/motif-sections/argile/07-pitch.csv)               | [Pitch](evidence/motif-sections/lumen/07-pitch.csv)               | [Pitch](evidence/motif-sections/trame/07-pitch.csv)               | [Pitch](evidence/motif-sections/strata/07-pitch.csv)               | [Pitch](evidence/motif-sections/flux/07-pitch.csv)               |
+|  08 | [Hand length](evidence/motif-sections/calibre/08-hand-length.csv)   | [Shoulder](evidence/motif-sections/argile/08-shoulder.csv)         | [Spread](evidence/motif-sections/lumen/08-spread.csv)             | [Floor gap](evidence/motif-sections/trame/08-floor-gap.csv)       | [Relief](evidence/motif-sections/strata/08-relief.csv)             | [Tube width](evidence/motif-sections/flux/08-tube-width.csv)     |
+|  09 | [Bezel](evidence/motif-sections/calibre/09-bezel.csv)               | [Ribs](evidence/motif-sections/argile/09-ribs.csv)                 | [Filament](evidence/motif-sections/lumen/09-filament.csv)         | [Slabs](evidence/motif-sections/trame/09-slabs.csv)               | [Grid](evidence/motif-sections/strata/09-grid.csv)                 | [Segments](evidence/motif-sections/flux/09-segments.csv)         |
+|  10 | [Key light](evidence/motif-sections/calibre/10-key-light.csv)       | [Key light](evidence/motif-sections/argile/10-key-light.csv)       | [Key light](evidence/motif-sections/lumen/10-key-light.csv)       | [Key light](evidence/motif-sections/trame/10-key-light.csv)       | [Key light](evidence/motif-sections/strata/10-key-light.csv)       | [Key light](evidence/motif-sections/flux/10-key-light.csv)       |
+|  11 | [Atmosphere](evidence/motif-sections/calibre/11-atmosphere.csv)     | [Atmosphere](evidence/motif-sections/argile/11-atmosphere.csv)     | [Atmosphere](evidence/motif-sections/lumen/11-atmosphere.csv)     | [Atmosphere](evidence/motif-sections/trame/11-atmosphere.csv)     | [Atmosphere](evidence/motif-sections/strata/11-atmosphere.csv)     | [Atmosphere](evidence/motif-sections/flux/11-atmosphere.csv)     |
+|  12 | [Alignment](evidence/motif-sections/calibre/12-alignment.csv)       | [Alignment](evidence/motif-sections/argile/12-alignment.csv)       | [Alignment](evidence/motif-sections/lumen/12-alignment.csv)       | [Alignment](evidence/motif-sections/trame/12-alignment.csv)       | [Alignment](evidence/motif-sections/strata/12-alignment.csv)       | [Alignment](evidence/motif-sections/flux/12-alignment.csv)       |
+|  13 | [Direction](evidence/motif-sections/calibre/13-direction.csv)       | [Direction](evidence/motif-sections/argile/13-direction.csv)       | [Direction](evidence/motif-sections/lumen/13-direction.csv)       | [Direction](evidence/motif-sections/trame/13-direction.csv)       | [Direction](evidence/motif-sections/strata/13-direction.csv)       | [Direction](evidence/motif-sections/flux/13-direction.csv)       |
+|  14 | [Lens](evidence/motif-sections/calibre/14-lens.csv)                 | [Lens](evidence/motif-sections/argile/14-lens.csv)                 | [Lens](evidence/motif-sections/lumen/14-lens.csv)                 | [Lens](evidence/motif-sections/trame/14-lens.csv)                 | [Lens](evidence/motif-sections/strata/14-lens.csv)                 | [Lens](evidence/motif-sections/flux/14-lens.csv)                 |
+|  15 | [Exposure](evidence/motif-sections/calibre/15-exposure.csv)         | [Exposure](evidence/motif-sections/argile/15-exposure.csv)         | [Exposure](evidence/motif-sections/lumen/15-exposure.csv)         | [Exposure](evidence/motif-sections/trame/15-exposure.csv)         | [Exposure](evidence/motif-sections/strata/15-exposure.csv)         | [Exposure](evidence/motif-sections/flux/15-exposure.csv)         |
+|  16 | [Tempo](evidence/motif-sections/calibre/16-tempo.csv)               | [Tempo](evidence/motif-sections/argile/16-tempo.csv)               | [Tempo](evidence/motif-sections/lumen/16-tempo.csv)               | [Tempo](evidence/motif-sections/trame/16-tempo.csv)               | [Tempo](evidence/motif-sections/strata/16-tempo.csv)               | [Tempo](evidence/motif-sections/flux/16-tempo.csv)               |
+|  17 | [Swatches](evidence/motif-sections/calibre/17-swatches.csv)         | [Swatches](evidence/motif-sections/argile/17-swatches.csv)         | [Swatches](evidence/motif-sections/lumen/17-swatches.csv)         | [Swatches](evidence/motif-sections/trame/17-swatches.csv)         | [Swatches](evidence/motif-sections/strata/17-swatches.csv)         | [Swatches](evidence/motif-sections/flux/17-swatches.csv)         |
+|  18 | [Capture](evidence/motif-sections/calibre/18-capture.csv)           | [Capture](evidence/motif-sections/argile/18-capture.csv)           | [Capture](evidence/motif-sections/lumen/18-capture.csv)           | [Capture](evidence/motif-sections/trame/18-capture.csv)           | [Capture](evidence/motif-sections/strata/18-capture.csv)           | [Capture](evidence/motif-sections/flux/18-capture.csv)           |
+|  19 | [Caption](evidence/motif-sections/calibre/19-caption.csv)           | [Caption](evidence/motif-sections/argile/19-caption.csv)           | [Caption](evidence/motif-sections/lumen/19-caption.csv)           | [Caption](evidence/motif-sections/trame/19-caption.csv)           | [Caption](evidence/motif-sections/strata/19-caption.csv)           | [Caption](evidence/motif-sections/flux/19-caption.csv)           |
+|  20 | [Credit](evidence/motif-sections/calibre/20-credit.csv)             | [Credit](evidence/motif-sections/argile/20-credit.csv)             | [Credit](evidence/motif-sections/lumen/20-credit.csv)             | [Credit](evidence/motif-sections/trame/20-credit.csv)             | [Credit](evidence/motif-sections/strata/20-credit.csv)             | [Credit](evidence/motif-sections/flux/20-credit.csv)             |
+|  21 | [Proof](evidence/motif-sections/calibre/21-proof.csv)               | [Proof](evidence/motif-sections/argile/21-proof.csv)               | [Proof](evidence/motif-sections/lumen/21-proof.csv)               | [Proof](evidence/motif-sections/trame/21-proof.csv)               | [Proof](evidence/motif-sections/strata/21-proof.csv)               | [Proof](evidence/motif-sections/flux/21-proof.csv)               |
+|  22 | [Poster](evidence/motif-sections/calibre/22-poster.csv)             | [Poster](evidence/motif-sections/argile/22-poster.csv)             | [Poster](evidence/motif-sections/lumen/22-poster.csv)             | [Poster](evidence/motif-sections/trame/22-poster.csv)             | [Poster](evidence/motif-sections/strata/22-poster.csv)             | [Poster](evidence/motif-sections/flux/22-poster.csv)             |
+|  23 | [Project file](evidence/motif-sections/calibre/23-project-file.csv) | [Project file](evidence/motif-sections/argile/23-project-file.csv) | [Project file](evidence/motif-sections/lumen/23-project-file.csv) | [Project file](evidence/motif-sections/trame/23-project-file.csv) | [Project file](evidence/motif-sections/strata/23-project-file.csv) | [Project file](evidence/motif-sections/flux/23-project-file.csv) |
+|  24 | [Reflection](evidence/motif-sections/calibre/24-reflection.csv)     | [Reflection](evidence/motif-sections/argile/24-reflection.csv)     | [Reflection](evidence/motif-sections/lumen/24-reflection.csv)     | [Reflection](evidence/motif-sections/trame/24-reflection.csv)     | [Reflection](evidence/motif-sections/strata/24-reflection.csv)     | [Reflection](evidence/motif-sections/flux/24-reflection.csv)     |
+|  25 | [Motion path](evidence/motif-sections/calibre/25-motion-path.csv)   | [Motion path](evidence/motif-sections/argile/25-motion-path.csv)   | [Motion path](evidence/motif-sections/lumen/25-motion-path.csv)   | [Motion path](evidence/motif-sections/trame/25-motion-path.csv)   | [Motion path](evidence/motif-sections/strata/25-motion-path.csv)   | [Motion path](evidence/motif-sections/flux/25-motion-path.csv)   |
+|  26 | [Companion](evidence/motif-sections/calibre/26-companion.csv)       | [Companion](evidence/motif-sections/argile/26-companion.csv)       | [Companion](evidence/motif-sections/lumen/26-companion.csv)       | [Companion](evidence/motif-sections/trame/26-companion.csv)       | [Companion](evidence/motif-sections/strata/26-companion.csv)       | [Companion](evidence/motif-sections/flux/26-companion.csv)       |
+|  27 | [Next studio](evidence/motif-sections/calibre/27-next-studio.csv)   | [Next studio](evidence/motif-sections/argile/27-next-studio.csv)   | [Next studio](evidence/motif-sections/lumen/27-next-studio.csv)   | [Next studio](evidence/motif-sections/trame/27-next-studio.csv)   | [Next studio](evidence/motif-sections/strata/27-next-studio.csv)   | [Next studio](evidence/motif-sections/flux/27-next-studio.csv)   |
+|  28 | [Index](evidence/motif-sections/calibre/28-index.csv)               | [Index](evidence/motif-sections/argile/28-index.csv)               | [Index](evidence/motif-sections/lumen/28-index.csv)               | [Index](evidence/motif-sections/trame/28-index.csv)               | [Index](evidence/motif-sections/strata/28-index.csv)               | [Index](evidence/motif-sections/flux/28-index.csv)               |
+
+### How the counts work
+
+- The [catalog](src/lib/motif/catalog.ts) defines 6 studios × 24 model groups × 10 named studies. Each study offers 20 finishes × 20 pitches × 20 sets × 20 atmosphere levels × 32 detail levels × 54 lights × 108 moves × 18 offsets × 60 briefs. The [renderer](src/lib/motif/render.ts) draws the six subjects on Canvas. All use a shared [28-section player](src/lib/motif/Studio.svelte).
+- The [motion lab](src/lib/motif/motion.ts) combines studio, model and the first eight study controls with distance, rotation, speed and bloom. The [address checks](evidence/motif-counts.json) verify the separate components, 120,960 section selections and the block of 16,800 default motion IDs per shared prefix. The [transition checks](evidence/motif-cuts.json) test base CSS and independent overlays separately.
+- [Gallery checks](evidence/motif-gallery.json) follow every exported section link in Chrome at 960 × 600 with reduced motion. [Playback](evidence/motif-playback.json) tests each gallery study at three sizes. [Workflow](evidence/motif.json), [page titles](evidence/motif-routes.json), [scroll timing](evidence/motif-scroll.json), [isolation](evidence/sections-isolation.json) and [sequence checks](evidence/sections-browser.json) cover navigation, controls, exports and the earlier banks.
+- [Opening frame comparisons](evidence/motif-samples.json) vary the move setting from 0 to 99 on each of the 1,440 studies while holding the other query controls fixed. This test checks for pixel changes at two times and counts distinct pairs of canvas frames across all 144,000 samples.
+- [Software canvas](evidence/motif-pixels.json), [default canvas](evidence/motif-default.json) and [lab screenshot comparisons](evidence/motif-return.json) test changes and repeatability on samples. Rasterization can vary between frames. The checks allow a return error below 1% of the measured forward change. Counts do not establish visual uniqueness for every combination.
+
+### Reproduce Motif evidence
+
+With the development server on port 4494, run the cover and pixel scripts before building. Stop the development server and use the production preview on port 4480 for the browser checks.
+
+```sh
+node evidence/motif-art.mjs
+node evidence/motif-pixels.mjs
+node evidence/motif-pixels.mjs --default
+node evidence/motif-samples.mjs
+NODE_OPTIONS=--max-old-space-size=12288 pnpm exec vp build
+# Start pnpm exec vp preview --host 127.0.0.1 --port 4480 --strictPort in another terminal
+node evidence/motif-counts.mjs
+node evidence/motif-sections.mjs
+node evidence/motif-gallery.mjs
+node evidence/motif-routes.mjs
+node evidence/motif-playback.mjs
+node evidence/motif.mjs
+node evidence/motif-return.mjs
+node evidence/prism-cuts.mjs --motif
+node evidence/florica-scroll.mjs --motif
+node evidence/sections-browser.mjs
+node evidence/sections-isolation.mjs
+node evidence/section-ranges.mjs
+node evidence/sections.mjs --audit
+node evidence/motif-summary.mjs
+```
 
 ## Florica
 
@@ -263,20 +348,26 @@ Use the [build and preview commands](#verify) with Chrome installed. The browser
 
 [Choose a collection](http://127.0.0.1:4480/sections/), enter an edition number and select a section. Open the section alone or copy its URL or iframe. To mix collections, add sections to a sequence, move them with the arrows, then play, share or save the JSON. The player supports up to 64 entries. Each entry starts with its own defaults. Sequences use local storage when available. A recipient needs access to the same site origin.
 
-| Collection |    Website editions | Sections per edition | Individually addressable sections |
-| ---------- | ------------------: | -------------------: | --------------------------------: |
-| Originals  |                 200 |                 5–10 |                             1,936 |
-| Atlas      |               4,000 |                   12 |                            48,000 |
-| Kinoscope  |              40,000 |                   12 |                           480,000 |
-| Relief     |             180,000 |                   13 |                         2,340,000 |
-| Pleat      |           2,100,000 |                   16 |                        33,600,000 |
-| Nightline  |          69,120,000 |                   18 |                     1,244,160,000 |
-| Prism      |       2,304,000,000 |                   20 |                    46,080,000,000 |
-| Hadal      |      73,728,000,000 |                   22 |                 1,622,016,000,000 |
-| Sidera     |   3,981,312,000,000 |                   24 |                95,551,488,000,000 |
-| Florica    | 429,981,696,000,000 |                   26 |            11,179,524,096,000,000 |
+| Collection |      Website editions | Sections per edition | Individually addressable sections |
+| ---------- | --------------------: | -------------------: | --------------------------------: |
+| Originals  |                   200 |                 5–10 |                             1,936 |
+| Atlas      |                 4,000 |                   12 |                            48,000 |
+| Kinoscope  |                40,000 |                   12 |                           480,000 |
+| Relief     |               180,000 |                   13 |                         2,340,000 |
+| Pleat      |             2,100,000 |                   16 |                        33,600,000 |
+| Nightline  |            69,120,000 |                   18 |                     1,244,160,000 |
+| Prism      |         2,304,000,000 |                   20 |                    46,080,000,000 |
+| Hadal      |        73,728,000,000 |                   22 |                 1,622,016,000,000 |
+| Sidera     |     3,981,312,000,000 |                   24 |                95,551,488,000,000 |
+| Florica    |   429,981,696,000,000 |                   26 |            11,179,524,096,000,000 |
+| Calibre    | 7,739,670,528,000,000 |                   28 |           216,710,774,784,000,000 |
+| Argile     | 7,739,670,528,000,000 |                   28 |           216,710,774,784,000,000 |
+| Lumen      | 7,739,670,528,000,000 |                   28 |           216,710,774,784,000,000 |
+| Trame      | 7,739,670,528,000,000 |                   28 |           216,710,774,784,000,000 |
+| Strata     | 7,739,670,528,000,000 |                   28 |           216,710,774,784,000,000 |
+| Flux       | 7,739,670,528,000,000 |                   28 |           216,710,774,784,000,000 |
 
-Each full site and each section has its own link. Append `section=1` through the number of chapters as a query parameter. Examples include [Casa Lume, Sea passage](http://127.0.0.1:4480/?section=3), [Vesper Ice, Light](http://127.0.0.1:4480/relief/000001-vesper-ice-first-light-location-scout/?section=3) and [Pleat, Colour](http://127.0.0.1:4480/pleat/dahlia/?ink=1&print=8&piece=6&section=4). To browse multiple sections together, try [this ten-collection sequence](http://127.0.0.1:4480/sections/?reel=9-429981695999999-25,8-3981311999999-23,7-73727999999-21,6-2303999999-19,5-0-0,0-0-0,1-0-2,2-0-3,3-0-2,4-0-2) and select Play.
+Each full site and each section has its own link. Append `section=1` through the number of chapters as a query parameter. Examples include [Casa Lume, Sea passage](http://127.0.0.1:4480/?section=3), [Vesper Ice, Light](http://127.0.0.1:4480/relief/000001-vesper-ice-first-light-location-scout/?section=3) and [Pleat, Colour](http://127.0.0.1:4480/pleat/dahlia/?ink=1&print=8&piece=6&section=4). To browse multiple sections together, try [this sixteen-collection sequence](http://127.0.0.1:4480/sections/?reel=15-7739670527999999-27,14-7739670527999999-27,13-7739670527999999-27,12-7739670527999999-27,11-7739670527999999-27,10-7739670527999999-27,9-429981695999999-25,8-3981311999999-23,7-73727999999-21,6-2303999999-19,5-0-0,0-0-0,1-0-2,2-0-3,3-0-2,4-0-2) and select Play.
 
 ![All sixteen Cinder sections](evidence/sections.jpg)
 
@@ -287,7 +378,10 @@ To select an individual section by position, use `--from-section` with a one-bas
 Use Node 26 at the repository root. These commands stream records from the same catalogs as the browser. The default limit is 100 rows. The CLI uses one-based edition and section numbers. Motion IDs, transition IDs and internal sequence keys are zero-based. The CSV and JSONL contain references. The iframe embeds need a running copy of the site. Set `--origin` to its HTTP or HTTPS origin for use outside localhost.
 
 ```sh
-node evidence/sections.mjs --from-section 11276744960629936
+node evidence/sections.mjs --from-section 1311541393664629936
+node evidence/sections.mjs --from-section 11276744960629937 --limit 28 --format csv
+node evidence/sections.mjs --bank flux --edition 7739670528000000 --section 28
+node evidence/sections.mjs --bank calibre --section 6 --limit 10 --format iframe
 node evidence/sections.mjs --from-section 97220864629937 --limit 26 --format csv
 node evidence/sections.mjs --bank florica --edition 429981696000000 --section 26
 node evidence/sections.mjs --bank sidera --edition 3981312000000 --section 24
@@ -300,7 +394,7 @@ node evidence/sections.mjs --bank cinema --edition 4 --section 6 --format iframe
 node evidence/sections.mjs --audit
 ```
 
-Use `original`, `atlas`, `cinema`, `relief`, `pleat`, `line`, `prism`, `hadal`, `sidera` or `florica` as the bank. The [per-label breakdown](evidence/sections.json) counts occurrences by the displayed chapter name within each collection. The same layout can carry different labels.
+Use `original`, `atlas`, `cinema`, `relief`, `pleat`, `line`, `prism`, `hadal`, `sidera`, `florica`, `calibre`, `argile`, `lumen`, `trame`, `strata` or `flux` as the bank. The [per-label breakdown](evidence/sections.json) counts occurrences by the displayed chapter name within each collection. The same layout can carry different labels.
 
 ## Pleat
 
@@ -311,7 +405,7 @@ Open [Cinder](http://127.0.0.1:4480/pleat/cinder/?ink=0&print=0&piece=0) or [Dah
 - `src/lib/pleat/collection.ts` combines 210 designs, 20 inks, 20 print patterns and 25 objects. Each of the 16 section types occurs 2,100,000 times. The individual section URLs point to those same instances and do not add to the count.
 - `silk.ts` maps a rectangular mesh to 21 surfaces and shades the cloth in WebGL 2. `renderer.ts` supplies the camera and light inputs and a simplified Canvas 2D fallback. Explore the [surface contact sheet](evidence/pleat-art.jpg).
 - `motion.ts` combines 21 forms × 20 prints × 20 deformations × 20 camera moves × 10 light positions × 10 pleat profiles × 8 rhythms. The transition controls combine 24 masks × 24 departures × 24 entrances × 10 letter motions. Use the [lab](http://127.0.0.1:4480/pleat/lab/) to scrub or share settings.
-- `Show.svelte` uses native scroll distance, controlled acceleration and braking, and a direct switch when reduced motion is enabled. `src/lib/sections.ts` maps the ten catalogs to the same section picker and export format.
+- `Show.svelte` uses native scroll distance, controlled acceleration and braking, and a direct switch when reduced motion is enabled. `src/lib/sections.ts` maps the sixteen catalogs to the same section picker and export format.
 
 ### Reproduce the checks
 

@@ -10,6 +10,7 @@ const hooks = registerHooks({
 });
 const { source, banks } = await import("../src/lib/sections.ts");
 hooks.deregister();
+const motif = process.argv.includes("--motif");
 const shared = process.argv.includes("--shared");
 const browser = await chromium.launch({ channel: "chrome" });
 async function check(bank) {
@@ -26,7 +27,7 @@ async function check(bank) {
   page.on("pageerror", (e) => errors.push(e.message));
   await page.goto(
     (dev ? "http://127.0.0.1:4494" : "http://127.0.0.1:4480") +
-      (shared ? book.url : "/florica/lisa/"),
+      (motif || shared ? book.url : "/florica/lisa/"),
   );
   await page.waitForFunction(() => document.querySelector("canvas")?.width > 300);
   await page.evaluate(() => document.fonts.ready);
@@ -94,7 +95,13 @@ async function check(bank) {
   return report;
 }
 try {
-  if (shared) {
+  if (motif) {
+    const report = await Promise.all(
+      ["calibre", "argile", "lumen", "trame", "strata", "flux"].map(check),
+    );
+    if (!dev)
+      fs.writeFileSync("evidence/motif-scroll.json", JSON.stringify(report, null, 2) + "\n");
+  } else if (shared) {
     const earlier = await Promise.all(["pleat", "line", "prism", "hadal", "sidera"].map(check));
     if (!dev)
       fs.writeFileSync("evidence/sections-scroll.json", JSON.stringify(earlier, null, 2) + "\n");

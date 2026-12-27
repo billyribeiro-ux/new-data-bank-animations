@@ -1,6 +1,6 @@
 {
   "method": "One-based inclusive ranges in collection, edition and section order. Verify direct CLI access at each boundary and across 2^53 and stream all variable-length originals.",
-  "total": "11276744960629936",
+  "total": "1311541393664629936",
   "ranges": [
     {
       "bank": "pleat",
@@ -81,6 +81,54 @@
       "count": "11179524096000000",
       "firstURL": "http://127.0.0.1:4480/florica/lisa/?ink=0&lean=0&garden=0&pollen=0&leaf=0&heart=0&wind=0&job=0&section=1",
       "lastURL": "http://127.0.0.1:4480/florica/zinora/?ink=19&lean=19&garden=19&pollen=19&leaf=31&heart=53&wind=107&job=59&section=26"
+    },
+    {
+      "bank": "calibre",
+      "first": "11276744960629937",
+      "last": "227987519744629936",
+      "count": "216710774784000000",
+      "firstURL": "http://127.0.0.1:4480/motif/calibre/ara/?finish=0&pitch=0&set=0&mist=0&grain=0&light=0&move=0&offset=0&brief=0&section=1",
+      "lastURL": "http://127.0.0.1:4480/motif/calibre/zerora/?finish=19&pitch=19&set=19&mist=19&grain=31&light=53&move=107&offset=17&brief=59&section=28"
+    },
+    {
+      "bank": "argile",
+      "first": "227987519744629937",
+      "last": "444698294528629936",
+      "count": "216710774784000000",
+      "firstURL": "http://127.0.0.1:4480/motif/argile/finen/?finish=0&pitch=0&set=0&mist=0&grain=0&light=0&move=0&offset=0&brief=0&section=1",
+      "lastURL": "http://127.0.0.1:4480/motif/argile/ela/?finish=19&pitch=19&set=19&mist=19&grain=31&light=53&move=107&offset=17&brief=59&section=28"
+    },
+    {
+      "bank": "lumen",
+      "first": "444698294528629937",
+      "last": "661409069312629936",
+      "count": "216710774784000000",
+      "firstURL": "http://127.0.0.1:4480/motif/lumen/koris/?finish=0&pitch=0&set=0&mist=0&grain=0&light=0&move=0&offset=0&brief=0&section=1",
+      "lastURL": "http://127.0.0.1:4480/motif/lumen/junen/?finish=19&pitch=19&set=19&mist=19&grain=31&light=53&move=107&offset=17&brief=59&section=28"
+    },
+    {
+      "bank": "trame",
+      "first": "661409069312629937",
+      "last": "878119844096629936",
+      "count": "216710774784000000",
+      "firstURL": "http://127.0.0.1:4480/motif/trame/parum/?finish=0&pitch=0&set=0&mist=0&grain=0&light=0&move=0&offset=0&brief=0&section=1",
+      "lastURL": "http://127.0.0.1:4480/motif/trame/oris/?finish=19&pitch=19&set=19&mist=19&grain=31&light=53&move=107&offset=17&brief=59&section=28"
+    },
+    {
+      "bank": "strata",
+      "first": "878119844096629937",
+      "last": "1094830618880629936",
+      "count": "216710774784000000",
+      "firstURL": "http://127.0.0.1:4480/motif/strata/urea/?finish=0&pitch=0&set=0&mist=0&grain=0&light=0&move=0&offset=0&brief=0&section=1",
+      "lastURL": "http://127.0.0.1:4480/motif/strata/torum/?finish=19&pitch=19&set=19&mist=19&grain=31&light=53&move=107&offset=17&brief=59&section=28"
+    },
+    {
+      "bank": "flux",
+      "first": "1094830618880629937",
+      "last": "1311541393664629936",
+      "count": "216710774784000000",
+      "firstURL": "http://127.0.0.1:4480/motif/flux/belo/?finish=0&pitch=0&set=0&mist=0&grain=0&light=0&move=0&offset=0&brief=0&section=1",
+      "lastURL": "http://127.0.0.1:4480/motif/flux/area/?finish=19&pitch=19&set=19&mist=19&grain=31&light=53&move=107&offset=17&brief=59&section=28"
     }
   ]
 }

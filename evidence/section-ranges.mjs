@@ -49,6 +49,14 @@ for (const [i, b] of banks.entries()) {
   position = end + 1n;
 }
 assert.equal(position, total + 1n);
+const tail = run(total - 55n, 56);
+assert.equal(tail.length, 56);
+assert.equal(new Set(tail.map((x) => x.motion)).size, 56);
+for (const [j, item] of tail.entries()) {
+  assert.equal(item.sectionId, String(total - 55n + BigInt(j)));
+  assert.equal(item.edition, 7739670527999999 + Math.floor(j / 28));
+  assert.equal(item.section, (j % 28) + 1);
+}
 const originals = ranges.find((r) => r.bank === "original");
 const all = run(originals.first, Number(originals.count));
 assert.equal(new Set(all.map((x) => x.url)).size, 1936);
@@ -66,7 +74,7 @@ assert.equal(new Set(precise.map((x) => x.url)).size, 6);
 for (const [i, item] of precise.entries()) {
   const n = start + BigInt(i);
   assert.equal(item.sectionId, String(n));
-  const offset = n - BigInt(ranges.at(-1).first);
+  const offset = n - BigInt(ranges.find((r) => r.bank === "florica").first);
   assert.equal(item.edition, Number(offset / 26n) + 1);
   assert.equal(item.section, Number(offset % 26n) + 1);
   assert.equal(typeof item.motion, "string");

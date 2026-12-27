@@ -5,27 +5,42 @@ import assert from "node:assert/strict";
 const b = await chromium.launch({ channel: "chrome" });
 const sheet = await b.newPage();
 const errors = [];
-await sheet.evaluate(() => {
-  window.c = document.createElement("canvas");
-  c.width = 1440;
-  c.height = 900;
-  window.prints = document.createElement("canvas");
-  prints.width = 1440;
-  prints.height = 1125;
-  window.dives = document.createElement("canvas");
-  dives.width = 1440;
-  dives.height = 1350;
-  window.worlds = document.createElement("canvas");
-  worlds.width = 1440;
-  worlds.height = 1350;
-  window.flowers = document.createElement("canvas");
-  flowers.width = 1440;
-  flowers.height = 1575;
-  window.train = document.createElement("canvas");
-  train.width = 1344;
-  train.height = 1680;
-});
+await sheet.evaluate(
+  (keys) => {
+    window.sheets = {};
+    for (const key of keys) {
+      const c = document.createElement("canvas");
+      c.width = 1440;
+      c.height = 1575;
+      window.sheets[key] = c;
+    }
+    window.c = document.createElement("canvas");
+    c.width = 1440;
+    c.height = 900;
+    window.prints = document.createElement("canvas");
+    prints.width = 1440;
+    prints.height = 1125;
+    window.dives = document.createElement("canvas");
+    dives.width = 1440;
+    dives.height = 1350;
+    window.worlds = document.createElement("canvas");
+    worlds.width = 1440;
+    worlds.height = 1350;
+    window.flowers = document.createElement("canvas");
+    flowers.width = 1440;
+    flowers.height = 1575;
+    window.train = document.createElement("canvas");
+    train.width = 1344;
+    train.height = 1680;
+  },
+  ["calibre", "argile", "lumen", "trame", "strata", "flux"],
+);
+const studios = ["calibre", "argile", "lumen", "trame", "strata", "flux"];
 const cases = [
+  ...studios.flatMap((key) => [
+    [key, 1],
+    [key, 7739670528000000],
+  ]),
   ["pleat", 1],
   ["line", 1],
   ["florica", 1],
@@ -86,13 +101,15 @@ async function check(width, height) {
           const active = panels.find((s) => !s.inert);
           const n = bank === "original" ? panels.indexOf(active) : Number(active?.dataset.scene);
           return (
-            (["florica", "sidera", "hadal", "prism"].includes(bank)
-              ? !!main?.dataset[bank] && active?.querySelector("canvas")?.width > 300
-              : bank === "line"
-                ? !!main?.dataset.line && active?.querySelector("canvas")?.width > 300
-                : bank === "pleat"
-                  ? !!main?.dataset.pleat && active?.querySelector("canvas")?.width > 300
-                  : document.documentElement.dataset.isolated === String(section)) &&
+            (main?.dataset.room === bank
+              ? main.dataset.motif !== undefined && active?.querySelector("canvas")?.width > 300
+              : ["florica", "sidera", "hadal", "prism"].includes(bank)
+                ? !!main?.dataset[bank] && active?.querySelector("canvas")?.width > 300
+                : bank === "line"
+                  ? !!main?.dataset.line && active?.querySelector("canvas")?.width > 300
+                  : bank === "pleat"
+                    ? !!main?.dataset.pleat && active?.querySelector("canvas")?.width > 300
+                    : document.documentElement.dataset.isolated === String(section)) &&
             n === section - 1 &&
             (!active.querySelector("canvas") || active.querySelector("canvas").width > 0)
           );
@@ -123,7 +140,8 @@ async function check(width, height) {
       if (
         width === 1440 &&
         (bank === "pleat" ||
-          (["line", "prism", "hadal", "sidera", "florica"].includes(bank) && entry.edition === 1))
+          ([...studios, "line", "prism", "hadal", "sidera", "florica"].includes(bank) &&
+            entry.edition === 1))
       ) {
         const jpeg = (await p.screenshot({ type: "jpeg", quality: 87 })).toString("base64");
         await sheet.evaluate(
@@ -131,7 +149,11 @@ async function check(width, height) {
             const im = new Image();
             im.src = "data:image/jpeg;base64," + jpeg;
             await im.decode();
-            if (bank === "florica")
+            if (window.sheets[bank])
+              window.sheets[bank]
+                .getContext("2d")
+                .drawImage(im, (n % 4) * 360, Math.floor(n / 4) * 225, 360, 225);
+            else if (bank === "florica")
               flowers
                 .getContext("2d")
                 .drawImage(im, (n % 4) * 360, Math.floor(n / 4) * 225, 360, 225);
@@ -172,6 +194,17 @@ try {
     ].map(([w, h]) => check(w, h)),
   );
   assert.deepEqual(errors, []);
+  for (const key of studios)
+    fs.writeFileSync(
+      "evidence/motif-" + key + ".jpg",
+      Buffer.from(
+        await sheet.evaluate(
+          (key) => window.sheets[key].toDataURL("image/jpeg", 0.94).split(",")[1],
+          key,
+        ),
+        "base64",
+      ),
+    );
   const prints = await sheet.evaluate(
     () => window.prints.toDataURL("image/jpeg", 0.94).split(",")[1],
   );
@@ -203,7 +236,7 @@ try {
     JSON.stringify(
       {
         method:
-          "Export JSONL, CSV and iframe code for each section in twenty editions. Load each individual URL in Chrome with reduced motion, then PageDown and wheel. Check the chosen section stays active, visible, with no horizontal overflow or page movement.",
+          "Export JSONL, CSV and iframe code for each section in thirty-two editions. Load each individual URL in Chrome with reduced motion, then PageDown and wheel. Check the chosen section stays active, visible, with no horizontal overflow or page movement.",
         browser: b.version(),
         cases,
         views,

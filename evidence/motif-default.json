@@ -1,0 +1,520 @@
+{
+  "method": "Default Canvas 2D RGB hashes at 256 × 160 for two animation times and a repeat of the first. Report the first cold canvas round trip separately. For subsequent frames record any differing channels and require summed absolute error below 1% of forward motion. Each control varied on its own, all 6 × 24 × 20 studio, model and finish combinations with other controls fixed, plus 4096 distributed IDs including the maximum. Also repeat 20 times each of the maximum ID and the first odd ID above 2^53.",
+  "browser": "159.0.8154.113",
+  "report": {
+    "firstReadback": null,
+    "controls": [
+      {
+        "room": 0,
+        "axis": 0,
+        "options": 6,
+        "distinct": 6
+      },
+      {
+        "room": 0,
+        "axis": 1,
+        "options": 24,
+        "distinct": 24
+      },
+      {
+        "room": 0,
+        "axis": 2,
+        "options": 20,
+        "distinct": 20
+      },
+      {
+        "room": 0,
+        "axis": 3,
+        "options": 20,
+        "distinct": 20
+      },
+      {
+        "room": 0,
+        "axis": 4,
+        "options": 20,
+        "distinct": 20
+      },
+      {
+        "room": 0,
+        "axis": 5,
+        "options": 20,
+        "distinct": 20
+      },
+      {
+        "room": 0,
+        "axis": 6,
+        "options": 32,
+        "distinct": 32
+      },
+      {
+        "room": 0,
+        "axis": 7,
+        "options": 54,
+        "distinct": 54
+      },
+      {
+        "room": 0,
+        "axis": 8,
+        "options": 108,
+        "distinct": 108
+      },
+      {
+        "room": 0,
+        "axis": 9,
+        "options": 18,
+        "distinct": 18
+      },
+      {
+        "room": 0,
+        "axis": 10,
+        "options": 20,
+        "distinct": 20
+      },
+      {
+        "room": 0,
+        "axis": 11,
+        "options": 16,
+        "distinct": 16
+      },
+      {
+        "room": 0,
+        "axis": 12,
+        "options": 15,
+        "distinct": 15
+      },
+      {
+        "room": 0,
+        "axis": 13,
+        "options": 12,
+        "distinct": 12
+      },
+      {
+        "room": 1,
+        "axis": 0,
+        "options": 6,
+        "distinct": 6
+      },
+      {
+        "room": 1,
+        "axis": 1,
+        "options": 24,
+        "distinct": 24
+      },
+      {
+        "room": 1,
+        "axis": 2,
+        "options": 20,
+        "distinct": 20
+      },
+      {
+        "room": 1,
+        "axis": 3,
+        "options": 20,
+        "distinct": 20
+      },
+      {
+        "room": 1,
+        "axis": 4,
+        "options": 20,
+        "distinct": 20
+      },
+      {
+        "room": 1,
+        "axis": 5,
+        "options": 20,
+        "distinct": 20
+      },
+      {
+        "room": 1,
+        "axis": 6,
+        "options": 32,
+        "distinct": 32
+      },
+      {
+        "room": 1,
+        "axis": 7,
+        "options": 54,
+        "distinct": 54
+      },
+      {
+        "room": 1,
+        "axis": 8,
+        "options": 108,
+        "distinct": 108
+      },
+      {
+        "room": 1,
+        "axis": 9,
+        "options": 18,
+        "distinct": 18
+      },
+      {
+        "room": 1,
+        "axis": 10,
+        "options": 20,
+        "distinct": 20
+      },
+      {
+        "room": 1,
+        "axis": 11,
+        "options": 16,
+        "distinct": 16
+      },
+      {
+        "room": 1,
+        "axis": 12,
+        "options": 15,
+        "distinct": 15
+      },
+      {
+        "room": 1,
+        "axis": 13,
+        "options": 12,
+        "distinct": 12
+      },
+      {
+        "room": 2,
+        "axis": 0,
+        "options": 6,
+        "distinct": 6
+      },
+      {
+        "room": 2,
+        "axis": 1,
+        "options": 24,
+        "distinct": 24
+      },
+      {
+        "room": 2,
+        "axis": 2,
+        "options": 20,
+        "distinct": 20
+      },
+      {
+        "room": 2,
+        "axis": 3,
+        "options": 20,
+        "distinct": 20
+      },
+      {
+        "room": 2,
+        "axis": 4,
+        "options": 20,
+        "distinct": 20
+      },
+      {
+        "room": 2,
+        "axis": 5,
+        "options": 20,
+        "distinct": 20
+      },
+      {
+        "room": 2,
+        "axis": 6,
+        "options": 32,
+        "distinct": 32
+      },
+      {
+        "room": 2,
+        "axis": 7,
+        "options": 54,
+        "distinct": 54
+      },
+      {
+        "room": 2,
+        "axis": 8,
+        "options": 108,
+        "distinct": 108
+      },
+      {
+        "room": 2,
+        "axis": 9,
+        "options": 18,
+        "distinct": 18
+      },
+      {
+        "room": 2,
+        "axis": 10,
+        "options": 20,
+        "distinct": 20
+      },
+      {
+        "room": 2,
+        "axis": 11,
+        "options": 16,
+        "distinct": 16
+      },
+      {
+        "room": 2,
+        "axis": 12,
+        "options": 15,
+        "distinct": 15
+      },
+      {
+        "room": 2,
+        "axis": 13,
+        "options": 12,
+        "distinct": 12
+      },
+      {
+        "room": 3,
+        "axis": 0,
+        "options": 6,
+        "distinct": 6
+      },
+      {
+        "room": 3,
+        "axis": 1,
+        "options": 24,
+        "distinct": 24
+      },
+      {
+        "room": 3,
+        "axis": 2,
+        "options": 20,
+        "distinct": 20
+      },
+      {
+        "room": 3,
+        "axis": 3,
+        "options": 20,
+        "distinct": 20
+      },
+      {
+        "room": 3,
+        "axis": 4,
+        "options": 20,
+        "distinct": 20
+      },
+      {
+        "room": 3,
+        "axis": 5,
+        "options": 20,
+        "distinct": 20
+      },
+      {
+        "room": 3,
+        "axis": 6,
+        "options": 32,
+        "distinct": 32
+      },
+      {
+        "room": 3,
+        "axis": 7,
+        "options": 54,
+        "distinct": 54
+      },
+      {
+        "room": 3,
+        "axis": 8,
+        "options": 108,
+        "distinct": 108
+      },
+      {
+        "room": 3,
+        "axis": 9,
+        "options": 18,
+        "distinct": 18
+      },
+      {
+        "room": 3,
+        "axis": 10,
+        "options": 20,
+        "distinct": 20
+      },
+      {
+        "room": 3,
+        "axis": 11,
+        "options": 16,
+        "distinct": 16
+      },
+      {
+        "room": 3,
+        "axis": 12,
+        "options": 15,
+        "distinct": 15
+      },
+      {
+        "room": 3,
+        "axis": 13,
+        "options": 12,
+        "distinct": 12
+      },
+      {
+        "room": 4,
+        "axis": 0,
+        "options": 6,
+        "distinct": 6
+      },
+      {
+        "room": 4,
+        "axis": 1,
+        "options": 24,
+        "distinct": 24
+      },
+      {
+        "room": 4,
+        "axis": 2,
+        "options": 20,
+        "distinct": 20
+      },
+      {
+        "room": 4,
+        "axis": 3,
+        "options": 20,
+        "distinct": 20
+      },
+      {
+        "room": 4,
+        "axis": 4,
+        "options": 20,
+        "distinct": 20
+      },
+      {
+        "room": 4,
+        "axis": 5,
+        "options": 20,
+        "distinct": 20
+      },
+      {
+        "room": 4,
+        "axis": 6,
+        "options": 32,
+        "distinct": 32
+      },
+      {
+        "room": 4,
+        "axis": 7,
+        "options": 54,
+        "distinct": 54
+      },
+      {
+        "room": 4,
+        "axis": 8,
+        "options": 108,
+        "distinct": 108
+      },
+      {
+        "room": 4,
+        "axis": 9,
+        "options": 18,
+        "distinct": 18
+      },
+      {
+        "room": 4,
+        "axis": 10,
+        "options": 20,
+        "distinct": 20
+      },
+      {
+        "room": 4,
+        "axis": 11,
+        "options": 16,
+        "distinct": 16
+      },
+      {
+        "room": 4,
+        "axis": 12,
+        "options": 15,
+        "distinct": 15
+      },
+      {
+        "room": 4,
+        "axis": 13,
+        "options": 12,
+        "distinct": 12
+      },
+      {
+        "room": 5,
+        "axis": 0,
+        "options": 6,
+        "distinct": 6
+      },
+      {
+        "room": 5,
+        "axis": 1,
+        "options": 24,
+        "distinct": 24
+      },
+      {
+        "room": 5,
+        "axis": 2,
+        "options": 20,
+        "distinct": 20
+      },
+      {
+        "room": 5,
+        "axis": 3,
+        "options": 20,
+        "distinct": 20
+      },
+      {
+        "room": 5,
+        "axis": 4,
+        "options": 20,
+        "distinct": 20
+      },
+      {
+        "room": 5,
+        "axis": 5,
+        "options": 20,
+        "distinct": 20
+      },
+      {
+        "room": 5,
+        "axis": 6,
+        "options": 32,
+        "distinct": 32
+      },
+      {
+        "room": 5,
+        "axis": 7,
+        "options": 54,
+        "distinct": 54
+      },
+      {
+        "room": 5,
+        "axis": 8,
+        "options": 108,
+        "distinct": 108
+      },
+      {
+        "room": 5,
+        "axis": 9,
+        "options": 18,
+        "distinct": 18
+      },
+      {
+        "room": 5,
+        "axis": 10,
+        "options": 20,
+        "distinct": 20
+      },
+      {
+        "room": 5,
+        "axis": 11,
+        "options": 16,
+        "distinct": 16
+      },
+      {
+        "room": 5,
+        "axis": 12,
+        "options": 15,
+        "distinct": 15
+      },
+      {
+        "room": 5,
+        "axis": 13,
+        "options": 12,
+        "distinct": 12
+      }
+    ],
+    "modelFinishPairs": 2880,
+    "distributed": 4096,
+    "stationary": 0,
+    "reverse": 0,
+    "differences": [],
+    "blank": 0
+  },
+  "errors": []
+}

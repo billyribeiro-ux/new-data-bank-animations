@@ -1,0 +1,21 @@
+{
+  "method": "Factorized audit of the five-field query prefix and four-field suffix at the last work. Check every selector for three editions per work. Test both ends of each independent studio/model, prefix and light/move/offset component of motion IDs. Enumerate all 57,600 suffixes and the 16,800 distinct assigned values in one block. Stride 3571 permutes boundaries modulo the transition count. Rendering is sampled separately.",
+  "queryPrefixesChecked": 5120000,
+  "querySuffixesChecked": 6298560,
+  "node": "v26.15.1",
+  "works": 1440,
+  "queries": 32248627200000,
+  "sectionSelectors": 168,
+  "sectionChecks": 120960,
+  "editionAxes": [20, 20, 20, 20, 32, 54, 108, 18, 60],
+  "motionAxes": [6, 24, 20, 20, 20, 20, 32, 54, 108, 18, 20, 16, 15, 12],
+  "prefixCount": 77396705280000,
+  "suffixes": "57600",
+  "usedSuffixes": 16800,
+  "uniqueDefaultIds": "1300264648704000000",
+  "transitionAxes": [24, 20, 20, 16, 30, 32, 32, 54, 108, 108],
+  "editions": "46438023168000000",
+  "sections": "1300264648704000000",
+  "motionSettings": "4458050224128000000",
+  "transitionSettings": 2972033482752000
+}

@@ -7,12 +7,13 @@ const hooks = registerHooks({
     return next(key.startsWith(".") && !key.endsWith(".ts") ? key + ".ts" : key, context);
   },
 });
-const florica = process.argv.includes("--florica"),
+const motif = process.argv.includes("--motif"),
+  florica = process.argv.includes("--florica"),
   sidera = process.argv.includes("--sidera"),
-  examples = florica ? 108 : sidera ? 54 : 32,
+  examples = motif || florica ? 108 : sidera ? 54 : 32,
   hadal = process.argv.includes("--hadal"),
-  bank = florica ? "florica" : sidera ? "sidera" : hadal ? "hadal" : "prism",
-  stride = florica ? 55296 * 108 : sidera ? 55296 : hadal ? 1024 : 32;
+  bank = motif ? "motif" : florica ? "florica" : sidera ? "sidera" : hadal ? "hadal" : "prism",
+  stride = motif ? 55296 * 108 * 108 : florica ? 55296 * 108 : sidera ? 55296 : hadal ? 1024 : 32;
 const { travel, typeMove, gates, cuts, encode, decode } = await import(
   "../src/lib/" + bank + "/motion.ts"
 );
@@ -63,7 +64,7 @@ for (let i = 0; i < cuts; i += stride) {
 assert.ok(dictionary.size ** 4 < Number.MAX_SAFE_INTEGER);
 // Each screen layer reads only its own digit. Compare both sampled phases
 // independently, then verify the composition at distributed full IDs.
-const screens = ["pattern", "flare", "streak", "petals"].slice(0, gates.length - 5);
+const screens = ["pattern", "flare", "streak", "petals", "slats"].slice(0, gates.length - 5);
 function overlay(id, key) {
   return [0.306, 0.704].map((p) => travel(id, p, true)[key]).join("/");
 }
@@ -160,8 +161,8 @@ try {
     for (let j = 0; j < gates.length; j++)
       await p
         .locator("select")
-        .nth((florica ? 12 : sidera ? 11 : hadal ? 10 : 9) + j)
-        .selectOption({ index: (i * [1, 7, 11, 7, 1, 1, 9, 5, 5][j] + j) % gates[j].length });
+        .nth((motif ? 14 : florica ? 12 : sidera ? 11 : hadal ? 10 : 9) + j)
+        .selectOption({ index: (i * [1, 7, 11, 7, 1, 1, 9, 5, 5, 7][j] + j) % gates[j].length });
     const a = await frame(0.306),
       b = await frame(0.704),
       c = await frame(0.306);
@@ -173,6 +174,8 @@ try {
         .evaluate(
           (e) =>
             getComputedStyle(e).backgroundImage !== "none" &&
+            (!location.pathname.startsWith("/motif/") ||
+              getComputedStyle(e).backgroundImage.includes("repeating-linear-gradient")) &&
             (!location.pathname.startsWith("/florica/") ||
               getComputedStyle(e).backgroundImage.includes("repeating-conic-gradient")) &&
             (!location.pathname.startsWith("/sidera/") ||

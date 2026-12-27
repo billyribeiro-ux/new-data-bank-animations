@@ -1,0 +1,118 @@
+{
+  "checks": {
+    "distinctOpeningFramePairs": 144000,
+    "normalSpeedSteps": 324,
+    "medianStepMs": [1783, 1783, 1782, 1783, 1783, 1783.5],
+    "distinctStudyHTML": 1440,
+    "distinctCoverFiles": 1440,
+    "labelsAcrossCollections": 1711,
+    "firstCanvasReadErrorRatio": 0,
+    "maxLabScreenshotReturnRatio": 0,
+    "sampledMotionPairs": 4096,
+    "pageTitleChecks": 1648,
+    "originalPelagicSections": 5,
+    "gallerySectionURLs": 40320,
+    "coverPlayback": 4320,
+    "workflowSectionVisits": 10080,
+    "downloads": 144,
+    "isolationVisits": 1968,
+    "transitionSamples": 108,
+    "nonIdenticalReturns": 53,
+    "maxReturnRatio": 0.003291009117274299
+  },
+  "baseline": "a0562ee4052899fb3e7566bded99315aa3af71fb",
+  "method": "Compare the Florica inventory with the factorized Motif counts. Check every physical edition path for unique nonempty output and compare each configurable page byte for byte with prerendered HTML. Hash all new pages and covers separately. Tools and indexes are excluded. Totals count addressable combinations sharing templates, not independent designs. Browser checks cover the gallery and samples of the wider space. Large integers are stored as decimal strings.",
+  "totals": {
+    "editions": {
+      "previous": 434039111444200,
+      "added": "46438023168000000",
+      "total": "46872062279444200",
+      "multiple": 107.9904
+    },
+    "sections": {
+      "previous": "11276744960629936",
+      "added": "1300264648704000000",
+      "total": "1311541393664629936",
+      "multiple": 116.305
+    },
+    "motionSettings": {
+      "previous": "41667753295211056",
+      "added": "4458050224128000000",
+      "total": "4499717977423211056",
+      "multiple": 107.9904
+    },
+    "transitionSettings": {
+      "previous": 27778503318440,
+      "added": 2972033482752000,
+      "total": 2999811986070440,
+      "multiple": 107.9904
+    }
+  },
+  "physicalPages": 227050,
+  "counts": [
+    {
+      "collection": "Pleat",
+      "pages": 210
+    },
+    {
+      "collection": "Relief",
+      "pages": 180000
+    },
+    {
+      "collection": "Kinoscope",
+      "pages": 40000
+    },
+    {
+      "collection": "Atlas",
+      "pages": 4000
+    },
+    {
+      "collection": "Originals",
+      "pages": 200
+    },
+    {
+      "collection": "Nightline",
+      "pages": 240
+    },
+    {
+      "collection": "Prism",
+      "pages": 240
+    },
+    {
+      "collection": "Hadal",
+      "pages": 240
+    },
+    {
+      "collection": "Sidera",
+      "pages": 240
+    },
+    {
+      "collection": "Florica",
+      "pages": 240
+    },
+    {
+      "collection": "Calibre",
+      "pages": 240
+    },
+    {
+      "collection": "Argile",
+      "pages": 240
+    },
+    {
+      "collection": "Lumen",
+      "pages": 240
+    },
+    {
+      "collection": "Trame",
+      "pages": 240
+    },
+    {
+      "collection": "Strata",
+      "pages": 240
+    },
+    {
+      "collection": "Flux",
+      "pages": 240
+    }
+  ]
+}

@@ -1,0 +1,680 @@
+{
+  "method": "Read all gallery section CSVs. Follow each link via internal navigation in Chrome at 960 × 600 with reduced motion. Require the expected URL, edition ID, active section, label, one isolated panel, no player navigation or scroll offset and an opaque canvas sample.",
+  "browser": "159.0.8154.113",
+  "checked": 40320,
+  "results": [
+    {
+      "file": "argile/01-overture.csv",
+      "count": 240
+    },
+    {
+      "file": "argile/02-brief.csv",
+      "count": 240
+    },
+    {
+      "file": "argile/03-studio.csv",
+      "count": 240
+    },
+    {
+      "file": "argile/04-finish.csv",
+      "count": 240
+    },
+    {
+      "file": "argile/05-family.csv",
+      "count": 240
+    },
+    {
+      "file": "argile/06-glaze.csv",
+      "count": 240
+    },
+    {
+      "file": "argile/07-pitch.csv",
+      "count": 240
+    },
+    {
+      "file": "argile/08-shoulder.csv",
+      "count": 240
+    },
+    {
+      "file": "argile/09-ribs.csv",
+      "count": 240
+    },
+    {
+      "file": "argile/10-key-light.csv",
+      "count": 240
+    },
+    {
+      "file": "argile/11-atmosphere.csv",
+      "count": 240
+    },
+    {
+      "file": "argile/12-alignment.csv",
+      "count": 240
+    },
+    {
+      "file": "argile/13-direction.csv",
+      "count": 240
+    },
+    {
+      "file": "argile/14-lens.csv",
+      "count": 240
+    },
+    {
+      "file": "argile/15-exposure.csv",
+      "count": 240
+    },
+    {
+      "file": "argile/16-tempo.csv",
+      "count": 240
+    },
+    {
+      "file": "argile/17-swatches.csv",
+      "count": 240
+    },
+    {
+      "file": "argile/18-capture.csv",
+      "count": 240
+    },
+    {
+      "file": "argile/19-caption.csv",
+      "count": 240
+    },
+    {
+      "file": "argile/20-credit.csv",
+      "count": 240
+    },
+    {
+      "file": "argile/21-proof.csv",
+      "count": 240
+    },
+    {
+      "file": "argile/22-poster.csv",
+      "count": 240
+    },
+    {
+      "file": "argile/23-project-file.csv",
+      "count": 240
+    },
+    {
+      "file": "argile/24-reflection.csv",
+      "count": 240
+    },
+    {
+      "file": "argile/25-motion-path.csv",
+      "count": 240
+    },
+    {
+      "file": "argile/26-companion.csv",
+      "count": 240
+    },
+    {
+      "file": "argile/27-next-studio.csv",
+      "count": 240
+    },
+    {
+      "file": "argile/28-index.csv",
+      "count": 240
+    },
+    {
+      "file": "calibre/01-overture.csv",
+      "count": 240
+    },
+    {
+      "file": "calibre/02-brief.csv",
+      "count": 240
+    },
+    {
+      "file": "calibre/03-studio.csv",
+      "count": 240
+    },
+    {
+      "file": "calibre/04-finish.csv",
+      "count": 240
+    },
+    {
+      "file": "calibre/05-family.csv",
+      "count": 240
+    },
+    {
+      "file": "calibre/06-movement.csv",
+      "count": 240
+    },
+    {
+      "file": "calibre/07-pitch.csv",
+      "count": 240
+    },
+    {
+      "file": "calibre/08-hand-length.csv",
+      "count": 240
+    },
+    {
+      "file": "calibre/09-bezel.csv",
+      "count": 240
+    },
+    {
+      "file": "calibre/10-key-light.csv",
+      "count": 240
+    },
+    {
+      "file": "calibre/11-atmosphere.csv",
+      "count": 240
+    },
+    {
+      "file": "calibre/12-alignment.csv",
+      "count": 240
+    },
+    {
+      "file": "calibre/13-direction.csv",
+      "count": 240
+    },
+    {
+      "file": "calibre/14-lens.csv",
+      "count": 240
+    },
+    {
+      "file": "calibre/15-exposure.csv",
+      "count": 240
+    },
+    {
+      "file": "calibre/16-tempo.csv",
+      "count": 240
+    },
+    {
+      "file": "calibre/17-swatches.csv",
+      "count": 240
+    },
+    {
+      "file": "calibre/18-capture.csv",
+      "count": 240
+    },
+    {
+      "file": "calibre/19-caption.csv",
+      "count": 240
+    },
+    {
+      "file": "calibre/20-credit.csv",
+      "count": 240
+    },
+    {
+      "file": "calibre/21-proof.csv",
+      "count": 240
+    },
+    {
+      "file": "calibre/22-poster.csv",
+      "count": 240
+    },
+    {
+      "file": "calibre/23-project-file.csv",
+      "count": 240
+    },
+    {
+      "file": "calibre/24-reflection.csv",
+      "count": 240
+    },
+    {
+      "file": "calibre/25-motion-path.csv",
+      "count": 240
+    },
+    {
+      "file": "calibre/26-companion.csv",
+      "count": 240
+    },
+    {
+      "file": "calibre/27-next-studio.csv",
+      "count": 240
+    },
+    {
+      "file": "calibre/28-index.csv",
+      "count": 240
+    },
+    {
+      "file": "flux/01-overture.csv",
+      "count": 240
+    },
+    {
+      "file": "flux/02-brief.csv",
+      "count": 240
+    },
+    {
+      "file": "flux/03-studio.csv",
+      "count": 240
+    },
+    {
+      "file": "flux/04-finish.csv",
+      "count": 240
+    },
+    {
+      "file": "flux/05-family.csv",
+      "count": 240
+    },
+    {
+      "file": "flux/06-crossings.csv",
+      "count": 240
+    },
+    {
+      "file": "flux/07-pitch.csv",
+      "count": 240
+    },
+    {
+      "file": "flux/08-tube-width.csv",
+      "count": 240
+    },
+    {
+      "file": "flux/09-segments.csv",
+      "count": 240
+    },
+    {
+      "file": "flux/10-key-light.csv",
+      "count": 240
+    },
+    {
+      "file": "flux/11-atmosphere.csv",
+      "count": 240
+    },
+    {
+      "file": "flux/12-alignment.csv",
+      "count": 240
+    },
+    {
+      "file": "flux/13-direction.csv",
+      "count": 240
+    },
+    {
+      "file": "flux/14-lens.csv",
+      "count": 240
+    },
+    {
+      "file": "flux/15-exposure.csv",
+      "count": 240
+    },
+    {
+      "file": "flux/16-tempo.csv",
+      "count": 240
+    },
+    {
+      "file": "flux/17-swatches.csv",
+      "count": 240
+    },
+    {
+      "file": "flux/18-capture.csv",
+      "count": 240
+    },
+    {
+      "file": "flux/19-caption.csv",
+      "count": 240
+    },
+    {
+      "file": "flux/20-credit.csv",
+      "count": 240
+    },
+    {
+      "file": "flux/21-proof.csv",
+      "count": 240
+    },
+    {
+      "file": "flux/22-poster.csv",
+      "count": 240
+    },
+    {
+      "file": "flux/23-project-file.csv",
+      "count": 240
+    },
+    {
+      "file": "flux/24-reflection.csv",
+      "count": 240
+    },
+    {
+      "file": "flux/25-motion-path.csv",
+      "count": 240
+    },
+    {
+      "file": "flux/26-companion.csv",
+      "count": 240
+    },
+    {
+      "file": "flux/27-next-studio.csv",
+      "count": 240
+    },
+    {
+      "file": "flux/28-index.csv",
+      "count": 240
+    },
+    {
+      "file": "lumen/01-overture.csv",
+      "count": 240
+    },
+    {
+      "file": "lumen/02-brief.csv",
+      "count": 240
+    },
+    {
+      "file": "lumen/03-studio.csv",
+      "count": 240
+    },
+    {
+      "file": "lumen/04-finish.csv",
+      "count": 240
+    },
+    {
+      "file": "lumen/05-family.csv",
+      "count": 240
+    },
+    {
+      "file": "lumen/06-diffuser.csv",
+      "count": 240
+    },
+    {
+      "file": "lumen/07-pitch.csv",
+      "count": 240
+    },
+    {
+      "file": "lumen/08-spread.csv",
+      "count": 240
+    },
+    {
+      "file": "lumen/09-filament.csv",
+      "count": 240
+    },
+    {
+      "file": "lumen/10-key-light.csv",
+      "count": 240
+    },
+    {
+      "file": "lumen/11-atmosphere.csv",
+      "count": 240
+    },
+    {
+      "file": "lumen/12-alignment.csv",
+      "count": 240
+    },
+    {
+      "file": "lumen/13-direction.csv",
+      "count": 240
+    },
+    {
+      "file": "lumen/14-lens.csv",
+      "count": 240
+    },
+    {
+      "file": "lumen/15-exposure.csv",
+      "count": 240
+    },
+    {
+      "file": "lumen/16-tempo.csv",
+      "count": 240
+    },
+    {
+      "file": "lumen/17-swatches.csv",
+      "count": 240
+    },
+    {
+      "file": "lumen/18-capture.csv",
+      "count": 240
+    },
+    {
+      "file": "lumen/19-caption.csv",
+      "count": 240
+    },
+    {
+      "file": "lumen/20-credit.csv",
+      "count": 240
+    },
+    {
+      "file": "lumen/21-proof.csv",
+      "count": 240
+    },
+    {
+      "file": "lumen/22-poster.csv",
+      "count": 240
+    },
+    {
+      "file": "lumen/23-project-file.csv",
+      "count": 240
+    },
+    {
+      "file": "lumen/24-reflection.csv",
+      "count": 240
+    },
+    {
+      "file": "lumen/25-motion-path.csv",
+      "count": 240
+    },
+    {
+      "file": "lumen/26-companion.csv",
+      "count": 240
+    },
+    {
+      "file": "lumen/27-next-studio.csv",
+      "count": 240
+    },
+    {
+      "file": "lumen/28-index.csv",
+      "count": 240
+    },
+    {
+      "file": "strata/01-overture.csv",
+      "count": 240
+    },
+    {
+      "file": "strata/02-brief.csv",
+      "count": 240
+    },
+    {
+      "file": "strata/03-studio.csv",
+      "count": 240
+    },
+    {
+      "file": "strata/04-finish.csv",
+      "count": 240
+    },
+    {
+      "file": "strata/05-family.csv",
+      "count": 240
+    },
+    {
+      "file": "strata/06-contours.csv",
+      "count": 240
+    },
+    {
+      "file": "strata/07-pitch.csv",
+      "count": 240
+    },
+    {
+      "file": "strata/08-relief.csv",
+      "count": 240
+    },
+    {
+      "file": "strata/09-grid.csv",
+      "count": 240
+    },
+    {
+      "file": "strata/10-key-light.csv",
+      "count": 240
+    },
+    {
+      "file": "strata/11-atmosphere.csv",
+      "count": 240
+    },
+    {
+      "file": "strata/12-alignment.csv",
+      "count": 240
+    },
+    {
+      "file": "strata/13-direction.csv",
+      "count": 240
+    },
+    {
+      "file": "strata/14-lens.csv",
+      "count": 240
+    },
+    {
+      "file": "strata/15-exposure.csv",
+      "count": 240
+    },
+    {
+      "file": "strata/16-tempo.csv",
+      "count": 240
+    },
+    {
+      "file": "strata/17-swatches.csv",
+      "count": 240
+    },
+    {
+      "file": "strata/18-capture.csv",
+      "count": 240
+    },
+    {
+      "file": "strata/19-caption.csv",
+      "count": 240
+    },
+    {
+      "file": "strata/20-credit.csv",
+      "count": 240
+    },
+    {
+      "file": "strata/21-proof.csv",
+      "count": 240
+    },
+    {
+      "file": "strata/22-poster.csv",
+      "count": 240
+    },
+    {
+      "file": "strata/23-project-file.csv",
+      "count": 240
+    },
+    {
+      "file": "strata/24-reflection.csv",
+      "count": 240
+    },
+    {
+      "file": "strata/25-motion-path.csv",
+      "count": 240
+    },
+    {
+      "file": "strata/26-companion.csv",
+      "count": 240
+    },
+    {
+      "file": "strata/27-next-studio.csv",
+      "count": 240
+    },
+    {
+      "file": "strata/28-index.csv",
+      "count": 240
+    },
+    {
+      "file": "trame/01-overture.csv",
+      "count": 240
+    },
+    {
+      "file": "trame/02-brief.csv",
+      "count": 240
+    },
+    {
+      "file": "trame/03-studio.csv",
+      "count": 240
+    },
+    {
+      "file": "trame/04-finish.csv",
+      "count": 240
+    },
+    {
+      "file": "trame/05-family.csv",
+      "count": 240
+    },
+    {
+      "file": "trame/06-facade.csv",
+      "count": 240
+    },
+    {
+      "file": "trame/07-pitch.csv",
+      "count": 240
+    },
+    {
+      "file": "trame/08-floor-gap.csv",
+      "count": 240
+    },
+    {
+      "file": "trame/09-slabs.csv",
+      "count": 240
+    },
+    {
+      "file": "trame/10-key-light.csv",
+      "count": 240
+    },
+    {
+      "file": "trame/11-atmosphere.csv",
+      "count": 240
+    },
+    {
+      "file": "trame/12-alignment.csv",
+      "count": 240
+    },
+    {
+      "file": "trame/13-direction.csv",
+      "count": 240
+    },
+    {
+      "file": "trame/14-lens.csv",
+      "count": 240
+    },
+    {
+      "file": "trame/15-exposure.csv",
+      "count": 240
+    },
+    {
+      "file": "trame/16-tempo.csv",
+      "count": 240
+    },
+    {
+      "file": "trame/17-swatches.csv",
+      "count": 240
+    },
+    {
+      "file": "trame/18-capture.csv",
+      "count": 240
+    },
+    {
+      "file": "trame/19-caption.csv",
+      "count": 240
+    },
+    {
+      "file": "trame/20-credit.csv",
+      "count": 240
+    },
+    {
+      "file": "trame/21-proof.csv",
+      "count": 240
+    },
+    {
+      "file": "trame/22-poster.csv",
+      "count": 240
+    },
+    {
+      "file": "trame/23-project-file.csv",
+      "count": 240
+    },
+    {
+      "file": "trame/24-reflection.csv",
+      "count": 240
+    },
+    {
+      "file": "trame/25-motion-path.csv",
+      "count": 240
+    },
+    {
+      "file": "trame/26-companion.csv",
+      "count": 240
+    },
+    {
+      "file": "trame/27-next-studio.csv",
+      "count": 240
+    },
+    {
+      "file": "trame/28-index.csv",
+      "count": 240
+    }
+  ],
+  "errors": []
+}

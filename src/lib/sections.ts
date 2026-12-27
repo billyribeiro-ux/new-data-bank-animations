@@ -8,6 +8,7 @@ import * as prism from "./prism/catalog";
 import * as hadal from "./hadal/catalog";
 import * as sidera from "./sidera/catalog";
 import * as florica from "./florica/catalog";
+import * as motif from "./motif/catalog";
 export const banks = [
   { name: "Pleat", key: "pleat", count: pleat.pages, size: pleat.chapters.length },
   { name: "Relief", key: "relief", count: relief.pages, size: relief.chapterNames.length },
@@ -19,6 +20,12 @@ export const banks = [
   { name: "Hadal", key: "hadal", count: hadal.pages, size: hadal.labels.length },
   { name: "Sidera", key: "sidera", count: sidera.pages, size: sidera.labels.length },
   { name: "Florica", key: "florica", count: florica.pages, size: florica.labels.length },
+  ...motif.rooms.map(({ name, key, labels }) => ({
+    name,
+    key,
+    count: motif.pages,
+    size: labels.length,
+  })),
 ].map((b) => ({
   ...b,
   sections:
@@ -33,8 +40,15 @@ export function source(
   bank: number,
   id: number,
 ): { url: string; title: string; labels: readonly string[] } {
-  if (!banks[bank] || !Number.isInteger(id) || id < 0 || id >= banks[bank].count)
+  if (!banks[bank] || !Number.isSafeInteger(id) || id < 0 || id >= banks[bank].count)
     throw RangeError("Unknown edition");
+  const r = motif.rooms.findIndex((room) => room.key === banks[bank].key);
+  if (r >= 0)
+    return {
+      url: motif.link(r, id),
+      title: motif.edition(r, id).title,
+      labels: motif.rooms[r].labels,
+    };
   switch (bank) {
     case 0:
       return { url: pleat.link(id), title: pleat.edition(id).title, labels: pleat.chapters };
@@ -81,9 +95,15 @@ export type Entry = ReturnType<typeof entry>;
 export function parse(text: string): Entry[] {
   const result: Entry[] = [];
   for (const key of text.split(",").slice(0, 64)) {
-    if (!/^\d-\d{1,15}-\d{1,2}$/.test(key)) continue;
+    if (!/^\d{1,2}-\d{1,16}-\d{1,2}$/.test(key)) continue;
     const [bank, id, s] = key.split("-").map(Number);
-    if (!banks[bank] || id >= banks[bank].count || s >= source(bank, id).labels.length) continue;
+    if (
+      !banks[bank] ||
+      !Number.isSafeInteger(id) ||
+      id >= banks[bank].count ||
+      s >= source(bank, id).labels.length
+    )
+      continue;
     result.push(entry(bank, id, s));
   }
   return result;

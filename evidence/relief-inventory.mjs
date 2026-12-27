@@ -15,7 +15,9 @@ function walk(dir) {
   for (const item of fs.readdirSync("build/" + dir, { withFileTypes: true })) {
     if (
       !dir &&
-      ["pleat", "sections", "line", "prism", "hadal", "sidera", "florica"].includes(item.name)
+      ["pleat", "sections", "line", "prism", "hadal", "sidera", "florica", "motif"].includes(
+        item.name,
+      )
     )
       continue;
     if (item.isDirectory()) walk(dir + item.name + "/");
@@ -49,7 +51,7 @@ fs.writeFileSync(
   JSON.stringify(
     {
       method:
-        "Count legacy index.html files under build (excluding Florica, Sidera, Hadal, Prism, Nightline, Pleat and Sections), excluding seven named directory and tool pages from editions. Compare every Relief edition with the prerendered HTML used in the layout audit byte for byte.",
+        "Count legacy index.html files under build (excluding Motif, Florica, Sidera, Hadal, Prism, Nightline, Pleat and Sections), excluding seven named directory and tool pages from editions. Compare every Relief edition with the prerendered HTML used in the layout audit byte for byte.",
       counts,
       html,
       editions: html - counts.tools,

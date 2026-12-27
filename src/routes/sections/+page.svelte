@@ -162,7 +162,11 @@
     <div class="mast">
       <a href="/hadal/">Hadal ↗</a><a href="/sidera/">✴ Sidera</a><a href="/florica/">
         ✽ Florica
-      </a><small>{fmt(total)} section instances</small><a href="/#sites">All sites ↗</a>
+      </a><a href="/motif/">↯ Motif</a><small>{fmt(total)} section instances</small><a
+        href="/#sites"
+      >
+        All sites ↗
+      </a>
     </div>
     <h1>Section library</h1>
     <div class="layout">
@@ -181,15 +185,21 @@
         <label>
           Edition of {fmt(banks[bank].count)}<input
             aria-label="Edition number"
-            type="number"
-            min="1"
-            max={banks[bank].count}
+            type="text"
+            inputmode="numeric"
+            pattern="[0-9]+"
             value={id + 1}
-            onchange={(e) => select(bank, +e.currentTarget.value - 1, s)}
+            onchange={(e) => {
+              const v = e.currentTarget.value;
+              if (/^\d{1,16}$/.test(v) && Number(v) > 0 && Number(v) <= banks[bank].count)
+                select(bank, Number(v) - 1, s);
+              else message = "Enter an edition number in the displayed range.";
+              e.currentTarget.value = String(id + 1);
+            }}
           />
         </label>
         <div class="bar">
-          <button onclick={() => select(bank, (id + banks[bank].count - 1) % banks[bank].count, s)}>
+          <button onclick={() => select(bank, id === 0 ? banks[bank].count - 1 : id - 1, s)}>
             ← Prev
           </button><button
             onclick={() => select(bank, Math.floor(Math.random() * banks[bank].count), s)}

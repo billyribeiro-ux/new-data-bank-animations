@@ -1,0 +1,56 @@
+{
+  "browser": "159.0.8154.113",
+  "method": "For each gallery study, keep its default controls except for move 0 through 99. Round-trip the query and render two opening frames at times 0.46 and 2.12 with the studio renderer on a 160 × 100 software canvas. Check for stationary pairs. Count distinct SHA-256 values of the concatenated RGBA frames. Each studio digest hashes its ordered lowercase hex hashes in work and move order. Different pixels do not measure perceived similarity.",
+  "distinctPairs": 144000,
+  "results": [
+    {
+      "studio": "Calibre",
+      "studies": 240,
+      "compared": 24000,
+      "different": 24000,
+      "stationary": 0,
+      "digest": "faf0eaab5dd2f61046cd51832d0a79357556966981dad04eca11cb821d3c8606"
+    },
+    {
+      "studio": "Argile",
+      "studies": 240,
+      "compared": 24000,
+      "different": 24000,
+      "stationary": 0,
+      "digest": "4890b06e69ea5d63b5d377f60ce5ab72fc11144694f2f49c955c735d374c651e"
+    },
+    {
+      "studio": "Lumen",
+      "studies": 240,
+      "compared": 24000,
+      "different": 24000,
+      "stationary": 0,
+      "digest": "01131f2cddb32f09c16c63f903ff8340078f0f1a283c27cf9482aec695595c54"
+    },
+    {
+      "studio": "Trame",
+      "studies": 240,
+      "compared": 24000,
+      "different": 24000,
+      "stationary": 0,
+      "digest": "155642afa3a6cd8d85131311b7636c8dd3543f2e5280329027db08b468ddb114"
+    },
+    {
+      "studio": "Strata",
+      "studies": 240,
+      "compared": 24000,
+      "different": 24000,
+      "stationary": 0,
+      "digest": "8fc37d2e75012258d9c46c86c49515b55aeffa0a7a7629b39fb530c9f8e4b5bc"
+    },
+    {
+      "studio": "Flux",
+      "studies": 240,
+      "compared": 24000,
+      "different": 24000,
+      "stationary": 0,
+      "digest": "66a4d7c0d5dec534aec16eb19310503de91d814351656c1b3d4c81670c723523"
+    }
+  ],
+  "errors": []
+}

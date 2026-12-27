@@ -57,6 +57,12 @@ try {
       "hadal",
       "sidera",
       "florica",
+      "calibre",
+      "argile",
+      "lumen",
+      "trame",
+      "strata",
+      "flux",
     ];
     const cases = [
       [2099999, 15],
@@ -69,12 +75,19 @@ try {
       [73727999999, 21],
       [3981311999999, 23],
       [429981695999999, 25],
+      ...Array.from({ length: 6 }, () => [7739670527999999, 27]),
     ];
     for (const [i, [id, j]] of cases.entries()) {
       await p.locator("aside select").first().selectOption(String(i));
       const input = p.getByLabel("Edition number");
       await input.fill("" + (id + 1));
       await input.press("Tab");
+      if (i >= 10) {
+        await p.getByText("← Prev", { exact: true }).click();
+        assert.equal(await input.inputValue(), String(id));
+        await p.getByText("Next →", { exact: true }).click();
+        assert.equal(await input.inputValue(), String(id + 1));
+      }
       await p.locator("aside select").last().selectOption(String(j));
       console.log(i, id, j);
       await verify(j);
@@ -89,14 +102,14 @@ try {
       assert.ok((await p.url()).includes("bank=" + banks[i]));
     }
     await p.getByLabel("Move up").last().click();
-    await p.getByLabel("Move down").nth(8).click();
+    await p.getByLabel("Move down").nth(14).click();
     await p.getByText("Share sequence").click();
     await p.getByText("Sequence copied").waitFor();
     const url = await p.evaluate(() => navigator.clipboard.readText());
     await p.goto("about:blank");
     await p.goto(url);
     await p.locator(".row").last().waitFor();
-    assert.equal(await p.locator(".row").count(), 10);
+    assert.equal(await p.locator(".row").count(), 16);
     const [d] = await Promise.all([p.waitForEvent("download"), p.getByText("Save JSON").click()]);
     const items = JSON.parse(fs.readFileSync(await d.path(), "utf8"));
     assert.deepEqual(
@@ -111,17 +124,17 @@ try {
         await p.waitForTimeout(850);
         await p.mouse.move(width / 2, height / 2);
         await p.mouse.wheel(0, 350);
-      } else if (i < 9) await p.getByRole("button", { name: "↓", exact: true }).click();
+      } else if (i < 15) await p.getByRole("button", { name: "↓", exact: true }).click();
     }
     await p.getByText("Exit", { exact: true }).click();
     await p.getByLabel("Remove", { exact: true }).last().click();
-    assert.equal(await p.locator(".row").count(), 9);
+    assert.equal(await p.locator(".row").count(), 15);
     assert.equal(await p.evaluate(() => document.documentElement.scrollWidth - innerWidth), 0);
     runs.push({
       width,
       height,
-      isolated: 10,
-      embeds: 10,
+      isolated: 16,
+      embeds: 16,
       sequence: items.map((e) => e.key),
       json: true,
     });
@@ -136,7 +149,7 @@ try {
         {
           browser: b.version(),
           method:
-            "Select one isolated chapter per collection. Check that only one section is active, navigation is hidden and embed URLs match. Add, reorder, share, reload, save JSON and play all ten, including a wheel step.",
+            "Select one isolated chapter per collection. Check that only one section is active, navigation is hidden and embed URLs match. Add, reorder, share, reload, save JSON and play all sixteen, including a wheel step.",
           runs,
           errors,
         },
