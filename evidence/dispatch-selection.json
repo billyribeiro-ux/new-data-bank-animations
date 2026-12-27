@@ -1,0 +1,8 @@
+[
+  { "title": "Hollow Quarterly", "url": "http://127.0.0.1:4480/dispatch/hollow-quarterly/01/" },
+  { "title": "Atrium Objects", "url": "http://127.0.0.1:4480/dispatch/atrium-objects/02/" },
+  { "title": "Carmine Rest", "url": "http://127.0.0.1:4480/dispatch/carmine-rest/05/" },
+  { "title": "Veloce Show", "url": "http://127.0.0.1:4480/dispatch/veloce-show/03/" },
+  { "title": "Orris Academy", "url": "http://127.0.0.1:4480/dispatch/orris-academy/08/" },
+  { "title": "Haze Weekend", "url": "http://127.0.0.1:4480/dispatch/haze-weekend/24/" }
+]

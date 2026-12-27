@@ -1,0 +1,37 @@
+{
+  "method": "Production Chrome. Filter the index and download a saved standalone link. Complete six different activities, check saved state across solo and full pages, check plan contents, use both directions, a touch swipe, the mobile menu and the footer. Intervals in ms include the browser automation overhead.",
+  "trials": [
+    {
+      "slug": "hollow-quarterly",
+      "download": "Hollow Quarterly — reading list\n\nA visual essay on reef breaks.\n\nA wave draws its own map. Read it from the first wrinkle out to the last wash of foam.\n\nSwell — Watch the horizon. The widest gap between lines makes the quietest photograph.\n\nBreak — Freeze the lip just as it throws a shadow on the face.\n\nWash — Follow a patch of foam until it slips back under the next line.\n\nRead against the tide\nBreak essay\n\n7 min read\n\nCheck hollow-quarterly\n\n★ Welcome\n\nIllustrative project. No payment or reservation."
+    },
+    {
+      "slug": "atrium-objects",
+      "download": "Atrium Objects — print order\n\nA photographic print series about desert houses.\n\nRooms begin with a cut in a wall. Our favourite plans leave the sun somewhere to go.\n\nThreshold — Walk from glare into shade. Where does the floor change under your feet?\n\nCourtyard — Find the opening that borrows a view from the room beyond.\n\nRoof light — Trace the moving patch of light to discover the depth of the ceiling.\n\nJapanese tissue · Black ash · 70 × 100 cm · 2 per print\nCourtyard print\n\n$328\n\nCheck atrium-objects\n\n★ Welcome\n\nIllustrative project. No payment or reservation."
+    },
+    {
+      "slug": "carmine-rest",
+      "download": "Carmine Rest — stay plan\n\nA studio retreat devoted to evening silk.\n\nClothes look different mid-stride. Every piece here has been studied on a moving body.\n\nCut — A seam that turns at the waist pulls the whole silhouette off centre.\n\nDrape — Look at the hem in motion. The last fold to settle tells you about weight.\n\nLining — Turn the piece inside out and follow the stitches around the pocket.\n\n2027-05-18 · 3 nights · 1 guests\nDrape suite\n\n$456\n\nCheck carmine-rest\n\n★ Welcome\n\nIllustrative project. No payment or reservation."
+    },
+    {
+      "slug": "veloce-show",
+      "download": "Veloce Show — gallery guide\n\nAn exhibition exploring touring cars.\n\nA fast lap starts long before the lights go out. Walk the pit lane and pick out the hundred small decisions behind a clean exit.\n\nPaddock — Notice how each tool has a place within one step of a wheel.\n\nApex — Compare where two drivers cross the same stripe of painted kerb.\n\nStraight — Follow the heat shimmer into the braking zone at the end of the straight.\n\n20 minutes per work\nStraight / 03 → Apex / 02\n\n40 min visit\n\nCheck veloce-show\n\n★ Welcome\n\nIllustrative project. No payment or reservation."
+    },
+    {
+      "slug": "orris-academy",
+      "download": "Orris Academy — lesson plan\n\nA practical short course in powdery roots.\n\nThe first thing you smell is rarely what stays. We keep three paper strips at different ages beside every bottle.\n\nOpening — Lift the strip once. Write down the first colour the scent brings to mind.\n\nHeart — Wait for the sharper edges to fade and look for the floral centre.\n\nDrydown — Return to the paper at dusk. Compare the trace on it to the first impression.\n\n2 sessions per week\nLesson 2 · Heart\n\n1 / 3 complete\n\nSketch in three values\n\nCheck orris-academy\n\n★ Welcome\n\nIllustrative project. No payment or reservation."
+    },
+    {
+      "slug": "haze-weekend",
+      "download": "Haze Weekend — festival schedule\n\nA three-stage festival of mountain oolong.\n\nWe brew the same leaf twice. The second pour often tells a better story about the hillside it came from.\n\nGarden — Look at the distance between the top bud and the first open leaf.\n\nBasket — Compare the edges of rolled and flat leaves against a light tray.\n\nCup — Leave one sip until the cup cools. Notice what lingers after the steam is gone.\n\nSupporter · 2 attending\n13:30 · Basket\n\n$164\n\nCheck haze-weekend\n\n★ Welcome\n\nIllustrative project. No payment or reservation."
+    }
+  ],
+  "intervals": [2276, 2778, 2779, 2778, 2773, 2772],
+  "links": [
+    {
+      "title": "Atrium Objects / Basket",
+      "url": "http://127.0.0.1:4480/dispatch/atrium-objects/22/"
+    }
+  ],
+  "errors": []
+}

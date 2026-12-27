@@ -1,5 +1,64 @@
 # Sakae motion editions
 
+[Open Dispatch](http://127.0.0.1:4480/dispatch/) · [Browse by field](DISPATCH.md) · [Download the 30-site offline sampler](evidence/dispatch-sampler.zip) · [Website and section CSVs](evidence/dispatch-directory.zip)
+
+## Dispatch
+
+The named website directory has grown from **200 to 2,000 sites**. Dispatch adds 1,800 projects with **24 chapters each**, including a footer and a separately addressable page for every chapter.
+
+[![Dispatch site directory](evidence/dispatch-index.jpg)](http://127.0.0.1:4480/dispatch/)
+
+Use the search box or choose a field, format and section. Under any cover, choose **24 sections** to open a chapter directly. Use **＋** to collect sections across projects and **Saved** to download the URLs as JSON. Inside a project, scroll, swipe, press the arrow keys or pick a chapter in **Index**. **Solo** opens the current chapter independently. **Full site** returns to the same point in the story. The star inside a project saves chapters in that project’s plan.
+
+| Website                                                              | Activity                                                        | Standalone example                                                   | Preview                                  |
+| -------------------------------------------------------------------- | --------------------------------------------------------------- | -------------------------------------------------------------------- | ---------------------------------------- |
+| [Hollow Quarterly](http://127.0.0.1:4480/dispatch/hollow-quarterly/) | Mark essays, add margin notes and total your reading time       | [Reading desk](http://127.0.0.1:4480/dispatch/hollow-quarterly/07/)  | [Desktop](evidence/dispatch-cover-0.jpg) |
+| [Atrium Objects](http://127.0.0.1:4480/dispatch/atrium-objects/)     | Select prints, stock, size, frames and quantity for an estimate | [Print rack](http://127.0.0.1:4480/dispatch/atrium-objects/02/)      | [Desktop](evidence/dispatch-cover-1.jpg) |
+| [Carmine Rest](http://127.0.0.1:4480/dispatch/carmine-rest/)         | Choose a room and dates for a studio stay                       | [Rooms](http://127.0.0.1:4480/dispatch/carmine-rest/05/)             | [Desktop](evidence/dispatch-cover-2.jpg) |
+| [Veloce Show](http://127.0.0.1:4480/dispatch/veloce-show/)           | Collect works, order a route and set viewing time               | [Floor plan](http://127.0.0.1:4480/dispatch/veloce-show/03/)         | [Desktop](evidence/dispatch-cover-3.jpg) |
+| [Orris Academy](http://127.0.0.1:4480/dispatch/orris-academy/)       | Complete lessons, take a quiz and save an exercise              | [Observation quiz](http://127.0.0.1:4480/dispatch/orris-academy/08/) | [Desktop](evidence/dispatch-cover-4.jpg) |
+| [Haze Weekend](http://127.0.0.1:4480/dispatch/haze-weekend/)         | Pick sessions, a pass and party size for a day plan             | [Lineup](http://127.0.0.1:4480/dispatch/haze-weekend/02/)            | [Desktop](evidence/dispatch-cover-5.jpg) |
+
+These fictional projects run in the browser. Chapter 23 downloads a text plan. No payments, bookings, ticket sales or submissions leave the device. Browser storage is per origin and may be restricted for files opened directly from disk. Download the plan to keep a copy.
+
+### What the counts measure
+
+| Directory                | Named websites | Chapter positions |
+| ------------------------ | -------------: | ----------------: |
+| [Originals](WEBSITES.md) |            200 |             1,936 |
+| [Dispatch](DISPATCH.md)  |          1,800 |            43,200 |
+| Combined                 |          2,000 |            45,136 |
+
+The baseline is the Originals directory at `62c3b878`. Dispatch has 300 named topics in 30 fields, each developed in six formats. These sites share **six workflow families, 60 chapter sequences, 46 section roles** and a library of existing images. The multiplier applies to named sites. Designs, images and text recur. Chapter positions count occurrences of reusable blocks. The separate Relay, Cue Studio and generative edition counts below describe different inventories and are excluded.
+
+[Audit](evidence/dispatch-audit.json) · [Chrome interaction tests](evidence/dispatch-browser.json) · [Phone](evidence/dispatch-mobile.jpg) · [Sampler verification](evidence/dispatch-offline.json) · [Full offline navigation](evidence/dispatch-full.json)
+
+### Make a reel from saved chapters
+
+In **Saved**, choose **Download links**. Run `node evidence/dispatch-reel.mjs dispatch-sections.json saved.zip` from the repository with your downloaded file. Extract `saved.zip` and open `reel.html` to step through your picks in order. To try six chapters across six different sites, use [the example selection](evidence/dispatch-selection.json) as the input. [See the offline reel test](evidence/dispatch-reel.json).
+
+### Export and test
+
+Unzip the [sampler](evidence/dispatch-sampler.zip) and open its top-level `index.html`. The 30 sample sites include 720 separate chapter pages. Keep the folder structure intact for the shared player, fonts and images. The full ZIP can be generated locally to avoid adding another copy of all its images to Git. Choose a new destination name for each export.
+
+```sh
+node evidence/dispatch-export.mjs --site hollow-quarterly --out journal.zip
+node evidence/dispatch-export.mjs --field "Motor racing" --out racing.zip
+node evidence/dispatch-export.mjs --all --out dispatch.zip
+node evidence/dispatch-full.mjs dispatch.zip
+node evidence/dispatch-offline.mjs
+pnpm exec vp build
+node evidence/dispatch-audit.mjs
+# Run pnpm exec vp preview --host 127.0.0.1 --port 4480 --strictPort in another terminal
+node evidence/dispatch-browser.mjs
+pnpm exec vp fmt evidence/dispatch-*.json
+pnpm exec vp check
+pnpm exec tsc --noEmit
+pnpm exec vp test run
+```
+
+### Previous motion libraries
+
 [Play a full journey](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&take=31&cue=34) · [Open one chapter](http://127.0.0.1:4480/relay/?volume=vitrine&folio=832004&take=95&section=5&cue=48) · [Try a live collection](http://127.0.0.1:4480/relay/?bank=cinema&edition=1&take=38&cue=64) · [Download the offline gallery](evidence/cue-gallery.zip)
 
 ## Cue Studio

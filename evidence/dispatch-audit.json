@@ -1,0 +1,199 @@
+{
+  "baseline": "62c3b878d41e01f9a5be09935783a8177c579ff9",
+  "method": "Count named sites in the Originals and Dispatch directories. Check distinct names, paths and production HTML hashes. Verify the correct role, site, section, visible text, menu link and footer in each standalone page. Text fingerprints include the section number and visible words but exclude navigation and images. Counts of pages are separate from design patterns. Other animation collections are outside this directory.",
+  "previous": {
+    "sites": 200,
+    "sections": 1936
+  },
+  "added": {
+    "sites": 1800,
+    "sections": 43200,
+    "perSite": 24,
+    "fields": 30,
+    "topics": 300,
+    "formats": 6,
+    "orders": 60,
+    "sectionRoles": 46,
+    "uniqueCoverText": 1800,
+    "sectionTextFingerprints": 24229,
+    "uniqueFiles": 45000,
+    "artworkFiles": 6035
+  },
+  "combined": {
+    "sites": 2000,
+    "sections": 45136,
+    "siteMultiplier": 10
+  },
+  "catalogSha256": "29243b81e545e05a3ba67f29909513c6aa21fa530b5b76edb84bdd6c0533131e",
+  "pageDigest": "b48360d72b08af6ddad21a3188420622c8611ba4004ac39789a7255dff53accf",
+  "counts": {
+    "cover": 1800,
+    "intro": 1800,
+    "lead": 300,
+    "spread": 1800,
+    "study": 1800,
+    "pair": 1800,
+    "rack": 900,
+    "detail": 1800,
+    "wall": 1800,
+    "lens": 1800,
+    "quote": 1800,
+    "pen": 300,
+    "poster": 1800,
+    "spectrum": 1800,
+    "essay": 1800,
+    "people": 1800,
+    "time": 300,
+    "list": 300,
+    "note": 1800,
+    "pin": 1800,
+    "help": 1800,
+    "review": 1800,
+    "export": 1800,
+    "footer": 1800,
+    "stock": 300,
+    "frame": 300,
+    "size": 300,
+    "quantity": 300,
+    "lodge": 300,
+    "rooms": 300,
+    "date": 300,
+    "nights": 300,
+    "party": 600,
+    "floor": 300,
+    "view": 300,
+    "labels": 300,
+    "order": 300,
+    "timer": 300,
+    "demo": 300,
+    "test": 300,
+    "drill": 300,
+    "pace": 300,
+    "lineup": 300,
+    "stages": 300,
+    "schedule": 300,
+    "pass": 300
+  },
+  "fields": [
+    {
+      "field": "Surf",
+      "sites": 60
+    },
+    {
+      "field": "Architecture",
+      "sites": 60
+    },
+    {
+      "field": "Fashion",
+      "sites": 60
+    },
+    {
+      "field": "Motor racing",
+      "sites": 60
+    },
+    {
+      "field": "Perfumery",
+      "sites": 60
+    },
+    {
+      "field": "Tea",
+      "sites": 60
+    },
+    {
+      "field": "Ceramics",
+      "sites": 60
+    },
+    {
+      "field": "Mountains",
+      "sites": 60
+    },
+    {
+      "field": "Marine life",
+      "sites": 60
+    },
+    {
+      "field": "Cycling",
+      "sites": 60
+    },
+    {
+      "field": "Forestry",
+      "sites": 60
+    },
+    {
+      "field": "Metalwork",
+      "sites": 60
+    },
+    {
+      "field": "Hospitality",
+      "sites": 60
+    },
+    {
+      "field": "Graphic design",
+      "sites": 60
+    },
+    {
+      "field": "Coastal living",
+      "sites": 60
+    },
+    {
+      "field": "Astronomy",
+      "sites": 60
+    },
+    {
+      "field": "Sound",
+      "sites": 60
+    },
+    {
+      "field": "Jewellery",
+      "sites": 60
+    },
+    {
+      "field": "Botany",
+      "sites": 60
+    },
+    {
+      "field": "Transport",
+      "sites": 60
+    },
+    {
+      "field": "Textiles",
+      "sites": 60
+    },
+    {
+      "field": "Watches",
+      "sites": 60
+    },
+    {
+      "field": "Urbanism",
+      "sites": 60
+    },
+    {
+      "field": "Light art",
+      "sites": 60
+    },
+    {
+      "field": "Performance",
+      "sites": 60
+    },
+    {
+      "field": "Winter sport",
+      "sites": 60
+    },
+    {
+      "field": "Publishing",
+      "sites": 60
+    },
+    {
+      "field": "Film",
+      "sites": 60
+    },
+    {
+      "field": "Research",
+      "sites": 60
+    },
+    {
+      "field": "Volcanology",
+      "sites": 60
+    }
+  ]
+}

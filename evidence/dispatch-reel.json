@@ -1,0 +1,30 @@
+{
+  "method": "Create a ZIP from the saved JSON example. Open offline in Chrome, test a normal transition, all six positions with reduced motion and a reverse step.",
+  "sequence": [
+    {
+      "title": "Hollow Quarterly / Welcome",
+      "path": "dispatch/hollow-quarterly/01/index.html"
+    },
+    {
+      "title": "Atrium Objects / Print rack",
+      "path": "dispatch/atrium-objects/02/index.html"
+    },
+    {
+      "title": "Carmine Rest / Rooms",
+      "path": "dispatch/carmine-rest/05/index.html"
+    },
+    {
+      "title": "Veloce Show / Floor plan",
+      "path": "dispatch/veloce-show/03/index.html"
+    },
+    {
+      "title": "Orris Academy / Observation quiz",
+      "path": "dispatch/orris-academy/08/index.html"
+    },
+    {
+      "title": "Haze Weekend / Directory",
+      "path": "dispatch/haze-weekend/24/index.html"
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Dispatch / Saved sections</title>
+    <link rel="stylesheet" href="reader.css" />
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #111211;
+        color: #f8f7ed;
+        font:
+          500 14px Manrope,
+          sans-serif;
+        display: grid;
+        grid-template-rows: auto 1fr;
+        height: 100dvh;
+      }
+      header {
+        display: flex;
+        align-items: center;
+        padding: 12px 2vw;
+        gap: 10px;
+      }
+      b {
+        letter-spacing: -1px;
+        font-size: 22px;
+        margin-right: 2vw;
+      }
+      a,
+      button,
+      select {
+        font: inherit;
+        text-decoration: none;
+        color: inherit;
+        background: #202120;
+        cursor: pointer;
+        border: 1px solid #ffffff30;
+        padding: 9px 12px;
+        border-radius: 6px;
+      }
+      button:disabled {
+        opacity: 0.35;
+      }
+      a {
+        margin-left: auto;
+      }
+      select {
+        max-width: 46vw;
+      }
+      output {
+        font:
+          14px "Space Mono",
+          monospace;
+        color: #ff7653;
+      }
+      main {
+        position: relative;
+        overflow: hidden;
+      }
+      iframe {
+        position: absolute;
+        inset: 0;
+        border: 0;
+        width: 100%;
+        height: 100%;
+        background: #f9f9f9;
+      }
+      @media (max-width: 740px) {
+        header {
+          flex-wrap: wrap;
+        }
+        b {
+          display: none;
+        }
+        select {
+          order: 4;
+          width: 100%;
+          max-width: none;
+        }
+        button {
+          flex: 1;
+        }
+        output {
+          font-size: 12px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <b>Dispatch<span style="color: #ff7653">.</span></b>
+      <output aria-live="polite"></output>
+      <button id="back" aria-label="Previous section">←</button>
+      <button id="next" aria-label="Next section">→</button>
+      <select aria-label="Saved sections"></select>
+      <a href="index.html">All sites ↗</a>
+    </header>
+    <main></main>
+    <script>
+      const scenes = /*SECTIONS*/ [];
+      const stage = document.querySelector("main"),
+        select = document.querySelector("select"),
+        count = document.querySelector("output"),
+        prev = document.querySelector("#back"),
+        next = document.querySelector("#next");
+      let index = -1;
+      for (const [i, scene] of scenes.entries()) select.add(new Option(scene.title, String(i)));
+      function jump(n) {
+        if (!Number.isInteger(n) || !scenes[n] || index === n) return;
+        const reverse = n < index;
+        index = n;
+        select.value = String(n);
+        prev.disabled = n === 0;
+        next.disabled = n === scenes.length - 1;
+        count.textContent =
+          String(n + 1).padStart(2, "0") + " / " + String(scenes.length).padStart(2, "0");
+        const frame = document.createElement("iframe");
+        frame.title = scenes[n].title;
+        frame.src = scenes[n].path;
+        const old = stage.lastElementChild;
+        if (old) old.inert = true;
+        frame.style.visibility = "hidden";
+        frame.onload = async () => {
+          if (frame !== stage.lastElementChild) return;
+          frame.style.visibility = "visible";
+          if (old && !matchMedia("(prefers-reduced-motion:reduce)").matches) {
+            const move = frame.animate(
+              [
+                {
+                  clipPath: reverse ? "inset(0 0 0 100%)" : "inset(0 100% 0 0)",
+                  transform: "scale(1.1)",
+                },
+                { clipPath: "inset(0)", transform: "scale(1)" },
+              ],
+              { duration: 1700, easing: "cubic-bezier(.65,0,.15,1)" },
+            );
+            await move.finished.catch(() => {});
+          }
+          if (frame === stage.lastElementChild)
+            for (const item of [...stage.children]) if (item !== frame) item.remove();
+        };
+        stage.append(frame);
+      }
+      select.onchange = () => jump(Number(select.value));
+      prev.onclick = () => jump(index - 1);
+      next.onclick = () => jump(index + 1);
+      jump(0);
+    </script>
+  </body>
+</html>

@@ -1,6 +1,8 @@
-# Website directory
+# Original website directory
 
-[All 200 websites in the local preview](http://127.0.0.1:4480/#sites) · [First 32 sites](README.md#originals)
+[1,800 additional websites in Dispatch](DISPATCH.md) · [All 2,000 website links and separate Dispatch chapters](evidence/dispatch-directory.zip)
+
+[200 original websites in the local preview](http://127.0.0.1:4480/#sites) · [First 32 sites](README.md#originals)
 
 Open a name below with the preview running. Each new site has ten chapters. Pick one or more offerings, change three settings and save the resulting document or SVG. All brands, prices, routes, dates and reports are illustrative. Data stays in the browser unless you download it.
 

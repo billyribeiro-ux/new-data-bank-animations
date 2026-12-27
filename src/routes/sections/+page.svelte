@@ -176,7 +176,11 @@
         ✧ Nocturne
       </a><a href="/playbill/">✳ Playbill</a><a href="/afterlight/">◒ Afterlight</a><small>
         {fmt(total)} section instances
-      </small><a href="/relay/">Relay ↗</a><a href="/#sites">All sites ↗</a>
+      </small><a href="/dispatch/" data-sveltekit-reload>Dispatch · 43,200 sections ↗</a><a
+        href="/relay/"
+      >
+        Relay ↗
+      </a><a href="/#sites">All sites ↗</a>
     </div>
     <h1>Section library</h1>
     <div class="layout">

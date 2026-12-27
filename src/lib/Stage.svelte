@@ -445,7 +445,9 @@
             {group || "All"}
           </button>
         {/each}
-        <a href="/atlas/">4,000 Atlas editions ↗</a>
+        <a href="/dispatch/" data-sveltekit-reload>Dispatch · 1,800 sites ↗</a><a href="/atlas/">
+          4,000 Atlas editions ↗
+        </a>
         <a href="/cinema/">40,000 cinema editions ↗</a>
         <a href="/relief/">180,000 Relief editions ↗</a><a href="/pleat/">Pleat ↗</a><a
           href="/sections/"
