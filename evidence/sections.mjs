@@ -27,6 +27,8 @@ const hadal = await import("../src/lib/hadal/motion.ts");
 const { perWork: perDive } = await import("../src/lib/hadal/catalog.ts");
 const after = await import("../src/lib/afterlight/catalog.ts");
 const film = await import("../src/lib/afterlight/motion.ts");
+const pb = await import("../src/lib/playbill/catalog.ts");
+const show = await import("../src/lib/playbill/motion.ts");
 hooks.deregister();
 const exact = (n) => (n > BigInt(Number.MAX_SAFE_INTEGER) ? String(n) : Number(n));
 const { values: o } = parseArgs({
@@ -49,11 +51,11 @@ let skip = 0n;
 if (from !== undefined) {
   if (o.audit || o.bank !== undefined || o.edition !== undefined || o.section !== undefined)
     throw Error("Use --from-section without edition, bank, section or audit filters");
-  if (!/^[1-9]\d{0,20}$/.test(from)) throw Error("Expected a positive whole section number");
+  if (!/^[1-9]\d{0,22}$/.test(from)) throw Error("Expected a positive whole section number");
   skip = BigInt(from) - 1n;
 }
 const limit = Number(o.limit ?? (from === undefined ? 100 : 1));
-if (o.edition !== undefined && !/^[1-9]\d{0,17}$/.test(o.edition))
+if (o.edition !== undefined && !/^[1-9]\d{0,20}$/.test(o.edition))
   throw Error("Use a positive whole edition number");
 for (const value of [o.section, limit])
   if (value !== undefined && (!Number.isSafeInteger(Number(value)) || Number(value) < 1))
@@ -118,11 +120,14 @@ for (const [i, b] of banks.entries()) {
     editions = 0n;
   // These collections share constant labels across all configurations of a path.
   const studio = rooms.findIndex((room) => room.key === b.key);
-  const world = after.worlds.findIndex((w) => w.key === b.key);
+  const event = pb.worlds.findIndex((w) => w.key === b.key),
+    catalog = event >= 0 ? pb : after,
+    engine = event >= 0 ? show : film;
+  const world = catalog.worlds.findIndex((w) => w.key === b.key);
   const batch = BigInt(
     o.audit
       ? world >= 0
-        ? after.perWork
+        ? catalog.perWork
         : studio >= 0
           ? perModel
           : ({
@@ -181,8 +186,8 @@ for (const [i, b] of banks.entries()) {
         url: origin + item.url,
       };
       if (world >= 0) {
-        data.motion = film.shot(world, cursor, j);
-        data.nextTransition = j === book.labels.length - 1 ? null : film.cut(world, cursor, j);
+        data.motion = engine.shot(world, cursor, j);
+        data.nextTransition = j === book.labels.length - 1 ? null : engine.cut(world, cursor, j);
       } else if (studio >= 0) {
         data.motion = motif.shot(studio, id, j);
         data.nextTransition = j === book.labels.length - 1 ? null : motif.cut(studio, id, j);
@@ -236,7 +241,7 @@ if (o.audit) {
   const report = {
     source: o.prerendered ? "SvelteKit prerendered pages" : "build",
     method:
-      "Group by displayed label within each collection and inspect each physical edition path. For fixed-label Pleat, Nightline, Prism, Hadal, Sidera, Florica the Motif studios and Afterlight journeys, check the first and last configuration of each path and weight by the number of query configurations. Excludes tools and indexes. Totals beyond safe integers use decimal strings.",
+      "Group by displayed label within each collection and inspect each physical edition path. For fixed-label Pleat, Nightline, Prism, Hadal, Sidera, Florica, Motif, Afterlight and Playbill, check the first and last configuration of each path and weight by the number of query configurations. Excludes tools and indexes. Totals beyond safe integers use decimal strings.",
     staticPages: results.reduce((a, b) => a + b.staticPages, 0),
     editions: String(results.reduce((a, b) => a + BigInt(b.editions), 0n)),
     sections: String(results.reduce((a, b) => a + BigInt(b.sections), 0n)),

@@ -9,13 +9,22 @@ const hooks = registerHooks({
 
 import { createHash } from "node:crypto";
 const { worlds, pages, perWork } = await import("../src/lib/afterlight/catalog.ts");
-const { source, banks } = await import("../src/lib/sections.ts");
+const { source, banks: currentBanks } = await import("../src/lib/sections.ts");
 hooks.deregister();
+const banks = currentBanks.slice(0, 22);
 const read = (n) => JSON.parse(fs.readFileSync("evidence/" + n + ".json", "utf8"));
 const prev = read("motif-summary"),
   report = read("sections"),
   added = read("afterlight-counts"),
   ranges = read("section-ranges");
+// Preserve the inventory this report measured as newer banks are appended.
+report.results = report.results.slice(0, banks.length);
+const sum = (field) => report.results.reduce((n, b) => n + BigInt(b[field]), 0n);
+report.staticPages = Number(sum("staticPages"));
+report.editions = String(sum("editions"));
+report.sections = String(sum("sections"));
+ranges.ranges = ranges.ranges.slice(0, banks.length);
+ranges.total = ranges.ranges.at(-1).last;
 assert.equal(report.source, "build");
 assert.equal(added.pages, 1440);
 assert.equal(report.staticPages, prev.physicalPages + added.pages);
@@ -107,11 +116,13 @@ for (const v of workflow.views) {
 }
 assert.equal(seq.runs.length, 3);
 for (const v of seq.runs) {
+  v.sequence = v.sequence.filter((key) => Number(key.split("-")[0]) < banks.length);
   assert.equal(v.sequence.length, 22);
   assert.ok(v.sequence.includes("21-928760463359999999-29"));
 }
 assert.equal(isolated.views.length, 3);
 for (const v of isolated.views) {
+  v.checked = banks.reduce((n, b) => n + v.counts[b.key], 0);
   assert.equal(v.checked, 1016);
   for (const w of worlds) assert.equal(v.counts[w.key], 60);
 }

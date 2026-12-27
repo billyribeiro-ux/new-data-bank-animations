@@ -1,6 +1,6 @@
 {
   "method": "One-based inclusive ranges in collection, edition and section order. Verify direct CLI access at each boundary and across 2^53 and stream all variable-length originals.",
-  "total": "168488424798464629936",
+  "total": "21567129500612864629936",
   "ranges": [
     {
       "bank": "pleat",
@@ -177,6 +177,54 @@
       "count": "27862813900800000000",
       "firstURL": "http://127.0.0.1:4480/afterlight/zenith/solum/?ink=0&pitch=0&sky=0&haze=0&detail=0&sun=0&flight=0&phase=0&rig=0&weather=0&story=0&section=1",
       "lastURL": "http://127.0.0.1:4480/afterlight/zenith/velaen/?ink=19&pitch=19&sky=19&haze=19&detail=31&sun=53&flight=107&phase=17&rig=11&weather=9&story=59&section=30"
+    },
+    {
+      "bank": "loop",
+      "first": "168488424798464629937",
+      "last": "3734928604100864629936",
+      "count": "3566440179302400000000",
+      "firstURL": "http://127.0.0.1:4480/playbill/loop/east-park/?ink=0&slant=0&paper=0&noise=0&lines=0&light=0&drive=0&start=0&camera=0&face=0&pattern=0&letters=0&date=0&section=1",
+      "lastURL": "http://127.0.0.1:4480/playbill/loop/star-town/?ink=19&slant=19&paper=19&noise=19&lines=31&light=53&drive=107&start=17&camera=11&face=9&pattern=11&letters=9&date=59&section=32"
+    },
+    {
+      "bank": "quire",
+      "first": "3734928604100864629937",
+      "last": "7301368783403264629936",
+      "count": "3566440179302400000000",
+      "firstURL": "http://127.0.0.1:4480/playbill/quire/inner-line/?ink=0&slant=0&paper=0&noise=0&lines=0&light=0&drive=0&start=0&camera=0&face=0&pattern=0&letters=0&date=0&section=1",
+      "lastURL": "http://127.0.0.1:4480/playbill/quire/outer-house/?ink=19&slant=19&paper=19&noise=19&lines=31&light=53&drive=107&start=17&camera=11&face=9&pattern=11&letters=9&date=59&section=32"
+    },
+    {
+      "bank": "rally",
+      "first": "7301368783403264629937",
+      "last": "10867808962705664629936",
+      "count": "3566440179302400000000",
+      "firstURL": "http://127.0.0.1:4480/playbill/rally/city-gate/?ink=0&slant=0&paper=0&noise=0&lines=0&light=0&drive=0&start=0&camera=0&face=0&pattern=0&letters=0&date=0&section=1",
+      "lastURL": "http://127.0.0.1:4480/playbill/rally/deep-way/?ink=19&slant=19&paper=19&noise=19&lines=31&light=53&drive=107&start=17&camera=11&face=9&pattern=11&letters=9&date=59&section=32"
+    },
+    {
+      "bank": "forma",
+      "first": "10867808962705664629937",
+      "last": "14434249142008064629936",
+      "count": "3566440179302400000000",
+      "firstURL": "http://127.0.0.1:4480/playbill/forma/blue-town/?ink=0&slant=0&paper=0&noise=0&lines=0&light=0&drive=0&start=0&camera=0&face=0&pattern=0&letters=0&date=0&section=1",
+      "lastURL": "http://127.0.0.1:4480/playbill/forma/red-point/?ink=19&slant=19&paper=19&noise=19&lines=31&light=53&drive=107&start=17&camera=11&face=9&pattern=11&letters=9&date=59&section=32"
+    },
+    {
+      "bank": "spoke",
+      "first": "14434249142008064629937",
+      "last": "18000689321310464629936",
+      "count": "3566440179302400000000",
+      "firstURL": "http://127.0.0.1:4480/playbill/spoke/field-house/?ink=0&slant=0&paper=0&noise=0&lines=0&light=0&drive=0&start=0&camera=0&face=0&pattern=0&letters=0&date=0&section=1",
+      "lastURL": "http://127.0.0.1:4480/playbill/spoke/south-hill/?ink=19&slant=19&paper=19&noise=19&lines=31&light=53&drive=107&start=17&camera=11&face=9&pattern=11&letters=9&date=59&section=32"
+    },
+    {
+      "bank": "pivot",
+      "first": "18000689321310464629937",
+      "last": "21567129500612864629936",
+      "count": "3566440179302400000000",
+      "firstURL": "http://127.0.0.1:4480/playbill/pivot/day-way/?ink=0&slant=0&paper=0&noise=0&lines=0&light=0&drive=0&start=0&camera=0&face=0&pattern=0&letters=0&date=0&section=1",
+      "lastURL": "http://127.0.0.1:4480/playbill/pivot/moon-side/?ink=19&slant=19&paper=19&noise=19&lines=31&light=53&drive=107&start=17&camera=11&face=9&pattern=11&letters=9&date=59&section=32"
     }
   ]
 }

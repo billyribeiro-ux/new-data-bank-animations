@@ -1,0 +1,56 @@
+{
+  "browser": "159.0.8154.113",
+  "method": "For each gallery study, keep its default controls except for all 12 pattern and 10 lettering combinations. Round-trip the query and render two opening frames at times 0.46 and 2.12 with the studio renderer on a 160 × 100 software canvas. Check for stationary pairs. Count distinct SHA-256 values of the concatenated RGBA frames. Each studio digest hashes its ordered lowercase hex hashes in work and move order. Different pixels do not measure perceived similarity.",
+  "distinctPairs": 172800,
+  "results": [
+    {
+      "studio": "Loop",
+      "studies": 240,
+      "compared": 28800,
+      "different": 28800,
+      "stationary": 0,
+      "digest": "e0d7230bb6ff7be3a5935540f901f2c5460090640f2b7e6f71735c91e67ea61f"
+    },
+    {
+      "studio": "Quire",
+      "studies": 240,
+      "compared": 28800,
+      "different": 28800,
+      "stationary": 0,
+      "digest": "ee3f847bb1169640847ddfa12730cf94f9e3ea0759552ec3b46545e0f7089610"
+    },
+    {
+      "studio": "Rally",
+      "studies": 240,
+      "compared": 28800,
+      "different": 28800,
+      "stationary": 0,
+      "digest": "f075aaa13a85f96eb54ed70516689ac9a970758208705c2d0e0fc12916ab3b21"
+    },
+    {
+      "studio": "Forma",
+      "studies": 240,
+      "compared": 28800,
+      "different": 28800,
+      "stationary": 0,
+      "digest": "7c253c81eccebc2af1c2c2aed9da4ba9b9865316a91487840a51460f9e1f6729"
+    },
+    {
+      "studio": "Spoke",
+      "studies": 240,
+      "compared": 28800,
+      "different": 28800,
+      "stationary": 0,
+      "digest": "5108e3aa20c8de1f0cf524d54c4ae99e3d7cbc9ad7db99fb573fae0130405c4e"
+    },
+    {
+      "studio": "Pivot",
+      "studies": 240,
+      "compared": 28800,
+      "different": 28800,
+      "stationary": 0,
+      "digest": "e5d951287c132eddab99477c82470bbb5ec187d605771987c6c042151b3dad0c"
+    }
+  ],
+  "errors": []
+}

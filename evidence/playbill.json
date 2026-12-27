@@ -1,0 +1,521 @@
+{
+  "browser": "159.0.8154.113",
+  "method": "Live Chrome at three simulated sizes. 120 editions per size spanning six events and all individual query values. Check text bounds and choices, download JSON, a text plan and two PNGs (2400 × 1600) for 24 editions per size. Restore highest lab IDs. Reduced motion for the workflow. Separate real-time wheel and simulated touch tests.",
+  "views": [
+    {
+      "width": 390,
+      "height": 844,
+      "checks": 3840,
+      "downloads": 96,
+      "examples": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "checks": 3840,
+      "downloads": 96,
+      "examples": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "checks": 3840,
+      "downloads": 96,
+      "examples": []
+    }
+  ],
+  "proofs": [
+    {
+      "href": "/playbill/loop/east-park/?ink=0&slant=0&paper=0&noise=0&lines=0&light=0&drive=0&start=0&camera=0&face=0&pattern=0&letters=0&date=0",
+      "title": "Loop · East Park · 1 — Playbill"
+    },
+    {
+      "href": "/playbill/quire/inner-line/?ink=7&slant=13&paper=9&noise=3&lines=1&light=1&drive=1&start=1&camera=1&face=1&pattern=1&letters=1&date=1",
+      "title": "Quire · Inner Line · 178156665902959862 — Playbill"
+    },
+    {
+      "href": "/playbill/rally/city-gate/?ink=14&slant=6&paper=18&noise=6&lines=2&light=2&drive=2&start=2&camera=2&face=2&pattern=2&letters=2&date=2",
+      "title": "Rally · City Gate · 333094320221919723 — Playbill"
+    },
+    {
+      "href": "/playbill/forma/blue-town/?ink=1&slant=19&paper=7&noise=9&lines=3&light=3&drive=3&start=3&camera=3&face=3&pattern=3&letters=3&date=3",
+      "title": "Forma · Blue Town · 45709803865679584 — Playbill"
+    },
+    {
+      "href": "/playbill/spoke/field-house/?ink=8&slant=12&paper=16&noise=12&lines=4&light=4&drive=4&start=4&camera=4&face=4&pattern=4&letters=4&date=4",
+      "title": "Spoke · Field House · 200647458184639445 — Playbill"
+    },
+    {
+      "href": "/playbill/pivot/day-way/?ink=15&slant=5&paper=5&noise=15&lines=5&light=5&drive=5&start=5&camera=5&face=5&pattern=5&letters=5&date=5",
+      "title": "Pivot · Day Way · 354424161924399306 — Playbill"
+    },
+    {
+      "href": "/playbill/loop/day-hill/?ink=2&slant=18&paper=14&noise=18&lines=6&light=6&drive=6&start=6&camera=6&face=6&pattern=6&letters=6&date=6",
+      "title": "Loop · Day Hill · 51614406312627359167 — Playbill"
+    },
+    {
+      "href": "/playbill/quire/low-side/?ink=9&slant=11&paper=3&noise=1&lines=7&light=7&drive=7&start=7&camera=7&face=7&pattern=7&letters=7&date=7",
+      "title": "Quire · Low Side · 51768124968838159028 — Playbill"
+    },
+    {
+      "href": "/playbill/rally/west-bay/?ink=16&slant=4&paper=12&noise=4&lines=8&light=8&drive=8&start=8&camera=8&face=8&pattern=8&letters=8&date=8",
+      "title": "Rally · West Bay · 51923062623157118889 — Playbill"
+    },
+    {
+      "href": "/playbill/forma/night-park/?ink=3&slant=17&paper=1&noise=7&lines=9&light=9&drive=9&start=9&camera=9&face=9&pattern=9&letters=9&date=9",
+      "title": "Forma · Night Park · 51635678106800878750 — Playbill"
+    },
+    {
+      "href": "/playbill/spoke/new-line/?ink=10&slant=10&paper=10&noise=10&lines=10&light=10&drive=10&start=10&camera=10&face=0&pattern=10&letters=0&date=10",
+      "title": "Spoke · New Line · 51790615761119766011 — Playbill"
+    },
+    {
+      "href": "/playbill/pivot/sun-gate/?ink=17&slant=3&paper=19&noise=13&lines=11&light=11&drive=11&start=11&camera=11&face=1&pattern=11&letters=1&date=11",
+      "title": "Pivot · Sun Gate · 51945553415438725872 — Playbill"
+    },
+    {
+      "href": "/playbill/loop/sun-house/?ink=4&slant=16&paper=8&noise=16&lines=12&light=12&drive=12&start=12&camera=0&face=2&pattern=0&letters=2&date=12",
+      "title": "Loop · Sun House · 103204374615561614533 — Playbill"
+    },
+    {
+      "href": "/playbill/quire/open-way/?ink=11&slant=9&paper=17&noise=19&lines=13&light=13&drive=13&start=13&camera=1&face=3&pattern=1&letters=3&date=13",
+      "title": "Quire · Open Way · 103359312269880574394 — Playbill"
+    },
+    {
+      "href": "/playbill/rally/wild-point/?ink=18&slant=2&paper=6&noise=2&lines=14&light=14&drive=14&start=14&camera=2&face=4&pattern=2&letters=4&date=14",
+      "title": "Rally · Wild Point · 103513030926091374255 — Playbill"
+    },
+    {
+      "href": "/playbill/forma/half-hill/?ink=5&slant=15&paper=15&noise=5&lines=15&light=15&drive=15&start=15&camera=3&face=5&pattern=3&letters=5&date=15",
+      "title": "Forma · Half Hill · 103226807360314334116 — Playbill"
+    },
+    {
+      "href": "/playbill/spoke/north-side/?ink=12&slant=8&paper=4&noise=8&lines=16&light=16&drive=16&start=16&camera=4&face=6&pattern=4&letters=6&date=16",
+      "title": "Spoke · North Side · 103380584064054093977 — Playbill"
+    },
+    {
+      "href": "/playbill/pivot/dawn-bay/?ink=19&slant=1&paper=13&noise=11&lines=17&light=17&drive=17&start=17&camera=5&face=7&pattern=5&letters=7&date=17",
+      "title": "Pivot · Dawn Bay · 103535521718373053838 — Playbill"
+    },
+    {
+      "href": "/playbill/loop/dawn-park/?ink=6&slant=14&paper=2&noise=14&lines=18&light=18&drive=18&start=0&camera=6&face=8&pattern=6&letters=8&date=18",
+      "title": "Loop · Dawn Park · 41949946620241261699 — Playbill"
+    },
+    {
+      "href": "/playbill/quire/old-line/?ink=13&slant=7&paper=11&noise=17&lines=19&light=19&drive=19&start=1&camera=7&face=9&pattern=7&letters=9&date=19",
+      "title": "Quire · Old Line · 42104884274560221560 — Playbill"
+    },
+    {
+      "href": "/playbill/rally/star-gate/?ink=0&slant=0&paper=0&noise=0&lines=20&light=20&drive=20&start=2&camera=8&face=0&pattern=8&letters=0&date=20",
+      "title": "Rally · Star Gate · 41794222699090948821 — Playbill"
+    },
+    {
+      "href": "/playbill/forma/outer-town/?ink=7&slant=13&paper=9&noise=3&lines=21&light=21&drive=21&start=3&camera=9&face=1&pattern=9&letters=1&date=21",
+      "title": "Forma · Outer Town · 41972379364993908682 — Playbill"
+    },
+    {
+      "href": "/playbill/spoke/deep-house/?ink=14&slant=6&paper=18&noise=6&lines=22&light=22&drive=22&start=4&camera=10&face=2&pattern=10&letters=2&date=22",
+      "title": "Spoke · Deep House · 42127317019312868543 — Playbill"
+    },
+    {
+      "href": "/playbill/pivot/red-way/?ink=1&slant=19&paper=7&noise=9&lines=23&light=23&drive=23&start=5&camera=11&face=3&pattern=11&letters=3&date=23",
+      "title": "Pivot · Red Way · 41839932502956628404 — Playbill"
+    },
+    {
+      "href": "/playbill/loop/red-hill/?ink=8&slant=12&paper=16&noise=12&lines=24&light=24&drive=24&start=6&camera=0&face=4&pattern=0&letters=4&date=24",
+      "title": "Loop · Red Hill · 93541075873754717065 — Playbill"
+    },
+    {
+      "href": "/playbill/quire/south-side/?ink=15&slant=5&paper=5&noise=15&lines=25&light=25&drive=25&start=7&camera=1&face=5&pattern=1&letters=5&date=25",
+      "title": "Quire · South Side · 93694852577494476926 — Playbill"
+    },
+    {
+      "href": "/playbill/rally/moon-bay/?ink=2&slant=18&paper=14&noise=18&lines=26&light=26&drive=26&start=8&camera=2&face=6&pattern=2&letters=6&date=26",
+      "title": "Rally · Moon Bay · 93408629011717436787 — Playbill"
+    },
+    {
+      "href": "/playbill/forma/high-park/?ink=9&slant=11&paper=3&noise=1&lines=27&light=27&drive=27&start=9&camera=3&face=7&pattern=3&letters=7&date=27",
+      "title": "Forma · High Park · 93562347667928236648 — Playbill"
+    },
+    {
+      "href": "/playbill/spoke/east-line/?ink=16&slant=4&paper=12&noise=4&lines=28&light=28&drive=28&start=10&camera=4&face=8&pattern=4&letters=8&date=28",
+      "title": "Spoke · East Line · 93717285322247196509 — Playbill"
+    },
+    {
+      "href": "/playbill/pivot/inner-gate/?ink=3&slant=17&paper=1&noise=7&lines=29&light=29&drive=29&start=11&camera=5&face=9&pattern=5&letters=9&date=29",
+      "title": "Pivot · Inner Gate · 93429900805890956370 — Playbill"
+    },
+    {
+      "href": "/playbill/loop/inner-town/?ink=10&slant=10&paper=10&noise=10&lines=30&light=30&drive=30&start=12&camera=6&face=0&pattern=6&letters=0&date=30",
+      "title": "Loop · Inner Town · 36930450195249843631 — Playbill"
+    },
+    {
+      "href": "/playbill/quire/city-house/?ink=17&slant=3&paper=19&noise=13&lines=31&light=31&drive=31&start=13&camera=7&face=1&pattern=7&letters=1&date=31",
+      "title": "Quire · City House · 37085387849568803492 — Playbill"
+    },
+    {
+      "href": "/playbill/rally/blue-way/?ink=4&slant=16&paper=8&noise=16&lines=0&light=32&drive=32&start=14&camera=8&face=2&pattern=8&letters=2&date=32",
+      "title": "Rally · Blue Way · 36798000430836115353 — Playbill"
+    },
+    {
+      "href": "/playbill/forma/field-point/?ink=11&slant=9&paper=17&noise=19&lines=1&light=33&drive=33&start=15&camera=9&face=3&pattern=9&letters=3&date=33",
+      "title": "Forma · Field Point · 36952938085155075214 — Playbill"
+    },
+    {
+      "href": "/playbill/spoke/day-hill/?ink=18&slant=2&paper=6&noise=2&lines=2&light=34&drive=34&start=16&camera=10&face=4&pattern=10&letters=4&date=34",
+      "title": "Spoke · Day Hill · 37106656741365875075 — Playbill"
+    },
+    {
+      "href": "/playbill/pivot/low-side/?ink=5&slant=15&paper=15&noise=5&lines=3&light=35&drive=35&start=17&camera=11&face=5&pattern=11&letters=5&date=35",
+      "title": "Pivot · Low Side · 36820433175588834936 — Playbill"
+    },
+    {
+      "href": "/playbill/loop/low-park/?ink=12&slant=8&paper=4&noise=8&lines=4&light=36&drive=36&start=0&camera=0&face=6&pattern=0&letters=6&date=36",
+      "title": "Loop · Low Park · 83876613278992171597 — Playbill"
+    },
+    {
+      "href": "/playbill/quire/west-line/?ink=19&slant=1&paper=13&noise=11&lines=5&light=37&drive=37&start=1&camera=1&face=7&pattern=1&letters=7&date=37",
+      "title": "Quire · West Line · 84031550933311131458 — Playbill"
+    },
+    {
+      "href": "/playbill/rally/night-gate/?ink=6&slant=14&paper=2&noise=14&lines=6&light=38&drive=38&start=2&camera=2&face=8&pattern=2&letters=8&date=38",
+      "title": "Rally · Night Gate · 83744166416954891319 — Playbill"
+    },
+    {
+      "href": "/playbill/forma/new-town/?ink=13&slant=7&paper=11&noise=17&lines=7&light=39&drive=39&start=3&camera=3&face=9&pattern=3&letters=9&date=39",
+      "title": "Forma · New Town · 83899104071273851180 — Playbill"
+    },
+    {
+      "href": "/playbill/spoke/sun-house/?ink=0&slant=0&paper=0&noise=0&lines=8&light=40&drive=40&start=4&camera=4&face=0&pattern=4&letters=0&date=40",
+      "title": "Spoke · Sun House · 83588442495804578441 — Playbill"
+    },
+    {
+      "href": "/playbill/pivot/open-way/?ink=7&slant=13&paper=9&noise=3&lines=9&light=41&drive=41&start=5&camera=5&face=1&pattern=5&letters=1&date=41",
+      "title": "Pivot · Open Way · 83766599161707538302 — Playbill"
+    },
+    {
+      "href": "/playbill/loop/open-point/?ink=14&slant=6&paper=18&noise=6&lines=10&light=42&drive=42&start=6&camera=6&face=2&pattern=6&letters=2&date=42",
+      "title": "Loop · Open Point · 27267148551066498163 — Playbill"
+    },
+    {
+      "href": "/playbill/quire/wild-hill/?ink=1&slant=19&paper=7&noise=9&lines=11&light=43&drive=43&start=7&camera=7&face=3&pattern=7&letters=3&date=43",
+      "title": "Quire · Wild Hill · 26979764034710258024 — Playbill"
+    },
+    {
+      "href": "/playbill/rally/half-side/?ink=8&slant=12&paper=16&noise=12&lines=12&light=44&drive=44&start=8&camera=8&face=4&pattern=8&letters=4&date=44",
+      "title": "Rally · Half Side · 27134701689029217885 — Playbill"
+    },
+    {
+      "href": "/playbill/forma/north-bay/?ink=15&slant=5&paper=5&noise=15&lines=13&light=45&drive=45&start=9&camera=9&face=5&pattern=9&letters=5&date=45",
+      "title": "Forma · North Bay · 27288478392768977746 — Playbill"
+    },
+    {
+      "href": "/playbill/spoke/dawn-park/?ink=2&slant=18&paper=14&noise=18&lines=14&light=46&drive=46&start=10&camera=10&face=6&pattern=10&letters=6&date=46",
+      "title": "Spoke · Dawn Park · 27002254826991937607 — Playbill"
+    },
+    {
+      "href": "/playbill/pivot/old-line/?ink=9&slant=11&paper=3&noise=1&lines=15&light=47&drive=47&start=11&camera=11&face=7&pattern=11&letters=7&date=47",
+      "title": "Pivot · Old Line · 27155973483202737468 — Playbill"
+    },
+    {
+      "href": "/playbill/loop/old-town/?ink=16&slant=4&paper=12&noise=4&lines=16&light=48&drive=48&start=12&camera=0&face=8&pattern=0&letters=8&date=48",
+      "title": "Loop · Old Town · 78857116854000826129 — Playbill"
+    },
+    {
+      "href": "/playbill/quire/star-house/?ink=3&slant=17&paper=1&noise=7&lines=17&light=49&drive=49&start=13&camera=1&face=9&pattern=1&letters=9&date=49",
+      "title": "Quire · Star House · 78569732337644585990 — Playbill"
+    },
+    {
+      "href": "/playbill/rally/outer-way/?ink=10&slant=10&paper=10&noise=10&lines=18&light=50&drive=50&start=14&camera=2&face=0&pattern=2&letters=0&date=50",
+      "title": "Rally · Outer Way · 78724669991963473251 — Playbill"
+    },
+    {
+      "href": "/playbill/forma/deep-point/?ink=17&slant=3&paper=19&noise=13&lines=19&light=51&drive=51&start=15&camera=3&face=1&pattern=3&letters=1&date=51",
+      "title": "Forma · Deep Point · 78879607646282433112 — Playbill"
+    },
+    {
+      "href": "/playbill/spoke/red-hill/?ink=4&slant=16&paper=8&noise=16&lines=20&light=52&drive=52&start=16&camera=4&face=2&pattern=4&letters=2&date=52",
+      "title": "Spoke · Red Hill · 78592223129926192973 — Playbill"
+    },
+    {
+      "href": "/playbill/pivot/south-side/?ink=11&slant=9&paper=17&noise=19&lines=21&light=53&drive=53&start=17&camera=5&face=3&pattern=5&letters=3&date=53",
+      "title": "Pivot · South Side · 78747160784245152834 — Playbill"
+    },
+    {
+      "href": "/playbill/loop/south-bay/?ink=18&slant=2&paper=6&noise=2&lines=22&light=0&drive=54&start=0&camera=6&face=4&pattern=6&letters=4&date=54",
+      "title": "Loop · South Bay · 17602688767981136695 — Playbill"
+    },
+    {
+      "href": "/playbill/quire/moon-park/?ink=5&slant=15&paper=15&noise=5&lines=23&light=1&drive=55&start=1&camera=7&face=5&pattern=7&letters=5&date=55",
+      "title": "Quire · Moon Park · 17316465202204096556 — Playbill"
+    },
+    {
+      "href": "/playbill/rally/high-line/?ink=12&slant=8&paper=4&noise=8&lines=24&light=2&drive=56&start=2&camera=8&face=6&pattern=8&letters=6&date=56",
+      "title": "Rally · High Line · 17470241905943856417 — Playbill"
+    },
+    {
+      "href": "/playbill/forma/east-gate/?ink=19&slant=1&paper=13&noise=11&lines=25&light=3&drive=57&start=3&camera=9&face=7&pattern=9&letters=7&date=57",
+      "title": "Forma · East Gate · 17625179560262816278 — Playbill"
+    },
+    {
+      "href": "/playbill/spoke/inner-town/?ink=6&slant=14&paper=2&noise=14&lines=26&light=4&drive=58&start=4&camera=10&face=8&pattern=10&letters=8&date=58",
+      "title": "Spoke · Inner Town · 17337795043906576139 — Playbill"
+    },
+    {
+      "href": "/playbill/pivot/city-house/?ink=13&slant=7&paper=11&noise=17&lines=27&light=5&drive=59&start=5&camera=11&face=9&pattern=11&letters=9&date=59",
+      "title": "Pivot · City House · 17492732698225536000 — Playbill"
+    },
+    {
+      "href": "/playbill/loop/city-point/?ink=0&slant=0&paper=0&noise=0&lines=28&light=6&drive=60&start=6&camera=0&face=0&pattern=0&letters=0&date=0",
+      "title": "Loop · City Point · 68728276839235392001 — Playbill"
+    },
+    {
+      "href": "/playbill/quire/blue-hill/?ink=7&slant=13&paper=9&noise=3&lines=29&light=7&drive=61&start=7&camera=1&face=1&pattern=1&letters=1&date=1",
+      "title": "Quire · Blue Hill · 68906433505138351862 — Playbill"
+    },
+    {
+      "href": "/playbill/rally/field-side/?ink=14&slant=6&paper=18&noise=6&lines=30&light=8&drive=62&start=8&camera=2&face=2&pattern=2&letters=2&date=2",
+      "title": "Rally · Field Side · 69061371159457311723 — Playbill"
+    },
+    {
+      "href": "/playbill/forma/day-bay/?ink=1&slant=19&paper=7&noise=9&lines=31&light=9&drive=63&start=9&camera=3&face=3&pattern=3&letters=3&date=3",
+      "title": "Forma · Day Bay · 68773986643101071584 — Playbill"
+    },
+    {
+      "href": "/playbill/spoke/low-park/?ink=8&slant=12&paper=16&noise=12&lines=0&light=10&drive=64&start=10&camera=4&face=4&pattern=4&letters=4&date=4",
+      "title": "Spoke · Low Park · 68928921395043583445 — Playbill"
+    },
+    {
+      "href": "/playbill/pivot/west-line/?ink=15&slant=5&paper=5&noise=15&lines=1&light=11&drive=65&start=11&camera=5&face=5&pattern=5&letters=5&date=5",
+      "title": "Pivot · West Line · 69082698098783343306 — Playbill"
+    },
+    {
+      "href": "/playbill/loop/west-gate/?ink=2&slant=18&paper=14&noise=18&lines=2&light=12&drive=66&start=12&camera=6&face=6&pattern=6&letters=6&date=6",
+      "title": "Loop · West Gate · 7498283951246303167 — Playbill"
+    },
+    {
+      "href": "/playbill/quire/night-town/?ink=9&slant=11&paper=3&noise=1&lines=3&light=13&drive=67&start=13&camera=7&face=7&pattern=7&letters=7&date=7",
+      "title": "Quire · Night Town · 7652002607457103028 — Playbill"
+    },
+    {
+      "href": "/playbill/rally/new-house/?ink=16&slant=4&paper=12&noise=4&lines=4&light=14&drive=68&start=14&camera=8&face=8&pattern=8&letters=8&date=8",
+      "title": "Rally · New House · 7806940261776062889 — Playbill"
+    },
+    {
+      "href": "/playbill/forma/sun-way/?ink=3&slant=17&paper=1&noise=7&lines=5&light=15&drive=69&start=15&camera=9&face=9&pattern=9&letters=9&date=9",
+      "title": "Forma · Sun Way · 7519555745419822750 — Playbill"
+    },
+    {
+      "href": "/playbill/spoke/open-point/?ink=10&slant=10&paper=10&noise=10&lines=6&light=16&drive=70&start=16&camera=10&face=0&pattern=10&letters=0&date=10",
+      "title": "Spoke · Open Point · 7674493399738710011 — Playbill"
+    },
+    {
+      "href": "/playbill/pivot/wild-hill/?ink=17&slant=3&paper=19&noise=13&lines=7&light=17&drive=71&start=17&camera=11&face=1&pattern=11&letters=1&date=11",
+      "title": "Pivot · Wild Hill · 7829431054057669872 — Playbill"
+    },
+    {
+      "href": "/playbill/loop/wild-bay/?ink=4&slant=16&paper=8&noise=16&lines=8&light=18&drive=72&start=0&camera=0&face=2&pattern=0&letters=2&date=12",
+      "title": "Loop · Wild Bay · 59088252254165006533 — Playbill"
+    },
+    {
+      "href": "/playbill/quire/half-park/?ink=11&slant=9&paper=17&noise=19&lines=9&light=19&drive=73&start=1&camera=1&face=3&pattern=1&letters=3&date=13",
+      "title": "Quire · Half Park · 59243189908483966394 — Playbill"
+    },
+    {
+      "href": "/playbill/rally/north-line/?ink=18&slant=2&paper=6&noise=2&lines=10&light=20&drive=74&start=2&camera=2&face=4&pattern=2&letters=4&date=14",
+      "title": "Rally · North Line · 59396908564694766255 — Playbill"
+    },
+    {
+      "href": "/playbill/forma/dawn-gate/?ink=5&slant=15&paper=15&noise=5&lines=11&light=21&drive=75&start=3&camera=3&face=5&pattern=3&letters=5&date=15",
+      "title": "Forma · Dawn Gate · 59110684998917726116 — Playbill"
+    },
+    {
+      "href": "/playbill/spoke/old-town/?ink=12&slant=8&paper=4&noise=8&lines=12&light=22&drive=76&start=4&camera=4&face=6&pattern=4&letters=6&date=16",
+      "title": "Spoke · Old Town · 59264461702657485977 — Playbill"
+    },
+    {
+      "href": "/playbill/pivot/star-house/?ink=19&slant=1&paper=13&noise=11&lines=13&light=23&drive=77&start=5&camera=5&face=7&pattern=5&letters=7&date=17",
+      "title": "Pivot · Star House · 59419399356976445838 — Playbill"
+    },
+    {
+      "href": "/playbill/loop/star-point/?ink=6&slant=14&paper=2&noise=14&lines=14&light=24&drive=78&start=6&camera=6&face=8&pattern=6&letters=8&date=18",
+      "title": "Loop · Star Point · 110678220557100205699 — Playbill"
+    },
+    {
+      "href": "/playbill/quire/outer-hill/?ink=13&slant=7&paper=11&noise=17&lines=15&light=25&drive=79&start=7&camera=7&face=9&pattern=7&letters=9&date=19",
+      "title": "Quire · Outer Hill · 110833158211419165560 — Playbill"
+    },
+    {
+      "href": "/playbill/rally/deep-side/?ink=0&slant=0&paper=0&noise=0&lines=16&light=26&drive=80&start=8&camera=8&face=0&pattern=8&letters=0&date=20",
+      "title": "Rally · Deep Side · 110522496635949892821 — Playbill"
+    },
+    {
+      "href": "/playbill/forma/red-bay/?ink=7&slant=13&paper=9&noise=3&lines=17&light=27&drive=81&start=9&camera=9&face=1&pattern=9&letters=1&date=21",
+      "title": "Forma · Red Bay · 110700653301852852682 — Playbill"
+    },
+    {
+      "href": "/playbill/spoke/south-park/?ink=14&slant=6&paper=18&noise=6&lines=18&light=28&drive=82&start=10&camera=10&face=2&pattern=10&letters=2&date=22",
+      "title": "Spoke · South Park · 110855590956171812543 — Playbill"
+    },
+    {
+      "href": "/playbill/pivot/moon-line/?ink=1&slant=19&paper=7&noise=9&lines=19&light=29&drive=83&start=11&camera=11&face=3&pattern=11&letters=3&date=23",
+      "title": "Pivot · Moon Line · 110568206439815572404 — Playbill"
+    },
+    {
+      "href": "/playbill/loop/moon-gate/?ink=8&slant=12&paper=16&noise=12&lines=20&light=30&drive=84&start=12&camera=0&face=4&pattern=0&letters=4&date=24",
+      "title": "Loop · Moon Gate · 49424953512373661065 — Playbill"
+    },
+    {
+      "href": "/playbill/quire/high-town/?ink=15&slant=5&paper=5&noise=15&lines=21&light=31&drive=85&start=13&camera=1&face=5&pattern=1&letters=5&date=25",
+      "title": "Quire · High Town · 49578730216113420926 — Playbill"
+    },
+    {
+      "href": "/playbill/rally/east-house/?ink=2&slant=18&paper=14&noise=18&lines=22&light=32&drive=86&start=14&camera=2&face=6&pattern=2&letters=6&date=26",
+      "title": "Rally · East House · 49292506650336380787 — Playbill"
+    },
+    {
+      "href": "/playbill/forma/inner-way/?ink=9&slant=11&paper=3&noise=1&lines=23&light=33&drive=87&start=15&camera=3&face=7&pattern=3&letters=7&date=27",
+      "title": "Forma · Inner Way · 49446225306547180648 — Playbill"
+    },
+    {
+      "href": "/playbill/spoke/city-point/?ink=16&slant=4&paper=12&noise=4&lines=24&light=34&drive=88&start=16&camera=4&face=8&pattern=4&letters=8&date=28",
+      "title": "Spoke · City Point · 49601162960866140509 — Playbill"
+    },
+    {
+      "href": "/playbill/pivot/blue-hill/?ink=3&slant=17&paper=1&noise=7&lines=25&light=35&drive=89&start=17&camera=5&face=9&pattern=5&letters=9&date=29",
+      "title": "Pivot · Blue Hill · 49313778444509900370 — Playbill"
+    },
+    {
+      "href": "/playbill/loop/blue-bay/?ink=10&slant=10&paper=10&noise=10&lines=26&light=36&drive=90&start=0&camera=6&face=0&pattern=6&letters=0&date=30",
+      "title": "Loop · Blue Bay · 101014921815293235631 — Playbill"
+    },
+    {
+      "href": "/playbill/quire/field-park/?ink=17&slant=3&paper=19&noise=13&lines=27&light=37&drive=91&start=1&camera=7&face=1&pattern=7&letters=1&date=31",
+      "title": "Quire · Field Park · 101169859469612195492 — Playbill"
+    },
+    {
+      "href": "/playbill/rally/day-line/?ink=4&slant=16&paper=8&noise=16&lines=28&light=38&drive=92&start=2&camera=8&face=2&pattern=8&letters=2&date=32",
+      "title": "Rally · Day Line · 100882474953255955353 — Playbill"
+    },
+    {
+      "href": "/playbill/forma/low-gate/?ink=11&slant=9&paper=17&noise=19&lines=29&light=39&drive=93&start=3&camera=9&face=3&pattern=9&letters=3&date=33",
+      "title": "Forma · Low Gate · 101037412607574915214 — Playbill"
+    },
+    {
+      "href": "/playbill/spoke/west-town/?ink=18&slant=2&paper=6&noise=2&lines=30&light=40&drive=94&start=4&camera=10&face=4&pattern=10&letters=4&date=34",
+      "title": "Spoke · West Town · 101191131263785715075 — Playbill"
+    },
+    {
+      "href": "/playbill/pivot/night-house/?ink=5&slant=15&paper=15&noise=5&lines=31&light=41&drive=95&start=5&camera=11&face=5&pattern=11&letters=5&date=35",
+      "title": "Pivot · Night House · 100904907698008674936 — Playbill"
+    },
+    {
+      "href": "/playbill/loop/night-way/?ink=12&slant=8&paper=4&noise=8&lines=0&light=42&drive=96&start=6&camera=0&face=6&pattern=0&letters=6&date=36",
+      "title": "Loop · Night Way · 39760490917611115597 — Playbill"
+    },
+    {
+      "href": "/playbill/quire/new-point/?ink=19&slant=1&paper=13&noise=11&lines=1&light=43&drive=97&start=7&camera=1&face=7&pattern=1&letters=7&date=37",
+      "title": "Quire · New Point · 39915428571930075458 — Playbill"
+    },
+    {
+      "href": "/playbill/rally/sun-hill/?ink=6&slant=14&paper=2&noise=14&lines=2&light=44&drive=98&start=8&camera=2&face=8&pattern=2&letters=8&date=38",
+      "title": "Rally · Sun Hill · 39628044055573835319 — Playbill"
+    },
+    {
+      "href": "/playbill/forma/open-side/?ink=13&slant=7&paper=11&noise=17&lines=3&light=45&drive=99&start=9&camera=3&face=9&pattern=3&letters=9&date=39",
+      "title": "Forma · Open Side · 39782981709892795180 — Playbill"
+    },
+    {
+      "href": "/playbill/spoke/wild-bay/?ink=0&slant=0&paper=0&noise=0&lines=4&light=46&drive=100&start=10&camera=4&face=0&pattern=4&letters=0&date=40",
+      "title": "Spoke · Wild Bay · 39472320134423522441 — Playbill"
+    },
+    {
+      "href": "/playbill/pivot/half-park/?ink=7&slant=13&paper=9&noise=3&lines=5&light=47&drive=101&start=11&camera=5&face=1&pattern=5&letters=1&date=41",
+      "title": "Pivot · Half Park · 39650476800326482302 — Playbill"
+    },
+    {
+      "href": "/playbill/loop/half-gate/?ink=14&slant=6&paper=18&noise=6&lines=6&light=48&drive=102&start=12&camera=6&face=2&pattern=6&letters=2&date=42",
+      "title": "Loop · Half Gate · 91351620171125442163 — Playbill"
+    },
+    {
+      "href": "/playbill/quire/north-town/?ink=1&slant=19&paper=7&noise=9&lines=7&light=49&drive=103&start=13&camera=7&face=3&pattern=7&letters=3&date=43",
+      "title": "Quire · North Town · 91064235654769202024 — Playbill"
+    },
+    {
+      "href": "/playbill/rally/dawn-house/?ink=8&slant=12&paper=16&noise=12&lines=8&light=50&drive=104&start=14&camera=8&face=4&pattern=8&letters=4&date=44",
+      "title": "Rally · Dawn House · 91219173309088161885 — Playbill"
+    },
+    {
+      "href": "/playbill/forma/old-way/?ink=15&slant=5&paper=5&noise=15&lines=9&light=51&drive=105&start=15&camera=9&face=5&pattern=9&letters=5&date=45",
+      "title": "Forma · Old Way · 91372950012827921746 — Playbill"
+    },
+    {
+      "href": "/playbill/spoke/star-point/?ink=2&slant=18&paper=14&noise=18&lines=10&light=52&drive=106&start=16&camera=10&face=6&pattern=10&letters=6&date=46",
+      "title": "Spoke · Star Point · 91086726447050881607 — Playbill"
+    },
+    {
+      "href": "/playbill/pivot/outer-hill/?ink=9&slant=11&paper=3&noise=1&lines=11&light=53&drive=107&start=17&camera=11&face=7&pattern=11&letters=7&date=47",
+      "title": "Pivot · Outer Hill · 91240445103261681468 — Playbill"
+    },
+    {
+      "href": "/playbill/loop/outer-side/?ink=16&slant=4&paper=12&noise=4&lines=12&light=0&drive=0&start=0&camera=0&face=8&pattern=0&letters=8&date=48",
+      "title": "Loop · Outer Side · 30097192083425338129 — Playbill"
+    },
+    {
+      "href": "/playbill/quire/deep-bay/?ink=3&slant=17&paper=1&noise=7&lines=13&light=1&drive=1&start=1&camera=1&face=9&pattern=1&letters=9&date=49",
+      "title": "Quire · Deep Bay · 29809807567069097990 — Playbill"
+    },
+    {
+      "href": "/playbill/rally/red-park/?ink=10&slant=10&paper=10&noise=10&lines=14&light=2&drive=2&start=2&camera=2&face=0&pattern=2&letters=0&date=50",
+      "title": "Rally · Red Park · 29964745221387985251 — Playbill"
+    },
+    {
+      "href": "/playbill/forma/south-line/?ink=17&slant=3&paper=19&noise=13&lines=15&light=3&drive=3&start=3&camera=3&face=1&pattern=3&letters=1&date=51",
+      "title": "Forma · South Line · 30119682875706945112 — Playbill"
+    },
+    {
+      "href": "/playbill/spoke/moon-gate/?ink=4&slant=16&paper=8&noise=16&lines=16&light=4&drive=4&start=4&camera=4&face=2&pattern=4&letters=2&date=52",
+      "title": "Spoke · Moon Gate · 29832298359350704973 — Playbill"
+    },
+    {
+      "href": "/playbill/pivot/high-town/?ink=11&slant=9&paper=17&noise=19&lines=17&light=5&drive=5&start=5&camera=5&face=3&pattern=5&letters=3&date=53",
+      "title": "Pivot · High Town · 29987236013669664834 — Playbill"
+    },
+    {
+      "href": "/playbill/loop/high-way/?ink=18&slant=2&paper=6&noise=2&lines=18&light=6&drive=6&start=6&camera=6&face=4&pattern=6&letters=4&date=54",
+      "title": "Loop · High Way · 81687160386360464695 — Playbill"
+    },
+    {
+      "href": "/playbill/quire/east-point/?ink=5&slant=15&paper=15&noise=5&lines=19&light=7&drive=7&start=7&camera=7&face=5&pattern=7&letters=5&date=55",
+      "title": "Quire · East Point · 81400936820583424556 — Playbill"
+    },
+    {
+      "href": "/playbill/rally/inner-hill/?ink=12&slant=8&paper=4&noise=8&lines=20&light=8&drive=8&start=8&camera=8&face=6&pattern=8&letters=6&date=56",
+      "title": "Rally · Inner Hill · 81554713524323184417 — Playbill"
+    },
+    {
+      "href": "/playbill/forma/city-side/?ink=19&slant=1&paper=13&noise=11&lines=21&light=9&drive=9&start=9&camera=9&face=7&pattern=9&letters=7&date=57",
+      "title": "Forma · City Side · 81709651178642144278 — Playbill"
+    },
+    {
+      "href": "/playbill/spoke/blue-bay/?ink=6&slant=14&paper=2&noise=14&lines=22&light=10&drive=10&start=10&camera=10&face=8&pattern=10&letters=8&date=58",
+      "title": "Spoke · Blue Bay · 81422266662285904139 — Playbill"
+    },
+    {
+      "href": "/playbill/pivot/field-park/?ink=13&slant=7&paper=11&noise=17&lines=23&light=11&drive=11&start=11&camera=11&face=9&pattern=11&letters=9&date=59",
+      "title": "Pivot · Field Park · 81577204316604864000 — Playbill"
+    }
+  ],
+  "link": "http://127.0.0.1:4480/playbill/lab/?m=64195923227443199999999&c=42797282151628799999&chapter=0&seed=0&time=0.4600&p=0.416",
+  "motion": [
+    {
+      "touch": false,
+      "elapsed": [1917, 1917]
+    },
+    {
+      "touch": true,
+      "elapsed": [2341, 2350]
+    }
+  ],
+  "errors": []
+}

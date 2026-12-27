@@ -1,0 +1,1351 @@
+{
+  "method": "For every page, vary pattern and lettering over the gallery settings. Round-trip each edition and verify every section URL and sequence key. Hash UTF-8 rows of URL, sequence key, motion ID and next cut ID separated by tabs with LF, in catalog, pattern and lettering order. The last cut is empty. These are address checks.",
+  "editions": 172800,
+  "rows": 5529600,
+  "groups": [
+    {
+      "key": "loop",
+      "section": 1,
+      "label": "Opening",
+      "rows": 28800,
+      "sha256": "58a843369f0a368561151ec6a0d0329b8edf9ad60d8d974bd2be2b6bb8a3958b"
+    },
+    {
+      "key": "loop",
+      "section": 2,
+      "label": "Manifesto",
+      "rows": 28800,
+      "sha256": "d92435e3792108645079088a6a8c4c4361876c91c3f36219f3010806c194a43b"
+    },
+    {
+      "key": "loop",
+      "section": 3,
+      "label": "Host city",
+      "rows": 28800,
+      "sha256": "72b46f15efb994d6010a60347cc4933a136867c67e40565911b74a1441ff807a"
+    },
+    {
+      "key": "loop",
+      "section": 4,
+      "label": "Venue",
+      "rows": 28800,
+      "sha256": "339eb225590217f13fc3b9e3f4754e10fe93d504984a91eac4a858eaae43559b"
+    },
+    {
+      "key": "loop",
+      "section": 5,
+      "label": "Dates",
+      "rows": 28800,
+      "sha256": "a262fade27af3a641f100de8ec8ee714b48df40e06107d48f9dee177fcdaa751"
+    },
+    {
+      "key": "loop",
+      "section": 6,
+      "label": "Programme",
+      "rows": 28800,
+      "sha256": "08adb224600e4ed5643a585a7be0bca69b94bdbfb6e010e6eaf4076118ee1e0d"
+    },
+    {
+      "key": "loop",
+      "section": 7,
+      "label": "Soundcheck",
+      "rows": 28800,
+      "sha256": "30ff478e567aaab9a1e8efa32b227bec7c7a9230813fbe07027a6d5581f23b9c"
+    },
+    {
+      "key": "loop",
+      "section": 8,
+      "label": "Headliner",
+      "rows": 28800,
+      "sha256": "608a18bbcce146d6e56252ba93de3686ffa518ffbb578bcbc892e0331d56a80e"
+    },
+    {
+      "key": "loop",
+      "section": 9,
+      "label": "Jam session",
+      "rows": 28800,
+      "sha256": "7692338dd4331ddedda9427001e82b71a78055803e1593df81b8d04a008c5762"
+    },
+    {
+      "key": "loop",
+      "section": 10,
+      "label": "Guest list",
+      "rows": 28800,
+      "sha256": "eba4e7bd32465497f9ddaa6ccb43cee03a6f5361ed55a5a49c87cf150e1080e0"
+    },
+    {
+      "key": "loop",
+      "section": 11,
+      "label": "Spotlight",
+      "rows": 28800,
+      "sha256": "3f9b304066b61c9de70a79b18a82aebd639c3ba25273b046ab3c4641d6065f4e"
+    },
+    {
+      "key": "loop",
+      "section": 12,
+      "label": "Behind the scenes",
+      "rows": 28800,
+      "sha256": "91918698a928c528664d6498ab50e829e7f035c7229df6519dfd97260da5d454"
+    },
+    {
+      "key": "loop",
+      "section": 13,
+      "label": "Session choice",
+      "rows": 28800,
+      "sha256": "500e7492ac5f3bf1d0c9f2b8036d94a301fe5f9fce11d445fed8f2da33b27ec2"
+    },
+    {
+      "key": "loop",
+      "section": 14,
+      "label": "Schedule",
+      "rows": 28800,
+      "sha256": "1d089ab97f334f6a7bf6e5b3067f2c3fa3dca5e2ae9e673c758fbad7fb211c16"
+    },
+    {
+      "key": "loop",
+      "section": 15,
+      "label": "Party size",
+      "rows": 28800,
+      "sha256": "09649c32c4723d404a3c2fd3bd3261673afaeb83565c5464fff959b36960dcc0"
+    },
+    {
+      "key": "loop",
+      "section": 16,
+      "label": "Pass type",
+      "rows": 28800,
+      "sha256": "95a9abe3a2ff0972ae64d6e2e3cce352448bbe4a4c5203070a1b0c03ff5d202b"
+    },
+    {
+      "key": "loop",
+      "section": 17,
+      "label": "Estimate",
+      "rows": 28800,
+      "sha256": "92f08a6f092d0f9c36cc2e71aab7db147622a86c8425e9aec54f92dedc214196"
+    },
+    {
+      "key": "loop",
+      "section": 18,
+      "label": "Name",
+      "rows": 28800,
+      "sha256": "7c4c711ac825df3c062bd7f76138ba3469320239011972034a91fe17757a7c41"
+    },
+    {
+      "key": "loop",
+      "section": 19,
+      "label": "Colourway",
+      "rows": 28800,
+      "sha256": "4439680a05bdbf1f0ce9d1bbe1cd7791f7ab516998bfa075e30f55c23fd433e7"
+    },
+    {
+      "key": "loop",
+      "section": 20,
+      "label": "Type treatment",
+      "rows": 28800,
+      "sha256": "2160a4e9308ba301aa86fe302891d211251a84af51b404b3ef2f3c2b8dabcc03"
+    },
+    {
+      "key": "loop",
+      "section": 21,
+      "label": "Print settings",
+      "rows": 28800,
+      "sha256": "6e6b0c8a5c77fb49ba0edffcdf868efbf1b2dc06aa270b1e169af6fd132209b4"
+    },
+    {
+      "key": "loop",
+      "section": 22,
+      "label": "Pace",
+      "rows": 28800,
+      "sha256": "1878a09ac049bf1991e84e4c44f35ca16733fb0e490755ffe56809d6f7e157a1"
+    },
+    {
+      "key": "loop",
+      "section": 23,
+      "label": "Frame",
+      "rows": 28800,
+      "sha256": "ae1941df4a2422673dd4ccc206a8b4e61acabd3e80a4d201d72301bbe078812c"
+    },
+    {
+      "key": "loop",
+      "section": 24,
+      "label": "Poster",
+      "rows": 28800,
+      "sha256": "f49677ba80369fe323f31b789efb8909a52ea2ef3056e5adbd6978d63f7cb630"
+    },
+    {
+      "key": "loop",
+      "section": 25,
+      "label": "Pass",
+      "rows": 28800,
+      "sha256": "efeec24848d3e1eb545ef1ae8b14e1824a52039e5c24145d67f92501d8f34909"
+    },
+    {
+      "key": "loop",
+      "section": 26,
+      "label": "Save plan",
+      "rows": 28800,
+      "sha256": "92e98dc5e66f7827343e900470d8a403e210f58d3eb217e17bfb9ac0f1e87669"
+    },
+    {
+      "key": "loop",
+      "section": 27,
+      "label": "Section links",
+      "rows": 28800,
+      "sha256": "54a0a5147c2283c62b7bc6b50964938c3aa41177a9f938cb53a8d26f51b04a74"
+    },
+    {
+      "key": "loop",
+      "section": 28,
+      "label": "Motion lab",
+      "rows": 28800,
+      "sha256": "1c75d67c46bd604e76cede1323bed0cf025bb04d5b6f196dfebbd4a03914dd95"
+    },
+    {
+      "key": "loop",
+      "section": 29,
+      "label": "Next stop",
+      "rows": 28800,
+      "sha256": "0f5ad27fbd9b574957266c7aacc995a67ece401aeb811ecae6fa464098ca324d"
+    },
+    {
+      "key": "loop",
+      "section": 30,
+      "label": "Next event",
+      "rows": 28800,
+      "sha256": "0f990995d5e719b80a054978b9b1e741105d86f60772ec66a5c92716600be011"
+    },
+    {
+      "key": "loop",
+      "section": 31,
+      "label": "Directory",
+      "rows": 28800,
+      "sha256": "99c9f2de349c9a29fa1507bc6618a22501de9766cf42623831a15c78ae3bf94d"
+    },
+    {
+      "key": "loop",
+      "section": 32,
+      "label": "Credits",
+      "rows": 28800,
+      "sha256": "82efb2094c79ec5b2d47c3e26eaa189ef8704c125b42d3ea691a56cbdb55e0ca"
+    },
+    {
+      "key": "quire",
+      "section": 1,
+      "label": "Opening",
+      "rows": 28800,
+      "sha256": "4b758abd1a9c2c3e08b60bbfc3ee33eebe5c059dffa62083470cce50a5ec6b71"
+    },
+    {
+      "key": "quire",
+      "section": 2,
+      "label": "Manifesto",
+      "rows": 28800,
+      "sha256": "6114e51f9d2975358a25faf910b15690e6dfb43b73ce994b7ff8f7ff0817f22d"
+    },
+    {
+      "key": "quire",
+      "section": 3,
+      "label": "Host city",
+      "rows": 28800,
+      "sha256": "566f01ceef158e4af36cc6f2a3d9e96511c63dfff49d11bbcf7a29ed823ed495"
+    },
+    {
+      "key": "quire",
+      "section": 4,
+      "label": "Venue",
+      "rows": 28800,
+      "sha256": "0977b7cf2a6c6a6e30a125814444f9dbdb02352795c52f6dc58c674f1a3f6c1d"
+    },
+    {
+      "key": "quire",
+      "section": 5,
+      "label": "Dates",
+      "rows": 28800,
+      "sha256": "4fd22ba51a628f69864be520be72e41eca95d84646f0a4c591b1df6278d3bb04"
+    },
+    {
+      "key": "quire",
+      "section": 6,
+      "label": "Programme",
+      "rows": 28800,
+      "sha256": "748d5361991bb89c0a36715655e1b9b1f171d820092a7976eba568358180401a"
+    },
+    {
+      "key": "quire",
+      "section": 7,
+      "label": "Reading room",
+      "rows": 28800,
+      "sha256": "d70a14fb16cf40c3689f8538889165870c74d4df4f4164555963d54885f0c268"
+    },
+    {
+      "key": "quire",
+      "section": 8,
+      "label": "Book launch",
+      "rows": 28800,
+      "sha256": "4e14dc9a8c0386257863f502631400d43b380a7ff7e40b0aaabead50add22099"
+    },
+    {
+      "key": "quire",
+      "section": 9,
+      "label": "Print workshop",
+      "rows": 28800,
+      "sha256": "217d1888ecb2084107f26e9ba6ab234b2cbe599cfa78b126037ea38e23014fab"
+    },
+    {
+      "key": "quire",
+      "section": 10,
+      "label": "Guest list",
+      "rows": 28800,
+      "sha256": "dbc1180eb4f2f5aec0dbb80eb00cf6e7f632ace6296990d3a556f494e93d5388"
+    },
+    {
+      "key": "quire",
+      "section": 11,
+      "label": "Spotlight",
+      "rows": 28800,
+      "sha256": "8068e6f13684971443afc28d5c1b2fae39f8bac94e57f8420521eb2978acaae1"
+    },
+    {
+      "key": "quire",
+      "section": 12,
+      "label": "Behind the scenes",
+      "rows": 28800,
+      "sha256": "c9af3db71f13299ae934ea5fc6bf8aaa1daeecb89ce80161c9870fd29a838ad0"
+    },
+    {
+      "key": "quire",
+      "section": 13,
+      "label": "Session choice",
+      "rows": 28800,
+      "sha256": "db9beef293195a030e27f75a22a5383db785639122486674dfedd13d5b05e285"
+    },
+    {
+      "key": "quire",
+      "section": 14,
+      "label": "Schedule",
+      "rows": 28800,
+      "sha256": "43435fdc275972c9cd6298266a28392d529fd2656255f9237752c13023ae587c"
+    },
+    {
+      "key": "quire",
+      "section": 15,
+      "label": "Party size",
+      "rows": 28800,
+      "sha256": "3504fcb409de67951c6e5da11c7b2deac4d3c0fca6fce600512cbfde3ec1c93f"
+    },
+    {
+      "key": "quire",
+      "section": 16,
+      "label": "Pass type",
+      "rows": 28800,
+      "sha256": "9aad85ff5bfc9c2c5561fce87c9ee3d8c6749047e33469cc52ef8db07678ef24"
+    },
+    {
+      "key": "quire",
+      "section": 17,
+      "label": "Estimate",
+      "rows": 28800,
+      "sha256": "f4d39d3f83d907b211a560b7cd28505c71eec6374816caaefbe7c903b37f7205"
+    },
+    {
+      "key": "quire",
+      "section": 18,
+      "label": "Name",
+      "rows": 28800,
+      "sha256": "7e7f03b9a16731e6b26891787a3cf4cc615deaa92275e56db7d21648e6089105"
+    },
+    {
+      "key": "quire",
+      "section": 19,
+      "label": "Colourway",
+      "rows": 28800,
+      "sha256": "4f2424cb8e7408313cbba9cdb4433ea4d22c33920e70ff687b7550470b386f4e"
+    },
+    {
+      "key": "quire",
+      "section": 20,
+      "label": "Type treatment",
+      "rows": 28800,
+      "sha256": "9f08b556351463465b727621a283712574cb8a70a3a8592e4c677fe48277266a"
+    },
+    {
+      "key": "quire",
+      "section": 21,
+      "label": "Print settings",
+      "rows": 28800,
+      "sha256": "80774b62a20562ede64beba91afdac27cc7155216117f3386809e7bba1a3bfc8"
+    },
+    {
+      "key": "quire",
+      "section": 22,
+      "label": "Pace",
+      "rows": 28800,
+      "sha256": "b380eea904c427a05b4a3dea0365d8a1f76905daa58f125cbfe33e64ce7a48f0"
+    },
+    {
+      "key": "quire",
+      "section": 23,
+      "label": "Frame",
+      "rows": 28800,
+      "sha256": "73e2a4e6fcd436c468b1b3a3d5b035191d6f088bb05cf8d4252a7cc75caaff57"
+    },
+    {
+      "key": "quire",
+      "section": 24,
+      "label": "Poster",
+      "rows": 28800,
+      "sha256": "1e55302e15eb15ceb9a514f999e53797b3c5ef2a35d3e0ef79ac95d69f2a3e27"
+    },
+    {
+      "key": "quire",
+      "section": 25,
+      "label": "Pass",
+      "rows": 28800,
+      "sha256": "79a72eee0bf3c0aa099148cb0cd5c4c403a2bb44e1baf2a0b927cd1b31024b33"
+    },
+    {
+      "key": "quire",
+      "section": 26,
+      "label": "Save plan",
+      "rows": 28800,
+      "sha256": "f1d46aebccea914935baa79241cffb3d9a8b12105f6eb706e8347c3a1ecaff13"
+    },
+    {
+      "key": "quire",
+      "section": 27,
+      "label": "Section links",
+      "rows": 28800,
+      "sha256": "f734c91250d6ac51a822fdbcaae97c8a9f4741c59b95e8f755f3b9043cb34fed"
+    },
+    {
+      "key": "quire",
+      "section": 28,
+      "label": "Motion lab",
+      "rows": 28800,
+      "sha256": "f360494b58e1c42934567671aab43f2466212408c8af2a349ee24a6f78c90d79"
+    },
+    {
+      "key": "quire",
+      "section": 29,
+      "label": "Next stop",
+      "rows": 28800,
+      "sha256": "faf27d7563def2385dc64267e457040b2a7b5ac59e1cefdec15c620ce128c9cd"
+    },
+    {
+      "key": "quire",
+      "section": 30,
+      "label": "Next event",
+      "rows": 28800,
+      "sha256": "db956d281971fabb48c468c0cd5e600e4982df6919c5961c8834e4492eb79148"
+    },
+    {
+      "key": "quire",
+      "section": 31,
+      "label": "Directory",
+      "rows": 28800,
+      "sha256": "cc923a14c65aafef13cdeecadae1b05d671369ec61289dfbe54eec33dddb1539"
+    },
+    {
+      "key": "quire",
+      "section": 32,
+      "label": "Credits",
+      "rows": 28800,
+      "sha256": "54c00778e19bc7bef3139e725af71feff4dfc3df6cdeba8fe0ca7b26173b966c"
+    },
+    {
+      "key": "rally",
+      "section": 1,
+      "label": "Opening",
+      "rows": 28800,
+      "sha256": "70c2119deb298e10d9187d2ce3a7a01c40a7b44b9f2abd30f00703f816629768"
+    },
+    {
+      "key": "rally",
+      "section": 2,
+      "label": "Manifesto",
+      "rows": 28800,
+      "sha256": "9a8ca79c03bbd39d5212b1a9501a0aadb18cf3d93f8d04ea4b8ad55414b77266"
+    },
+    {
+      "key": "rally",
+      "section": 3,
+      "label": "Host city",
+      "rows": 28800,
+      "sha256": "fe1d8150a66cb33586f79a6e09729fe5e3f4d17d839ea14141acc8f2024edb0a"
+    },
+    {
+      "key": "rally",
+      "section": 4,
+      "label": "Venue",
+      "rows": 28800,
+      "sha256": "055447f8aadc6df0e894be1e540f9bea3e1a75b969aaa7ce4aabcd4e8976ce9b"
+    },
+    {
+      "key": "rally",
+      "section": 5,
+      "label": "Dates",
+      "rows": 28800,
+      "sha256": "826191a061118a09486c2072e3ca6289345736206669ff4c550b1ab089f207fc"
+    },
+    {
+      "key": "rally",
+      "section": 6,
+      "label": "Programme",
+      "rows": 28800,
+      "sha256": "ebb5ca2af84246ae76e1eaa4f6777877b34b57a3f35a6a725a1222e47dbc5f44"
+    },
+    {
+      "key": "rally",
+      "section": 7,
+      "label": "Practice court",
+      "rows": 28800,
+      "sha256": "45ff0ae03f0a2f9e6b328c57eac2670c662814ddeeb4af879d328e8d4caa0c44"
+    },
+    {
+      "key": "rally",
+      "section": 8,
+      "label": "Doubles match",
+      "rows": 28800,
+      "sha256": "1364d27d514a83e2623a4fd8a341e38c276681be451727bc9a53bcfbcb319380"
+    },
+    {
+      "key": "rally",
+      "section": 9,
+      "label": "Tie break",
+      "rows": 28800,
+      "sha256": "5ae56cb8b6e22b2f8aca0759247d977e535116f09010a6b2b1faa755ace3c861"
+    },
+    {
+      "key": "rally",
+      "section": 10,
+      "label": "Guest list",
+      "rows": 28800,
+      "sha256": "3eeca1d462bedf5fbcb9fd695330c5c2f01f2cea7df13b0a9b4247ffb1ec97d9"
+    },
+    {
+      "key": "rally",
+      "section": 11,
+      "label": "Spotlight",
+      "rows": 28800,
+      "sha256": "6b2062d035386951951e33a5ea85f2a483c10a07018a679f83c91a4ad87a0c5e"
+    },
+    {
+      "key": "rally",
+      "section": 12,
+      "label": "Behind the scenes",
+      "rows": 28800,
+      "sha256": "80f89f2f59be831a3bc22a860b068b29b228d4a9f9bf02f38b15e8efe589baf5"
+    },
+    {
+      "key": "rally",
+      "section": 13,
+      "label": "Session choice",
+      "rows": 28800,
+      "sha256": "c40b75be805276625eeb1a2e3b136bdded485114eb602957dc31fd7cc6f8607d"
+    },
+    {
+      "key": "rally",
+      "section": 14,
+      "label": "Schedule",
+      "rows": 28800,
+      "sha256": "0c2386459dfe2dd8e0a135b3360fd620f3e6137949a8d999bf97539ef58007aa"
+    },
+    {
+      "key": "rally",
+      "section": 15,
+      "label": "Party size",
+      "rows": 28800,
+      "sha256": "f364ecf5c0e3040dabb2081b181bab347cbed2f7136f7d8279fb3a75dc05c74e"
+    },
+    {
+      "key": "rally",
+      "section": 16,
+      "label": "Pass type",
+      "rows": 28800,
+      "sha256": "75b99d98daa32f3ababf0e6ad9d21b4991f70fc9a9798c198836c2f1b957737c"
+    },
+    {
+      "key": "rally",
+      "section": 17,
+      "label": "Estimate",
+      "rows": 28800,
+      "sha256": "244cef8bcf993cdfebfd5a9a95da7108efcf48e6d9789a9fb5a79d9bf408c286"
+    },
+    {
+      "key": "rally",
+      "section": 18,
+      "label": "Name",
+      "rows": 28800,
+      "sha256": "fdde9131a793da11033527bd70a906b987b8efdf8fa128881dbdbe5218c3426c"
+    },
+    {
+      "key": "rally",
+      "section": 19,
+      "label": "Colourway",
+      "rows": 28800,
+      "sha256": "a5600000d3899153227b71491d1f985ca58c721ed5d2163bf5ad2ebceab7bf74"
+    },
+    {
+      "key": "rally",
+      "section": 20,
+      "label": "Type treatment",
+      "rows": 28800,
+      "sha256": "81bc12c60eabc4b3ad84a48233b4f4be8c2c17c67db3283c765ebb4e2744cc33"
+    },
+    {
+      "key": "rally",
+      "section": 21,
+      "label": "Print settings",
+      "rows": 28800,
+      "sha256": "b0d43ef24d0294bc4eb313e267623cdabe71cff955e209ee6e16f6cbc64bf4ff"
+    },
+    {
+      "key": "rally",
+      "section": 22,
+      "label": "Pace",
+      "rows": 28800,
+      "sha256": "a1b1b566ba33635150ab1197ef5642225ca5358c4392a86204713d7a913ffa81"
+    },
+    {
+      "key": "rally",
+      "section": 23,
+      "label": "Frame",
+      "rows": 28800,
+      "sha256": "5759d8c3dfe51a4433a168531470d71a7e1b0b55b1a077ba3869a7acdbff4ffa"
+    },
+    {
+      "key": "rally",
+      "section": 24,
+      "label": "Poster",
+      "rows": 28800,
+      "sha256": "3c4652e26aa06041eff62f6c15c797515974bcda3c44dc9a3393913100a07ccd"
+    },
+    {
+      "key": "rally",
+      "section": 25,
+      "label": "Pass",
+      "rows": 28800,
+      "sha256": "99ed0fdd0bdb3042db7aa6f208bd880acfa11b56ea6ae5fc893ada3ac86ce494"
+    },
+    {
+      "key": "rally",
+      "section": 26,
+      "label": "Save plan",
+      "rows": 28800,
+      "sha256": "b24c99339750f2c8ecea0cd12e42afdf2b8a9e7aeabfbc54b58a70b63f12b1ac"
+    },
+    {
+      "key": "rally",
+      "section": 27,
+      "label": "Section links",
+      "rows": 28800,
+      "sha256": "3eaf4f88203460e085637a1a329f4a22e37133a026c40f2ad3a3b2d288ffa425"
+    },
+    {
+      "key": "rally",
+      "section": 28,
+      "label": "Motion lab",
+      "rows": 28800,
+      "sha256": "dde7a8d9aee84ab012816b0a537cd430c20660eb09f1a9c1a1f0bbabcd9c4b0f"
+    },
+    {
+      "key": "rally",
+      "section": 29,
+      "label": "Next stop",
+      "rows": 28800,
+      "sha256": "5b7782ef23a58131c8142f3e5c531ee8efcfb969f14ad8506af0a83ce4b69522"
+    },
+    {
+      "key": "rally",
+      "section": 30,
+      "label": "Next event",
+      "rows": 28800,
+      "sha256": "fec8499afebb0ac62c6fdc28cf6444721670f4d6d499d16808ff33f62b97ca5b"
+    },
+    {
+      "key": "rally",
+      "section": 31,
+      "label": "Directory",
+      "rows": 28800,
+      "sha256": "c4f4fc8d8293b6e653939ef1361283df60bd360eb1b463dbcdcab9e892a2de24"
+    },
+    {
+      "key": "rally",
+      "section": 32,
+      "label": "Credits",
+      "rows": 28800,
+      "sha256": "c5fc7433e68929113a18b10de81d594a6873c2ecdbdcd16963d827b3bd32f596"
+    },
+    {
+      "key": "forma",
+      "section": 1,
+      "label": "Opening",
+      "rows": 28800,
+      "sha256": "ab498250410ecbbf1524894a402be0b4e460f17e1e721eaec423336c7351af1a"
+    },
+    {
+      "key": "forma",
+      "section": 2,
+      "label": "Manifesto",
+      "rows": 28800,
+      "sha256": "fe95617fa1ff8d67df9e5162783f76ff3cf83ee4ca53d4f1b2d8236b76d5516e"
+    },
+    {
+      "key": "forma",
+      "section": 3,
+      "label": "Host city",
+      "rows": 28800,
+      "sha256": "83eea8bd3fed151a6ba1b5deb9a5271ecb03f4822615d8a61f226311c5bd293e"
+    },
+    {
+      "key": "forma",
+      "section": 4,
+      "label": "Venue",
+      "rows": 28800,
+      "sha256": "bc91944af0e7408afee0dcd22f85a5e6cb4a6755ae86c6a4b13627855cb0429b"
+    },
+    {
+      "key": "forma",
+      "section": 5,
+      "label": "Dates",
+      "rows": 28800,
+      "sha256": "0b41eefcc184283b5e3047a5dd9da653db14a35fee4740d81fde1e6f90d16302"
+    },
+    {
+      "key": "forma",
+      "section": 6,
+      "label": "Programme",
+      "rows": 28800,
+      "sha256": "79b3a54631ab0cf3d8379a542fe302633c3b6b4a1325055fba76a0550d3a175c"
+    },
+    {
+      "key": "forma",
+      "section": 7,
+      "label": "Open studio",
+      "rows": 28800,
+      "sha256": "80a33f82aef67d3fa78259b6499d7eadf9b626db80921910dc5cbdac9f2e707b"
+    },
+    {
+      "key": "forma",
+      "section": 8,
+      "label": "Design talk",
+      "rows": 28800,
+      "sha256": "ebb7f77579d10479a4435fdadf83a56356affcb40e8812cb191e7aca1df4c25c"
+    },
+    {
+      "key": "forma",
+      "section": 9,
+      "label": "Assembly",
+      "rows": 28800,
+      "sha256": "c4394d89f66b30144cb646c53417e85acd8a7cb961ed4e3c21f5d93d563fbb29"
+    },
+    {
+      "key": "forma",
+      "section": 10,
+      "label": "Guest list",
+      "rows": 28800,
+      "sha256": "67904a3b43ae5bca3812720a34bb0805f2e3cd7687af94a1535e4ffaeb177f0e"
+    },
+    {
+      "key": "forma",
+      "section": 11,
+      "label": "Spotlight",
+      "rows": 28800,
+      "sha256": "45d0902a717713993cf6a14ca37701bf6c1d520b1015b976efa79ea12156a363"
+    },
+    {
+      "key": "forma",
+      "section": 12,
+      "label": "Behind the scenes",
+      "rows": 28800,
+      "sha256": "94a9264ca4e4f4d034381dc7eba6277ca870a8264396a3271d539b7a6f03fd65"
+    },
+    {
+      "key": "forma",
+      "section": 13,
+      "label": "Session choice",
+      "rows": 28800,
+      "sha256": "13aa9e5cab2b193f407c799b1c599c4df5d8dce191b9dc9524e9463f2fff09c9"
+    },
+    {
+      "key": "forma",
+      "section": 14,
+      "label": "Schedule",
+      "rows": 28800,
+      "sha256": "4b67500503237c4c6a3223945141bd3cfd12b0c143b3c54d3f11b008b129ab8c"
+    },
+    {
+      "key": "forma",
+      "section": 15,
+      "label": "Party size",
+      "rows": 28800,
+      "sha256": "5acedd41e493ade2e0429c65c5bbdd39378bf8b8745e9e262d85b302c52306a3"
+    },
+    {
+      "key": "forma",
+      "section": 16,
+      "label": "Pass type",
+      "rows": 28800,
+      "sha256": "b2b90be42d5c6a89529f39e60846e6418d45199d4349e2cd93c4971eff0ce718"
+    },
+    {
+      "key": "forma",
+      "section": 17,
+      "label": "Estimate",
+      "rows": 28800,
+      "sha256": "3ec33c7adea2695d8a3ba37c7cf387c75bfe19eec6119f57212da19f5a4283cb"
+    },
+    {
+      "key": "forma",
+      "section": 18,
+      "label": "Name",
+      "rows": 28800,
+      "sha256": "3ca348c0a3a77059955b762c21132bd3de69ff84dfd496b0f976f74b7f46de98"
+    },
+    {
+      "key": "forma",
+      "section": 19,
+      "label": "Colourway",
+      "rows": 28800,
+      "sha256": "07461220e71e5fb76621701d2146e0d38ff015ce066baf0a3c06cb548fae4edb"
+    },
+    {
+      "key": "forma",
+      "section": 20,
+      "label": "Type treatment",
+      "rows": 28800,
+      "sha256": "3651445287a99895d1990b839559c245b8ef9801fde04149ae63b42c33010d6c"
+    },
+    {
+      "key": "forma",
+      "section": 21,
+      "label": "Print settings",
+      "rows": 28800,
+      "sha256": "387e53870c97fae14c14436915ead785752ff0c0e096c92a770776b351e1b465"
+    },
+    {
+      "key": "forma",
+      "section": 22,
+      "label": "Pace",
+      "rows": 28800,
+      "sha256": "20caa42c01ac55e6f1c6754067340fcd75851ab6847818338560d617b105b87b"
+    },
+    {
+      "key": "forma",
+      "section": 23,
+      "label": "Frame",
+      "rows": 28800,
+      "sha256": "f69c209465fd4d4b690c23d20ba00f9b234d6aa8f58a388caff74395fe336fb9"
+    },
+    {
+      "key": "forma",
+      "section": 24,
+      "label": "Poster",
+      "rows": 28800,
+      "sha256": "f3002b847fd38dedd835f8392d22559acb0025c8a1a93deba2c2e582b112a930"
+    },
+    {
+      "key": "forma",
+      "section": 25,
+      "label": "Pass",
+      "rows": 28800,
+      "sha256": "39fbd9751303e8b0eaf70d02b080b7429c3fbfc08cd62b692e347ebf0fc5e6f2"
+    },
+    {
+      "key": "forma",
+      "section": 26,
+      "label": "Save plan",
+      "rows": 28800,
+      "sha256": "1e536fc44670b28596c02785acf75b7564bbc1ea5b581726219171fce774f484"
+    },
+    {
+      "key": "forma",
+      "section": 27,
+      "label": "Section links",
+      "rows": 28800,
+      "sha256": "c0e6d2c5d3ccf464ceda71e68c15eef1d978d79f3663c1daa1a1ca0e6705c068"
+    },
+    {
+      "key": "forma",
+      "section": 28,
+      "label": "Motion lab",
+      "rows": 28800,
+      "sha256": "a0d4b9e2b9cb6ac04e955d5e08401045be753bb54ecc9d50e9b5df5bde2d6d33"
+    },
+    {
+      "key": "forma",
+      "section": 29,
+      "label": "Next stop",
+      "rows": 28800,
+      "sha256": "98cdfd25ead551e33f38bbb7384f60a28251d4e80815ffd37bf160287693ed3d"
+    },
+    {
+      "key": "forma",
+      "section": 30,
+      "label": "Next event",
+      "rows": 28800,
+      "sha256": "6ebd61c845183f47983cc088172c1f933b407c8e32f78095c53eba5ad01442bc"
+    },
+    {
+      "key": "forma",
+      "section": 31,
+      "label": "Directory",
+      "rows": 28800,
+      "sha256": "80ced6f54cd5b7cc5e29dd3e28770c2ac8389c0a3f49480d82313f8fdf20e316"
+    },
+    {
+      "key": "forma",
+      "section": 32,
+      "label": "Credits",
+      "rows": 28800,
+      "sha256": "ca9ffd2806a8fa969d2bbe0bff58e45bdea6006be0dc48bdc78ff9c20f91c272"
+    },
+    {
+      "key": "spoke",
+      "section": 1,
+      "label": "Opening",
+      "rows": 28800,
+      "sha256": "0c037f5e7ed28baa2d05f014e649e191d2f999aa671620795a6c6cda0360858c"
+    },
+    {
+      "key": "spoke",
+      "section": 2,
+      "label": "Manifesto",
+      "rows": 28800,
+      "sha256": "be93d20fbcde412127dc25ad39abf76fa1445168c8d40b81a7fde8f7d60d4e16"
+    },
+    {
+      "key": "spoke",
+      "section": 3,
+      "label": "Host city",
+      "rows": 28800,
+      "sha256": "a9ba5b374ddfd42985fcbcd88239aa459124d8df6f40ed371b71216a1b562421"
+    },
+    {
+      "key": "spoke",
+      "section": 4,
+      "label": "Venue",
+      "rows": 28800,
+      "sha256": "2940937610d6095c575733d0636c9328d81876fa6fcdaf317bb9f9931f5c66da"
+    },
+    {
+      "key": "spoke",
+      "section": 5,
+      "label": "Dates",
+      "rows": 28800,
+      "sha256": "4ddbf954d100e5d3cd24f8514eb4d6f55a85a0b97b952a91cb08eacc52975f4f"
+    },
+    {
+      "key": "spoke",
+      "section": 6,
+      "label": "Programme",
+      "rows": 28800,
+      "sha256": "a874b3604458d54235a3b4276b965e7724d45ca0ea9953130def6cc162b2b93b"
+    },
+    {
+      "key": "spoke",
+      "section": 7,
+      "label": "Bike check",
+      "rows": 28800,
+      "sha256": "d15f801a7bfb33671ccfe09722de24d9ee7c6ce33f6bd006836c48d1048b527c"
+    },
+    {
+      "key": "spoke",
+      "section": 8,
+      "label": "Street race",
+      "rows": 28800,
+      "sha256": "ddb6404b35f75dda8ceeeab26fedf3601c36662020ad9867869fc9fd4f62022e"
+    },
+    {
+      "key": "spoke",
+      "section": 9,
+      "label": "Victory lap",
+      "rows": 28800,
+      "sha256": "3ed65e2d311d51edba2725617a7c2082dbf83692df1ef4d886ce398a233b5936"
+    },
+    {
+      "key": "spoke",
+      "section": 10,
+      "label": "Guest list",
+      "rows": 28800,
+      "sha256": "3451e07b8c9837eb737ff4818b1f9969af0be20f55c66cad42626b49a7a98cb5"
+    },
+    {
+      "key": "spoke",
+      "section": 11,
+      "label": "Spotlight",
+      "rows": 28800,
+      "sha256": "4d6acc7882e75f7dbaf29a9d5698b1d326caf0a7522ab11bae52d93d0c42e588"
+    },
+    {
+      "key": "spoke",
+      "section": 12,
+      "label": "Behind the scenes",
+      "rows": 28800,
+      "sha256": "b2e18f0ba9d862a54ce6053b5e758495eab1ac55ad1eff27e10207712e09406f"
+    },
+    {
+      "key": "spoke",
+      "section": 13,
+      "label": "Session choice",
+      "rows": 28800,
+      "sha256": "c8178bf343f1fe21f70b966cf9f9c3510905a684c668140c1fbd14c9678da1c8"
+    },
+    {
+      "key": "spoke",
+      "section": 14,
+      "label": "Schedule",
+      "rows": 28800,
+      "sha256": "f1ba0133bd85f4352a33a54323b046ecad39d67ae9d77b38ea55760ad8e49443"
+    },
+    {
+      "key": "spoke",
+      "section": 15,
+      "label": "Party size",
+      "rows": 28800,
+      "sha256": "2f173de35f21b46a303aed5764bd409d0322ce65b1a632ffb2c41a36bb17922d"
+    },
+    {
+      "key": "spoke",
+      "section": 16,
+      "label": "Pass type",
+      "rows": 28800,
+      "sha256": "bbf98b3726f4b0d0ca5a2078e513b6a39b0c044800157498fe3e61d7ab4c806d"
+    },
+    {
+      "key": "spoke",
+      "section": 17,
+      "label": "Estimate",
+      "rows": 28800,
+      "sha256": "bbd2b1dceb85167660d0e3187026e6d13d4948c70d5d2c11ae2113a4c730deb2"
+    },
+    {
+      "key": "spoke",
+      "section": 18,
+      "label": "Name",
+      "rows": 28800,
+      "sha256": "1e073ea8baa94d4a052dcab887700182297765334753b381d6236a24bf146fe7"
+    },
+    {
+      "key": "spoke",
+      "section": 19,
+      "label": "Colourway",
+      "rows": 28800,
+      "sha256": "b1ab5c75cc3409b7a60b249b0c94f800c92c5f19925cf39ae0723efc53161ca2"
+    },
+    {
+      "key": "spoke",
+      "section": 20,
+      "label": "Type treatment",
+      "rows": 28800,
+      "sha256": "a2213d90e1eacd1e2db2436faccf5f8d56771ba7437334f32f9063990b2dfa74"
+    },
+    {
+      "key": "spoke",
+      "section": 21,
+      "label": "Print settings",
+      "rows": 28800,
+      "sha256": "fcd655e6c65583f23c64180643290ad76333d792520f683c0009bc0e1fa45072"
+    },
+    {
+      "key": "spoke",
+      "section": 22,
+      "label": "Pace",
+      "rows": 28800,
+      "sha256": "ef04f626b076508569932c50f1393b4510a246e96833028a288fdb2a2f9d3d89"
+    },
+    {
+      "key": "spoke",
+      "section": 23,
+      "label": "Frame",
+      "rows": 28800,
+      "sha256": "c4d669cd41e40894ba0218c1df5468b1d9732d9add39a9f0a315d8cb4a4eec69"
+    },
+    {
+      "key": "spoke",
+      "section": 24,
+      "label": "Poster",
+      "rows": 28800,
+      "sha256": "7380d53ee82cf98fd06dd3e27216e1f64b890b0dff7d2a4a317e2a0de04b0e64"
+    },
+    {
+      "key": "spoke",
+      "section": 25,
+      "label": "Pass",
+      "rows": 28800,
+      "sha256": "3705a5973d3ac31c4c67f9546259920b3550e3ac506a42e5b2e568a1c1d49766"
+    },
+    {
+      "key": "spoke",
+      "section": 26,
+      "label": "Save plan",
+      "rows": 28800,
+      "sha256": "263886a91667d4457cb7760bfb76b6802615cb69ecaaf468f3f4aa8ef5852734"
+    },
+    {
+      "key": "spoke",
+      "section": 27,
+      "label": "Section links",
+      "rows": 28800,
+      "sha256": "8f942288d8a3011fb4d3fadf7438ee9cb966208556f2a8df854bcc201d004864"
+    },
+    {
+      "key": "spoke",
+      "section": 28,
+      "label": "Motion lab",
+      "rows": 28800,
+      "sha256": "659ebf0dad0f3d7d95c6e320451a6de3ded595f4fbc7f06a00fa5ea3bd3900dc"
+    },
+    {
+      "key": "spoke",
+      "section": 29,
+      "label": "Next stop",
+      "rows": 28800,
+      "sha256": "ee854d5c3981504436e557686d2fd89fa4985230f8cc40321bd8c5c95c2755c5"
+    },
+    {
+      "key": "spoke",
+      "section": 30,
+      "label": "Next event",
+      "rows": 28800,
+      "sha256": "374aedeeb04b1b6e4363f749e56d09fcf1d8f0596aa29b0d6419a0d5ebf2ab1c"
+    },
+    {
+      "key": "spoke",
+      "section": 31,
+      "label": "Directory",
+      "rows": 28800,
+      "sha256": "d255fa8544c614bffec84f690fe0fb4aaf486960f4589dfe937c5e693e4e4ef4"
+    },
+    {
+      "key": "spoke",
+      "section": 32,
+      "label": "Credits",
+      "rows": 28800,
+      "sha256": "bee1c4e4a31f47cad76ad881c7528f7c055004fd7a66ae12c6f4934ade782e7f"
+    },
+    {
+      "key": "pivot",
+      "section": 1,
+      "label": "Opening",
+      "rows": 28800,
+      "sha256": "c77eaa143ffb7f05131aeb18eba75ddda18b2ec7b26826c1689c2783844365de"
+    },
+    {
+      "key": "pivot",
+      "section": 2,
+      "label": "Manifesto",
+      "rows": 28800,
+      "sha256": "df8bd1d12d1b0b6df8d06fbdacf587e81e8eda9be806ffb372403cf5c9186f58"
+    },
+    {
+      "key": "pivot",
+      "section": 3,
+      "label": "Host city",
+      "rows": 28800,
+      "sha256": "2fb5f7ba3f8745d1622bac0a5fdcee26857df3ee5d10db5e0e18d9211d030319"
+    },
+    {
+      "key": "pivot",
+      "section": 4,
+      "label": "Venue",
+      "rows": 28800,
+      "sha256": "1c3719d836cd87d3e062a894f10927b0fb3d7e5fb84faf4de56fe2d9307337f7"
+    },
+    {
+      "key": "pivot",
+      "section": 5,
+      "label": "Dates",
+      "rows": 28800,
+      "sha256": "f7e1fe10a41231c91e4d85807471b6d27966be282ad79fee354cd4080c27a786"
+    },
+    {
+      "key": "pivot",
+      "section": 6,
+      "label": "Programme",
+      "rows": 28800,
+      "sha256": "a61dacca9a04403b5055dc866f0cf5b913131657274667c78fb55470d09ead4e"
+    },
+    {
+      "key": "pivot",
+      "section": 7,
+      "label": "Rehearsal",
+      "rows": 28800,
+      "sha256": "44e86f92abfbbd7ece9a562045014ad4629b451b80d6aa776f1a0ed6fa5f7442"
+    },
+    {
+      "key": "pivot",
+      "section": 8,
+      "label": "Premiere",
+      "rows": 28800,
+      "sha256": "50696b605cda34132050b078a24fc3c5b7fc87047a4b6c052b3954bf99099810"
+    },
+    {
+      "key": "pivot",
+      "section": 9,
+      "label": "Open floor",
+      "rows": 28800,
+      "sha256": "e93819042a6f68b45b71103709f7aabad81772549ed8c74dede818cf8b33feca"
+    },
+    {
+      "key": "pivot",
+      "section": 10,
+      "label": "Guest list",
+      "rows": 28800,
+      "sha256": "2936f680ab8ec6d772b3463f98b116f9342e85cd8249d6d9d57583f940b61695"
+    },
+    {
+      "key": "pivot",
+      "section": 11,
+      "label": "Spotlight",
+      "rows": 28800,
+      "sha256": "cf58f2dd73a4a9f74348444ceab50c20d2086828c1714aa090a78cf2e5fedf5c"
+    },
+    {
+      "key": "pivot",
+      "section": 12,
+      "label": "Behind the scenes",
+      "rows": 28800,
+      "sha256": "30e62b73273ce669f32eb4dfeb99db23f9fbc7852b6ca167221c2a07178e5f35"
+    },
+    {
+      "key": "pivot",
+      "section": 13,
+      "label": "Session choice",
+      "rows": 28800,
+      "sha256": "93f03286996286662835ceafe84dddb3ce435f2b522da55a83ac6bbafbac5ec8"
+    },
+    {
+      "key": "pivot",
+      "section": 14,
+      "label": "Schedule",
+      "rows": 28800,
+      "sha256": "d0ed1c27a3b6ab1e0c7cb6196043a8d0917c36537c512413c2a6af3fdf13004d"
+    },
+    {
+      "key": "pivot",
+      "section": 15,
+      "label": "Party size",
+      "rows": 28800,
+      "sha256": "7ae1b227fac66cf60e0cf4ec9fd55cdee0281310a61756e6f663b49a2e40d4c4"
+    },
+    {
+      "key": "pivot",
+      "section": 16,
+      "label": "Pass type",
+      "rows": 28800,
+      "sha256": "e063fe5d49c65252853ae35e2afe055f575f58cd4b181f45a3cac64cfc00b724"
+    },
+    {
+      "key": "pivot",
+      "section": 17,
+      "label": "Estimate",
+      "rows": 28800,
+      "sha256": "3de9e6677215164d3916457317d767a99b8ba2c860dc778742ce49c58200fd03"
+    },
+    {
+      "key": "pivot",
+      "section": 18,
+      "label": "Name",
+      "rows": 28800,
+      "sha256": "51a355afef0f93742b4a87407a719960043880e954c8f4d9daafe6167b7e0a96"
+    },
+    {
+      "key": "pivot",
+      "section": 19,
+      "label": "Colourway",
+      "rows": 28800,
+      "sha256": "ec896648166612bd9fd043d6ca7c87d8d2c738d3a1c6cf35df125e88925d4291"
+    },
+    {
+      "key": "pivot",
+      "section": 20,
+      "label": "Type treatment",
+      "rows": 28800,
+      "sha256": "4df446e52f3b98a56250c884293f7fae9cec58eb69626538e24769c3323e2e90"
+    },
+    {
+      "key": "pivot",
+      "section": 21,
+      "label": "Print settings",
+      "rows": 28800,
+      "sha256": "a72ceb5c2231a3c0d1572ca0300ffcdea2c874878ae5383470390c65a5627776"
+    },
+    {
+      "key": "pivot",
+      "section": 22,
+      "label": "Pace",
+      "rows": 28800,
+      "sha256": "92529cdb3189c45db6979c6a2b2251746b82f98f327a4105822384776e05e89a"
+    },
+    {
+      "key": "pivot",
+      "section": 23,
+      "label": "Frame",
+      "rows": 28800,
+      "sha256": "b21644abfc9340e08852342c8a9be696436d716bbb1b3dac6fd3af63e7e566eb"
+    },
+    {
+      "key": "pivot",
+      "section": 24,
+      "label": "Poster",
+      "rows": 28800,
+      "sha256": "9efe130760ac8f1032f019190f1029541cb1295381f5f3c015b69fa888c2b7d9"
+    },
+    {
+      "key": "pivot",
+      "section": 25,
+      "label": "Pass",
+      "rows": 28800,
+      "sha256": "47ed0fe74ec75fa85f4e0d68c53f901f23dea86cf79544711775960f6b844b60"
+    },
+    {
+      "key": "pivot",
+      "section": 26,
+      "label": "Save plan",
+      "rows": 28800,
+      "sha256": "20f9d69cee5e60bd33b52c2434c86b78d8c63b636f3492f468053dd2d48bc165"
+    },
+    {
+      "key": "pivot",
+      "section": 27,
+      "label": "Section links",
+      "rows": 28800,
+      "sha256": "30d421ea2813d115975f01b2d1f33fccf2198e0eef2c954cb393839e1883b6f5"
+    },
+    {
+      "key": "pivot",
+      "section": 28,
+      "label": "Motion lab",
+      "rows": 28800,
+      "sha256": "215abe12ffd0524cbc0954c05e99bd09adbad771e681ae55c912e74197055ccf"
+    },
+    {
+      "key": "pivot",
+      "section": 29,
+      "label": "Next stop",
+      "rows": 28800,
+      "sha256": "e17b954cdbb33a3109f74e358ee68feeabf22aa5383527451f506f3bac9373a8"
+    },
+    {
+      "key": "pivot",
+      "section": 30,
+      "label": "Next event",
+      "rows": 28800,
+      "sha256": "b25c4e313e51faa7800835552c257db812177658e7408f8278086aff54de55c7"
+    },
+    {
+      "key": "pivot",
+      "section": 31,
+      "label": "Directory",
+      "rows": 28800,
+      "sha256": "3fa846678fb6a6cadf3c7ad3a8a9bb677c1b82dc2c3e404c6d20b3f9e8a82e8f"
+    },
+    {
+      "key": "pivot",
+      "section": 32,
+      "label": "Credits",
+      "rows": 28800,
+      "sha256": "ea0f3ca4f2691bd0d6b734efa410414af01610fda882c0ac85e70b66eeeace85"
+    }
+  ]
+}

@@ -1,0 +1,776 @@
+{
+  "method": "Read all gallery section CSVs. Follow each link via internal navigation in Chrome at 960 × 600 with reduced motion. Require the expected URL, edition ID, active section, label, one isolated panel, no player navigation or scroll offset and an opaque canvas sample.",
+  "browser": "159.0.8154.113",
+  "checked": 46080,
+  "results": [
+    {
+      "file": "forma/01-opening.csv",
+      "count": 240
+    },
+    {
+      "file": "forma/02-manifesto.csv",
+      "count": 240
+    },
+    {
+      "file": "forma/03-host-city.csv",
+      "count": 240
+    },
+    {
+      "file": "forma/04-venue.csv",
+      "count": 240
+    },
+    {
+      "file": "forma/05-dates.csv",
+      "count": 240
+    },
+    {
+      "file": "forma/06-programme.csv",
+      "count": 240
+    },
+    {
+      "file": "forma/07-open-studio.csv",
+      "count": 240
+    },
+    {
+      "file": "forma/08-design-talk.csv",
+      "count": 240
+    },
+    {
+      "file": "forma/09-assembly.csv",
+      "count": 240
+    },
+    {
+      "file": "forma/10-guest-list.csv",
+      "count": 240
+    },
+    {
+      "file": "forma/11-spotlight.csv",
+      "count": 240
+    },
+    {
+      "file": "forma/12-behind-the-scenes.csv",
+      "count": 240
+    },
+    {
+      "file": "forma/13-session-choice.csv",
+      "count": 240
+    },
+    {
+      "file": "forma/14-schedule.csv",
+      "count": 240
+    },
+    {
+      "file": "forma/15-party-size.csv",
+      "count": 240
+    },
+    {
+      "file": "forma/16-pass-type.csv",
+      "count": 240
+    },
+    {
+      "file": "forma/17-estimate.csv",
+      "count": 240
+    },
+    {
+      "file": "forma/18-name.csv",
+      "count": 240
+    },
+    {
+      "file": "forma/19-colourway.csv",
+      "count": 240
+    },
+    {
+      "file": "forma/20-type-treatment.csv",
+      "count": 240
+    },
+    {
+      "file": "forma/21-print-settings.csv",
+      "count": 240
+    },
+    {
+      "file": "forma/22-pace.csv",
+      "count": 240
+    },
+    {
+      "file": "forma/23-frame.csv",
+      "count": 240
+    },
+    {
+      "file": "forma/24-poster.csv",
+      "count": 240
+    },
+    {
+      "file": "forma/25-pass.csv",
+      "count": 240
+    },
+    {
+      "file": "forma/26-save-plan.csv",
+      "count": 240
+    },
+    {
+      "file": "forma/27-section-links.csv",
+      "count": 240
+    },
+    {
+      "file": "forma/28-motion-lab.csv",
+      "count": 240
+    },
+    {
+      "file": "forma/29-next-stop.csv",
+      "count": 240
+    },
+    {
+      "file": "forma/30-next-event.csv",
+      "count": 240
+    },
+    {
+      "file": "forma/31-directory.csv",
+      "count": 240
+    },
+    {
+      "file": "forma/32-credits.csv",
+      "count": 240
+    },
+    {
+      "file": "loop/01-opening.csv",
+      "count": 240
+    },
+    {
+      "file": "loop/02-manifesto.csv",
+      "count": 240
+    },
+    {
+      "file": "loop/03-host-city.csv",
+      "count": 240
+    },
+    {
+      "file": "loop/04-venue.csv",
+      "count": 240
+    },
+    {
+      "file": "loop/05-dates.csv",
+      "count": 240
+    },
+    {
+      "file": "loop/06-programme.csv",
+      "count": 240
+    },
+    {
+      "file": "loop/07-soundcheck.csv",
+      "count": 240
+    },
+    {
+      "file": "loop/08-headliner.csv",
+      "count": 240
+    },
+    {
+      "file": "loop/09-jam-session.csv",
+      "count": 240
+    },
+    {
+      "file": "loop/10-guest-list.csv",
+      "count": 240
+    },
+    {
+      "file": "loop/11-spotlight.csv",
+      "count": 240
+    },
+    {
+      "file": "loop/12-behind-the-scenes.csv",
+      "count": 240
+    },
+    {
+      "file": "loop/13-session-choice.csv",
+      "count": 240
+    },
+    {
+      "file": "loop/14-schedule.csv",
+      "count": 240
+    },
+    {
+      "file": "loop/15-party-size.csv",
+      "count": 240
+    },
+    {
+      "file": "loop/16-pass-type.csv",
+      "count": 240
+    },
+    {
+      "file": "loop/17-estimate.csv",
+      "count": 240
+    },
+    {
+      "file": "loop/18-name.csv",
+      "count": 240
+    },
+    {
+      "file": "loop/19-colourway.csv",
+      "count": 240
+    },
+    {
+      "file": "loop/20-type-treatment.csv",
+      "count": 240
+    },
+    {
+      "file": "loop/21-print-settings.csv",
+      "count": 240
+    },
+    {
+      "file": "loop/22-pace.csv",
+      "count": 240
+    },
+    {
+      "file": "loop/23-frame.csv",
+      "count": 240
+    },
+    {
+      "file": "loop/24-poster.csv",
+      "count": 240
+    },
+    {
+      "file": "loop/25-pass.csv",
+      "count": 240
+    },
+    {
+      "file": "loop/26-save-plan.csv",
+      "count": 240
+    },
+    {
+      "file": "loop/27-section-links.csv",
+      "count": 240
+    },
+    {
+      "file": "loop/28-motion-lab.csv",
+      "count": 240
+    },
+    {
+      "file": "loop/29-next-stop.csv",
+      "count": 240
+    },
+    {
+      "file": "loop/30-next-event.csv",
+      "count": 240
+    },
+    {
+      "file": "loop/31-directory.csv",
+      "count": 240
+    },
+    {
+      "file": "loop/32-credits.csv",
+      "count": 240
+    },
+    {
+      "file": "pivot/01-opening.csv",
+      "count": 240
+    },
+    {
+      "file": "pivot/02-manifesto.csv",
+      "count": 240
+    },
+    {
+      "file": "pivot/03-host-city.csv",
+      "count": 240
+    },
+    {
+      "file": "pivot/04-venue.csv",
+      "count": 240
+    },
+    {
+      "file": "pivot/05-dates.csv",
+      "count": 240
+    },
+    {
+      "file": "pivot/06-programme.csv",
+      "count": 240
+    },
+    {
+      "file": "pivot/07-rehearsal.csv",
+      "count": 240
+    },
+    {
+      "file": "pivot/08-premiere.csv",
+      "count": 240
+    },
+    {
+      "file": "pivot/09-open-floor.csv",
+      "count": 240
+    },
+    {
+      "file": "pivot/10-guest-list.csv",
+      "count": 240
+    },
+    {
+      "file": "pivot/11-spotlight.csv",
+      "count": 240
+    },
+    {
+      "file": "pivot/12-behind-the-scenes.csv",
+      "count": 240
+    },
+    {
+      "file": "pivot/13-session-choice.csv",
+      "count": 240
+    },
+    {
+      "file": "pivot/14-schedule.csv",
+      "count": 240
+    },
+    {
+      "file": "pivot/15-party-size.csv",
+      "count": 240
+    },
+    {
+      "file": "pivot/16-pass-type.csv",
+      "count": 240
+    },
+    {
+      "file": "pivot/17-estimate.csv",
+      "count": 240
+    },
+    {
+      "file": "pivot/18-name.csv",
+      "count": 240
+    },
+    {
+      "file": "pivot/19-colourway.csv",
+      "count": 240
+    },
+    {
+      "file": "pivot/20-type-treatment.csv",
+      "count": 240
+    },
+    {
+      "file": "pivot/21-print-settings.csv",
+      "count": 240
+    },
+    {
+      "file": "pivot/22-pace.csv",
+      "count": 240
+    },
+    {
+      "file": "pivot/23-frame.csv",
+      "count": 240
+    },
+    {
+      "file": "pivot/24-poster.csv",
+      "count": 240
+    },
+    {
+      "file": "pivot/25-pass.csv",
+      "count": 240
+    },
+    {
+      "file": "pivot/26-save-plan.csv",
+      "count": 240
+    },
+    {
+      "file": "pivot/27-section-links.csv",
+      "count": 240
+    },
+    {
+      "file": "pivot/28-motion-lab.csv",
+      "count": 240
+    },
+    {
+      "file": "pivot/29-next-stop.csv",
+      "count": 240
+    },
+    {
+      "file": "pivot/30-next-event.csv",
+      "count": 240
+    },
+    {
+      "file": "pivot/31-directory.csv",
+      "count": 240
+    },
+    {
+      "file": "pivot/32-credits.csv",
+      "count": 240
+    },
+    {
+      "file": "quire/01-opening.csv",
+      "count": 240
+    },
+    {
+      "file": "quire/02-manifesto.csv",
+      "count": 240
+    },
+    {
+      "file": "quire/03-host-city.csv",
+      "count": 240
+    },
+    {
+      "file": "quire/04-venue.csv",
+      "count": 240
+    },
+    {
+      "file": "quire/05-dates.csv",
+      "count": 240
+    },
+    {
+      "file": "quire/06-programme.csv",
+      "count": 240
+    },
+    {
+      "file": "quire/07-reading-room.csv",
+      "count": 240
+    },
+    {
+      "file": "quire/08-book-launch.csv",
+      "count": 240
+    },
+    {
+      "file": "quire/09-print-workshop.csv",
+      "count": 240
+    },
+    {
+      "file": "quire/10-guest-list.csv",
+      "count": 240
+    },
+    {
+      "file": "quire/11-spotlight.csv",
+      "count": 240
+    },
+    {
+      "file": "quire/12-behind-the-scenes.csv",
+      "count": 240
+    },
+    {
+      "file": "quire/13-session-choice.csv",
+      "count": 240
+    },
+    {
+      "file": "quire/14-schedule.csv",
+      "count": 240
+    },
+    {
+      "file": "quire/15-party-size.csv",
+      "count": 240
+    },
+    {
+      "file": "quire/16-pass-type.csv",
+      "count": 240
+    },
+    {
+      "file": "quire/17-estimate.csv",
+      "count": 240
+    },
+    {
+      "file": "quire/18-name.csv",
+      "count": 240
+    },
+    {
+      "file": "quire/19-colourway.csv",
+      "count": 240
+    },
+    {
+      "file": "quire/20-type-treatment.csv",
+      "count": 240
+    },
+    {
+      "file": "quire/21-print-settings.csv",
+      "count": 240
+    },
+    {
+      "file": "quire/22-pace.csv",
+      "count": 240
+    },
+    {
+      "file": "quire/23-frame.csv",
+      "count": 240
+    },
+    {
+      "file": "quire/24-poster.csv",
+      "count": 240
+    },
+    {
+      "file": "quire/25-pass.csv",
+      "count": 240
+    },
+    {
+      "file": "quire/26-save-plan.csv",
+      "count": 240
+    },
+    {
+      "file": "quire/27-section-links.csv",
+      "count": 240
+    },
+    {
+      "file": "quire/28-motion-lab.csv",
+      "count": 240
+    },
+    {
+      "file": "quire/29-next-stop.csv",
+      "count": 240
+    },
+    {
+      "file": "quire/30-next-event.csv",
+      "count": 240
+    },
+    {
+      "file": "quire/31-directory.csv",
+      "count": 240
+    },
+    {
+      "file": "quire/32-credits.csv",
+      "count": 240
+    },
+    {
+      "file": "rally/01-opening.csv",
+      "count": 240
+    },
+    {
+      "file": "rally/02-manifesto.csv",
+      "count": 240
+    },
+    {
+      "file": "rally/03-host-city.csv",
+      "count": 240
+    },
+    {
+      "file": "rally/04-venue.csv",
+      "count": 240
+    },
+    {
+      "file": "rally/05-dates.csv",
+      "count": 240
+    },
+    {
+      "file": "rally/06-programme.csv",
+      "count": 240
+    },
+    {
+      "file": "rally/07-practice-court.csv",
+      "count": 240
+    },
+    {
+      "file": "rally/08-doubles-match.csv",
+      "count": 240
+    },
+    {
+      "file": "rally/09-tie-break.csv",
+      "count": 240
+    },
+    {
+      "file": "rally/10-guest-list.csv",
+      "count": 240
+    },
+    {
+      "file": "rally/11-spotlight.csv",
+      "count": 240
+    },
+    {
+      "file": "rally/12-behind-the-scenes.csv",
+      "count": 240
+    },
+    {
+      "file": "rally/13-session-choice.csv",
+      "count": 240
+    },
+    {
+      "file": "rally/14-schedule.csv",
+      "count": 240
+    },
+    {
+      "file": "rally/15-party-size.csv",
+      "count": 240
+    },
+    {
+      "file": "rally/16-pass-type.csv",
+      "count": 240
+    },
+    {
+      "file": "rally/17-estimate.csv",
+      "count": 240
+    },
+    {
+      "file": "rally/18-name.csv",
+      "count": 240
+    },
+    {
+      "file": "rally/19-colourway.csv",
+      "count": 240
+    },
+    {
+      "file": "rally/20-type-treatment.csv",
+      "count": 240
+    },
+    {
+      "file": "rally/21-print-settings.csv",
+      "count": 240
+    },
+    {
+      "file": "rally/22-pace.csv",
+      "count": 240
+    },
+    {
+      "file": "rally/23-frame.csv",
+      "count": 240
+    },
+    {
+      "file": "rally/24-poster.csv",
+      "count": 240
+    },
+    {
+      "file": "rally/25-pass.csv",
+      "count": 240
+    },
+    {
+      "file": "rally/26-save-plan.csv",
+      "count": 240
+    },
+    {
+      "file": "rally/27-section-links.csv",
+      "count": 240
+    },
+    {
+      "file": "rally/28-motion-lab.csv",
+      "count": 240
+    },
+    {
+      "file": "rally/29-next-stop.csv",
+      "count": 240
+    },
+    {
+      "file": "rally/30-next-event.csv",
+      "count": 240
+    },
+    {
+      "file": "rally/31-directory.csv",
+      "count": 240
+    },
+    {
+      "file": "rally/32-credits.csv",
+      "count": 240
+    },
+    {
+      "file": "spoke/01-opening.csv",
+      "count": 240
+    },
+    {
+      "file": "spoke/02-manifesto.csv",
+      "count": 240
+    },
+    {
+      "file": "spoke/03-host-city.csv",
+      "count": 240
+    },
+    {
+      "file": "spoke/04-venue.csv",
+      "count": 240
+    },
+    {
+      "file": "spoke/05-dates.csv",
+      "count": 240
+    },
+    {
+      "file": "spoke/06-programme.csv",
+      "count": 240
+    },
+    {
+      "file": "spoke/07-bike-check.csv",
+      "count": 240
+    },
+    {
+      "file": "spoke/08-street-race.csv",
+      "count": 240
+    },
+    {
+      "file": "spoke/09-victory-lap.csv",
+      "count": 240
+    },
+    {
+      "file": "spoke/10-guest-list.csv",
+      "count": 240
+    },
+    {
+      "file": "spoke/11-spotlight.csv",
+      "count": 240
+    },
+    {
+      "file": "spoke/12-behind-the-scenes.csv",
+      "count": 240
+    },
+    {
+      "file": "spoke/13-session-choice.csv",
+      "count": 240
+    },
+    {
+      "file": "spoke/14-schedule.csv",
+      "count": 240
+    },
+    {
+      "file": "spoke/15-party-size.csv",
+      "count": 240
+    },
+    {
+      "file": "spoke/16-pass-type.csv",
+      "count": 240
+    },
+    {
+      "file": "spoke/17-estimate.csv",
+      "count": 240
+    },
+    {
+      "file": "spoke/18-name.csv",
+      "count": 240
+    },
+    {
+      "file": "spoke/19-colourway.csv",
+      "count": 240
+    },
+    {
+      "file": "spoke/20-type-treatment.csv",
+      "count": 240
+    },
+    {
+      "file": "spoke/21-print-settings.csv",
+      "count": 240
+    },
+    {
+      "file": "spoke/22-pace.csv",
+      "count": 240
+    },
+    {
+      "file": "spoke/23-frame.csv",
+      "count": 240
+    },
+    {
+      "file": "spoke/24-poster.csv",
+      "count": 240
+    },
+    {
+      "file": "spoke/25-pass.csv",
+      "count": 240
+    },
+    {
+      "file": "spoke/26-save-plan.csv",
+      "count": 240
+    },
+    {
+      "file": "spoke/27-section-links.csv",
+      "count": 240
+    },
+    {
+      "file": "spoke/28-motion-lab.csv",
+      "count": 240
+    },
+    {
+      "file": "spoke/29-next-stop.csv",
+      "count": 240
+    },
+    {
+      "file": "spoke/30-next-event.csv",
+      "count": 240
+    },
+    {
+      "file": "spoke/31-directory.csv",
+      "count": 240
+    },
+    {
+      "file": "spoke/32-credits.csv",
+      "count": 240
+    }
+  ],
+  "errors": []
+}

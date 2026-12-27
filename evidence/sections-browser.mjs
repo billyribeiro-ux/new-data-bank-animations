@@ -69,6 +69,12 @@ try {
       "timber",
       "metro",
       "zenith",
+      "loop",
+      "quire",
+      "rally",
+      "forma",
+      "spoke",
+      "pivot",
     ];
     const cases = [
       [2099999, 15],
@@ -83,6 +89,7 @@ try {
       [429981695999999, 25],
       ...Array.from({ length: 6 }, () => [7739670527999999, 27]),
       ...Array.from({ length: 6 }, () => [928760463359999999n, 29]),
+      ...Array.from({ length: 6 }, () => [111451255603199999999n, 31]),
     ];
     for (const [i, [id, j]] of cases.entries()) {
       await p.locator("aside select").first().selectOption(String(i));
@@ -109,14 +116,14 @@ try {
       assert.ok((await p.url()).includes("bank=" + banks[i]));
     }
     await p.getByLabel("Move up").last().click();
-    await p.getByLabel("Move down").nth(20).click();
+    await p.getByLabel("Move down").nth(26).click();
     await p.getByText("Share sequence").click();
     await p.getByText("Sequence copied").waitFor();
     const url = await p.evaluate(() => navigator.clipboard.readText());
     await p.goto("about:blank");
     await p.goto(url);
     await p.locator(".row").last().waitFor();
-    assert.equal(await p.locator(".row").count(), 22);
+    assert.equal(await p.locator(".row").count(), 28);
     const [d] = await Promise.all([p.waitForEvent("download"), p.getByText("Save JSON").click()]);
     const items = JSON.parse(fs.readFileSync(await d.path(), "utf8"));
     assert.deepEqual(
@@ -135,17 +142,17 @@ try {
         await p.waitForTimeout(850);
         await p.mouse.move(width / 2, height / 2);
         await p.mouse.wheel(0, 350);
-      } else if (i < 21) await p.getByRole("button", { name: "↓", exact: true }).click();
+      } else if (i < 27) await p.getByRole("button", { name: "↓", exact: true }).click();
     }
     await p.getByText("Exit", { exact: true }).click();
     await p.getByLabel("Remove", { exact: true }).last().click();
-    assert.equal(await p.locator(".row").count(), 21);
+    assert.equal(await p.locator(".row").count(), 27);
     assert.equal(await p.evaluate(() => document.documentElement.scrollWidth - innerWidth), 0);
     runs.push({
       width,
       height,
-      isolated: 22,
-      embeds: 22,
+      isolated: 28,
+      embeds: 28,
       sequence: items.map((e) => e.key),
       json: true,
     });

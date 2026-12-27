@@ -8,9 +8,9 @@
 </svelte:head>
 <main>
   <nav>
-    <a href="/motif/">◒ Sakae</a><a href="/sections/">Sections ↗</a><a href="/afterlight/lab/">
-      Motion lab ↗
-    </a>
+    <a href="/motif/">◒ Sakae</a><a href="/playbill/">Playbill ↗</a><a href="/sections/">
+      Sections ↗
+    </a><a href="/afterlight/lab/">Motion lab ↗</a>
   </nav>
   <article>
     <h1>After<i>light</i></h1>

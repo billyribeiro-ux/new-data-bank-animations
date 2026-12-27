@@ -30,6 +30,10 @@
     }
     void goto("?" + params.toString(), { shallow: true, replace: true, state: page.state });
   }
+  function randomEdition() {
+    const [hi, lo] = crypto.getRandomValues(new BigUint64Array(2));
+    return ((hi << 64n) | lo) % BigInt(banks[bank].count);
+  }
   function select(b: number, value: number | string | bigint, k: number) {
     let i = BigInt(value);
     if (i < 0n || i >= banks[b].count) i = 0n;
@@ -146,7 +150,7 @@
       banks.findIndex((a) => a.key === q.get("bank")),
     );
     const raw = q.get("id") ?? "",
-      i = /^\d{1,18}$/.test(raw) ? BigInt(raw) : 0n,
+      i = /^\d{1,21}$/.test(raw) ? BigInt(raw) : 0n,
       k = Number(q.get("s"));
     bank = b;
     id = i < banks[b].count ? i : 0n;
@@ -164,9 +168,9 @@
     <div class="mast">
       <a href="/hadal/">Hadal ↗</a><a href="/sidera/">✴ Sidera</a><a href="/florica/">
         ✽ Florica
-      </a><a href="/motif/">↯ Motif</a><a href="/afterlight/">◒ Afterlight</a><small>
-        {fmt(total)} section instances
-      </small><a href="/#sites">All sites ↗</a>
+      </a><a href="/motif/">↯ Motif</a><a href="/playbill/">✳ Playbill</a><a href="/afterlight/">
+        ◒ Afterlight
+      </a><small>{fmt(total)} section instances</small><a href="/#sites">All sites ↗</a>
     </div>
     <h1>Section library</h1>
     <div class="layout">
@@ -191,7 +195,7 @@
             value={String(id + 1n)}
             onchange={(e) => {
               const v = e.currentTarget.value;
-              if (/^\d{1,18}$/.test(v) && BigInt(v) > 0n && BigInt(v) <= banks[bank].count)
+              if (/^\d{1,21}$/.test(v) && BigInt(v) > 0n && BigInt(v) <= banks[bank].count)
                 select(bank, BigInt(v) - 1n, s);
               else message = "Enter an edition number in the displayed range.";
               e.currentTarget.value = String(id + 1n);
@@ -203,17 +207,9 @@
             onclick={() => select(bank, id === 0n ? BigInt(banks[bank].count) - 1n : id - 1n, s)}
           >
             ← Prev
-          </button><button
-            onclick={() =>
-              select(
-                bank,
-                crypto.getRandomValues(new BigUint64Array(1))[0] % BigInt(banks[bank].count),
-                s,
-              )
-            }
+          </button><button onclick={() => select(bank, randomEdition(), s)}>Shuffle</button><button
+            onclick={() => select(bank, (id + 1n) % BigInt(banks[bank].count), s)}
           >
-            Shuffle
-          </button><button onclick={() => select(bank, (id + 1n) % BigInt(banks[bank].count), s)}>
             Next →
           </button>
         </div>

@@ -10,7 +10,8 @@ const hooks = registerHooks({
 });
 const { source, banks } = await import("../src/lib/sections.ts");
 hooks.deregister();
-const after = process.argv.includes("--afterlight");
+const playbill = process.argv.includes("--playbill");
+const after = playbill || process.argv.includes("--afterlight");
 const motif = process.argv.includes("--motif");
 const shared = process.argv.includes("--shared");
 const browser = await chromium.launch({ channel: "chrome" });
@@ -98,10 +99,16 @@ async function check(bank) {
 try {
   if (after) {
     const report = await Promise.all(
-      ["meridian", "shoal", "alpine", "timber", "metro", "zenith"].map(check),
+      (playbill
+        ? ["loop", "quire", "rally", "forma", "spoke", "pivot"]
+        : ["meridian", "shoal", "alpine", "timber", "metro", "zenith"]
+      ).map(check),
     );
     if (!dev)
-      fs.writeFileSync("evidence/afterlight-scroll.json", JSON.stringify(report, null, 2) + "\n");
+      fs.writeFileSync(
+        playbill ? "evidence/playbill-scroll.json" : "evidence/afterlight-scroll.json",
+        JSON.stringify(report, null, 2) + "\n",
+      );
   } else if (motif) {
     const report = await Promise.all(
       ["calibre", "argile", "lumen", "trame", "strata", "flux"].map(check),

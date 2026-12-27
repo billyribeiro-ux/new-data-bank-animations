@@ -1,17 +1,103 @@
 # Sakae motion editions
 
-[Afterlight](http://127.0.0.1:4480/afterlight/) · [Landscape motion lab](http://127.0.0.1:4480/afterlight/lab/) · [Motif](http://127.0.0.1:4480/motif/) · [Motif motion lab](http://127.0.0.1:4480/motif/lab/) · [Florica](http://127.0.0.1:4480/florica/) · [Botanical motion lab](http://127.0.0.1:4480/florica/lab/) · [Sidera](http://127.0.0.1:4480/sidera/) · [Orbit motion lab](http://127.0.0.1:4480/sidera/lab/) · [Hadal](http://127.0.0.1:4480/hadal/) · [Dive motion lab](http://127.0.0.1:4480/hadal/lab/) · [Prism](http://127.0.0.1:4480/prism/) · [Print motion lab](http://127.0.0.1:4480/prism/lab/) · [Nightline](http://127.0.0.1:4480/line/) · [Rail motion lab](http://127.0.0.1:4480/line/lab/) · [Section library](http://127.0.0.1:4480/sections/) · [Pleat](http://127.0.0.1:4480/pleat/) · [Textile lab](http://127.0.0.1:4480/pleat/lab/) · [Relief](http://127.0.0.1:4480/relief/) · [Landscape lab](http://127.0.0.1:4480/relief/lab/) · [Kinoscope](http://127.0.0.1:4480/cinema/) · [3D motion lab](http://127.0.0.1:4480/cinema/lab/) · [Atlas](http://127.0.0.1:4480/atlas/) · [Composer](http://127.0.0.1:4480/motion/composer/) · [Original sites](http://127.0.0.1:4480/#sites) · [Original motion library](http://127.0.0.1:4480/motion/)
+[Playbill](http://127.0.0.1:4480/playbill/) · [Event motion lab](http://127.0.0.1:4480/playbill/lab/) · [Afterlight](http://127.0.0.1:4480/afterlight/) · [Landscape motion lab](http://127.0.0.1:4480/afterlight/lab/) · [Motif](http://127.0.0.1:4480/motif/) · [Motif motion lab](http://127.0.0.1:4480/motif/lab/) · [Florica](http://127.0.0.1:4480/florica/) · [Botanical motion lab](http://127.0.0.1:4480/florica/lab/) · [Sidera](http://127.0.0.1:4480/sidera/) · [Orbit motion lab](http://127.0.0.1:4480/sidera/lab/) · [Hadal](http://127.0.0.1:4480/hadal/) · [Dive motion lab](http://127.0.0.1:4480/hadal/lab/) · [Prism](http://127.0.0.1:4480/prism/) · [Print motion lab](http://127.0.0.1:4480/prism/lab/) · [Nightline](http://127.0.0.1:4480/line/) · [Rail motion lab](http://127.0.0.1:4480/line/lab/) · [Section library](http://127.0.0.1:4480/sections/) · [Pleat](http://127.0.0.1:4480/pleat/) · [Textile lab](http://127.0.0.1:4480/pleat/lab/) · [Relief](http://127.0.0.1:4480/relief/) · [Landscape lab](http://127.0.0.1:4480/relief/lab/) · [Kinoscope](http://127.0.0.1:4480/cinema/) · [3D motion lab](http://127.0.0.1:4480/cinema/lab/) · [Atlas](http://127.0.0.1:4480/atlas/) · [Composer](http://127.0.0.1:4480/motion/composer/) · [Original sites](http://127.0.0.1:4480/#sites) · [Original motion library](http://127.0.0.1:4480/motion/)
 
-**228,490 physical edition pages** are in the build, up from 227,050. Afterlight adds 1,440 pages across six animated environments. Each page supports 30 sections, yielding 43,200 individual links for the default gallery editions. Directories and tools are excluded from the physical page count.
+**229,930 physical edition pages** across 28 collections. Playbill adds 1,440 pages to the previous 228,490, an increase of 0.63%. The build count excludes directories and tools. Playbill uses six illustrated event themes and a shared 32-section structure. The 46,080 default sections can be opened individually.
 
-| Counted item                                |     Baseline at `9c2e583` |                       Added |                       Total | Multiple |
-| ------------------------------------------- | ------------------------: | --------------------------: | --------------------------: | -------: |
-| Website configurations                      |    46,872,062,279,444,200 |   5,572,562,780,160,000,000 |   5,619,434,842,439,444,200 |  119.89× |
-| Section instances including closing screens | 1,311,541,393,664,629,936 | 167,176,883,404,800,000,000 | 168,488,424,798,464,629,936 |  128.47× |
-| Playable motion settings                    | 4,499,717,977,423,211,056 | 534,966,026,895,360,000,000 | 539,465,744,872,783,211,056 |  119.89× |
-| Transition settings                         |     2,999,811,986,070,440 |     356,644,017,930,240,000 |     359,643,829,916,310,440 |  119.89× |
+| Counted item                      |       Baseline at `24badfb` |                          Added |                          Total |  Multiple |
+| --------------------------------- | --------------------------: | -----------------------------: | -----------------------------: | --------: |
+| Website configurations            |   5,619,434,842,439,444,200 |    668,707,533,619,200,000,000 |    674,326,968,461,639,444,200 | 119.9991× |
+| Individually addressable sections | 168,488,424,798,464,629,936 | 21,398,641,075,814,400,000,000 | 21,567,129,500,612,864,629,936 | 128.0036× |
+| Motion settings                   | 539,465,744,872,783,211,056 | 64,195,923,227,443,200,000,000 | 64,735,388,972,315,983,211,056 | 119.9991× |
+| Transition settings               |     359,643,829,916,310,440 |     42,797,282,151,628,800,000 |     43,156,925,981,545,110,440 | 119.9991× |
 
-The [current inventory](evidence/afterlight-summary.json) compares 22 collections against the [previous 16](evidence/motif-summary.json). These counts measure combinations of controls, routes and section selectors. They share templates and rendering code. A website includes sections, motion and transitions, so the four rows overlap. The growth factors describe addressable settings. The physical page count grew by 0.63%.
+The [build audit](evidence/playbill-summary.json) compares this inventory with [Afterlight](evidence/afterlight-summary.json). The multipliers count combinations of controls, routes and selectors. The categories overlap. Many settings share the same code and layout. The scale of the address space alone says little about visual diversity.
+
+## Playbill
+
+Open [East Park](http://127.0.0.1:4480/playbill/loop/east-park/) and scroll through a jazz programme. Select a session, group size and pass. Sign your poster and download the PNG, pass, itinerary or JSON with all 32 chapter links. The events and prices are fictional. No reservations or payments are made. Use [the motion lab](http://127.0.0.1:4480/playbill/lab/) to scrub a transition or share its settings, and [the section library](http://127.0.0.1:4480/sections/) to combine chapters across collections.
+
+| Event                                          | Programme              | First location                                                   | 24 sample covers                             | All 32 sections                               |
+| ---------------------------------------------- | ---------------------- | ---------------------------------------------------------------- | -------------------------------------------- | --------------------------------------------- |
+| [Loop](http://127.0.0.1:4480/playbill/loop/)   | Independent jazz week  | [East Park](http://127.0.0.1:4480/playbill/loop/east-park/)      | [Contact sheet](evidence/playbill-art-0.jpg) | [Story sequence](evidence/playbill-loop.jpg)  |
+| [Quire](http://127.0.0.1:4480/playbill/quire/) | Independent book fair  | [Inner Line](http://127.0.0.1:4480/playbill/quire/inner-line/)   | [Contact sheet](evidence/playbill-art-1.jpg) | [Story sequence](evidence/playbill-quire.jpg) |
+| [Rally](http://127.0.0.1:4480/playbill/rally/) | Grass court games      | [City Gate](http://127.0.0.1:4480/playbill/rally/city-gate/)     | [Contact sheet](evidence/playbill-art-2.jpg) | [Story sequence](evidence/playbill-rally.jpg) |
+| [Forma](http://127.0.0.1:4480/playbill/forma/) | Furniture design show  | [Blue Town](http://127.0.0.1:4480/playbill/forma/blue-town/)     | [Contact sheet](evidence/playbill-art-3.jpg) | [Story sequence](evidence/playbill-forma.jpg) |
+| [Spoke](http://127.0.0.1:4480/playbill/spoke/) | Urban cycling festival | [Field House](http://127.0.0.1:4480/playbill/spoke/field-house/) | [Contact sheet](evidence/playbill-art-4.jpg) | [Story sequence](evidence/playbill-spoke.jpg) |
+| [Pivot](http://127.0.0.1:4480/playbill/pivot/) | Contemporary dance     | [Day Way](http://127.0.0.1:4480/playbill/pivot/day-way/)         | [Contact sheet](evidence/playbill-art-5.jpg) | [Story sequence](evidence/playbill-pivot.jpg) |
+
+![Playbill event pages at desktop and phone sizes](evidence/playbill.jpg)
+
+### Individual section downloads
+
+Each of the 192 CSV files below lists 240 gallery defaults. Each row includes a direct URL, sequence key, motion ID and outgoing transition ID where applicable. Import identifiers as text to preserve large integers. To export a different configuration, use the [section library commands](#export-individual-records).
+
+| No. | Loop                                                                          | Quire                                                                          | Rally                                                                          | Forma                                                                          | Spoke                                                                          | Pivot                                                                          |
+| --- | ----------------------------------------------------------------------------- | ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------ |
+| 01  | [Opening](evidence/playbill-sections/loop/01-opening.csv)                     | [Opening](evidence/playbill-sections/quire/01-opening.csv)                     | [Opening](evidence/playbill-sections/rally/01-opening.csv)                     | [Opening](evidence/playbill-sections/forma/01-opening.csv)                     | [Opening](evidence/playbill-sections/spoke/01-opening.csv)                     | [Opening](evidence/playbill-sections/pivot/01-opening.csv)                     |
+| 02  | [Manifesto](evidence/playbill-sections/loop/02-manifesto.csv)                 | [Manifesto](evidence/playbill-sections/quire/02-manifesto.csv)                 | [Manifesto](evidence/playbill-sections/rally/02-manifesto.csv)                 | [Manifesto](evidence/playbill-sections/forma/02-manifesto.csv)                 | [Manifesto](evidence/playbill-sections/spoke/02-manifesto.csv)                 | [Manifesto](evidence/playbill-sections/pivot/02-manifesto.csv)                 |
+| 03  | [Host city](evidence/playbill-sections/loop/03-host-city.csv)                 | [Host city](evidence/playbill-sections/quire/03-host-city.csv)                 | [Host city](evidence/playbill-sections/rally/03-host-city.csv)                 | [Host city](evidence/playbill-sections/forma/03-host-city.csv)                 | [Host city](evidence/playbill-sections/spoke/03-host-city.csv)                 | [Host city](evidence/playbill-sections/pivot/03-host-city.csv)                 |
+| 04  | [Venue](evidence/playbill-sections/loop/04-venue.csv)                         | [Venue](evidence/playbill-sections/quire/04-venue.csv)                         | [Venue](evidence/playbill-sections/rally/04-venue.csv)                         | [Venue](evidence/playbill-sections/forma/04-venue.csv)                         | [Venue](evidence/playbill-sections/spoke/04-venue.csv)                         | [Venue](evidence/playbill-sections/pivot/04-venue.csv)                         |
+| 05  | [Dates](evidence/playbill-sections/loop/05-dates.csv)                         | [Dates](evidence/playbill-sections/quire/05-dates.csv)                         | [Dates](evidence/playbill-sections/rally/05-dates.csv)                         | [Dates](evidence/playbill-sections/forma/05-dates.csv)                         | [Dates](evidence/playbill-sections/spoke/05-dates.csv)                         | [Dates](evidence/playbill-sections/pivot/05-dates.csv)                         |
+| 06  | [Programme](evidence/playbill-sections/loop/06-programme.csv)                 | [Programme](evidence/playbill-sections/quire/06-programme.csv)                 | [Programme](evidence/playbill-sections/rally/06-programme.csv)                 | [Programme](evidence/playbill-sections/forma/06-programme.csv)                 | [Programme](evidence/playbill-sections/spoke/06-programme.csv)                 | [Programme](evidence/playbill-sections/pivot/06-programme.csv)                 |
+| 07  | [Soundcheck](evidence/playbill-sections/loop/07-soundcheck.csv)               | [Reading room](evidence/playbill-sections/quire/07-reading-room.csv)           | [Practice court](evidence/playbill-sections/rally/07-practice-court.csv)       | [Open studio](evidence/playbill-sections/forma/07-open-studio.csv)             | [Bike check](evidence/playbill-sections/spoke/07-bike-check.csv)               | [Rehearsal](evidence/playbill-sections/pivot/07-rehearsal.csv)                 |
+| 08  | [Headliner](evidence/playbill-sections/loop/08-headliner.csv)                 | [Book launch](evidence/playbill-sections/quire/08-book-launch.csv)             | [Doubles match](evidence/playbill-sections/rally/08-doubles-match.csv)         | [Design talk](evidence/playbill-sections/forma/08-design-talk.csv)             | [Street race](evidence/playbill-sections/spoke/08-street-race.csv)             | [Premiere](evidence/playbill-sections/pivot/08-premiere.csv)                   |
+| 09  | [Jam session](evidence/playbill-sections/loop/09-jam-session.csv)             | [Print workshop](evidence/playbill-sections/quire/09-print-workshop.csv)       | [Tie break](evidence/playbill-sections/rally/09-tie-break.csv)                 | [Assembly](evidence/playbill-sections/forma/09-assembly.csv)                   | [Victory lap](evidence/playbill-sections/spoke/09-victory-lap.csv)             | [Open floor](evidence/playbill-sections/pivot/09-open-floor.csv)               |
+| 10  | [Guest list](evidence/playbill-sections/loop/10-guest-list.csv)               | [Guest list](evidence/playbill-sections/quire/10-guest-list.csv)               | [Guest list](evidence/playbill-sections/rally/10-guest-list.csv)               | [Guest list](evidence/playbill-sections/forma/10-guest-list.csv)               | [Guest list](evidence/playbill-sections/spoke/10-guest-list.csv)               | [Guest list](evidence/playbill-sections/pivot/10-guest-list.csv)               |
+| 11  | [Spotlight](evidence/playbill-sections/loop/11-spotlight.csv)                 | [Spotlight](evidence/playbill-sections/quire/11-spotlight.csv)                 | [Spotlight](evidence/playbill-sections/rally/11-spotlight.csv)                 | [Spotlight](evidence/playbill-sections/forma/11-spotlight.csv)                 | [Spotlight](evidence/playbill-sections/spoke/11-spotlight.csv)                 | [Spotlight](evidence/playbill-sections/pivot/11-spotlight.csv)                 |
+| 12  | [Behind the scenes](evidence/playbill-sections/loop/12-behind-the-scenes.csv) | [Behind the scenes](evidence/playbill-sections/quire/12-behind-the-scenes.csv) | [Behind the scenes](evidence/playbill-sections/rally/12-behind-the-scenes.csv) | [Behind the scenes](evidence/playbill-sections/forma/12-behind-the-scenes.csv) | [Behind the scenes](evidence/playbill-sections/spoke/12-behind-the-scenes.csv) | [Behind the scenes](evidence/playbill-sections/pivot/12-behind-the-scenes.csv) |
+| 13  | [Session choice](evidence/playbill-sections/loop/13-session-choice.csv)       | [Session choice](evidence/playbill-sections/quire/13-session-choice.csv)       | [Session choice](evidence/playbill-sections/rally/13-session-choice.csv)       | [Session choice](evidence/playbill-sections/forma/13-session-choice.csv)       | [Session choice](evidence/playbill-sections/spoke/13-session-choice.csv)       | [Session choice](evidence/playbill-sections/pivot/13-session-choice.csv)       |
+| 14  | [Schedule](evidence/playbill-sections/loop/14-schedule.csv)                   | [Schedule](evidence/playbill-sections/quire/14-schedule.csv)                   | [Schedule](evidence/playbill-sections/rally/14-schedule.csv)                   | [Schedule](evidence/playbill-sections/forma/14-schedule.csv)                   | [Schedule](evidence/playbill-sections/spoke/14-schedule.csv)                   | [Schedule](evidence/playbill-sections/pivot/14-schedule.csv)                   |
+| 15  | [Party size](evidence/playbill-sections/loop/15-party-size.csv)               | [Party size](evidence/playbill-sections/quire/15-party-size.csv)               | [Party size](evidence/playbill-sections/rally/15-party-size.csv)               | [Party size](evidence/playbill-sections/forma/15-party-size.csv)               | [Party size](evidence/playbill-sections/spoke/15-party-size.csv)               | [Party size](evidence/playbill-sections/pivot/15-party-size.csv)               |
+| 16  | [Pass type](evidence/playbill-sections/loop/16-pass-type.csv)                 | [Pass type](evidence/playbill-sections/quire/16-pass-type.csv)                 | [Pass type](evidence/playbill-sections/rally/16-pass-type.csv)                 | [Pass type](evidence/playbill-sections/forma/16-pass-type.csv)                 | [Pass type](evidence/playbill-sections/spoke/16-pass-type.csv)                 | [Pass type](evidence/playbill-sections/pivot/16-pass-type.csv)                 |
+| 17  | [Estimate](evidence/playbill-sections/loop/17-estimate.csv)                   | [Estimate](evidence/playbill-sections/quire/17-estimate.csv)                   | [Estimate](evidence/playbill-sections/rally/17-estimate.csv)                   | [Estimate](evidence/playbill-sections/forma/17-estimate.csv)                   | [Estimate](evidence/playbill-sections/spoke/17-estimate.csv)                   | [Estimate](evidence/playbill-sections/pivot/17-estimate.csv)                   |
+| 18  | [Name](evidence/playbill-sections/loop/18-name.csv)                           | [Name](evidence/playbill-sections/quire/18-name.csv)                           | [Name](evidence/playbill-sections/rally/18-name.csv)                           | [Name](evidence/playbill-sections/forma/18-name.csv)                           | [Name](evidence/playbill-sections/spoke/18-name.csv)                           | [Name](evidence/playbill-sections/pivot/18-name.csv)                           |
+| 19  | [Colourway](evidence/playbill-sections/loop/19-colourway.csv)                 | [Colourway](evidence/playbill-sections/quire/19-colourway.csv)                 | [Colourway](evidence/playbill-sections/rally/19-colourway.csv)                 | [Colourway](evidence/playbill-sections/forma/19-colourway.csv)                 | [Colourway](evidence/playbill-sections/spoke/19-colourway.csv)                 | [Colourway](evidence/playbill-sections/pivot/19-colourway.csv)                 |
+| 20  | [Type treatment](evidence/playbill-sections/loop/20-type-treatment.csv)       | [Type treatment](evidence/playbill-sections/quire/20-type-treatment.csv)       | [Type treatment](evidence/playbill-sections/rally/20-type-treatment.csv)       | [Type treatment](evidence/playbill-sections/forma/20-type-treatment.csv)       | [Type treatment](evidence/playbill-sections/spoke/20-type-treatment.csv)       | [Type treatment](evidence/playbill-sections/pivot/20-type-treatment.csv)       |
+| 21  | [Print settings](evidence/playbill-sections/loop/21-print-settings.csv)       | [Print settings](evidence/playbill-sections/quire/21-print-settings.csv)       | [Print settings](evidence/playbill-sections/rally/21-print-settings.csv)       | [Print settings](evidence/playbill-sections/forma/21-print-settings.csv)       | [Print settings](evidence/playbill-sections/spoke/21-print-settings.csv)       | [Print settings](evidence/playbill-sections/pivot/21-print-settings.csv)       |
+| 22  | [Pace](evidence/playbill-sections/loop/22-pace.csv)                           | [Pace](evidence/playbill-sections/quire/22-pace.csv)                           | [Pace](evidence/playbill-sections/rally/22-pace.csv)                           | [Pace](evidence/playbill-sections/forma/22-pace.csv)                           | [Pace](evidence/playbill-sections/spoke/22-pace.csv)                           | [Pace](evidence/playbill-sections/pivot/22-pace.csv)                           |
+| 23  | [Frame](evidence/playbill-sections/loop/23-frame.csv)                         | [Frame](evidence/playbill-sections/quire/23-frame.csv)                         | [Frame](evidence/playbill-sections/rally/23-frame.csv)                         | [Frame](evidence/playbill-sections/forma/23-frame.csv)                         | [Frame](evidence/playbill-sections/spoke/23-frame.csv)                         | [Frame](evidence/playbill-sections/pivot/23-frame.csv)                         |
+| 24  | [Poster](evidence/playbill-sections/loop/24-poster.csv)                       | [Poster](evidence/playbill-sections/quire/24-poster.csv)                       | [Poster](evidence/playbill-sections/rally/24-poster.csv)                       | [Poster](evidence/playbill-sections/forma/24-poster.csv)                       | [Poster](evidence/playbill-sections/spoke/24-poster.csv)                       | [Poster](evidence/playbill-sections/pivot/24-poster.csv)                       |
+| 25  | [Pass](evidence/playbill-sections/loop/25-pass.csv)                           | [Pass](evidence/playbill-sections/quire/25-pass.csv)                           | [Pass](evidence/playbill-sections/rally/25-pass.csv)                           | [Pass](evidence/playbill-sections/forma/25-pass.csv)                           | [Pass](evidence/playbill-sections/spoke/25-pass.csv)                           | [Pass](evidence/playbill-sections/pivot/25-pass.csv)                           |
+| 26  | [Save plan](evidence/playbill-sections/loop/26-save-plan.csv)                 | [Save plan](evidence/playbill-sections/quire/26-save-plan.csv)                 | [Save plan](evidence/playbill-sections/rally/26-save-plan.csv)                 | [Save plan](evidence/playbill-sections/forma/26-save-plan.csv)                 | [Save plan](evidence/playbill-sections/spoke/26-save-plan.csv)                 | [Save plan](evidence/playbill-sections/pivot/26-save-plan.csv)                 |
+| 27  | [Section links](evidence/playbill-sections/loop/27-section-links.csv)         | [Section links](evidence/playbill-sections/quire/27-section-links.csv)         | [Section links](evidence/playbill-sections/rally/27-section-links.csv)         | [Section links](evidence/playbill-sections/forma/27-section-links.csv)         | [Section links](evidence/playbill-sections/spoke/27-section-links.csv)         | [Section links](evidence/playbill-sections/pivot/27-section-links.csv)         |
+| 28  | [Motion lab](evidence/playbill-sections/loop/28-motion-lab.csv)               | [Motion lab](evidence/playbill-sections/quire/28-motion-lab.csv)               | [Motion lab](evidence/playbill-sections/rally/28-motion-lab.csv)               | [Motion lab](evidence/playbill-sections/forma/28-motion-lab.csv)               | [Motion lab](evidence/playbill-sections/spoke/28-motion-lab.csv)               | [Motion lab](evidence/playbill-sections/pivot/28-motion-lab.csv)               |
+| 29  | [Next stop](evidence/playbill-sections/loop/29-next-stop.csv)                 | [Next stop](evidence/playbill-sections/quire/29-next-stop.csv)                 | [Next stop](evidence/playbill-sections/rally/29-next-stop.csv)                 | [Next stop](evidence/playbill-sections/forma/29-next-stop.csv)                 | [Next stop](evidence/playbill-sections/spoke/29-next-stop.csv)                 | [Next stop](evidence/playbill-sections/pivot/29-next-stop.csv)                 |
+| 30  | [Next event](evidence/playbill-sections/loop/30-next-event.csv)               | [Next event](evidence/playbill-sections/quire/30-next-event.csv)               | [Next event](evidence/playbill-sections/rally/30-next-event.csv)               | [Next event](evidence/playbill-sections/forma/30-next-event.csv)               | [Next event](evidence/playbill-sections/spoke/30-next-event.csv)               | [Next event](evidence/playbill-sections/pivot/30-next-event.csv)               |
+| 31  | [Directory](evidence/playbill-sections/loop/31-directory.csv)                 | [Directory](evidence/playbill-sections/quire/31-directory.csv)                 | [Directory](evidence/playbill-sections/rally/31-directory.csv)                 | [Directory](evidence/playbill-sections/forma/31-directory.csv)                 | [Directory](evidence/playbill-sections/spoke/31-directory.csv)                 | [Directory](evidence/playbill-sections/pivot/31-directory.csv)                 |
+| 32  | [Credits](evidence/playbill-sections/loop/32-credits.csv)                     | [Credits](evidence/playbill-sections/quire/32-credits.csv)                     | [Credits](evidence/playbill-sections/rally/32-credits.csv)                     | [Credits](evidence/playbill-sections/forma/32-credits.csv)                     | [Credits](evidence/playbill-sections/spoke/32-credits.csv)                     | [Credits](evidence/playbill-sections/pivot/32-credits.csv)                     |
+
+### What the tests cover
+
+- Each [catalog](src/lib/playbill/catalog.ts) page has 13 controls with 20 × 20 × 20 × 20 × 32 × 54 × 108 × 18 × 12 × 10 × 12 × 10 × 60 settings. The [address audit](evidence/playbill-counts.json) checks 138,240 section selectors and 355,984 query combinations in groups. Each [motion prefix](src/lib/playbill/motion.ts) has 57,600 available endings. The pages assign 19,200 of them per prefix. The [transition check](evidence/playbill-cuts.json) tests common controls and independent layers, including rotating rays.
+- The [renderer](src/lib/playbill/render.ts) animates vinyl, folded paper, tennis, furniture, spokes and dance forms. The [pixel comparison](evidence/playbill-samples.json) samples two opening frames at 160 × 100 for all 120 pattern and lettering pairs on every page. All 172,800 pairs differed in that sample. A pixel difference can be subtle. The [section index](evidence/playbill-index.json) checks all 5,529,600 chapter addresses for those editions and records a digest per event and chapter.
+- The [gallery test](evidence/playbill-gallery.json) follows all 46,080 default section URLs in Chrome and checks the active chapter, label and painted canvas. See also [cover playback](evidence/playbill-playback.json), [downloads and layout](evidence/playbill.json), [scroll timings](evidence/playbill-scroll.json), [lab playback](evidence/playbill-return.json), [page titles](evidence/playbill-routes.json), [isolation](evidence/sections-isolation.json) and [sequence sharing](evidence/sections-browser.json). Reversing a transition can leave small pixel differences. The test threshold is 1% of the forward change.
+
+### Reproduce Playbill checks
+
+Use Node 26 and Chrome. Run the first two scripts with the development server on port 4494. Build, then run the remaining scripts with the preview on port 4480.
+
+```sh
+node evidence/playbill-art.mjs
+node evidence/playbill-samples.mjs
+NODE_OPTIONS=--max-old-space-size=12288 pnpm exec vp build
+# Start pnpm exec vp preview --host 127.0.0.1 --port 4480 --strictPort in another terminal
+node evidence/playbill-counts.mjs
+node evidence/playbill-sections.mjs
+node evidence/playbill-index.mjs
+node evidence/playbill-gallery.mjs
+node evidence/playbill-routes.mjs
+node evidence/playbill-playback.mjs
+node evidence/playbill.mjs
+node evidence/playbill-return.mjs
+node evidence/playbill-cuts.mjs
+node evidence/florica-scroll.mjs --playbill
+node evidence/sections-browser.mjs
+node evidence/sections-isolation.mjs
+node evidence/section-ranges.mjs
+node evidence/sections.mjs --audit
+node evidence/playbill-summary.mjs
+```
 
 ## Afterlight
 
@@ -432,32 +518,38 @@ Use the [build and preview commands](#verify) with Chrome installed. The browser
 
 [Choose a collection](http://127.0.0.1:4480/sections/), enter an edition number and select a section. Open the section alone or copy its URL or iframe. To mix collections, add sections to a sequence, move them with the arrows, then play, share or save the JSON. The player supports up to 64 entries. Each entry starts with its own defaults. Sequences use local storage when available. A recipient needs access to the same site origin.
 
-| Collection |        Website editions | Sections per edition | Individually addressable sections |
-| ---------- | ----------------------: | -------------------: | --------------------------------: |
-| Originals  |                     200 |                 5–10 |                             1,936 |
-| Atlas      |                   4,000 |                   12 |                            48,000 |
-| Kinoscope  |                  40,000 |                   12 |                           480,000 |
-| Relief     |                 180,000 |                   13 |                         2,340,000 |
-| Pleat      |               2,100,000 |                   16 |                        33,600,000 |
-| Nightline  |              69,120,000 |                   18 |                     1,244,160,000 |
-| Prism      |           2,304,000,000 |                   20 |                    46,080,000,000 |
-| Hadal      |          73,728,000,000 |                   22 |                 1,622,016,000,000 |
-| Sidera     |       3,981,312,000,000 |                   24 |                95,551,488,000,000 |
-| Florica    |     429,981,696,000,000 |                   26 |            11,179,524,096,000,000 |
-| Calibre    |   7,739,670,528,000,000 |                   28 |           216,710,774,784,000,000 |
-| Argile     |   7,739,670,528,000,000 |                   28 |           216,710,774,784,000,000 |
-| Lumen      |   7,739,670,528,000,000 |                   28 |           216,710,774,784,000,000 |
-| Trame      |   7,739,670,528,000,000 |                   28 |           216,710,774,784,000,000 |
-| Strata     |   7,739,670,528,000,000 |                   28 |           216,710,774,784,000,000 |
-| Flux       |   7,739,670,528,000,000 |                   28 |           216,710,774,784,000,000 |
-| Meridian   | 928,760,463,360,000,000 |                   30 |        27,862,813,900,800,000,000 |
-| Shoal      | 928,760,463,360,000,000 |                   30 |        27,862,813,900,800,000,000 |
-| Alpine     | 928,760,463,360,000,000 |                   30 |        27,862,813,900,800,000,000 |
-| Timber     | 928,760,463,360,000,000 |                   30 |        27,862,813,900,800,000,000 |
-| Metro      | 928,760,463,360,000,000 |                   30 |        27,862,813,900,800,000,000 |
-| Zenith     | 928,760,463,360,000,000 |                   30 |        27,862,813,900,800,000,000 |
+| Collection |            Website editions | Sections per edition | Individually addressable sections |
+| ---------- | --------------------------: | -------------------: | --------------------------------: |
+| Originals  |                         200 |                 5–10 |                             1,936 |
+| Atlas      |                       4,000 |                   12 |                            48,000 |
+| Kinoscope  |                      40,000 |                   12 |                           480,000 |
+| Relief     |                     180,000 |                   13 |                         2,340,000 |
+| Pleat      |                   2,100,000 |                   16 |                        33,600,000 |
+| Nightline  |                  69,120,000 |                   18 |                     1,244,160,000 |
+| Prism      |               2,304,000,000 |                   20 |                    46,080,000,000 |
+| Hadal      |              73,728,000,000 |                   22 |                 1,622,016,000,000 |
+| Sidera     |           3,981,312,000,000 |                   24 |                95,551,488,000,000 |
+| Florica    |         429,981,696,000,000 |                   26 |            11,179,524,096,000,000 |
+| Calibre    |       7,739,670,528,000,000 |                   28 |           216,710,774,784,000,000 |
+| Argile     |       7,739,670,528,000,000 |                   28 |           216,710,774,784,000,000 |
+| Lumen      |       7,739,670,528,000,000 |                   28 |           216,710,774,784,000,000 |
+| Trame      |       7,739,670,528,000,000 |                   28 |           216,710,774,784,000,000 |
+| Strata     |       7,739,670,528,000,000 |                   28 |           216,710,774,784,000,000 |
+| Flux       |       7,739,670,528,000,000 |                   28 |           216,710,774,784,000,000 |
+| Meridian   |     928,760,463,360,000,000 |                   30 |        27,862,813,900,800,000,000 |
+| Shoal      |     928,760,463,360,000,000 |                   30 |        27,862,813,900,800,000,000 |
+| Alpine     |     928,760,463,360,000,000 |                   30 |        27,862,813,900,800,000,000 |
+| Timber     |     928,760,463,360,000,000 |                   30 |        27,862,813,900,800,000,000 |
+| Metro      |     928,760,463,360,000,000 |                   30 |        27,862,813,900,800,000,000 |
+| Zenith     |     928,760,463,360,000,000 |                   30 |        27,862,813,900,800,000,000 |
+| Loop       | 111,451,255,603,200,000,000 |                   32 |     3,566,440,179,302,400,000,000 |
+| Quire      | 111,451,255,603,200,000,000 |                   32 |     3,566,440,179,302,400,000,000 |
+| Rally      | 111,451,255,603,200,000,000 |                   32 |     3,566,440,179,302,400,000,000 |
+| Forma      | 111,451,255,603,200,000,000 |                   32 |     3,566,440,179,302,400,000,000 |
+| Spoke      | 111,451,255,603,200,000,000 |                   32 |     3,566,440,179,302,400,000,000 |
+| Pivot      | 111,451,255,603,200,000,000 |                   32 |     3,566,440,179,302,400,000,000 |
 
-Each full site and each section has its own link. Append `section=1` through the number of chapters as a query parameter. Examples include [Casa Lume, Sea passage](http://127.0.0.1:4480/?section=3), [Vesper Ice, Light](http://127.0.0.1:4480/relief/000001-vesper-ice-first-light-location-scout/?section=3) and [Pleat, Colour](http://127.0.0.1:4480/pleat/dahlia/?ink=1&print=8&piece=6&section=4). To browse multiple sections together, try [this 22-collection sequence](http://127.0.0.1:4480/sections/?reel=21-928760463359999999-29,20-928760463359999999-29,19-928760463359999999-29,18-928760463359999999-29,17-928760463359999999-29,16-928760463359999999-29,15-7739670527999999-27,14-7739670527999999-27,13-7739670527999999-27,12-7739670527999999-27,11-7739670527999999-27,10-7739670527999999-27,9-429981695999999-25,8-3981311999999-23,7-73727999999-21,6-2303999999-19,5-0-0,0-0-0,1-0-2,2-0-3,3-0-2,4-0-2) and select Play.
+Each full site and each section has its own link. Append `section=1` through the number of chapters as a query parameter. Examples include [Casa Lume, Sea passage](http://127.0.0.1:4480/?section=3), [Vesper Ice, Light](http://127.0.0.1:4480/relief/000001-vesper-ice-first-light-location-scout/?section=3) and [Pleat, Colour](http://127.0.0.1:4480/pleat/dahlia/?ink=1&print=8&piece=6&section=4). To browse multiple sections together, try [this 28-collection sequence](http://127.0.0.1:4480/sections/?reel=27-111451255603199999999-31,26-111451255603199999999-31,25-111451255603199999999-31,24-111451255603199999999-31,23-111451255603199999999-31,22-111451255603199999999-31,21-928760463359999999-29,20-928760463359999999-29,19-928760463359999999-29,18-928760463359999999-29,17-928760463359999999-29,16-928760463359999999-29,15-7739670527999999-27,14-7739670527999999-27,13-7739670527999999-27,12-7739670527999999-27,11-7739670527999999-27,10-7739670527999999-27,9-429981695999999-25,8-3981311999999-23,7-73727999999-21,6-2303999999-19,5-0-0,0-0-0,1-0-2,2-0-3,3-0-2,4-0-2) and select Play.
 
 ![All sixteen Cinder sections](evidence/sections.jpg)
 
@@ -468,6 +560,9 @@ To select an individual section by position, use `--from-section` with a one-bas
 Use Node 26 at the repository root. These commands stream records from the same catalogs as the browser. The default limit is 100 rows. The CLI uses one-based edition and section numbers. Motion IDs, transition IDs and internal sequence keys are zero-based. The CSV and JSONL contain references. The iframe embeds need a running copy of the site. Set `--origin` to its HTTP or HTTPS origin for use outside localhost.
 
 ```sh
+node evidence/sections.mjs --from-section 21567129500612864629936
+node evidence/sections.mjs --from-section 168488424798464629937 --limit 32 --format csv
+node evidence/sections.mjs --bank pivot --edition 111451255603200000000 --section 32
 node evidence/sections.mjs --from-section 168488424798464629936
 node evidence/sections.mjs --from-section 1311541393664629937 --limit 30 --format csv
 node evidence/sections.mjs --bank zenith --edition 928760463360000000 --section 30
@@ -488,7 +583,7 @@ node evidence/sections.mjs --bank cinema --edition 4 --section 6 --format iframe
 node evidence/sections.mjs --audit
 ```
 
-Use `original`, `atlas`, `cinema`, `relief`, `pleat`, `line`, `prism`, `hadal`, `sidera`, `florica`, `calibre`, `argile`, `lumen`, `trame`, `strata`, `flux`, `meridian`, `shoal`, `alpine`, `timber`, `metro` or `zenith` as the bank. The [per-label breakdown](evidence/sections.json) counts occurrences by the displayed chapter name within each collection. The same layout can carry different labels.
+Use `original`, `atlas`, `cinema`, `relief`, `pleat`, `line`, `prism`, `hadal`, `sidera`, `florica`, `calibre`, `argile`, `lumen`, `trame`, `strata`, `flux`, `meridian`, `shoal`, `alpine`, `timber`, `metro`, `zenith`, `loop`, `quire`, `rally`, `forma`, `spoke` or `pivot` as the bank. The [per-label breakdown](evidence/sections.json) counts occurrences by the displayed chapter name within each collection. The same layout can carry different labels.
 
 ## Pleat
 
@@ -499,7 +594,7 @@ Open [Cinder](http://127.0.0.1:4480/pleat/cinder/?ink=0&print=0&piece=0) or [Dah
 - `src/lib/pleat/collection.ts` combines 210 designs, 20 inks, 20 print patterns and 25 objects. Each of the 16 section types occurs 2,100,000 times. The individual section URLs point to those same instances and do not add to the count.
 - `silk.ts` maps a rectangular mesh to 21 surfaces and shades the cloth in WebGL 2. `renderer.ts` supplies the camera and light inputs and a simplified Canvas 2D fallback. Explore the [surface contact sheet](evidence/pleat-art.jpg).
 - `motion.ts` combines 21 forms × 20 prints × 20 deformations × 20 camera moves × 10 light positions × 10 pleat profiles × 8 rhythms. The transition controls combine 24 masks × 24 departures × 24 entrances × 10 letter motions. Use the [lab](http://127.0.0.1:4480/pleat/lab/) to scrub or share settings.
-- `Show.svelte` uses native scroll distance, controlled acceleration and braking, and a direct switch when reduced motion is enabled. `src/lib/sections.ts` maps the 22 catalogs to the same section picker and export format.
+- `Show.svelte` uses native scroll distance, controlled acceleration and braking, and a direct switch when reduced motion is enabled. `src/lib/sections.ts` maps the 28 catalogs to the same section picker and export format.
 
 ### Reproduce the checks
 

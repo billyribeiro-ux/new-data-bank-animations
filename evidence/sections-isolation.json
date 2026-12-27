@@ -1,7 +1,19 @@
 {
-  "method": "Export JSONL, CSV and iframe code for each section in forty-four editions. Load each individual URL in Chrome with reduced motion, then PageDown and wheel. Check the chosen section stays active, visible, with no horizontal overflow or page movement.",
+  "method": "Export JSONL, CSV and iframe code for each section in fifty-six editions. Load each individual URL in Chrome with reduced motion, then PageDown and wheel. Check the chosen section stays active, visible, with no horizontal overflow or page movement.",
   "browser": "159.0.8154.113",
   "cases": [
+    ["loop", 1],
+    ["loop", "111451255603200000000"],
+    ["quire", 1],
+    ["quire", "111451255603200000000"],
+    ["rally", 1],
+    ["rally", "111451255603200000000"],
+    ["forma", 1],
+    ["forma", "111451255603200000000"],
+    ["spoke", 1],
+    ["spoke", "111451255603200000000"],
+    ["pivot", 1],
+    ["pivot", "111451255603200000000"],
     ["meridian", 1],
     ["meridian", "928760463360000000"],
     ["shoal", 1],
@@ -52,6 +64,12 @@
       "width": 390,
       "height": 844,
       "counts": {
+        "loop": 64,
+        "quire": 64,
+        "rally": 64,
+        "forma": 64,
+        "spoke": 64,
+        "pivot": 64,
         "meridian": 60,
         "shoal": 60,
         "alpine": 60,
@@ -75,12 +93,18 @@
         "atlas": 12,
         "original": 47
       },
-      "checked": 1016
+      "checked": 1400
     },
     {
       "width": 768,
       "height": 1024,
       "counts": {
+        "loop": 64,
+        "quire": 64,
+        "rally": 64,
+        "forma": 64,
+        "spoke": 64,
+        "pivot": 64,
         "meridian": 60,
         "shoal": 60,
         "alpine": 60,
@@ -104,12 +128,18 @@
         "atlas": 12,
         "original": 47
       },
-      "checked": 1016
+      "checked": 1400
     },
     {
       "width": 1440,
       "height": 900,
       "counts": {
+        "loop": 64,
+        "quire": 64,
+        "rally": 64,
+        "forma": 64,
+        "spoke": 64,
+        "pivot": 64,
         "meridian": 60,
         "shoal": 60,
         "alpine": 60,
@@ -133,7 +163,7 @@
         "atlas": 12,
         "original": 47
       },
-      "checked": 1016
+      "checked": 1400
     }
   ],
   "errors": []

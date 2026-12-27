@@ -25,6 +25,7 @@ function walk(dir) {
         "florica",
         "motif",
         "afterlight",
+        "playbill",
       ].includes(item.name)
     )
       continue;

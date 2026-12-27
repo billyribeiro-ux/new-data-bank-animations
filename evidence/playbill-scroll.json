@@ -1,0 +1,2300 @@
+[
+  {
+    "bank": "loop",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1750,
+    "median": 1781,
+    "max": 1911,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "Manifesto",
+        "elapsed": 1911
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Host city",
+        "elapsed": 1778
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Venue",
+        "elapsed": 1780
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Dates",
+        "elapsed": 1788
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Programme",
+        "elapsed": 1782
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Soundcheck",
+        "elapsed": 1772
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Headliner",
+        "elapsed": 1779
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Jam session",
+        "elapsed": 1781
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Guest list",
+        "elapsed": 1782
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Spotlight",
+        "elapsed": 1782
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Behind the scenes",
+        "elapsed": 1782
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Session choice",
+        "elapsed": 1792
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Schedule",
+        "elapsed": 1774
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Party size",
+        "elapsed": 1773
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Pass type",
+        "elapsed": 1772
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Estimate",
+        "elapsed": 1775
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Name",
+        "elapsed": 1769
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "label": "Colourway",
+        "elapsed": 1781
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "label": "Type treatment",
+        "elapsed": 1781
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "label": "Print settings",
+        "elapsed": 1772
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "label": "Pace",
+        "elapsed": 1774
+      },
+      {
+        "from": 22,
+        "to": 23,
+        "label": "Frame",
+        "elapsed": 1764
+      },
+      {
+        "from": 23,
+        "to": 24,
+        "label": "Poster",
+        "elapsed": 1782
+      },
+      {
+        "from": 24,
+        "to": 25,
+        "label": "Pass",
+        "elapsed": 1787
+      },
+      {
+        "from": 25,
+        "to": 26,
+        "label": "Save plan",
+        "elapsed": 1763
+      },
+      {
+        "from": 26,
+        "to": 27,
+        "label": "Section links",
+        "elapsed": 1776
+      },
+      {
+        "from": 27,
+        "to": 28,
+        "label": "Motion lab",
+        "elapsed": 1781
+      },
+      {
+        "from": 28,
+        "to": 29,
+        "label": "Next stop",
+        "elapsed": 1777
+      },
+      {
+        "from": 29,
+        "to": 30,
+        "label": "Next event",
+        "elapsed": 1776
+      },
+      {
+        "from": 30,
+        "to": 31,
+        "label": "Directory",
+        "elapsed": 1768
+      },
+      {
+        "from": 31,
+        "to": 32,
+        "label": "Credits",
+        "elapsed": 1750
+      },
+      {
+        "from": 32,
+        "to": 31,
+        "label": "Directory",
+        "elapsed": 1779
+      },
+      {
+        "from": 31,
+        "to": 30,
+        "label": "Next event",
+        "elapsed": 1796
+      },
+      {
+        "from": 30,
+        "to": 29,
+        "label": "Next stop",
+        "elapsed": 1766
+      },
+      {
+        "from": 29,
+        "to": 28,
+        "label": "Motion lab",
+        "elapsed": 1779
+      },
+      {
+        "from": 28,
+        "to": 27,
+        "label": "Section links",
+        "elapsed": 1783
+      },
+      {
+        "from": 27,
+        "to": 26,
+        "label": "Save plan",
+        "elapsed": 1784
+      },
+      {
+        "from": 26,
+        "to": 25,
+        "label": "Pass",
+        "elapsed": 1777
+      },
+      {
+        "from": 25,
+        "to": 24,
+        "label": "Poster",
+        "elapsed": 1782
+      },
+      {
+        "from": 24,
+        "to": 23,
+        "label": "Frame",
+        "elapsed": 1780
+      },
+      {
+        "from": 23,
+        "to": 22,
+        "label": "Pace",
+        "elapsed": 1787
+      },
+      {
+        "from": 22,
+        "to": 21,
+        "label": "Print settings",
+        "elapsed": 1774
+      },
+      {
+        "from": 21,
+        "to": 20,
+        "label": "Type treatment",
+        "elapsed": 1782
+      },
+      {
+        "from": 20,
+        "to": 19,
+        "label": "Colourway",
+        "elapsed": 1782
+      },
+      {
+        "from": 19,
+        "to": 18,
+        "label": "Name",
+        "elapsed": 1783
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Estimate",
+        "elapsed": 1782
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Pass type",
+        "elapsed": 1781
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Party size",
+        "elapsed": 1782
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Schedule",
+        "elapsed": 1798
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Session choice",
+        "elapsed": 1787
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Behind the scenes",
+        "elapsed": 1776
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Spotlight",
+        "elapsed": 1781
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Guest list",
+        "elapsed": 1783
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Jam session",
+        "elapsed": 1792
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Headliner",
+        "elapsed": 1788
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Soundcheck",
+        "elapsed": 1782
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Programme",
+        "elapsed": 1782
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Dates",
+        "elapsed": 1782
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Venue",
+        "elapsed": 1783
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Host city",
+        "elapsed": 1780
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "Manifesto",
+        "elapsed": 1776
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Opening",
+        "elapsed": 1795
+      }
+    ],
+    "errors": []
+  },
+  {
+    "bank": "quire",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1752,
+    "median": 1781,
+    "max": 1953,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "Manifesto",
+        "elapsed": 1953
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Host city",
+        "elapsed": 1776
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Venue",
+        "elapsed": 1783
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Dates",
+        "elapsed": 1783
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Programme",
+        "elapsed": 1789
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Reading room",
+        "elapsed": 1766
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Book launch",
+        "elapsed": 1779
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Print workshop",
+        "elapsed": 1779
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Guest list",
+        "elapsed": 1785
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Spotlight",
+        "elapsed": 1777
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Behind the scenes",
+        "elapsed": 1783
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Session choice",
+        "elapsed": 1783
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Schedule",
+        "elapsed": 1778
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Party size",
+        "elapsed": 1784
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Pass type",
+        "elapsed": 1776
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Estimate",
+        "elapsed": 1770
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Name",
+        "elapsed": 1771
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "label": "Colourway",
+        "elapsed": 1781
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "label": "Type treatment",
+        "elapsed": 1783
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "label": "Print settings",
+        "elapsed": 1773
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "label": "Pace",
+        "elapsed": 1760
+      },
+      {
+        "from": 22,
+        "to": 23,
+        "label": "Frame",
+        "elapsed": 1761
+      },
+      {
+        "from": 23,
+        "to": 24,
+        "label": "Poster",
+        "elapsed": 1777
+      },
+      {
+        "from": 24,
+        "to": 25,
+        "label": "Pass",
+        "elapsed": 1786
+      },
+      {
+        "from": 25,
+        "to": 26,
+        "label": "Save plan",
+        "elapsed": 1755
+      },
+      {
+        "from": 26,
+        "to": 27,
+        "label": "Section links",
+        "elapsed": 1760
+      },
+      {
+        "from": 27,
+        "to": 28,
+        "label": "Motion lab",
+        "elapsed": 1783
+      },
+      {
+        "from": 28,
+        "to": 29,
+        "label": "Next stop",
+        "elapsed": 1783
+      },
+      {
+        "from": 29,
+        "to": 30,
+        "label": "Next event",
+        "elapsed": 1771
+      },
+      {
+        "from": 30,
+        "to": 31,
+        "label": "Directory",
+        "elapsed": 1753
+      },
+      {
+        "from": 31,
+        "to": 32,
+        "label": "Credits",
+        "elapsed": 1752
+      },
+      {
+        "from": 32,
+        "to": 31,
+        "label": "Directory",
+        "elapsed": 1777
+      },
+      {
+        "from": 31,
+        "to": 30,
+        "label": "Next event",
+        "elapsed": 1785
+      },
+      {
+        "from": 30,
+        "to": 29,
+        "label": "Next stop",
+        "elapsed": 1770
+      },
+      {
+        "from": 29,
+        "to": 28,
+        "label": "Motion lab",
+        "elapsed": 1783
+      },
+      {
+        "from": 28,
+        "to": 27,
+        "label": "Section links",
+        "elapsed": 1779
+      },
+      {
+        "from": 27,
+        "to": 26,
+        "label": "Save plan",
+        "elapsed": 1785
+      },
+      {
+        "from": 26,
+        "to": 25,
+        "label": "Pass",
+        "elapsed": 1778
+      },
+      {
+        "from": 25,
+        "to": 24,
+        "label": "Poster",
+        "elapsed": 1781
+      },
+      {
+        "from": 24,
+        "to": 23,
+        "label": "Frame",
+        "elapsed": 1787
+      },
+      {
+        "from": 23,
+        "to": 22,
+        "label": "Pace",
+        "elapsed": 1792
+      },
+      {
+        "from": 22,
+        "to": 21,
+        "label": "Print settings",
+        "elapsed": 1771
+      },
+      {
+        "from": 21,
+        "to": 20,
+        "label": "Type treatment",
+        "elapsed": 1782
+      },
+      {
+        "from": 20,
+        "to": 19,
+        "label": "Colourway",
+        "elapsed": 1781
+      },
+      {
+        "from": 19,
+        "to": 18,
+        "label": "Name",
+        "elapsed": 1782
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Estimate",
+        "elapsed": 1782
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Pass type",
+        "elapsed": 1781
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Party size",
+        "elapsed": 1782
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Schedule",
+        "elapsed": 1797
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Session choice",
+        "elapsed": 1784
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Behind the scenes",
+        "elapsed": 1775
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Spotlight",
+        "elapsed": 1781
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Guest list",
+        "elapsed": 1785
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Print workshop",
+        "elapsed": 1779
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Book launch",
+        "elapsed": 1774
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Reading room",
+        "elapsed": 1781
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Programme",
+        "elapsed": 1782
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Dates",
+        "elapsed": 1780
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Venue",
+        "elapsed": 1782
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Host city",
+        "elapsed": 1777
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "Manifesto",
+        "elapsed": 1774
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Opening",
+        "elapsed": 1801
+      }
+    ],
+    "errors": []
+  },
+  {
+    "bank": "rally",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1750,
+    "median": 1780,
+    "max": 1927,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "Manifesto",
+        "elapsed": 1927
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Host city",
+        "elapsed": 1776
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Venue",
+        "elapsed": 1780
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Dates",
+        "elapsed": 1784
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Programme",
+        "elapsed": 1792
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Practice court",
+        "elapsed": 1762
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Doubles match",
+        "elapsed": 1784
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Tie break",
+        "elapsed": 1777
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Guest list",
+        "elapsed": 1782
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Spotlight",
+        "elapsed": 1784
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Behind the scenes",
+        "elapsed": 1779
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Session choice",
+        "elapsed": 1790
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Schedule",
+        "elapsed": 1776
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Party size",
+        "elapsed": 1790
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Pass type",
+        "elapsed": 1773
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Estimate",
+        "elapsed": 1775
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Name",
+        "elapsed": 1781
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "label": "Colourway",
+        "elapsed": 1780
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "label": "Type treatment",
+        "elapsed": 1782
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "label": "Print settings",
+        "elapsed": 1771
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "label": "Pace",
+        "elapsed": 1764
+      },
+      {
+        "from": 22,
+        "to": 23,
+        "label": "Frame",
+        "elapsed": 1762
+      },
+      {
+        "from": 23,
+        "to": 24,
+        "label": "Poster",
+        "elapsed": 1762
+      },
+      {
+        "from": 24,
+        "to": 25,
+        "label": "Pass",
+        "elapsed": 1778
+      },
+      {
+        "from": 25,
+        "to": 26,
+        "label": "Save plan",
+        "elapsed": 1769
+      },
+      {
+        "from": 26,
+        "to": 27,
+        "label": "Section links",
+        "elapsed": 1764
+      },
+      {
+        "from": 27,
+        "to": 28,
+        "label": "Motion lab",
+        "elapsed": 1778
+      },
+      {
+        "from": 28,
+        "to": 29,
+        "label": "Next stop",
+        "elapsed": 1781
+      },
+      {
+        "from": 29,
+        "to": 30,
+        "label": "Next event",
+        "elapsed": 1767
+      },
+      {
+        "from": 30,
+        "to": 31,
+        "label": "Directory",
+        "elapsed": 1774
+      },
+      {
+        "from": 31,
+        "to": 32,
+        "label": "Credits",
+        "elapsed": 1750
+      },
+      {
+        "from": 32,
+        "to": 31,
+        "label": "Directory",
+        "elapsed": 1778
+      },
+      {
+        "from": 31,
+        "to": 30,
+        "label": "Next event",
+        "elapsed": 1794
+      },
+      {
+        "from": 30,
+        "to": 29,
+        "label": "Next stop",
+        "elapsed": 1769
+      },
+      {
+        "from": 29,
+        "to": 28,
+        "label": "Motion lab",
+        "elapsed": 1779
+      },
+      {
+        "from": 28,
+        "to": 27,
+        "label": "Section links",
+        "elapsed": 1784
+      },
+      {
+        "from": 27,
+        "to": 26,
+        "label": "Save plan",
+        "elapsed": 1782
+      },
+      {
+        "from": 26,
+        "to": 25,
+        "label": "Pass",
+        "elapsed": 1776
+      },
+      {
+        "from": 25,
+        "to": 24,
+        "label": "Poster",
+        "elapsed": 1783
+      },
+      {
+        "from": 24,
+        "to": 23,
+        "label": "Frame",
+        "elapsed": 1778
+      },
+      {
+        "from": 23,
+        "to": 22,
+        "label": "Pace",
+        "elapsed": 1788
+      },
+      {
+        "from": 22,
+        "to": 21,
+        "label": "Print settings",
+        "elapsed": 1770
+      },
+      {
+        "from": 21,
+        "to": 20,
+        "label": "Type treatment",
+        "elapsed": 1780
+      },
+      {
+        "from": 20,
+        "to": 19,
+        "label": "Colourway",
+        "elapsed": 1782
+      },
+      {
+        "from": 19,
+        "to": 18,
+        "label": "Name",
+        "elapsed": 1781
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Estimate",
+        "elapsed": 1782
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Pass type",
+        "elapsed": 1781
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Party size",
+        "elapsed": 1781
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Schedule",
+        "elapsed": 1799
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Session choice",
+        "elapsed": 1789
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Behind the scenes",
+        "elapsed": 1772
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Spotlight",
+        "elapsed": 1780
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Guest list",
+        "elapsed": 1782
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Tie break",
+        "elapsed": 1770
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Doubles match",
+        "elapsed": 1784
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Practice court",
+        "elapsed": 1779
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Programme",
+        "elapsed": 1779
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Dates",
+        "elapsed": 1785
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Venue",
+        "elapsed": 1773
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Host city",
+        "elapsed": 1782
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "Manifesto",
+        "elapsed": 1774
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Opening",
+        "elapsed": 1783
+      }
+    ],
+    "errors": []
+  },
+  {
+    "bank": "forma",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1748,
+    "median": 1780.5,
+    "max": 1825,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "Manifesto",
+        "elapsed": 1772
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Host city",
+        "elapsed": 1781
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Venue",
+        "elapsed": 1782
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Dates",
+        "elapsed": 1783
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Programme",
+        "elapsed": 1790
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Open studio",
+        "elapsed": 1772
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Design talk",
+        "elapsed": 1782
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Assembly",
+        "elapsed": 1772
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Guest list",
+        "elapsed": 1783
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Spotlight",
+        "elapsed": 1780
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Behind the scenes",
+        "elapsed": 1783
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Session choice",
+        "elapsed": 1780
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Schedule",
+        "elapsed": 1780
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Party size",
+        "elapsed": 1786
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Pass type",
+        "elapsed": 1775
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Estimate",
+        "elapsed": 1770
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Name",
+        "elapsed": 1770
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "label": "Colourway",
+        "elapsed": 1781
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "label": "Type treatment",
+        "elapsed": 1783
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "label": "Print settings",
+        "elapsed": 1779
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "label": "Pace",
+        "elapsed": 1748
+      },
+      {
+        "from": 22,
+        "to": 23,
+        "label": "Frame",
+        "elapsed": 1763
+      },
+      {
+        "from": 23,
+        "to": 24,
+        "label": "Poster",
+        "elapsed": 1764
+      },
+      {
+        "from": 24,
+        "to": 25,
+        "label": "Pass",
+        "elapsed": 1776
+      },
+      {
+        "from": 25,
+        "to": 26,
+        "label": "Save plan",
+        "elapsed": 1774
+      },
+      {
+        "from": 26,
+        "to": 27,
+        "label": "Section links",
+        "elapsed": 1757
+      },
+      {
+        "from": 27,
+        "to": 28,
+        "label": "Motion lab",
+        "elapsed": 1786
+      },
+      {
+        "from": 28,
+        "to": 29,
+        "label": "Next stop",
+        "elapsed": 1778
+      },
+      {
+        "from": 29,
+        "to": 30,
+        "label": "Next event",
+        "elapsed": 1768
+      },
+      {
+        "from": 30,
+        "to": 31,
+        "label": "Directory",
+        "elapsed": 1763
+      },
+      {
+        "from": 31,
+        "to": 32,
+        "label": "Credits",
+        "elapsed": 1760
+      },
+      {
+        "from": 32,
+        "to": 31,
+        "label": "Directory",
+        "elapsed": 1767
+      },
+      {
+        "from": 31,
+        "to": 30,
+        "label": "Next event",
+        "elapsed": 1795
+      },
+      {
+        "from": 30,
+        "to": 29,
+        "label": "Next stop",
+        "elapsed": 1768
+      },
+      {
+        "from": 29,
+        "to": 28,
+        "label": "Motion lab",
+        "elapsed": 1780
+      },
+      {
+        "from": 28,
+        "to": 27,
+        "label": "Section links",
+        "elapsed": 1782
+      },
+      {
+        "from": 27,
+        "to": 26,
+        "label": "Save plan",
+        "elapsed": 1782
+      },
+      {
+        "from": 26,
+        "to": 25,
+        "label": "Pass",
+        "elapsed": 1783
+      },
+      {
+        "from": 25,
+        "to": 24,
+        "label": "Poster",
+        "elapsed": 1780
+      },
+      {
+        "from": 24,
+        "to": 23,
+        "label": "Frame",
+        "elapsed": 1779
+      },
+      {
+        "from": 23,
+        "to": 22,
+        "label": "Pace",
+        "elapsed": 1782
+      },
+      {
+        "from": 22,
+        "to": 21,
+        "label": "Print settings",
+        "elapsed": 1778
+      },
+      {
+        "from": 21,
+        "to": 20,
+        "label": "Type treatment",
+        "elapsed": 1781
+      },
+      {
+        "from": 20,
+        "to": 19,
+        "label": "Colourway",
+        "elapsed": 1782
+      },
+      {
+        "from": 19,
+        "to": 18,
+        "label": "Name",
+        "elapsed": 1781
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Estimate",
+        "elapsed": 1779
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Pass type",
+        "elapsed": 1783
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Party size",
+        "elapsed": 1782
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Schedule",
+        "elapsed": 1799
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Session choice",
+        "elapsed": 1778
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Behind the scenes",
+        "elapsed": 1782
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Spotlight",
+        "elapsed": 1777
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Guest list",
+        "elapsed": 1784
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Assembly",
+        "elapsed": 1786
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Design talk",
+        "elapsed": 1780
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Open studio",
+        "elapsed": 1782
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Programme",
+        "elapsed": 1781
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Dates",
+        "elapsed": 1783
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Venue",
+        "elapsed": 1779
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Host city",
+        "elapsed": 1782
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "Manifesto",
+        "elapsed": 1783
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Opening",
+        "elapsed": 1825
+      }
+    ],
+    "errors": []
+  },
+  {
+    "bank": "spoke",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1754,
+    "median": 1780,
+    "max": 1792,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "Manifesto",
+        "elapsed": 1779
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Host city",
+        "elapsed": 1781
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Venue",
+        "elapsed": 1781
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Dates",
+        "elapsed": 1782
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Programme",
+        "elapsed": 1781
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Bike check",
+        "elapsed": 1777
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Street race",
+        "elapsed": 1786
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Victory lap",
+        "elapsed": 1775
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Guest list",
+        "elapsed": 1781
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Spotlight",
+        "elapsed": 1783
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Behind the scenes",
+        "elapsed": 1774
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Session choice",
+        "elapsed": 1777
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Schedule",
+        "elapsed": 1780
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Party size",
+        "elapsed": 1784
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Pass type",
+        "elapsed": 1777
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Estimate",
+        "elapsed": 1769
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Name",
+        "elapsed": 1772
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "label": "Colourway",
+        "elapsed": 1781
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "label": "Type treatment",
+        "elapsed": 1782
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "label": "Print settings",
+        "elapsed": 1776
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "label": "Pace",
+        "elapsed": 1754
+      },
+      {
+        "from": 22,
+        "to": 23,
+        "label": "Frame",
+        "elapsed": 1759
+      },
+      {
+        "from": 23,
+        "to": 24,
+        "label": "Poster",
+        "elapsed": 1776
+      },
+      {
+        "from": 24,
+        "to": 25,
+        "label": "Pass",
+        "elapsed": 1762
+      },
+      {
+        "from": 25,
+        "to": 26,
+        "label": "Save plan",
+        "elapsed": 1775
+      },
+      {
+        "from": 26,
+        "to": 27,
+        "label": "Section links",
+        "elapsed": 1761
+      },
+      {
+        "from": 27,
+        "to": 28,
+        "label": "Motion lab",
+        "elapsed": 1784
+      },
+      {
+        "from": 28,
+        "to": 29,
+        "label": "Next stop",
+        "elapsed": 1780
+      },
+      {
+        "from": 29,
+        "to": 30,
+        "label": "Next event",
+        "elapsed": 1767
+      },
+      {
+        "from": 30,
+        "to": 31,
+        "label": "Directory",
+        "elapsed": 1763
+      },
+      {
+        "from": 31,
+        "to": 32,
+        "label": "Credits",
+        "elapsed": 1758
+      },
+      {
+        "from": 32,
+        "to": 31,
+        "label": "Directory",
+        "elapsed": 1771
+      },
+      {
+        "from": 31,
+        "to": 30,
+        "label": "Next event",
+        "elapsed": 1790
+      },
+      {
+        "from": 30,
+        "to": 29,
+        "label": "Next stop",
+        "elapsed": 1773
+      },
+      {
+        "from": 29,
+        "to": 28,
+        "label": "Motion lab",
+        "elapsed": 1782
+      },
+      {
+        "from": 28,
+        "to": 27,
+        "label": "Section links",
+        "elapsed": 1782
+      },
+      {
+        "from": 27,
+        "to": 26,
+        "label": "Save plan",
+        "elapsed": 1781
+      },
+      {
+        "from": 26,
+        "to": 25,
+        "label": "Pass",
+        "elapsed": 1780
+      },
+      {
+        "from": 25,
+        "to": 24,
+        "label": "Poster",
+        "elapsed": 1780
+      },
+      {
+        "from": 24,
+        "to": 23,
+        "label": "Frame",
+        "elapsed": 1781
+      },
+      {
+        "from": 23,
+        "to": 22,
+        "label": "Pace",
+        "elapsed": 1784
+      },
+      {
+        "from": 22,
+        "to": 21,
+        "label": "Print settings",
+        "elapsed": 1779
+      },
+      {
+        "from": 21,
+        "to": 20,
+        "label": "Type treatment",
+        "elapsed": 1782
+      },
+      {
+        "from": 20,
+        "to": 19,
+        "label": "Colourway",
+        "elapsed": 1781
+      },
+      {
+        "from": 19,
+        "to": 18,
+        "label": "Name",
+        "elapsed": 1782
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Estimate",
+        "elapsed": 1772
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Pass type",
+        "elapsed": 1782
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Party size",
+        "elapsed": 1780
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Schedule",
+        "elapsed": 1780
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Session choice",
+        "elapsed": 1782
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Behind the scenes",
+        "elapsed": 1781
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Spotlight",
+        "elapsed": 1780
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Guest list",
+        "elapsed": 1784
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Victory lap",
+        "elapsed": 1790
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Street race",
+        "elapsed": 1775
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Bike check",
+        "elapsed": 1782
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Programme",
+        "elapsed": 1782
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Dates",
+        "elapsed": 1781
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Venue",
+        "elapsed": 1780
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Host city",
+        "elapsed": 1792
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "Manifesto",
+        "elapsed": 1769
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Opening",
+        "elapsed": 1780
+      }
+    ],
+    "errors": []
+  },
+  {
+    "bank": "pivot",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1752,
+    "median": 1780.5,
+    "max": 1797,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "Manifesto",
+        "elapsed": 1783
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Host city",
+        "elapsed": 1778
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Venue",
+        "elapsed": 1785
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Dates",
+        "elapsed": 1779
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Programme",
+        "elapsed": 1784
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Rehearsal",
+        "elapsed": 1777
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Premiere",
+        "elapsed": 1784
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Open floor",
+        "elapsed": 1780
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Guest list",
+        "elapsed": 1782
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Spotlight",
+        "elapsed": 1785
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Behind the scenes",
+        "elapsed": 1780
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Session choice",
+        "elapsed": 1778
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Schedule",
+        "elapsed": 1781
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Party size",
+        "elapsed": 1781
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Pass type",
+        "elapsed": 1781
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Estimate",
+        "elapsed": 1768
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Name",
+        "elapsed": 1775
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "label": "Colourway",
+        "elapsed": 1781
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "label": "Type treatment",
+        "elapsed": 1783
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "label": "Print settings",
+        "elapsed": 1777
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "label": "Pace",
+        "elapsed": 1752
+      },
+      {
+        "from": 22,
+        "to": 23,
+        "label": "Frame",
+        "elapsed": 1762
+      },
+      {
+        "from": 23,
+        "to": 24,
+        "label": "Poster",
+        "elapsed": 1763
+      },
+      {
+        "from": 24,
+        "to": 25,
+        "label": "Pass",
+        "elapsed": 1768
+      },
+      {
+        "from": 25,
+        "to": 26,
+        "label": "Save plan",
+        "elapsed": 1784
+      },
+      {
+        "from": 26,
+        "to": 27,
+        "label": "Section links",
+        "elapsed": 1781
+      },
+      {
+        "from": 27,
+        "to": 28,
+        "label": "Motion lab",
+        "elapsed": 1782
+      },
+      {
+        "from": 28,
+        "to": 29,
+        "label": "Next stop",
+        "elapsed": 1782
+      },
+      {
+        "from": 29,
+        "to": 30,
+        "label": "Next event",
+        "elapsed": 1763
+      },
+      {
+        "from": 30,
+        "to": 31,
+        "label": "Directory",
+        "elapsed": 1764
+      },
+      {
+        "from": 31,
+        "to": 32,
+        "label": "Credits",
+        "elapsed": 1754
+      },
+      {
+        "from": 32,
+        "to": 31,
+        "label": "Directory",
+        "elapsed": 1776
+      },
+      {
+        "from": 31,
+        "to": 30,
+        "label": "Next event",
+        "elapsed": 1781
+      },
+      {
+        "from": 30,
+        "to": 29,
+        "label": "Next stop",
+        "elapsed": 1780
+      },
+      {
+        "from": 29,
+        "to": 28,
+        "label": "Motion lab",
+        "elapsed": 1783
+      },
+      {
+        "from": 28,
+        "to": 27,
+        "label": "Section links",
+        "elapsed": 1782
+      },
+      {
+        "from": 27,
+        "to": 26,
+        "label": "Save plan",
+        "elapsed": 1785
+      },
+      {
+        "from": 26,
+        "to": 25,
+        "label": "Pass",
+        "elapsed": 1783
+      },
+      {
+        "from": 25,
+        "to": 24,
+        "label": "Poster",
+        "elapsed": 1778
+      },
+      {
+        "from": 24,
+        "to": 23,
+        "label": "Frame",
+        "elapsed": 1781
+      },
+      {
+        "from": 23,
+        "to": 22,
+        "label": "Pace",
+        "elapsed": 1783
+      },
+      {
+        "from": 22,
+        "to": 21,
+        "label": "Print settings",
+        "elapsed": 1777
+      },
+      {
+        "from": 21,
+        "to": 20,
+        "label": "Type treatment",
+        "elapsed": 1779
+      },
+      {
+        "from": 20,
+        "to": 19,
+        "label": "Colourway",
+        "elapsed": 1780
+      },
+      {
+        "from": 19,
+        "to": 18,
+        "label": "Name",
+        "elapsed": 1781
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Estimate",
+        "elapsed": 1783
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Pass type",
+        "elapsed": 1779
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Party size",
+        "elapsed": 1778
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Schedule",
+        "elapsed": 1797
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Session choice",
+        "elapsed": 1781
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Behind the scenes",
+        "elapsed": 1779
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Spotlight",
+        "elapsed": 1783
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Guest list",
+        "elapsed": 1777
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Open floor",
+        "elapsed": 1778
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Premiere",
+        "elapsed": 1782
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Rehearsal",
+        "elapsed": 1783
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Programme",
+        "elapsed": 1775
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Dates",
+        "elapsed": 1781
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Venue",
+        "elapsed": 1778
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Host city",
+        "elapsed": 1779
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "Manifesto",
+        "elapsed": 1779
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Opening",
+        "elapsed": 1783
+      }
+    ],
+    "errors": []
+  }
+]
