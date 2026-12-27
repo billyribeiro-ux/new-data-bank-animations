@@ -1,5 +1,13 @@
 # Sakae motion editions
 
+## Vista
+
+[Open Vista](http://127.0.0.1:4498/vista/) · [All 14 featured studios and verification](VISTA.md) · [Download 14 animated SVGs](evidence/vista-prints.zip) · [98,000 site URLs](evidence/vista-sites.zip)
+
+[![Vista — interactive studios](evidence/vista-index.jpg)](http://127.0.0.1:4498/vista/)
+
+The named directory now contains **100,000 sites and 3,377,136 section positions** across Originals, Dispatch and Vista. The previous two directories account for 2,000 sites. Vista adds 98,000 procedural editions across 14 studio formats, 350 topics and 20 art directions. Every new edition has 28–40 chapters, a workshop and a downloadable still or animated SVG. The sites share layouts, copy and artwork. [Review the counts and their limits](VISTA.md#how-to-read-the-inventory).
+
 [Open Dispatch](http://127.0.0.1:4480/dispatch/) · [Browse by field](DISPATCH.md) · [Download the 30-site offline sampler](evidence/dispatch-sampler.zip) · [Website and section CSVs](evidence/dispatch-directory.zip)
 
 ## Dispatch

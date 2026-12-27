@@ -1,0 +1,938 @@
+@import "@fontsource/manrope/latin-500.css";
+@import "@fontsource/manrope/latin-800.css";
+@import "@fontsource/instrument-serif/latin-400.css";
+@import "@fontsource/instrument-serif/latin-400-italic.css";
+@import "@fontsource/space-mono/latin-400.css";
+@import "@fontsource/space-grotesk/latin-600.css";
+@import "@fontsource/barlow-condensed/latin-700.css";
+@import "@fontsource/archivo-black/latin-400.css";
+@import "@fontsource/bodoni-moda/latin-400.css";
+body:has(.vista) {
+  margin: 0;
+  background: #f7f6f1;
+}
+.vista {
+  --ink: #171812;
+  --paper: #f7f6f1;
+  --accent: #fa5020;
+  --pad: clamp(18px, 3.2vw, 70px);
+  --line: color-mix(in srgb, currentColor 22%, transparent);
+  font:
+    500 clamp(14px, 1.05vw, 18px)/1.45 Manrope,
+    sans-serif;
+  color: var(--ink);
+  letter-spacing: -0.02em;
+  &,
+  & * {
+    box-sizing: border-box;
+  }
+  a,
+  button,
+  input,
+  textarea,
+  select {
+    font: inherit;
+    letter-spacing: inherit;
+    color: inherit;
+    background: none;
+    border: none;
+    text-decoration: none;
+    padding: 0;
+  }
+  button,
+  a,
+  select,
+  input[type="range"] {
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+  button:disabled {
+    opacity: 0.38;
+    cursor: default;
+  }
+  button,
+  a {
+    transition: opacity 0.24s;
+  }
+  button:hover:not(:disabled),
+  a:not(.vthumb, .vbill):hover {
+    opacity: 0.68;
+  }
+  h1,
+  h2,
+  figure,
+  p,
+  blockquote {
+    margin: 0;
+  }
+  small,
+  .vresults {
+    font:
+      400 clamp(10px, 0.81vw, 14px)/1.4 "Space Mono",
+      monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.035em;
+  }
+  .vlogo {
+    font: 800 30px/1 Manrope;
+    letter-spacing: -0.07em;
+    white-space: nowrap;
+  }
+  .vbutton,
+  .voptions button,
+  .varrow {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5em;
+    width: max-content;
+    max-width: 100%;
+    background: var(--ink);
+    color: var(--paper);
+    padding: 0.84em 1.48em;
+    border-radius: 99px;
+    font-weight: 800;
+  }
+  .varrow {
+    font: 500 21px/1 Manrope;
+    width: 2em;
+    height: 2em;
+    padding: 0;
+    border: 1px solid var(--line);
+    background: transparent;
+    color: inherit;
+  }
+  .voptions {
+    display: flex;
+    gap: 0.45em;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  .voptions button {
+    border: 1px solid var(--line);
+    background: none;
+    color: inherit;
+    gap: 0.55em;
+    padding: 0.65em 1em;
+  }
+  .voptions button[aria-pressed="true"],
+  .varrow:hover {
+    background: var(--ink);
+    color: var(--paper);
+  }
+  .voptions i {
+    border-radius: 50%;
+    display: block;
+    width: 1em;
+    height: 1em;
+    border: 1px solid currentColor;
+  }
+  .vbare {
+    text-decoration: underline;
+    text-underline-offset: 0.25em;
+  }
+  .vbar,
+  .vlegend,
+  .vchapter,
+  .vresults,
+  .vheadline {
+    display: flex;
+    align-items: center;
+    gap: clamp(12px, 1.6vw, 36px);
+  }
+  .vgallery {
+    padding: 0 var(--pad) 5vw;
+    max-width: 2400px;
+    margin: auto;
+  }
+  .vgallery header {
+    height: clamp(68px, 6vw, 110px);
+  }
+  .vgallery header small,
+  .vresults small,
+  .vheadline h1,
+  .vbar strong,
+  .vlegend a {
+    margin-right: auto;
+  }
+  .vgallery header small {
+    margin-left: 1em;
+    border-left: 1px solid;
+    padding: 0.2em 0 0.2em 2em;
+  }
+  .vfeature {
+    position: relative;
+  }
+  .vbill {
+    display: block;
+    height: clamp(350px, 58vh, 62vw);
+    border-radius: 5px;
+    overflow: hidden;
+    animation: vfade 0.7s both;
+  }
+  .vlegend {
+    min-height: 78px;
+    border-bottom: 1px solid var(--line);
+  }
+  .vlegend small b {
+    color: var(--accent);
+    font-size: 17px;
+    margin-right: 0.5em;
+  }
+  .vlegend a {
+    font: 800 clamp(16px, 1.55vw, 32px)/1.3 Manrope;
+    letter-spacing: -0.055em;
+  }
+  .vheadline {
+    justify-content: space-between;
+    padding: 4vw 0 2.5vw;
+  }
+  .vheadline h1 {
+    font: 400 9vw/0.94 "Instrument Serif";
+    letter-spacing: -0.06em;
+  }
+  .vheadline em {
+    font-weight: 400;
+    color: var(--accent);
+  }
+  .vheadline p {
+    font-size: clamp(15px, 1.35vw, 24px);
+  }
+  .vfilters {
+    display: grid;
+    grid-template-columns: 1.6fr repeat(4, 1fr) auto;
+    gap: 10px;
+  }
+  .vfilters :is(select, input),
+  textarea {
+    border: 1px solid var(--line);
+    padding: 1em 0.86em;
+    border-radius: 4px;
+    min-width: 0;
+  }
+  .vresults {
+    margin: 24px 0 14px;
+  }
+  .vcards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 40px 1.4vw;
+  }
+  .vthumb {
+    display: block;
+    aspect-ratio: 1.55;
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  .vcards article > div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 11px 0 4px;
+    gap: 8px;
+  }
+  .vcards article > div a {
+    font-weight: 800;
+    font-size: clamp(16px, 1.3vw, 28px);
+    letter-spacing: -0.045em;
+  }
+  .vcards button {
+    font-size: 0.9em;
+    white-space: nowrap;
+  }
+  .vplayer {
+    position: fixed;
+    inset: 0;
+    background: var(--paper);
+    color: var(--ink);
+    display: grid;
+    grid-template-rows: auto minmax(0, 1fr) auto;
+    overscroll-behavior: none;
+    isolation: isolate;
+  }
+  .vplayer > .vbar {
+    padding: 0 var(--pad);
+    height: clamp(60px, 8.4dvh, 102px);
+  }
+  .vplayer .vlogo {
+    font-size: 24px;
+  }
+  .vplayer .vbar strong {
+    font-weight: 800;
+    letter-spacing: -0.035em;
+  }
+  .vsave {
+    font-size: 26px;
+  }
+  .vstage {
+    isolation: isolate;
+    position: relative;
+    overflow: hidden;
+  }
+  .vprogress {
+    flex: 1;
+    min-width: 18px;
+    background: var(--line);
+    height: 2px;
+  }
+  .vprogress i {
+    display: block;
+    height: 100%;
+    background: var(--ink);
+    transition: width 1.7s;
+  }
+  .vplayer nav small span {
+    margin-left: 1.2em;
+  }
+  .vtrack,
+  .vscene {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    background: var(--paper);
+  }
+  .vsplit,
+  .vwide {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    height: 100%;
+  }
+  .vsheet,
+  .vtext,
+  .voptical,
+  .vwide,
+  .vmatrix {
+    background: var(--ink);
+    color: var(--paper);
+  }
+  .vsheet {
+    display: grid;
+    place-items: center;
+    min-height: 0;
+    container-type: size;
+    overflow: hidden;
+  }
+  .vvector {
+    width: min(77cqw, 79cqh);
+    box-shadow: 0 3cqw 7cqw #0003;
+    transform: rotate(-4deg);
+  }
+  .vvector svg {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  .proof .vvector,
+  .save .vvector,
+  .review .vvector,
+  .frame .vvector {
+    transform: none;
+  }
+  .line .vvector {
+    animation: vrotate 36s linear infinite;
+  }
+  .shape .vvector {
+    transform: rotate(12deg) scale(0.94);
+  }
+  .vcopy,
+  .vtext {
+    display: flex;
+    flex-direction: column;
+    justify-content: safe center;
+    align-items: flex-start;
+    padding: 5vmin var(--pad);
+    gap: clamp(14px, 2.5vh, 36px);
+    overflow: auto;
+  }
+  .vcopy {
+    background: var(--paper);
+    min-height: 0;
+  }
+  h2,
+  blockquote {
+    font:
+      400 clamp(48px, 7.7vw, 170px)/0.94 "Instrument Serif",
+      serif;
+    letter-spacing: -0.05em;
+    overflow-wrap: anywhere;
+    max-width: 100%;
+  }
+  .vscene p,
+  .vcopy label {
+    font-size: clamp(16px, 1.6vw, 27px);
+    letter-spacing: -0.03em;
+    max-width: 38ch;
+  }
+  .vscene h2:first-letter {
+    text-transform: uppercase;
+  }
+  .vscene img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    user-select: none;
+  }
+  .vplate {
+    min-height: 0;
+    overflow: hidden;
+  }
+  .study1 .vplate,
+  .note .vplate {
+    order: 2;
+  }
+  .study2 .vplate {
+    margin: 4vmin;
+    border-radius: 49% 49% 0 0;
+  }
+  .vrow,
+  .vrange,
+  .vcopy label,
+  textarea {
+    width: 100%;
+  }
+  .vrow,
+  .vrange span {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+  }
+  .vrange {
+    display: grid;
+    gap: 8px;
+  }
+  input[type="range"] {
+    width: 100%;
+    margin: 0;
+    height: 27px;
+    accent-color: var(--ink);
+  }
+  textarea {
+    margin-top: 12px;
+    display: block;
+    resize: vertical;
+    height: 7.5em;
+  }
+  .vrow {
+    padding: 1em 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .vrow[aria-current] {
+    font-weight: 800;
+  }
+  .vchapter .vrow {
+    justify-content: flex-start;
+  }
+  .vchapter > a:last-child,
+  .vchapter > button:last-child {
+    font-size: 22px;
+    min-width: 40px;
+    text-align: center;
+  }
+  .vswatches {
+    display: flex;
+    gap: 0.5em;
+    width: 100%;
+  }
+  .vswatches span {
+    flex: 1;
+    font: 12px "Space Mono";
+  }
+  .vswatches i {
+    width: 100%;
+    height: 16vh;
+    border: 1px solid var(--line);
+    display: block;
+    margin-bottom: 0.6em;
+  }
+  .vtext {
+    height: 100%;
+    align-items: center;
+    text-align: center;
+    gap: 4vh;
+  }
+  .vtext h2 {
+    font-size: clamp(62px, 14vw, 260px);
+  }
+  .vtext blockquote {
+    max-width: 24ch;
+    font-size: min(7.1vw, 10vh);
+    text-wrap: balance;
+  }
+  .poster .vtext {
+    background: var(--paper);
+    color: var(--ink);
+    font-style: italic;
+  }
+  .poster h2 {
+    font-style: italic;
+  }
+  .vtext .vbutton {
+    background: var(--paper);
+    color: var(--ink);
+  }
+  .footer i {
+    font-style: normal;
+    color: var(--accent);
+  }
+  .type .vtext {
+    padding-inline: 0;
+    overflow: hidden;
+  }
+  .vticker {
+    width: 100vw;
+    overflow: hidden;
+  }
+  .vband {
+    font: 400 min(12vw, 21vh)/1.04 "Archivo Black";
+    letter-spacing: -0.08em;
+    white-space: nowrap;
+    width: max-content;
+    animation: vslide 32s linear infinite;
+  }
+  .vband:nth-child(2) {
+    animation-direction: reverse;
+    font-family: "Instrument Serif";
+    font-style: italic;
+  }
+  .vwide {
+    position: relative;
+  }
+  .vwide figure {
+    overflow: hidden;
+  }
+  .vwide > div {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(transparent 25%, #000a);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    gap: 1em;
+    padding: var(--pad);
+  }
+  .panorama .vwide {
+    grid-template-columns: 1fr;
+  }
+  .panorama img {
+    animation: vtravel 16s ease-in-out infinite alternate;
+  }
+  .mirror figure:nth-child(2) {
+    transform: scaleX(-1);
+  }
+  .ink figure:nth-child(2) {
+    filter: invert(1);
+  }
+  .pair figure:first-child {
+    filter: grayscale(1);
+  }
+  .diptych .vwide {
+    gap: 1em;
+    padding: 4vmin;
+  }
+  .voptical,
+  .vmatrix {
+    display: grid;
+    height: 100%;
+    grid-template-rows: minmax(0, 1fr) auto;
+    gap: 2.2vh;
+    padding: 4vh var(--pad);
+    overflow: hidden;
+    perspective: 1200px;
+  }
+  .vview {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    height: 100%;
+    margin: auto;
+  }
+  .vview img {
+    position: absolute;
+    inset: 0;
+  }
+  .compare .vview img + img {
+    clip-path: inset(0 0 0 var(--amount));
+  }
+  .crop img {
+    object-position: var(--amount) 50%;
+    transform: scale(1.55);
+    transform-origin: var(--amount) 50%;
+  }
+  .detail img {
+    transform: scale(var(--zoom));
+  }
+  .focus img {
+    filter: blur(var(--blur));
+  }
+  .hinge img + img {
+    transform-origin: left;
+    transform: perspective(900px) rotateY(calc(var(--tilt) * 0.25));
+  }
+  .spin .vview {
+    border-radius: 50%;
+    width: auto;
+    aspect-ratio: 1;
+    max-width: 100%;
+    transform: rotate(var(--tilt));
+  }
+  .depth img + img {
+    width: 42%;
+    height: 68%;
+    top: 15%;
+    left: var(--amount);
+    transform: translateX(-50%);
+    box-shadow: 0 12px 58px #0007;
+  }
+  .voptical .vrange {
+    max-width: 610px;
+    margin: auto;
+    width: 100%;
+  }
+  .voptical input {
+    accent-color: var(--paper);
+  }
+  .vtiles {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-auto-rows: minmax(0, 1fr);
+    gap: 1.2vmin;
+    min-height: 0;
+  }
+  .vtiles button {
+    overflow: hidden;
+    min-height: 0;
+    transition:
+      transform 1s cubic-bezier(0.18, 0.73, 0.26, 1),
+      opacity 0.7s;
+    opacity: 0.64;
+  }
+  .vtiles button[aria-pressed="true"] {
+    opacity: 1;
+    outline: 2px solid;
+    outline-offset: 2px;
+  }
+  .index .vtiles {
+    grid-template-columns: repeat(4, 1fr);
+    transform: rotate(-5deg) scale(0.9);
+  }
+  .strip .vtiles {
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1vw;
+  }
+  .strip button {
+    transform: translateY(10%) scale(0.72);
+  }
+  .strip button[aria-pressed="true"] {
+    transform: none;
+  }
+  :is(.stack, .loop) .vtiles button {
+    position: absolute;
+    left: 29%;
+    top: 10%;
+    height: 78%;
+    width: 42%;
+    z-index: calc(10 - var(--dist));
+    transform: rotate(calc(var(--dist) * 11deg - 11deg)) translateX(calc(var(--dist) * 12%));
+    opacity: 1;
+  }
+  .loop .vtiles button {
+    width: 36%;
+    left: 32%;
+    transform: perspective(1300px) translateX(calc(var(--offset) * 91%))
+      rotateY(calc(var(--offset) * -8deg));
+  }
+  .vcount {
+    display: flex;
+    align-items: center;
+    gap: 1.4em;
+  }
+  .vcount small {
+    margin-right: auto;
+  }
+  .vcount button {
+    font-size: 28px;
+  }
+  .vdialog {
+    width: min(550px, 96vw);
+    height: 100dvh;
+    max-height: 100dvh;
+    border: none;
+    background: var(--paper);
+    color: var(--ink);
+    margin: 0 0 0 auto;
+    padding: 0 24px 32px;
+    overscroll-behavior: contain;
+  }
+  .vdialog::backdrop {
+    background: #100e0cb8;
+  }
+  .vdialog .vbar {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    background: var(--paper);
+    padding: 24px 0;
+    border-bottom: 1px solid;
+    margin-bottom: 20px;
+  }
+  .vdialog .vbar button {
+    white-space: nowrap;
+  }
+  .vdialog .voptions {
+    margin-bottom: 20px;
+  }
+  .quiet * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+.vplayer:not(.quiet) .vcover .vphoto img {
+  scale: 1.06;
+  translate: calc(var(--mx, 0) * -5%) calc(var(--my, 0) * -5%);
+  transition: translate 1.2s cubic-bezier(0.17, 0.66, 0.3, 1);
+}
+.vplayer .vcover .vname {
+  translate: calc(var(--mx, 0) * 3%) calc(var(--my, 0) * 5%);
+  transition: translate 0.95s cubic-bezier(0.17, 0.66, 0.3, 1);
+}
+.vplayer .vmake {
+  font-weight: 800;
+  margin-right: 1em;
+}
+@media (max-width: 760px) {
+  .vplayer .vmake {
+    display: none;
+  }
+}
+.vplayer .vcover .carto path {
+  animation: vtrail 4s linear infinite;
+}
+.vplayer .vcover:not(.c9) .traces {
+  animation: vcircle 80s linear infinite;
+}
+.vplayer .vcover.c9 .traces {
+  animation: vtide 6s ease-in-out infinite alternate;
+}
+.vplayer .vcover.c1 .speed {
+  animation: vflash 3.5s ease-in-out infinite;
+}
+.vplayer .vcover.c4 .secondary img,
+.vplayer .vcover.c7 .secondary img {
+  animation: vtravel 18s ease-in-out infinite alternate;
+}
+.vplayer .vcover.c2 .secondary,
+.vplayer .vcover.c8 .secondary {
+  animation: vrise 5s ease-in-out infinite alternate;
+}
+.vplayer .vcover.c10 .vphoto {
+  animation: varch 5s ease-in-out infinite alternate;
+}
+.vplayer .vcover.c12 .secondary {
+  animation: vbeam 7s ease-in-out infinite alternate;
+}
+.vplayer .line svg path {
+  stroke-dasharray: 1200;
+  animation: vtrace 6s ease-in-out infinite alternate;
+}
+@keyframes vtrail {
+  to {
+    stroke-dashoffset: -80;
+  }
+}
+@keyframes vcircle {
+  to {
+    rotate: 360deg;
+  }
+}
+@keyframes vtide {
+  to {
+    translate: 6% -10%;
+  }
+}
+@keyframes vflash {
+  0%,
+  70%,
+  100% {
+    letter-spacing: -0.13em;
+  }
+  85% {
+    letter-spacing: 0.035em;
+  }
+}
+@keyframes vrise {
+  to {
+    translate: 0 -5%;
+  }
+}
+@keyframes varch {
+  to {
+    border-radius: 48% 48% 46% 46%;
+  }
+}
+@keyframes vbeam {
+  to {
+    clip-path: polygon(48% 0, 68% 0, 100% 100%, 40% 100%);
+  }
+}
+@keyframes vtrace {
+  from {
+    stroke-dashoffset: 1200;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes vslide {
+  to {
+    transform: translateX(-40%);
+  }
+}
+@keyframes vtravel {
+  from {
+    transform: scale(1.24) translateX(7%);
+  }
+  to {
+    transform: scale(1.24) translateX(-7%);
+  }
+}
+@keyframes vrotate {
+  to {
+    transform: rotate(356deg);
+  }
+}
+@keyframes vfade {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+@media (max-width: 1000px) {
+  .vista .vcards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .vista .vfilters {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (max-width: 700px) {
+  .vista {
+    .vgallery header small,
+    .vlegend small,
+    .vplayer .vlogo span,
+    .vplayer nav small span {
+      display: none;
+    }
+    .vgallery .vlogo {
+      margin-right: auto;
+    }
+    .vlogo {
+      font-size: 24px;
+    }
+    .vlegend {
+      min-height: 68px;
+      gap: 7px;
+    }
+    .vlegend a {
+      flex: 1;
+    }
+    .vheadline {
+      padding: 30px 0 20px;
+    }
+    .vheadline h1 {
+      font-size: 14vw;
+    }
+    .vheadline p {
+      font-size: 11px;
+    }
+    .vbill {
+      height: 53svh;
+    }
+    .vfilters {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      font-size: 13px;
+      gap: 6px;
+    }
+    .vcards {
+      grid-template-columns: 1fr;
+      gap: 25px;
+    }
+    .vresults {
+      font-size: 10px;
+      gap: 9px;
+    }
+    .vplayer .vbar {
+      gap: 10px;
+      padding: 0 14px;
+    }
+    .vbar strong {
+      font-size: 13px;
+    }
+    .vbar button {
+      white-space: nowrap;
+    }
+    .varrow {
+      font-size: 18px;
+    }
+    .vsplit {
+      grid-template-columns: 1fr;
+      grid-template-rows: 43% minmax(0, 1fr);
+    }
+    .study1 .vplate,
+    .note .vplate {
+      order: 0;
+    }
+    .vcopy {
+      padding: 20px;
+      gap: 14px;
+    }
+    h2,
+    .vtext blockquote {
+      font-size: clamp(36px, 10vw, 64px);
+    }
+    .review h2 {
+      font-size: 30px;
+    }
+    .review .vcopy {
+      gap: 8px;
+    }
+    .vview,
+    .vmatrix,
+    .voptical {
+      min-width: 0;
+    }
+    .vtiles,
+    .index .vtiles {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    .grid .vtiles {
+      grid-template-columns: repeat(3, 1fr);
+    }
+    :is(.loop, .stack) .vtiles button {
+      width: 72%;
+      left: 14%;
+    }
+    .vtext .voptions {
+      justify-content: center;
+    }
+    .vband {
+      font-size: 21vw;
+    }
+    .strip .vtiles {
+      grid-template-columns: repeat(5, 1fr);
+    }
+    .vbar .vbutton {
+      padding: 0.72em 1.1em;
+    }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .vista * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

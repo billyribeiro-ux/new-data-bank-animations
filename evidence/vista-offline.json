@@ -1,0 +1,64 @@
+{
+  "method": "Match artwork against static assets, run the full gallery and browser test on extracted files offline, open each of 14 downloaded animated SVGs in a separate document, check progressing animations and honour reduced motion.",
+  "sha256": "34f61a1a85f5911e494b314f7a291185569108257f97b9eea5cb31d1973bc0bd",
+  "entries": 6470,
+  "motions": [
+    {
+      "studio": "Hollow Dawn Atlas",
+      "tracks": 10
+    },
+    {
+      "studio": "Veloce Nitro Works",
+      "tracks": 11
+    },
+    {
+      "studio": "Atrium Chalk Form",
+      "tracks": 15
+    },
+    {
+      "studio": "Phono Echo Signal",
+      "tracks": 1
+    },
+    {
+      "studio": "Carmine Rouge Mode",
+      "tracks": 21
+    },
+    {
+      "studio": "Apogee Void Observatory",
+      "tracks": 6
+    },
+    {
+      "studio": "Corolla Bud Flora",
+      "tracks": 17
+    },
+    {
+      "studio": "Dissolve Cut Pictures",
+      "tracks": 6
+    },
+    {
+      "studio": "Offset Lab Ink Type",
+      "tracks": 4
+    },
+    {
+      "studio": "Baleen Pool Tide",
+      "tracks": 17
+    },
+    {
+      "studio": "Slip Terra Kiln",
+      "tracks": 43
+    },
+    {
+      "studio": "Escapement Chrome Time",
+      "tracks": 33
+    },
+    {
+      "studio": "Cue Gel Stage",
+      "tracks": 3
+    },
+    {
+      "studio": "Cornice Pine Relief",
+      "tracks": 24
+    }
+  ],
+  "errors": []
+}

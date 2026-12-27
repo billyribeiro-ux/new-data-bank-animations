@@ -1,0 +1,94 @@
+{
+  "baseline": "19cbee89d443ef7ca700c3b8eca6c4e9009dea1d",
+  "method": "Round-trip every site, sequential chapter and single-chapter route through the same resolver as the player. Check names against both earlier directories, required artwork, chapter roles, programme order and a default vector print per site. These are procedural editions. Different orders and vector markup are not independent designs or a visual assessment.",
+  "base": {
+    "sites": 2000,
+    "sections": 45136,
+    "siteMultiplier": 10
+  },
+  "added": {
+    "sites": 98000,
+    "sections": 3332000,
+    "fields": 35,
+    "topics": 350,
+    "studios": 14,
+    "directions": 20,
+    "chapterCounts": {
+      "28": 14000,
+      "30": 14000,
+      "32": 14000,
+      "34": 14000,
+      "36": 14000,
+      "38": 14000,
+      "40": 14000
+    },
+    "roles": 40,
+    "orders": 98000,
+    "distinctDefaultSvgBodies": 97782,
+    "artworkFiles": 6467
+  },
+  "combined": {
+    "sites": 100000,
+    "sections": 3377136,
+    "multiplier": 50
+  },
+  "sectionRowsSha256": "d1c32b82f210dbdf2f0cbc0fca57f526f17783e81159ecd26ad260c2ae2474ae",
+  "features": [
+    {
+      "name": "Hollow Dawn Atlas",
+      "url": "http://127.0.0.1:4498/vista/#/hollow-dawn-atlas"
+    },
+    {
+      "name": "Veloce Nitro Works",
+      "url": "http://127.0.0.1:4498/vista/#/veloce-nitro-works"
+    },
+    {
+      "name": "Atrium Chalk Form",
+      "url": "http://127.0.0.1:4498/vista/#/atrium-chalk-form"
+    },
+    {
+      "name": "Phono Echo Signal",
+      "url": "http://127.0.0.1:4498/vista/#/phono-echo-signal"
+    },
+    {
+      "name": "Carmine Rouge Mode",
+      "url": "http://127.0.0.1:4498/vista/#/carmine-rouge-mode"
+    },
+    {
+      "name": "Apogee Void Observatory",
+      "url": "http://127.0.0.1:4498/vista/#/apogee-void-observatory"
+    },
+    {
+      "name": "Corolla Bud Flora",
+      "url": "http://127.0.0.1:4498/vista/#/corolla-bud-flora"
+    },
+    {
+      "name": "Dissolve Cut Pictures",
+      "url": "http://127.0.0.1:4498/vista/#/dissolve-cut-pictures"
+    },
+    {
+      "name": "Offset Lab Ink Type",
+      "url": "http://127.0.0.1:4498/vista/#/offset-lab-ink-type"
+    },
+    {
+      "name": "Baleen Pool Tide",
+      "url": "http://127.0.0.1:4498/vista/#/baleen-pool-tide"
+    },
+    {
+      "name": "Slip Terra Kiln",
+      "url": "http://127.0.0.1:4498/vista/#/slip-terra-kiln"
+    },
+    {
+      "name": "Escapement Chrome Time",
+      "url": "http://127.0.0.1:4498/vista/#/escapement-chrome-time"
+    },
+    {
+      "name": "Cue Gel Stage",
+      "url": "http://127.0.0.1:4498/vista/#/cue-gel-stage"
+    },
+    {
+      "name": "Cornice Pine Relief",
+      "url": "http://127.0.0.1:4498/vista/#/cornice-pine-relief"
+    }
+  ]
+}

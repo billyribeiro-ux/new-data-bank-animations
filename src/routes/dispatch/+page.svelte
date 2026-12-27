@@ -75,12 +75,9 @@
   <div class="line head">
     <a class="logo" href="/dispatch/"><i></i>Dispatch</a>
     <div class="row">
-      <a href="/#sites" data-sveltekit-reload>Original 200 ↗</a><a
-        href="/sections/"
-        data-sveltekit-reload
-      >
-        Library ↗
-      </a>
+      <a href="/vista/" data-sveltekit-reload>Vista ↗</a><a href="/#sites" data-sveltekit-reload>
+        Original 200 ↗
+      </a><a href="/sections/" data-sveltekit-reload>Library ↗</a>
       <button
         class="action"
         onclick={() => {

@@ -1,0 +1,132 @@
+{
+  "method": "Chrome navigation with reduced motion. Visit each chapter of 14 featured sites, alternating phone and desktop. Decode images, check headings, change all three controls, parse static and animated SVGs, filter the index, save and play two sections, and dispatch a swipe.",
+  "base": "http://127.0.0.1:4498/vista/",
+  "roles": 40,
+  "chapters": 476,
+  "runs": [
+    {
+      "site": "Hollow Dawn Atlas",
+      "phone": false,
+      "chapters": 28,
+      "checks": 3,
+      "svg": true,
+      "animatedSvg": true
+    },
+    {
+      "site": "Veloce Nitro Works",
+      "phone": true,
+      "chapters": 36,
+      "checks": 3,
+      "svg": true,
+      "animatedSvg": true
+    },
+    {
+      "site": "Atrium Chalk Form",
+      "phone": false,
+      "chapters": 28,
+      "checks": 3,
+      "svg": true,
+      "animatedSvg": true
+    },
+    {
+      "site": "Phono Echo Signal",
+      "phone": true,
+      "chapters": 38,
+      "checks": 3,
+      "svg": true,
+      "animatedSvg": true
+    },
+    {
+      "site": "Carmine Rouge Mode",
+      "phone": false,
+      "chapters": 28,
+      "checks": 3,
+      "svg": true,
+      "animatedSvg": true
+    },
+    {
+      "site": "Apogee Void Observatory",
+      "phone": true,
+      "chapters": 40,
+      "checks": 3,
+      "svg": true,
+      "animatedSvg": true
+    },
+    {
+      "site": "Corolla Bud Flora",
+      "phone": false,
+      "chapters": 34,
+      "checks": 3,
+      "svg": true,
+      "animatedSvg": true
+    },
+    {
+      "site": "Dissolve Cut Pictures",
+      "phone": true,
+      "chapters": 36,
+      "checks": 3,
+      "svg": true,
+      "animatedSvg": true
+    },
+    {
+      "site": "Offset Lab Ink Type",
+      "phone": false,
+      "chapters": 40,
+      "checks": 3,
+      "svg": true,
+      "animatedSvg": true
+    },
+    {
+      "site": "Baleen Pool Tide",
+      "phone": true,
+      "chapters": 28,
+      "checks": 3,
+      "svg": true,
+      "animatedSvg": true
+    },
+    {
+      "site": "Slip Terra Kiln",
+      "phone": false,
+      "chapters": 34,
+      "checks": 3,
+      "svg": true,
+      "animatedSvg": true
+    },
+    {
+      "site": "Escapement Chrome Time",
+      "phone": true,
+      "chapters": 30,
+      "checks": 3,
+      "svg": true,
+      "animatedSvg": true
+    },
+    {
+      "site": "Cue Gel Stage",
+      "phone": false,
+      "chapters": 38,
+      "checks": 3,
+      "svg": true,
+      "animatedSvg": true
+    },
+    {
+      "site": "Cornice Pine Relief",
+      "phone": true,
+      "chapters": 38,
+      "checks": 3,
+      "svg": true,
+      "animatedSvg": true
+    }
+  ],
+  "saved": [
+    {
+      "title": "Hollow Dawn Atlas / Bends",
+      "url": "http://127.0.0.1:4498/vista/#/hollow-dawn-atlas/solo/05"
+    },
+    {
+      "title": "Veloce Nitro Works / Letter",
+      "url": "http://127.0.0.1:4498/vista/#/veloce-nitro-works/solo/02"
+    }
+  ],
+  "errors": [],
+  "overflow": []
+}

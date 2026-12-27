@@ -1,0 +1,6 @@
+{
+  "method": "Bundle the Svelte application with local fonts and all artwork referenced by the route generator. Open vista/index.html after extraction.",
+  "assets": 6467,
+  "bytes": 201153676,
+  "sha256": "34f61a1a85f5911e494b314f7a291185569108257f97b9eea5cb31d1973bc0bd"
+}

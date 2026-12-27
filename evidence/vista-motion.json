@@ -1,0 +1,77 @@
+{
+  "method": "In Chrome, send two wheel events in rapid succession with motion enabled. Verify one advance, distinct starting masks and elapsed time to unlock.",
+  "base": "http://127.0.0.1:4498/vista/",
+  "runs": [
+    {
+      "site": "Hollow Dawn Atlas",
+      "mask": "circle(0% at 19% 77%)",
+      "elapsed": 2918
+    },
+    {
+      "site": "Veloce Nitro Works",
+      "mask": "circle(0% at 50% 50%)",
+      "elapsed": 3373
+    },
+    {
+      "site": "Atrium Chalk Form",
+      "mask": "inset(49% round 80%)",
+      "elapsed": 2857
+    },
+    {
+      "site": "Phono Echo Signal",
+      "mask": "ellipse(70% 0% at 50% 100%)",
+      "elapsed": 3356
+    },
+    {
+      "site": "Carmine Rouge Mode",
+      "mask": "polygon(50% 0px, 50% 0px, 50% 100%, 50% 100%)",
+      "elapsed": 2854
+    },
+    {
+      "site": "Apogee Void Observatory",
+      "mask": "polygon(-45% 0px, 0px 0px, -40% 100%, -45% 100%)",
+      "elapsed": 2897
+    },
+    {
+      "site": "Corolla Bud Flora",
+      "mask": "inset(100% 0px 0px round 45%)",
+      "elapsed": 3362
+    },
+    {
+      "site": "Dissolve Cut Pictures",
+      "mask": "inset(50% 0px)",
+      "elapsed": 2880
+    },
+    {
+      "site": "Offset Lab Ink Type",
+      "mask": "inset(90% 40% 0px round 55% 55% 0px 0px)",
+      "elapsed": 2879
+    },
+    {
+      "site": "Baleen Pool Tide",
+      "mask": "polygon(0px 100%, 30% 100%, 60% 100%, 100% 100%, 100% 100%, 0px 100%)",
+      "elapsed": 3363
+    },
+    {
+      "site": "Slip Terra Kiln",
+      "mask": "inset(0px 50%)",
+      "elapsed": 2861
+    },
+    {
+      "site": "Escapement Chrome Time",
+      "mask": "ellipse(2% 0% at center center)",
+      "elapsed": 2899
+    },
+    {
+      "site": "Cue Gel Stage",
+      "mask": "polygon(0px 0px, 0px 0px, 0px 50%, 0px 50%, 0px 100%, 0px 100%)",
+      "elapsed": 2943
+    },
+    {
+      "site": "Cornice Pine Relief",
+      "mask": "polygon(50% 50%, 50% 50%, 50% 50%, 50% 50%)",
+      "elapsed": 2860
+    }
+  ],
+  "errors": []
+}
