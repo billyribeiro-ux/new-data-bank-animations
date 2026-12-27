@@ -1,6 +1,6 @@
 {
-  "sha256": "f3a3ef8403026d942267f8912f399e0440ef507be4196adde5f3d8135d9b3a02",
-  "csvFiles": 1133,
+  "sha256": "0649ba431badf3055e6f132158c3e0bfb3f017b1ad10cf54cf3e49206dd9915a",
+  "csvFiles": 1361,
   "physicalSectionIndex": [
     {
       "bank": "pleat",
@@ -241,11 +241,47 @@
       "pages": 240,
       "sections": 8640,
       "urlDigest": "28c04a40cde4538472cfa69f6c66aa75b9528214e35d000601ac2a7a2427c047"
+    },
+    {
+      "bank": "apex",
+      "pages": 240,
+      "sections": 9120,
+      "urlDigest": "c040d8d868d1c7c7397466e2c1a750dcee6b54a1baa812216d5a6bd773a092e5"
+    },
+    {
+      "bank": "spray",
+      "pages": 240,
+      "sections": 9120,
+      "urlDigest": "0cc7544836f390b9f265445e6e92c376ee7a0d07f956155fdc44b852a2a72dbf"
+    },
+    {
+      "bank": "vector",
+      "pages": 240,
+      "sections": 9120,
+      "urlDigest": "f56ecad2c01c1790728a7c7cd6eeb7582c06f4be016cb2c7dd53ae1618869c13"
+    },
+    {
+      "bank": "bolt",
+      "pages": 240,
+      "sections": 9120,
+      "urlDigest": "d61e950b9269af8bde743b2a2a5a766cf045cd71ea07a1d9cbafb28df640722f"
+    },
+    {
+      "bank": "frost",
+      "pages": 240,
+      "sections": 9120,
+      "urlDigest": "d34bf19fe4a0b843f0d86ca75f63dbdb390def29cf249d5e98e6c48e9b3c48b7"
+    },
+    {
+      "bank": "burn",
+      "pages": 240,
+      "sections": 9120,
+      "urlDigest": "75a27d30c60ebfbff6ba3f3a9a4746636e74da127317fdadf115daea4be18b82"
     }
   ],
-  "method": "Stream physical section records through the CLI, hash ordered relative URLs by collection and verify decompressed CSVs by chapter position. The Cutaway summary checks the URL hashes against the build inventory. Read the first and last section of every collection by position and match the complete JSON record.",
-  "sections": 3130096,
-  "collections": 40,
-  "boundaries": 80,
+  "method": "Stream physical section records through the CLI, hash ordered relative URLs by collection and verify decompressed CSVs by chapter position. The Overdrive summary checks the URL hashes against the build inventory. Read the first and last section of every collection by position and match the complete JSON record.",
+  "sections": 3184816,
+  "collections": 46,
+  "boundaries": 92,
   "filteredCSV": 240
 }

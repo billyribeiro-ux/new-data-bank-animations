@@ -1,0 +1,1647 @@
+{
+  "method": "For every page, vary course and trail over the gallery settings. Round-trip each edition and verify every section URL and sequence key. Hash UTF-8 rows of URL, sequence key, motion ID and next cut ID separated by tabs with LF, in catalog, course and trail order. The last cut is empty. Verify each CSV inside the per-series archive by decompressing the files and comparing all bytes. These are address checks.",
+  "archives": [
+    {
+      "key": "apex",
+      "filename": "evidence/overdrive-variants-apex.zip",
+      "files": 38,
+      "rows": 1094400,
+      "sha256": "989477e56f02d4791a1238527bd404b01a514b9d2050e5feb6bc00ebf2c022f8"
+    },
+    {
+      "key": "spray",
+      "filename": "evidence/overdrive-variants-spray.zip",
+      "files": 38,
+      "rows": 1094400,
+      "sha256": "c488be3c331a12fb8977ab40565704f35a1aa1fa3cd09ba6c4a54d163ad18053"
+    },
+    {
+      "key": "vector",
+      "filename": "evidence/overdrive-variants-vector.zip",
+      "files": 38,
+      "rows": 1094400,
+      "sha256": "d56b4cfc1b9261df27151b097da61aa90dc5c978dc8f46502d4eee007093c04a"
+    },
+    {
+      "key": "bolt",
+      "filename": "evidence/overdrive-variants-bolt.zip",
+      "files": 38,
+      "rows": 1094400,
+      "sha256": "d902fe0e0f104ba5057e2a707c549ddcc2022cf307a2181447aff389a6c092a1"
+    },
+    {
+      "key": "frost",
+      "filename": "evidence/overdrive-variants-frost.zip",
+      "files": 38,
+      "rows": 1094400,
+      "sha256": "6fdc46ad5ec68d3e55e1cfd190ea12a1ac48258fc419c57e6c444f4ee18c2724"
+    },
+    {
+      "key": "burn",
+      "filename": "evidence/overdrive-variants-burn.zip",
+      "files": 38,
+      "rows": 1094400,
+      "sha256": "74aef2326c84d35951d5712c9b08d47354fde5517a89942b215aa65277e32c2e"
+    }
+  ],
+  "editions": 172800,
+  "rows": 6566400,
+  "groups": [
+    {
+      "key": "apex",
+      "section": 1,
+      "label": "Launch",
+      "rows": 28800,
+      "sha256": "b35019ed8bf3a32f24a50a7cf7d565a854383709f2cc74d5277334e0b8c16bcf"
+    },
+    {
+      "key": "apex",
+      "section": 2,
+      "label": "Discipline",
+      "rows": 28800,
+      "sha256": "7f82e3402ba4e7d53c62045ccbe8bdc97804550e99f919ee8adcc58004a650a6"
+    },
+    {
+      "key": "apex",
+      "section": 3,
+      "label": "Chassis",
+      "rows": 28800,
+      "sha256": "c622536041f1ae5c73dbc83e072c22df3c0e587b368dd5831548fddc34ecc39f"
+    },
+    {
+      "key": "apex",
+      "section": 4,
+      "label": "Kerb",
+      "rows": 28800,
+      "sha256": "5d62542cd346b8947df25866779f1ab8b5004d30dd0d295da20877a67c9ae4d2"
+    },
+    {
+      "key": "apex",
+      "section": 5,
+      "label": "Downforce",
+      "rows": 28800,
+      "sha256": "b0f26d44cf4d9298fe70c4bed3c2317aa2aaa96554aca0d7264f79665d30213e"
+    },
+    {
+      "key": "apex",
+      "section": 6,
+      "label": "Hairpin",
+      "rows": 28800,
+      "sha256": "fb3744a0b60f10072115e88f2ba87f1ddb7e0292452edf543e6f0e964b4fffd1"
+    },
+    {
+      "key": "apex",
+      "section": 7,
+      "label": "Livery",
+      "rows": 28800,
+      "sha256": "a31bde2a399a33c6fa426b737ba6c8a37383b6cdb5ea4dbda36d807b10abb288"
+    },
+    {
+      "key": "apex",
+      "section": 8,
+      "label": "Width",
+      "rows": 28800,
+      "sha256": "edc7c034e36d56e858243a0c40992db45dcd16bc745c1b97b74a9f21f3ee7849"
+    },
+    {
+      "key": "apex",
+      "section": 9,
+      "label": "Surface",
+      "rows": 28800,
+      "sha256": "b661cb6d93ca3eebe7bfa7b72fefb48af587ac2e493d24363a8077a333ba77b4"
+    },
+    {
+      "key": "apex",
+      "section": 10,
+      "label": "Grain",
+      "rows": 28800,
+      "sha256": "0936b97bf41471d3f5c97d8c1a15aa33b3baf91ef372618b80d8e1f716475c32"
+    },
+    {
+      "key": "apex",
+      "section": 11,
+      "label": "Detail",
+      "rows": 28800,
+      "sha256": "a313ce6dbe12bcabc555c215e67174765955d4992ab815290ca10274fecd9768"
+    },
+    {
+      "key": "apex",
+      "section": 12,
+      "label": "Beacon",
+      "rows": 28800,
+      "sha256": "a795011677fc2ad8d5440504f25eb4fab7e3969379305e5c501a1d15dee05e11"
+    },
+    {
+      "key": "apex",
+      "section": 13,
+      "label": "Velocity",
+      "rows": 28800,
+      "sha256": "bb0e94d977ad7f87afe694711e0412ae5f6cef06572cf8b52238f327d32d92ef"
+    },
+    {
+      "key": "apex",
+      "section": 14,
+      "label": "Start",
+      "rows": 28800,
+      "sha256": "bc20e85780aa4501ddfdf7512f3100e290b1cc373c251ae8829b54ede6b974d0"
+    },
+    {
+      "key": "apex",
+      "section": 15,
+      "label": "Lens",
+      "rows": 28800,
+      "sha256": "6106238b895946a804510fa498dada36fd66bae3e29b03c0e6609676755e2ee1"
+    },
+    {
+      "key": "apex",
+      "section": 16,
+      "label": "Stripe",
+      "rows": 28800,
+      "sha256": "b6992d8482ba3e8ac307beb1153a5530d6a2301ff463285dabd12e907589daf6"
+    },
+    {
+      "key": "apex",
+      "section": 17,
+      "label": "Bank",
+      "rows": 28800,
+      "sha256": "feab1fd3a37c045ca5a1c38bad7e7c54c9430eeac3a505c4e90d001ab79bc25e"
+    },
+    {
+      "key": "apex",
+      "section": 18,
+      "label": "Shade",
+      "rows": 28800,
+      "sha256": "213def87c5433a597b998c790bcf3ddeee104ee76efe4f60d8e14a3f349e75a7"
+    },
+    {
+      "key": "apex",
+      "section": 19,
+      "label": "Camera",
+      "rows": 28800,
+      "sha256": "97def3160a6fc2c288ea094e48f28184d81ff70f1e0db2624f5a5ec5a2b7afbc"
+    },
+    {
+      "key": "apex",
+      "section": 20,
+      "label": "Finish",
+      "rows": 28800,
+      "sha256": "a66788cfeaa2d048c7b17a83d090bb8570e7e0f93dda5b0b2815b9ea18328ef8"
+    },
+    {
+      "key": "apex",
+      "section": 21,
+      "label": "Gate",
+      "rows": 28800,
+      "sha256": "422d46a74614eb2a92aed87992c5701554b06e7bd3ea25eb207dfff374172736"
+    },
+    {
+      "key": "apex",
+      "section": 22,
+      "label": "Weather",
+      "rows": 28800,
+      "sha256": "eb9ada0f65df07d3117aac9639eece437657fafecad752ac6c289e6d790e84e2"
+    },
+    {
+      "key": "apex",
+      "section": 23,
+      "label": "Course",
+      "rows": 28800,
+      "sha256": "a7a65de6826f73dc712cda955e1b9c4b8b9e764264851baf84bf66c6b240f956"
+    },
+    {
+      "key": "apex",
+      "section": 24,
+      "label": "Trail",
+      "rows": 28800,
+      "sha256": "947332d1b32d104c50757a0b9dedad7e4da42008e9adf5406db3a1e45d677b1a"
+    },
+    {
+      "key": "apex",
+      "section": 25,
+      "label": "Tempo",
+      "rows": 28800,
+      "sha256": "0bcd4426edb15a2ed47d456a6b251986bb83e6a1277cdbc72fcb9712170b6009"
+    },
+    {
+      "key": "apex",
+      "section": 26,
+      "label": "Scale",
+      "rows": 28800,
+      "sha256": "7f7374f196d62afbbc36f3ec06626ab7bb1e3d0fe9c3df83bbd9acf820c1db0e"
+    },
+    {
+      "key": "apex",
+      "section": 27,
+      "label": "Bearing",
+      "rows": 28800,
+      "sha256": "4d1097ff16edb464f19079f0e82e0bae30255900d4f0e3d5ada91bc79024c68d"
+    },
+    {
+      "key": "apex",
+      "section": 28,
+      "label": "Snapshot",
+      "rows": 28800,
+      "sha256": "0d95a5d8e4856268a833985a1c3267a1c455c8b97b19acc760c6407d7b233b78"
+    },
+    {
+      "key": "apex",
+      "section": 29,
+      "label": "Takeoff",
+      "rows": 28800,
+      "sha256": "1548dcf1a41cde1ee59bbb4867a829899e2bead3404c0e1bf2e43858fa148439"
+    },
+    {
+      "key": "apex",
+      "section": 30,
+      "label": "Midpoint",
+      "rows": 28800,
+      "sha256": "b82fc8ea9b6b60cae13c02febd17d2b6b59275276f1f82bfb93f8af057419e0c"
+    },
+    {
+      "key": "apex",
+      "section": 31,
+      "label": "Finish line",
+      "rows": 28800,
+      "sha256": "b607efc064004b2d4c1b2117c32ba67e9079e373d4d8836bd7b837ba0319cc90"
+    },
+    {
+      "key": "apex",
+      "section": 32,
+      "label": "Triptych",
+      "rows": 28800,
+      "sha256": "a49464c2a5f5756d1d4a9528e9b7cffbc2e6d23dc55873d5908b85ce9177a352"
+    },
+    {
+      "key": "apex",
+      "section": 33,
+      "label": "Credit",
+      "rows": 28800,
+      "sha256": "32e63ca7cdb95c279a14fa3a07c670d7500b64ebb79bdec55f99b5c3fd331a3d"
+    },
+    {
+      "key": "apex",
+      "section": 34,
+      "label": "Telemetry",
+      "rows": 28800,
+      "sha256": "d233a551e2e654179dc7d71715350e317765c9ee6daf4cfa5bead8c9f30c0ff8"
+    },
+    {
+      "key": "apex",
+      "section": 35,
+      "label": "Motion lab",
+      "rows": 28800,
+      "sha256": "a8b65a0e07c0718aba36ec9cb9f1823660719ae27c4d1481078eb6b62b67b013"
+    },
+    {
+      "key": "apex",
+      "section": 36,
+      "label": "Next race",
+      "rows": 28800,
+      "sha256": "ba58a0fa04e06cc42d8941eb5919fc98a6cb8d30982603f3d0372fd6d5dee3c1"
+    },
+    {
+      "key": "apex",
+      "section": 37,
+      "label": "Next series",
+      "rows": 28800,
+      "sha256": "3c7f6256f9c8cf867b456df4896de3004b91233909b37d47c49e69761acc929e"
+    },
+    {
+      "key": "apex",
+      "section": 38,
+      "label": "Directory",
+      "rows": 28800,
+      "sha256": "54141c6392ab79704e547246b28cb08f77655af314624838ba31409b68c9c1f6"
+    },
+    {
+      "key": "spray",
+      "section": 1,
+      "label": "Launch",
+      "rows": 28800,
+      "sha256": "ffdb04d0f2e46bd44bbfd152af091c2da9e8bc3491b07c11a701d80639b8f36f"
+    },
+    {
+      "key": "spray",
+      "section": 2,
+      "label": "Discipline",
+      "rows": 28800,
+      "sha256": "eb0c38a7a3a6024a044eaa14d97e017fed3ba432dac8324d7c4e1c344766377a"
+    },
+    {
+      "key": "spray",
+      "section": 3,
+      "label": "Chassis",
+      "rows": 28800,
+      "sha256": "562f69ff713198b7453ec831228face4354aada44594e32e8d9c30841766ffd4"
+    },
+    {
+      "key": "spray",
+      "section": 4,
+      "label": "Buoys",
+      "rows": 28800,
+      "sha256": "51158d749adf7100bf971d5e568c249419573445130271af651b022a60ef6028"
+    },
+    {
+      "key": "spray",
+      "section": 5,
+      "label": "Hull",
+      "rows": 28800,
+      "sha256": "607473acce7990b1574802ebaf1866aebb498db7a80ca68668ffe53f312bb3ea"
+    },
+    {
+      "key": "spray",
+      "section": 6,
+      "label": "Bow wave",
+      "rows": 28800,
+      "sha256": "e002a0f763bb144b16e3dc864d336b3d07789d9f918cc65d657f191ed8d7015c"
+    },
+    {
+      "key": "spray",
+      "section": 7,
+      "label": "Livery",
+      "rows": 28800,
+      "sha256": "17f8da8a93bc8b69d4351d97e98fa40d14c10d109d36cb4ab413f98cc33b6a14"
+    },
+    {
+      "key": "spray",
+      "section": 8,
+      "label": "Width",
+      "rows": 28800,
+      "sha256": "5411c3008d0f02ac86b834a45418c57e7aa0aa09a0d154d8ec6a30ff10ef9158"
+    },
+    {
+      "key": "spray",
+      "section": 9,
+      "label": "Surface",
+      "rows": 28800,
+      "sha256": "deb932df02cc5e661a992bd3d7501794113a34b0e5fe211b77ee2bd671760605"
+    },
+    {
+      "key": "spray",
+      "section": 10,
+      "label": "Grain",
+      "rows": 28800,
+      "sha256": "5c37368f6e4838cb80edfb3415a3addaf35df25535cc61ebc8dda40758880ce1"
+    },
+    {
+      "key": "spray",
+      "section": 11,
+      "label": "Detail",
+      "rows": 28800,
+      "sha256": "135de8c342f8cf757390be41e73aa75a40a860168baa918db52e60386386b5ae"
+    },
+    {
+      "key": "spray",
+      "section": 12,
+      "label": "Beacon",
+      "rows": 28800,
+      "sha256": "35b75c9f0ef740655e6c0c398925026fbf9a139f31ca8594bb82b4cbeac30d72"
+    },
+    {
+      "key": "spray",
+      "section": 13,
+      "label": "Velocity",
+      "rows": 28800,
+      "sha256": "87c9a303b1e2bf1a4b7a30355345df0961a49b2194ece3c9f7c6836c0a6598e6"
+    },
+    {
+      "key": "spray",
+      "section": 14,
+      "label": "Start",
+      "rows": 28800,
+      "sha256": "3d4eae078286638efbc876b8378ce4d3ae19ffc7a5715f74a7bca9543f9885f2"
+    },
+    {
+      "key": "spray",
+      "section": 15,
+      "label": "Lens",
+      "rows": 28800,
+      "sha256": "81d864a7d0090aa495c3a41aa1705e49f14e2e3b03a2178b1a0a48209a4bdfd2"
+    },
+    {
+      "key": "spray",
+      "section": 16,
+      "label": "Stripe",
+      "rows": 28800,
+      "sha256": "319a97139da775c569976b1466a79db413adb1ac928e87b9bdeb741ad331fded"
+    },
+    {
+      "key": "spray",
+      "section": 17,
+      "label": "Bank",
+      "rows": 28800,
+      "sha256": "ca55ded4999a4321f1d6da1618e829041c3ceddf2de7aa921acbcbc6a598d2b6"
+    },
+    {
+      "key": "spray",
+      "section": 18,
+      "label": "Shade",
+      "rows": 28800,
+      "sha256": "36337acdc0ba1afdb3d6046305723d4362f46c8db76f7aed109df45612ed8a93"
+    },
+    {
+      "key": "spray",
+      "section": 19,
+      "label": "Camera",
+      "rows": 28800,
+      "sha256": "8d9e65010e311ebbbef55e15627f9c65d403b6271d7e3d99a2487317e39e5b49"
+    },
+    {
+      "key": "spray",
+      "section": 20,
+      "label": "Finish",
+      "rows": 28800,
+      "sha256": "525ddc8be8777c290b09fa821fe9b01189ece8e3a535e28b2510912be729a47b"
+    },
+    {
+      "key": "spray",
+      "section": 21,
+      "label": "Gate",
+      "rows": 28800,
+      "sha256": "9e71cc8ea06c3e10f4a42d4bce9fbfd91580a391f83dab86e56653aeae29906d"
+    },
+    {
+      "key": "spray",
+      "section": 22,
+      "label": "Weather",
+      "rows": 28800,
+      "sha256": "e543159c7f1b2c85f0cf1e2eaca4241c1479e99408352429e4508a0c21d3bd5b"
+    },
+    {
+      "key": "spray",
+      "section": 23,
+      "label": "Course",
+      "rows": 28800,
+      "sha256": "762b946db9f625a1a1c7ab71c50d2f764864e1636169c284a50e83e656e389ae"
+    },
+    {
+      "key": "spray",
+      "section": 24,
+      "label": "Trail",
+      "rows": 28800,
+      "sha256": "e5e1fb6f5ef786a7d763375eb089929d3f5538ae3fac9952db2d2fe61fb25540"
+    },
+    {
+      "key": "spray",
+      "section": 25,
+      "label": "Tempo",
+      "rows": 28800,
+      "sha256": "d6e18751f8910651842c68ca4dda7ec3f0a920473065d3d1555fcf87a5cbfd82"
+    },
+    {
+      "key": "spray",
+      "section": 26,
+      "label": "Scale",
+      "rows": 28800,
+      "sha256": "1d41dbf2b8946a340e136c5a76337a593b0db633a2652018a557f52ca8179aa4"
+    },
+    {
+      "key": "spray",
+      "section": 27,
+      "label": "Bearing",
+      "rows": 28800,
+      "sha256": "9bc0e94b9725d2d64b545eddb058245ecc7c7a76ba3220538734d434318d13ce"
+    },
+    {
+      "key": "spray",
+      "section": 28,
+      "label": "Snapshot",
+      "rows": 28800,
+      "sha256": "4536efebc5be75aa408ed1e622cc9bb21122879cc58a0039e3bb246a297e62be"
+    },
+    {
+      "key": "spray",
+      "section": 29,
+      "label": "Takeoff",
+      "rows": 28800,
+      "sha256": "a6d337259febeee4cbd638a8d1d83e99c6e8fd1f6e525eba6d7ce5b857843ebe"
+    },
+    {
+      "key": "spray",
+      "section": 30,
+      "label": "Midpoint",
+      "rows": 28800,
+      "sha256": "42c06fed934aa13a71626e63a147f1647100f1c4568cb5c7b03a68d856cfdefd"
+    },
+    {
+      "key": "spray",
+      "section": 31,
+      "label": "Finish line",
+      "rows": 28800,
+      "sha256": "d6865ae911c62e61986dcd9bbbabc420e921a1322bec3e7801229a3e438a6ae6"
+    },
+    {
+      "key": "spray",
+      "section": 32,
+      "label": "Triptych",
+      "rows": 28800,
+      "sha256": "ee6586f519c6046c5bf42430e86718c771a63c3cceeb760eaa2fd1df6e92753f"
+    },
+    {
+      "key": "spray",
+      "section": 33,
+      "label": "Credit",
+      "rows": 28800,
+      "sha256": "68a70f652faa2225bf9c83541a74afb8c31c8f0ffcead2f731429f88608b9fa2"
+    },
+    {
+      "key": "spray",
+      "section": 34,
+      "label": "Telemetry",
+      "rows": 28800,
+      "sha256": "f3cd6ec838801aadabc8ecaed30fb046b0221513afe046b0c99a244ac2a8ca64"
+    },
+    {
+      "key": "spray",
+      "section": 35,
+      "label": "Motion lab",
+      "rows": 28800,
+      "sha256": "3c9f926cd7bed3c391b7fd84788c3e7050b0728a5eb8e9ac888193c65fc68c40"
+    },
+    {
+      "key": "spray",
+      "section": 36,
+      "label": "Next race",
+      "rows": 28800,
+      "sha256": "da78f680595e701d7663721edd30c2562ec48a14298a71db979c15efce5f77cb"
+    },
+    {
+      "key": "spray",
+      "section": 37,
+      "label": "Next series",
+      "rows": 28800,
+      "sha256": "2fc7b48f07a69e0cb0ebe64f544e10503216e5b9a8560c0b3156ddc052197a56"
+    },
+    {
+      "key": "spray",
+      "section": 38,
+      "label": "Directory",
+      "rows": 28800,
+      "sha256": "d9dbf89d063a384c721fa620384f67547d4eda8cd286befdc548aae64d981df6"
+    },
+    {
+      "key": "vector",
+      "section": 1,
+      "label": "Launch",
+      "rows": 28800,
+      "sha256": "0f8d87831a83c462778ae534cab833d47162523fa3a76b7294ccf922f1ec964f"
+    },
+    {
+      "key": "vector",
+      "section": 2,
+      "label": "Discipline",
+      "rows": 28800,
+      "sha256": "538b6a0b2936a73f910f312f0e0f56bcb952f147c9ad1c07f091369563cf27b0"
+    },
+    {
+      "key": "vector",
+      "section": 3,
+      "label": "Chassis",
+      "rows": 28800,
+      "sha256": "c575b92fae7f40c46a4608ab6f31ea716f91d52968cc05839d20f1449c109838"
+    },
+    {
+      "key": "vector",
+      "section": 4,
+      "label": "Airspace",
+      "rows": 28800,
+      "sha256": "99f5999971fae0efa5999279efb9d745e8a8408ad37f6188fd7115862d61efa1"
+    },
+    {
+      "key": "vector",
+      "section": 5,
+      "label": "Wing tips",
+      "rows": 28800,
+      "sha256": "81a2a682e67cd2f086bd8501189c73f35e49c60502201383286d2022e70ed7d6"
+    },
+    {
+      "key": "vector",
+      "section": 6,
+      "label": "Contrails",
+      "rows": 28800,
+      "sha256": "4df9634679172e12f1e0f3e6f1a80d7962ff23dc689b8dbc70e6bdb9f6a82ed5"
+    },
+    {
+      "key": "vector",
+      "section": 7,
+      "label": "Livery",
+      "rows": 28800,
+      "sha256": "7201f17442cbdafc5b18860bc237972c6802d472bf635dd99e82b79dee943b8e"
+    },
+    {
+      "key": "vector",
+      "section": 8,
+      "label": "Width",
+      "rows": 28800,
+      "sha256": "af9700cf784f3b69a3bb096678ae7565fd2d8f893b7c196d8bf3d11f6b7f6e3e"
+    },
+    {
+      "key": "vector",
+      "section": 9,
+      "label": "Surface",
+      "rows": 28800,
+      "sha256": "ab880a25022a9606496bb5090e767b2914255bdaff82d6f494e718cb532d8f0b"
+    },
+    {
+      "key": "vector",
+      "section": 10,
+      "label": "Grain",
+      "rows": 28800,
+      "sha256": "2a7d09e2011b20734f0af06ecdfe401dff430c29ee85f4f20c5af87fe189281f"
+    },
+    {
+      "key": "vector",
+      "section": 11,
+      "label": "Detail",
+      "rows": 28800,
+      "sha256": "493b6a4844005d0ff06740ff6e1170e7c06ea7bf26b108877a2225eeb448caca"
+    },
+    {
+      "key": "vector",
+      "section": 12,
+      "label": "Beacon",
+      "rows": 28800,
+      "sha256": "d10b21bc5c646280ee49255e3b713191696231dc3695dbc2a7f43e83c1f9b3ce"
+    },
+    {
+      "key": "vector",
+      "section": 13,
+      "label": "Velocity",
+      "rows": 28800,
+      "sha256": "4c09dc893cef8cbec481825e695b32ca250c5e49bb2f8d08f2275442521ee2a4"
+    },
+    {
+      "key": "vector",
+      "section": 14,
+      "label": "Start",
+      "rows": 28800,
+      "sha256": "6b918e58c697d9af2073e50cd1f3bf948798ce66a9fd0606b4d32d7c1a752821"
+    },
+    {
+      "key": "vector",
+      "section": 15,
+      "label": "Lens",
+      "rows": 28800,
+      "sha256": "f34c471cb1f7080082cfa4bb2d6fa48e61c8007213b78ec1fefb571f13a5772b"
+    },
+    {
+      "key": "vector",
+      "section": 16,
+      "label": "Stripe",
+      "rows": 28800,
+      "sha256": "80f3aa1ddb16c09e873c9b9198bcbb77d0ddbbb718a9df80b8fd5d017c98a5be"
+    },
+    {
+      "key": "vector",
+      "section": 17,
+      "label": "Bank",
+      "rows": 28800,
+      "sha256": "6bba957f86bb469f9e4d5453b1b7ba6a5c30d939193b49fbc3a32664488cfd47"
+    },
+    {
+      "key": "vector",
+      "section": 18,
+      "label": "Shade",
+      "rows": 28800,
+      "sha256": "0e6291f05990fb26b403f7c3766cd31d79868b64f396086f680e25b32feb6d40"
+    },
+    {
+      "key": "vector",
+      "section": 19,
+      "label": "Camera",
+      "rows": 28800,
+      "sha256": "fa9fd96154b0954747e0e61c6bd2c8d7bef69d18c0dd6ae140cd71519403b6f9"
+    },
+    {
+      "key": "vector",
+      "section": 20,
+      "label": "Finish",
+      "rows": 28800,
+      "sha256": "f8e0c42841a53fbe46b62a4c478c388b8f39d8c8f614a676d6e77ed4ffc382b6"
+    },
+    {
+      "key": "vector",
+      "section": 21,
+      "label": "Gate",
+      "rows": 28800,
+      "sha256": "f4c0d8b4f56b5e60e1e0ab8b7804d2a6da8bff7654e12124985d26faf0a7c68e"
+    },
+    {
+      "key": "vector",
+      "section": 22,
+      "label": "Weather",
+      "rows": 28800,
+      "sha256": "d73e1372eb86972e667cabc5a627a92d6b06ff25b35a760150616ca650bfc357"
+    },
+    {
+      "key": "vector",
+      "section": 23,
+      "label": "Course",
+      "rows": 28800,
+      "sha256": "5605530f4f1c0a829699aef3e384d53d857523071360333e889b7bfaee21cf49"
+    },
+    {
+      "key": "vector",
+      "section": 24,
+      "label": "Trail",
+      "rows": 28800,
+      "sha256": "29112e7b7bb961056181f8fb4f48412319764b3a9a8b67b659a6e4fd3816a03d"
+    },
+    {
+      "key": "vector",
+      "section": 25,
+      "label": "Tempo",
+      "rows": 28800,
+      "sha256": "f0f52d0b40fa3ad6b0dc38d8a6a3efdaf2127e64805a88b6af47ea36b095567a"
+    },
+    {
+      "key": "vector",
+      "section": 26,
+      "label": "Scale",
+      "rows": 28800,
+      "sha256": "7c9ee316f7180e4893d138ff6d1e75bed8ed8aef315cd1d700c1f816290c50b7"
+    },
+    {
+      "key": "vector",
+      "section": 27,
+      "label": "Bearing",
+      "rows": 28800,
+      "sha256": "137f829a795c75eb53b7c5c1f5ef6bcf1930c3e45afda9ed6e48967e1bd74b1a"
+    },
+    {
+      "key": "vector",
+      "section": 28,
+      "label": "Snapshot",
+      "rows": 28800,
+      "sha256": "dffc399a21b36def1d5481781e93bf8dce86a665b4515a715920f71243e5a71a"
+    },
+    {
+      "key": "vector",
+      "section": 29,
+      "label": "Takeoff",
+      "rows": 28800,
+      "sha256": "d59097d78ba4c04b0a482f35f6fda4f5ebd11574d88b99cc059e5a870093c4e0"
+    },
+    {
+      "key": "vector",
+      "section": 30,
+      "label": "Midpoint",
+      "rows": 28800,
+      "sha256": "fd3f0edb9d3adc226493d9a069ac8d92a581a12bfeb050be4f8336a041429e20"
+    },
+    {
+      "key": "vector",
+      "section": 31,
+      "label": "Finish line",
+      "rows": 28800,
+      "sha256": "bf49ea2e9faa3f49f8a972961350793842c2edebac4dc8c957c2b02550665ae4"
+    },
+    {
+      "key": "vector",
+      "section": 32,
+      "label": "Triptych",
+      "rows": 28800,
+      "sha256": "9d27725042fa30676824f5e5e1080eed81a25f60eb3c482db3e99c7dc5e2f24e"
+    },
+    {
+      "key": "vector",
+      "section": 33,
+      "label": "Credit",
+      "rows": 28800,
+      "sha256": "0fbe75c93c3c71f0a6ee1778872b71f7a279bd4829b462eb712992bba6d0dfc3"
+    },
+    {
+      "key": "vector",
+      "section": 34,
+      "label": "Telemetry",
+      "rows": 28800,
+      "sha256": "0ee314abca026dd5ed1c9f3abf006bdbd09f3e6be4293c7989d84f0aa8828765"
+    },
+    {
+      "key": "vector",
+      "section": 35,
+      "label": "Motion lab",
+      "rows": 28800,
+      "sha256": "49a561534ae65bf43ae76adee2108db3420ce157ad9ade861793fb1bdc02b317"
+    },
+    {
+      "key": "vector",
+      "section": 36,
+      "label": "Next race",
+      "rows": 28800,
+      "sha256": "405c181abac1a0a89b404bfe7b463870f9b584207e02e1469260a0689068511e"
+    },
+    {
+      "key": "vector",
+      "section": 37,
+      "label": "Next series",
+      "rows": 28800,
+      "sha256": "72aebed697533f1d04f6ec3471bb38a5acd0ece9b93ce1555972fffd7eadb330"
+    },
+    {
+      "key": "vector",
+      "section": 38,
+      "label": "Directory",
+      "rows": 28800,
+      "sha256": "c8204f875379962f82adc97d58416d5683e344902d8dd6185b204a50d44158b8"
+    },
+    {
+      "key": "bolt",
+      "section": 1,
+      "label": "Launch",
+      "rows": 28800,
+      "sha256": "15e2d5e88e6587522744bce5d3d68b6cb1f29054cf0238a3389e039306942117"
+    },
+    {
+      "key": "bolt",
+      "section": 2,
+      "label": "Discipline",
+      "rows": 28800,
+      "sha256": "4033f63e906e67c64cb7e50552ac0ecc3f91dcf114ab55b26da7a802cb346782"
+    },
+    {
+      "key": "bolt",
+      "section": 3,
+      "label": "Chassis",
+      "rows": 28800,
+      "sha256": "80383e9b438d85c1c1d96e86eefe6a21974662f23b9782771391fb3ef4a87c02"
+    },
+    {
+      "key": "bolt",
+      "section": 4,
+      "label": "Sleepers",
+      "rows": 28800,
+      "sha256": "9be3ebddddc50b2d285dfc4d8c13003b072194a3161925f50df6b373ddeb8f8e"
+    },
+    {
+      "key": "bolt",
+      "section": 5,
+      "label": "Couplings",
+      "rows": 28800,
+      "sha256": "4554acf043e219a59bf53bcb174124b8ef65b59793887a5857085fbf63208b5f"
+    },
+    {
+      "key": "bolt",
+      "section": 6,
+      "label": "Headlights",
+      "rows": 28800,
+      "sha256": "520fff03085132248d52d520c01139583437d6f96280bb6b81b0c45c36a8d6b9"
+    },
+    {
+      "key": "bolt",
+      "section": 7,
+      "label": "Livery",
+      "rows": 28800,
+      "sha256": "b65363cf6775ea27899ffbf9ce5b84c9c2a0f31917b6f55e69e95452f5756ecc"
+    },
+    {
+      "key": "bolt",
+      "section": 8,
+      "label": "Width",
+      "rows": 28800,
+      "sha256": "44c494f44a85b65036bc73d70c5562cb4ef2479c69023ad1a810e60a85ad3c74"
+    },
+    {
+      "key": "bolt",
+      "section": 9,
+      "label": "Surface",
+      "rows": 28800,
+      "sha256": "f3d3b784af754224019cf5a56e50399a9c78e6c71c2b06abf4c1fa5e462ee279"
+    },
+    {
+      "key": "bolt",
+      "section": 10,
+      "label": "Grain",
+      "rows": 28800,
+      "sha256": "3dcb0313bd035a90a130cc9d40f10e948d5605aefbc11a502e777bff0a96684c"
+    },
+    {
+      "key": "bolt",
+      "section": 11,
+      "label": "Detail",
+      "rows": 28800,
+      "sha256": "3ce1009175e8c0abbc9fb70bf8f43a1b0b1084f895ab11544220ed36c5e80300"
+    },
+    {
+      "key": "bolt",
+      "section": 12,
+      "label": "Beacon",
+      "rows": 28800,
+      "sha256": "caf1c35b12139e9f40cd212ac882b71c6406ba3044313dc48035c0f29533ccab"
+    },
+    {
+      "key": "bolt",
+      "section": 13,
+      "label": "Velocity",
+      "rows": 28800,
+      "sha256": "acd097de9d1e4a441e259953aef821c31cfad4beb97a7e86ec644ab582a2290d"
+    },
+    {
+      "key": "bolt",
+      "section": 14,
+      "label": "Start",
+      "rows": 28800,
+      "sha256": "be76ed86171ebafe1adb48443fa8acbe6df15e2bae2211ac6aaca0ba01eefd2c"
+    },
+    {
+      "key": "bolt",
+      "section": 15,
+      "label": "Lens",
+      "rows": 28800,
+      "sha256": "f1d8d2f5007a2267f2383a0e42821b22a76d173194b95309779d76720770550d"
+    },
+    {
+      "key": "bolt",
+      "section": 16,
+      "label": "Stripe",
+      "rows": 28800,
+      "sha256": "b44b1519077ee68121a5e332bad299eba20200f4d00ecca66a24407a8cff134a"
+    },
+    {
+      "key": "bolt",
+      "section": 17,
+      "label": "Bank",
+      "rows": 28800,
+      "sha256": "cd77860f7e87d0b7d94a08bc2a5ad9d05f057bd4ac97ba2bcbe0d101e5dc658b"
+    },
+    {
+      "key": "bolt",
+      "section": 18,
+      "label": "Shade",
+      "rows": 28800,
+      "sha256": "3d596148651bf74c35ea2ed80b3addef15a4add1c5bddd38f1bed4abbd53b898"
+    },
+    {
+      "key": "bolt",
+      "section": 19,
+      "label": "Camera",
+      "rows": 28800,
+      "sha256": "ba5106a7b8ee3b23fc5627b4cceb7932de173124073a0a327900c8e1b9b9de99"
+    },
+    {
+      "key": "bolt",
+      "section": 20,
+      "label": "Finish",
+      "rows": 28800,
+      "sha256": "30625143b64ba9217da765353aed3ad883df5ae57b779c96dc4f591ac615d649"
+    },
+    {
+      "key": "bolt",
+      "section": 21,
+      "label": "Gate",
+      "rows": 28800,
+      "sha256": "38f481eaab9c2d046524f4c6d92d21132643084ce588b4bfb7b82e8df3f545a7"
+    },
+    {
+      "key": "bolt",
+      "section": 22,
+      "label": "Weather",
+      "rows": 28800,
+      "sha256": "e27a2e78762526d07fca2290be6fc30ac8c687fee8a2147cfde2093837d2d5b4"
+    },
+    {
+      "key": "bolt",
+      "section": 23,
+      "label": "Course",
+      "rows": 28800,
+      "sha256": "f2ec927fb1a6c040eba9bd85a92d610b3405fed4098de4b8f0a85eed1001f268"
+    },
+    {
+      "key": "bolt",
+      "section": 24,
+      "label": "Trail",
+      "rows": 28800,
+      "sha256": "818f5fc836e8837d3457886fa9854410d51ce9c0b86b631fcd6064684b6b436b"
+    },
+    {
+      "key": "bolt",
+      "section": 25,
+      "label": "Tempo",
+      "rows": 28800,
+      "sha256": "9598ec0a3835db8607a251be52aff65a6e67e710403588b19374544f67c0b912"
+    },
+    {
+      "key": "bolt",
+      "section": 26,
+      "label": "Scale",
+      "rows": 28800,
+      "sha256": "31477ba473d7271614483420f24564c2adf4bde668a1c379fbcbe29798e69fe7"
+    },
+    {
+      "key": "bolt",
+      "section": 27,
+      "label": "Bearing",
+      "rows": 28800,
+      "sha256": "9dddf6808cecc744d4e8fa1594de37f5a89c385363b826467160060abd0ba342"
+    },
+    {
+      "key": "bolt",
+      "section": 28,
+      "label": "Snapshot",
+      "rows": 28800,
+      "sha256": "e12bbe9e68cfaf4662983bae3577a42dd552efc43581aa19bcb3c111689b1dfc"
+    },
+    {
+      "key": "bolt",
+      "section": 29,
+      "label": "Takeoff",
+      "rows": 28800,
+      "sha256": "51f0abeb092ef64020430e120135b71ef69a840d9d9cc811ba12b5481bacf18c"
+    },
+    {
+      "key": "bolt",
+      "section": 30,
+      "label": "Midpoint",
+      "rows": 28800,
+      "sha256": "71857c78789d36da975f4e05e6f64e3b4faad463d0bd3ddfca524fc6447c8a18"
+    },
+    {
+      "key": "bolt",
+      "section": 31,
+      "label": "Finish line",
+      "rows": 28800,
+      "sha256": "ef2ebed5c16f5d4251d55593828b64308df18e920f10e010eb061ce242a57824"
+    },
+    {
+      "key": "bolt",
+      "section": 32,
+      "label": "Triptych",
+      "rows": 28800,
+      "sha256": "380953702f4a68eaecd31b25154157a3ed73955b9f73295c9121ec019e99f95e"
+    },
+    {
+      "key": "bolt",
+      "section": 33,
+      "label": "Credit",
+      "rows": 28800,
+      "sha256": "311c50409b76cefac7949d41d345d7bd158322e3342fee322b559410a70e6ef8"
+    },
+    {
+      "key": "bolt",
+      "section": 34,
+      "label": "Telemetry",
+      "rows": 28800,
+      "sha256": "ee7f49302ad24e24e1eb8a8b3117b6c2d51ed97f9621a6d9fdf4a11c9150f5c2"
+    },
+    {
+      "key": "bolt",
+      "section": 35,
+      "label": "Motion lab",
+      "rows": 28800,
+      "sha256": "4f1b97ae3909f3840c77fec482eb4818fa8af669ba8206f1b3b2b17d5854d0e8"
+    },
+    {
+      "key": "bolt",
+      "section": 36,
+      "label": "Next race",
+      "rows": 28800,
+      "sha256": "5a556bad9757bec8761529d8aeabc50995c40f92cbc2fc213467c7500d298b18"
+    },
+    {
+      "key": "bolt",
+      "section": 37,
+      "label": "Next series",
+      "rows": 28800,
+      "sha256": "be8cf9fcf04bdf6f31af7e825deaab5b9d2421bdce89fed33b6b6c328cbcb800"
+    },
+    {
+      "key": "bolt",
+      "section": 38,
+      "label": "Directory",
+      "rows": 28800,
+      "sha256": "edf0111c8af18acb5905e396a69bc25498b1320ccb7a07b118e571cb09f1bbd0"
+    },
+    {
+      "key": "frost",
+      "section": 1,
+      "label": "Launch",
+      "rows": 28800,
+      "sha256": "b690036fd80f926d7e859fb275813cd998430abaf97cdd221c320eaa2ddaa5cf"
+    },
+    {
+      "key": "frost",
+      "section": 2,
+      "label": "Discipline",
+      "rows": 28800,
+      "sha256": "004e4dfe956e3b951df6a0efd4fa1f6ca062f130ad8d2ce9759cf165e55c5ffe"
+    },
+    {
+      "key": "frost",
+      "section": 3,
+      "label": "Chassis",
+      "rows": 28800,
+      "sha256": "6c2db5b3b3e2d792735c9bedc044f49d2a3139dcdd8c1e9d11c399d8f319ab27"
+    },
+    {
+      "key": "frost",
+      "section": 4,
+      "label": "Ice wall",
+      "rows": 28800,
+      "sha256": "0e39f25bea38bcf5bb343325714887ed09967a246cca13574020c5acd234bdd4"
+    },
+    {
+      "key": "frost",
+      "section": 5,
+      "label": "Runners",
+      "rows": 28800,
+      "sha256": "4518efbff0fdc22f13661fb7db725ad5337087f2924c1b767a1169ed24cf45f0"
+    },
+    {
+      "key": "frost",
+      "section": 6,
+      "label": "Crew",
+      "rows": 28800,
+      "sha256": "bd4282b8d98282cfe85cfaa114f426405592a69fb138dcc3cff2dcc9f5c25540"
+    },
+    {
+      "key": "frost",
+      "section": 7,
+      "label": "Livery",
+      "rows": 28800,
+      "sha256": "1cc7dc1ec4c0debef6be1beab8d232660d95ba569433f8774848e735687e40b7"
+    },
+    {
+      "key": "frost",
+      "section": 8,
+      "label": "Width",
+      "rows": 28800,
+      "sha256": "2d4900ebabfa70fa635212b40cd8d9560ef3d19bfa9cda93a47053d0bf7146d6"
+    },
+    {
+      "key": "frost",
+      "section": 9,
+      "label": "Surface",
+      "rows": 28800,
+      "sha256": "1de13a9e1ae8fad54aa1733ea7b9e365554d4a7fa98aa38e189257837b3fca56"
+    },
+    {
+      "key": "frost",
+      "section": 10,
+      "label": "Grain",
+      "rows": 28800,
+      "sha256": "3247474a36e725930568e092400c4c359260903a8436f8eaa1e9d3a5da38c508"
+    },
+    {
+      "key": "frost",
+      "section": 11,
+      "label": "Detail",
+      "rows": 28800,
+      "sha256": "980bd85f6a5d76043d103ed039342efa3d188bca852e07979be93059a302215d"
+    },
+    {
+      "key": "frost",
+      "section": 12,
+      "label": "Beacon",
+      "rows": 28800,
+      "sha256": "d6f5c2dbc75608e7130fb2e8ed3b8823df615300f03c8596f7b609659906104d"
+    },
+    {
+      "key": "frost",
+      "section": 13,
+      "label": "Velocity",
+      "rows": 28800,
+      "sha256": "f017267a2658aabdd77e4e21ccd861c7ad364b48e3aa672516b0516ac8af3783"
+    },
+    {
+      "key": "frost",
+      "section": 14,
+      "label": "Start",
+      "rows": 28800,
+      "sha256": "27b975b46a594d978f192c24c3aae64e6eba62122935523da8c7d569078e3b8c"
+    },
+    {
+      "key": "frost",
+      "section": 15,
+      "label": "Lens",
+      "rows": 28800,
+      "sha256": "218a24407d495edf15896686239b0487a0e16ab388157c9b0c14489c7e07d10e"
+    },
+    {
+      "key": "frost",
+      "section": 16,
+      "label": "Stripe",
+      "rows": 28800,
+      "sha256": "0dc5ad2edb5d7aeb9daffb1c7088f9c1e0b18b12503138f48727bae45e1bd8fe"
+    },
+    {
+      "key": "frost",
+      "section": 17,
+      "label": "Bank",
+      "rows": 28800,
+      "sha256": "ffda61ffb238e1ece5e425cc476f8cafda12f3e8d3976b2c458320fa7863973f"
+    },
+    {
+      "key": "frost",
+      "section": 18,
+      "label": "Shade",
+      "rows": 28800,
+      "sha256": "8806698daa98284455bf478bac02a194374ccf147188d017a1e69fc8fa517deb"
+    },
+    {
+      "key": "frost",
+      "section": 19,
+      "label": "Camera",
+      "rows": 28800,
+      "sha256": "21686c57469e093f77fa41d310a5f1cb42dbce23c2fbdda5f1c70781e11dfadc"
+    },
+    {
+      "key": "frost",
+      "section": 20,
+      "label": "Finish",
+      "rows": 28800,
+      "sha256": "5aed0de863636a6a3fdced425b9a7cc25f0cfa82f1597b39f2175f4f87d13a97"
+    },
+    {
+      "key": "frost",
+      "section": 21,
+      "label": "Gate",
+      "rows": 28800,
+      "sha256": "3abe5c53f89a3eb26b85edc51d5e6d65d4480655eaaf23e7f2dd95515d4f085e"
+    },
+    {
+      "key": "frost",
+      "section": 22,
+      "label": "Weather",
+      "rows": 28800,
+      "sha256": "cdb059a4c79edba482d5ff379c6e1b0a5f71635f3304e5ee3788fda4d0401437"
+    },
+    {
+      "key": "frost",
+      "section": 23,
+      "label": "Course",
+      "rows": 28800,
+      "sha256": "e731ec27f797c72a5ce1e3f8529dde9253e4504873b865cc3b5a1efa234e2380"
+    },
+    {
+      "key": "frost",
+      "section": 24,
+      "label": "Trail",
+      "rows": 28800,
+      "sha256": "47c7aa29663285ab3d3f3ff9ba4edb988d932c499b26256405ccc149327ec450"
+    },
+    {
+      "key": "frost",
+      "section": 25,
+      "label": "Tempo",
+      "rows": 28800,
+      "sha256": "370f8d171267b0ae0521743df2c03bcca6f7daaefa4147eee4d04dc55cc9e19f"
+    },
+    {
+      "key": "frost",
+      "section": 26,
+      "label": "Scale",
+      "rows": 28800,
+      "sha256": "e1b359e5d1e295d75d155080f7bff39d0c1b51f090d793cae1cd787e78456871"
+    },
+    {
+      "key": "frost",
+      "section": 27,
+      "label": "Bearing",
+      "rows": 28800,
+      "sha256": "3c0f3bb3e6bf2781365e51a1331bee48e0ec3c0bb0d7ebe0b272e7a8d17b092a"
+    },
+    {
+      "key": "frost",
+      "section": 28,
+      "label": "Snapshot",
+      "rows": 28800,
+      "sha256": "c69124529899bf48cef0fc70222727829396012b2716a5606f57fb350ce5eeec"
+    },
+    {
+      "key": "frost",
+      "section": 29,
+      "label": "Takeoff",
+      "rows": 28800,
+      "sha256": "d23468d7a4dfe2491ad1d163ebc002a2155042f040ab48eb2a491f6d5eaf4760"
+    },
+    {
+      "key": "frost",
+      "section": 30,
+      "label": "Midpoint",
+      "rows": 28800,
+      "sha256": "a4901c4994843d24f3b3be3decd97d4728d42b53c33fd70393f40dfbb663f5c5"
+    },
+    {
+      "key": "frost",
+      "section": 31,
+      "label": "Finish line",
+      "rows": 28800,
+      "sha256": "9e439da683522c2bb8cc1fc6f2dbd5bbbfa70a9a462ea58ca65c2e6482b1201a"
+    },
+    {
+      "key": "frost",
+      "section": 32,
+      "label": "Triptych",
+      "rows": 28800,
+      "sha256": "5d9e110754084d34645f8bccf883bb25bc6a6990760f1ce73ddc2d601ea98c25"
+    },
+    {
+      "key": "frost",
+      "section": 33,
+      "label": "Credit",
+      "rows": 28800,
+      "sha256": "0d32847275f61cc661ecdbad3e3bcd19d7828db2ea560c185b1ef92ed5b7dd70"
+    },
+    {
+      "key": "frost",
+      "section": 34,
+      "label": "Telemetry",
+      "rows": 28800,
+      "sha256": "d91b53a618a1db7df63487e1a33c3ad36188f962c414e98162fafe93e534ecbd"
+    },
+    {
+      "key": "frost",
+      "section": 35,
+      "label": "Motion lab",
+      "rows": 28800,
+      "sha256": "40db072b3177e5ad59fc65ee033b4cb18860c66860ef8d5a4a94c59e7f1f1fa6"
+    },
+    {
+      "key": "frost",
+      "section": 36,
+      "label": "Next race",
+      "rows": 28800,
+      "sha256": "e31423aa846407b6c27fbd22eca898b25076ad58bcb216e0484cf6d8bc5b5749"
+    },
+    {
+      "key": "frost",
+      "section": 37,
+      "label": "Next series",
+      "rows": 28800,
+      "sha256": "56ed31c080e99cda88819cce03ab8dc7f4b8658670a2bd2bc390b77d8ae750b8"
+    },
+    {
+      "key": "frost",
+      "section": 38,
+      "label": "Directory",
+      "rows": 28800,
+      "sha256": "214bdff8704fad710cb536bde99cfd619f2ab468802545711acd6a49f4112715"
+    },
+    {
+      "key": "burn",
+      "section": 1,
+      "label": "Launch",
+      "rows": 28800,
+      "sha256": "7336070444887a87641069302004a39bceebb858151745694c30013ab1345e64"
+    },
+    {
+      "key": "burn",
+      "section": 2,
+      "label": "Discipline",
+      "rows": 28800,
+      "sha256": "dd71686cda96e80f52b26365dda93291b0c15acb1ce30701ebcfbd1889b82ad6"
+    },
+    {
+      "key": "burn",
+      "section": 3,
+      "label": "Chassis",
+      "rows": 28800,
+      "sha256": "2d26107724a5581a29f52ea03b06de15947ba4791e3715c956ee41eaa79d9f09"
+    },
+    {
+      "key": "burn",
+      "section": 4,
+      "label": "Orbit",
+      "rows": 28800,
+      "sha256": "1ee1dae379a2cf1a88f6d907d288d4bfbd29ff06b6ecef47d406ccd560a090c0"
+    },
+    {
+      "key": "burn",
+      "section": 5,
+      "label": "Fins",
+      "rows": 28800,
+      "sha256": "647e1dd93255dd757ee766368dd8e35734929f90fccdf29e36fa836eef6edb4d"
+    },
+    {
+      "key": "burn",
+      "section": 6,
+      "label": "Ignition",
+      "rows": 28800,
+      "sha256": "a3b1c75c64ff2768027fa00cc1e9c64fd7995202317b840886b35447edbc8a3a"
+    },
+    {
+      "key": "burn",
+      "section": 7,
+      "label": "Livery",
+      "rows": 28800,
+      "sha256": "a3c36006de63478945f84ecb42e11abf342a2c8f356917ae980097a9e23be42f"
+    },
+    {
+      "key": "burn",
+      "section": 8,
+      "label": "Width",
+      "rows": 28800,
+      "sha256": "f3c2f4d79f75f0c0d502d3ece8c66d90b5a7a3139a31575818cb8ab3ff46b743"
+    },
+    {
+      "key": "burn",
+      "section": 9,
+      "label": "Surface",
+      "rows": 28800,
+      "sha256": "674bc14820e98b36e35ce5e8e6995478e02d7d4f65e9141dfdb3e065b310e9ad"
+    },
+    {
+      "key": "burn",
+      "section": 10,
+      "label": "Grain",
+      "rows": 28800,
+      "sha256": "6ac6a53a839ecf5429eff623d60f6701c75c4cb16317e845a6f23c23e6095cda"
+    },
+    {
+      "key": "burn",
+      "section": 11,
+      "label": "Detail",
+      "rows": 28800,
+      "sha256": "ad28e773afeca49d25da324625292fc50bd837a3f068e4b927ce8ff45b1aba23"
+    },
+    {
+      "key": "burn",
+      "section": 12,
+      "label": "Beacon",
+      "rows": 28800,
+      "sha256": "a11b1c1947c922bda8c0e21b8563267e3c106b7d0141cfc9e3e7684df762ba7c"
+    },
+    {
+      "key": "burn",
+      "section": 13,
+      "label": "Velocity",
+      "rows": 28800,
+      "sha256": "f5100999633efd6b85072837029301099ee03101d669efea0d368e19071eb8f6"
+    },
+    {
+      "key": "burn",
+      "section": 14,
+      "label": "Start",
+      "rows": 28800,
+      "sha256": "c5cae4338c8a634508e6a5241fa882528447601475006f555283dbe22630c175"
+    },
+    {
+      "key": "burn",
+      "section": 15,
+      "label": "Lens",
+      "rows": 28800,
+      "sha256": "cf9dd89dbe5b74466af25bb6751d967d193ad453eaa9648abdeb6eed3dcd92a8"
+    },
+    {
+      "key": "burn",
+      "section": 16,
+      "label": "Stripe",
+      "rows": 28800,
+      "sha256": "3ce6dd83fb6231eb72a6c2d0b324c7dea8a5d1b6178ed51389154cfd6117e556"
+    },
+    {
+      "key": "burn",
+      "section": 17,
+      "label": "Bank",
+      "rows": 28800,
+      "sha256": "a67c713b6918af793df2d8dddd41b5643526eee1bbc1b787c4adab0d62d3170b"
+    },
+    {
+      "key": "burn",
+      "section": 18,
+      "label": "Shade",
+      "rows": 28800,
+      "sha256": "2548fe1ffbe288f837e8937dc754c428ed9230d59492b3ac69ceeafbb63d20ea"
+    },
+    {
+      "key": "burn",
+      "section": 19,
+      "label": "Camera",
+      "rows": 28800,
+      "sha256": "27e2b1afe79be767ac866ba9609f793763bf264614abe83fd52dd9851101544d"
+    },
+    {
+      "key": "burn",
+      "section": 20,
+      "label": "Finish",
+      "rows": 28800,
+      "sha256": "1be92e5792d608e37670aa505ef5120ffac1415a10ffcbd630f5999fd4b575cb"
+    },
+    {
+      "key": "burn",
+      "section": 21,
+      "label": "Gate",
+      "rows": 28800,
+      "sha256": "1b8266ee8da5f98b7078d221f1f7888eef39c65cb3d01ac1bfa6241d99757b17"
+    },
+    {
+      "key": "burn",
+      "section": 22,
+      "label": "Weather",
+      "rows": 28800,
+      "sha256": "030582caab20cd3dcdf2bf2e09fe9e37af71cd7c1b9e37298f5e888a9ae353a5"
+    },
+    {
+      "key": "burn",
+      "section": 23,
+      "label": "Course",
+      "rows": 28800,
+      "sha256": "64b827c9742c2e9e6db687702bd3e7b438a17aa07acf7e2fb21091535812bab0"
+    },
+    {
+      "key": "burn",
+      "section": 24,
+      "label": "Trail",
+      "rows": 28800,
+      "sha256": "8bda2038556ab62070eb75aa5921a19f3a0c2b6e3cd9c5c290519271a1a956e0"
+    },
+    {
+      "key": "burn",
+      "section": 25,
+      "label": "Tempo",
+      "rows": 28800,
+      "sha256": "94ad2123ce474da7c57aa769077c82ca7dc434da092977bc92e92258797919cd"
+    },
+    {
+      "key": "burn",
+      "section": 26,
+      "label": "Scale",
+      "rows": 28800,
+      "sha256": "83cad1c85f82fde9434ecaa793013f0a2297a9f890749fe158f1465660752eba"
+    },
+    {
+      "key": "burn",
+      "section": 27,
+      "label": "Bearing",
+      "rows": 28800,
+      "sha256": "ec49812f68ae3e1688026f877a39df63f19ff7c5bab9f5ff5c9e745adbb05459"
+    },
+    {
+      "key": "burn",
+      "section": 28,
+      "label": "Snapshot",
+      "rows": 28800,
+      "sha256": "00620c2386c7a95bec162dd1ac94366c22070006111d7b0daf414773718e17ba"
+    },
+    {
+      "key": "burn",
+      "section": 29,
+      "label": "Takeoff",
+      "rows": 28800,
+      "sha256": "d9e90428a3503d67352e119a7bf1c4679e74a193f9a9a4ba16fed9efcdcb5e08"
+    },
+    {
+      "key": "burn",
+      "section": 30,
+      "label": "Midpoint",
+      "rows": 28800,
+      "sha256": "f93cbedf5eecaf481d3ae027c4622efdecf1ad7eeb1763d22932a4982052d0fb"
+    },
+    {
+      "key": "burn",
+      "section": 31,
+      "label": "Finish line",
+      "rows": 28800,
+      "sha256": "dd0623996450e0da30ce026aafaaf54d0ec8302ba7589de860284d03d9ea21bd"
+    },
+    {
+      "key": "burn",
+      "section": 32,
+      "label": "Triptych",
+      "rows": 28800,
+      "sha256": "231b4d5bbddc43946090cee5f44bea51b8957dada1dc20f1e43f971a366c24db"
+    },
+    {
+      "key": "burn",
+      "section": 33,
+      "label": "Credit",
+      "rows": 28800,
+      "sha256": "79bc48d4b610deb3f99e8e5b838f3f959496d4063818b1f55ce2ca5a4fe3a84a"
+    },
+    {
+      "key": "burn",
+      "section": 34,
+      "label": "Telemetry",
+      "rows": 28800,
+      "sha256": "f92842f64d63e06bd8e95aa7a213b02ad9bd89f9bf4c664297beccc8cb7ddc0c"
+    },
+    {
+      "key": "burn",
+      "section": 35,
+      "label": "Motion lab",
+      "rows": 28800,
+      "sha256": "2429ac51326f906af8e792d87ef219bae27d2ae8df925fa8c6bf74064626c719"
+    },
+    {
+      "key": "burn",
+      "section": 36,
+      "label": "Next race",
+      "rows": 28800,
+      "sha256": "895611d42f8ee2e68423695f51bfbe87179609446a4bf15bcc5125bf4ab3d98f"
+    },
+    {
+      "key": "burn",
+      "section": 37,
+      "label": "Next series",
+      "rows": 28800,
+      "sha256": "5db1b27c544b998f3476dc513b908fbc19fc91c1f472d80756d6d917f207fc60"
+    },
+    {
+      "key": "burn",
+      "section": 38,
+      "label": "Directory",
+      "rows": 28800,
+      "sha256": "80a952a3d27ad6e1529b5d071dd7c2864c7f74b66fe3bfb5bd7a526434829a31"
+    }
+  ]
+}

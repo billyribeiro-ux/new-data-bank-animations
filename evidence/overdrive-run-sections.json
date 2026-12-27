@@ -1,0 +1,6 @@
+{
+  "method": "Compare direct one-based run section positions to the full 38-row export on series, path and numeric boundaries. Reject invalid positions and conflicting filters.",
+  "boundaries": 12,
+  "checked": 72,
+  "last": 131328000000
+}

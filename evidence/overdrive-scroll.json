@@ -1,0 +1,2732 @@
+[
+  {
+    "bank": "apex",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1737,
+    "median": 1780,
+    "max": 1983,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "Discipline",
+        "elapsed": 1763
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Chassis",
+        "elapsed": 1756
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Kerb",
+        "elapsed": 1763
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Downforce",
+        "elapsed": 1775
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Hairpin",
+        "elapsed": 1772
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Livery",
+        "elapsed": 1774
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Width",
+        "elapsed": 1764
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Surface",
+        "elapsed": 1792
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Grain",
+        "elapsed": 1844
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Detail",
+        "elapsed": 1983
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Beacon",
+        "elapsed": 1818
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Velocity",
+        "elapsed": 1780
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Start",
+        "elapsed": 1756
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1764
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Stripe",
+        "elapsed": 1795
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Bank",
+        "elapsed": 1803
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Shade",
+        "elapsed": 1763
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "label": "Camera",
+        "elapsed": 1747
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "label": "Finish",
+        "elapsed": 1763
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "label": "Gate",
+        "elapsed": 1755
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "label": "Weather",
+        "elapsed": 1760
+      },
+      {
+        "from": 22,
+        "to": 23,
+        "label": "Course",
+        "elapsed": 1796
+      },
+      {
+        "from": 23,
+        "to": 24,
+        "label": "Trail",
+        "elapsed": 1750
+      },
+      {
+        "from": 24,
+        "to": 25,
+        "label": "Tempo",
+        "elapsed": 1767
+      },
+      {
+        "from": 25,
+        "to": 26,
+        "label": "Scale",
+        "elapsed": 1770
+      },
+      {
+        "from": 26,
+        "to": 27,
+        "label": "Bearing",
+        "elapsed": 1796
+      },
+      {
+        "from": 27,
+        "to": 28,
+        "label": "Snapshot",
+        "elapsed": 1760
+      },
+      {
+        "from": 28,
+        "to": 29,
+        "label": "Takeoff",
+        "elapsed": 1801
+      },
+      {
+        "from": 29,
+        "to": 30,
+        "label": "Midpoint",
+        "elapsed": 1761
+      },
+      {
+        "from": 30,
+        "to": 31,
+        "label": "Finish line",
+        "elapsed": 1750
+      },
+      {
+        "from": 31,
+        "to": 32,
+        "label": "Triptych",
+        "elapsed": 1758
+      },
+      {
+        "from": 32,
+        "to": 33,
+        "label": "Credit",
+        "elapsed": 1762
+      },
+      {
+        "from": 33,
+        "to": 34,
+        "label": "Telemetry",
+        "elapsed": 1802
+      },
+      {
+        "from": 34,
+        "to": 35,
+        "label": "Motion lab",
+        "elapsed": 1750
+      },
+      {
+        "from": 35,
+        "to": 36,
+        "label": "Next race",
+        "elapsed": 1737
+      },
+      {
+        "from": 36,
+        "to": 37,
+        "label": "Next series",
+        "elapsed": 1770
+      },
+      {
+        "from": 37,
+        "to": 38,
+        "label": "Directory",
+        "elapsed": 1766
+      },
+      {
+        "from": 38,
+        "to": 37,
+        "label": "Next series",
+        "elapsed": 1772
+      },
+      {
+        "from": 37,
+        "to": 36,
+        "label": "Next race",
+        "elapsed": 1849
+      },
+      {
+        "from": 36,
+        "to": 35,
+        "label": "Motion lab",
+        "elapsed": 1779
+      },
+      {
+        "from": 35,
+        "to": 34,
+        "label": "Telemetry",
+        "elapsed": 1782
+      },
+      {
+        "from": 34,
+        "to": 33,
+        "label": "Credit",
+        "elapsed": 1779
+      },
+      {
+        "from": 33,
+        "to": 32,
+        "label": "Triptych",
+        "elapsed": 1784
+      },
+      {
+        "from": 32,
+        "to": 31,
+        "label": "Finish line",
+        "elapsed": 1843
+      },
+      {
+        "from": 31,
+        "to": 30,
+        "label": "Midpoint",
+        "elapsed": 1782
+      },
+      {
+        "from": 30,
+        "to": 29,
+        "label": "Takeoff",
+        "elapsed": 1784
+      },
+      {
+        "from": 29,
+        "to": 28,
+        "label": "Snapshot",
+        "elapsed": 1778
+      },
+      {
+        "from": 28,
+        "to": 27,
+        "label": "Bearing",
+        "elapsed": 1780
+      },
+      {
+        "from": 27,
+        "to": 26,
+        "label": "Scale",
+        "elapsed": 1783
+      },
+      {
+        "from": 26,
+        "to": 25,
+        "label": "Tempo",
+        "elapsed": 1831
+      },
+      {
+        "from": 25,
+        "to": 24,
+        "label": "Trail",
+        "elapsed": 1784
+      },
+      {
+        "from": 24,
+        "to": 23,
+        "label": "Course",
+        "elapsed": 1782
+      },
+      {
+        "from": 23,
+        "to": 22,
+        "label": "Weather",
+        "elapsed": 1780
+      },
+      {
+        "from": 22,
+        "to": 21,
+        "label": "Gate",
+        "elapsed": 1799
+      },
+      {
+        "from": 21,
+        "to": 20,
+        "label": "Finish",
+        "elapsed": 1779
+      },
+      {
+        "from": 20,
+        "to": 19,
+        "label": "Camera",
+        "elapsed": 1916
+      },
+      {
+        "from": 19,
+        "to": 18,
+        "label": "Shade",
+        "elapsed": 1780
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Bank",
+        "elapsed": 1782
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Stripe",
+        "elapsed": 1783
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1784
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Start",
+        "elapsed": 1814
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Velocity",
+        "elapsed": 1779
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Beacon",
+        "elapsed": 1814
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Detail",
+        "elapsed": 1782
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Grain",
+        "elapsed": 1780
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Surface",
+        "elapsed": 1814
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Width",
+        "elapsed": 1815
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Livery",
+        "elapsed": 1782
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Hairpin",
+        "elapsed": 1780
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Downforce",
+        "elapsed": 1782
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Kerb",
+        "elapsed": 1782
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Chassis",
+        "elapsed": 1782
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "Discipline",
+        "elapsed": 1779
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Launch",
+        "elapsed": 1806
+      }
+    ],
+    "errors": []
+  },
+  {
+    "bank": "spray",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1726,
+    "median": 1780,
+    "max": 1981,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "Discipline",
+        "elapsed": 1768
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Chassis",
+        "elapsed": 1756
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Buoys",
+        "elapsed": 1763
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Hull",
+        "elapsed": 1777
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Bow wave",
+        "elapsed": 1750
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Livery",
+        "elapsed": 1770
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Width",
+        "elapsed": 1765
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Surface",
+        "elapsed": 1790
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Grain",
+        "elapsed": 1866
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Detail",
+        "elapsed": 1981
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Beacon",
+        "elapsed": 1843
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Velocity",
+        "elapsed": 1772
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Start",
+        "elapsed": 1758
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1764
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Stripe",
+        "elapsed": 1777
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Bank",
+        "elapsed": 1807
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Shade",
+        "elapsed": 1757
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "label": "Camera",
+        "elapsed": 1749
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "label": "Finish",
+        "elapsed": 1745
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "label": "Gate",
+        "elapsed": 1754
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "label": "Weather",
+        "elapsed": 1778
+      },
+      {
+        "from": 22,
+        "to": 23,
+        "label": "Course",
+        "elapsed": 1798
+      },
+      {
+        "from": 23,
+        "to": 24,
+        "label": "Trail",
+        "elapsed": 1750
+      },
+      {
+        "from": 24,
+        "to": 25,
+        "label": "Tempo",
+        "elapsed": 1771
+      },
+      {
+        "from": 25,
+        "to": 26,
+        "label": "Scale",
+        "elapsed": 1752
+      },
+      {
+        "from": 26,
+        "to": 27,
+        "label": "Bearing",
+        "elapsed": 1764
+      },
+      {
+        "from": 27,
+        "to": 28,
+        "label": "Snapshot",
+        "elapsed": 1771
+      },
+      {
+        "from": 28,
+        "to": 29,
+        "label": "Takeoff",
+        "elapsed": 1761
+      },
+      {
+        "from": 29,
+        "to": 30,
+        "label": "Midpoint",
+        "elapsed": 1776
+      },
+      {
+        "from": 30,
+        "to": 31,
+        "label": "Finish line",
+        "elapsed": 1754
+      },
+      {
+        "from": 31,
+        "to": 32,
+        "label": "Triptych",
+        "elapsed": 1741
+      },
+      {
+        "from": 32,
+        "to": 33,
+        "label": "Credit",
+        "elapsed": 1726
+      },
+      {
+        "from": 33,
+        "to": 34,
+        "label": "Telemetry",
+        "elapsed": 1822
+      },
+      {
+        "from": 34,
+        "to": 35,
+        "label": "Motion lab",
+        "elapsed": 1754
+      },
+      {
+        "from": 35,
+        "to": 36,
+        "label": "Next race",
+        "elapsed": 1741
+      },
+      {
+        "from": 36,
+        "to": 37,
+        "label": "Next series",
+        "elapsed": 1742
+      },
+      {
+        "from": 37,
+        "to": 38,
+        "label": "Directory",
+        "elapsed": 1759
+      },
+      {
+        "from": 38,
+        "to": 37,
+        "label": "Next series",
+        "elapsed": 1774
+      },
+      {
+        "from": 37,
+        "to": 36,
+        "label": "Next race",
+        "elapsed": 1849
+      },
+      {
+        "from": 36,
+        "to": 35,
+        "label": "Motion lab",
+        "elapsed": 1780
+      },
+      {
+        "from": 35,
+        "to": 34,
+        "label": "Telemetry",
+        "elapsed": 1784
+      },
+      {
+        "from": 34,
+        "to": 33,
+        "label": "Credit",
+        "elapsed": 1781
+      },
+      {
+        "from": 33,
+        "to": 32,
+        "label": "Triptych",
+        "elapsed": 1782
+      },
+      {
+        "from": 32,
+        "to": 31,
+        "label": "Finish line",
+        "elapsed": 1849
+      },
+      {
+        "from": 31,
+        "to": 30,
+        "label": "Midpoint",
+        "elapsed": 1779
+      },
+      {
+        "from": 30,
+        "to": 29,
+        "label": "Takeoff",
+        "elapsed": 1783
+      },
+      {
+        "from": 29,
+        "to": 28,
+        "label": "Snapshot",
+        "elapsed": 1781
+      },
+      {
+        "from": 28,
+        "to": 27,
+        "label": "Bearing",
+        "elapsed": 1780
+      },
+      {
+        "from": 27,
+        "to": 26,
+        "label": "Scale",
+        "elapsed": 1781
+      },
+      {
+        "from": 26,
+        "to": 25,
+        "label": "Tempo",
+        "elapsed": 1831
+      },
+      {
+        "from": 25,
+        "to": 24,
+        "label": "Trail",
+        "elapsed": 1784
+      },
+      {
+        "from": 24,
+        "to": 23,
+        "label": "Course",
+        "elapsed": 1779
+      },
+      {
+        "from": 23,
+        "to": 22,
+        "label": "Weather",
+        "elapsed": 1782
+      },
+      {
+        "from": 22,
+        "to": 21,
+        "label": "Gate",
+        "elapsed": 1799
+      },
+      {
+        "from": 21,
+        "to": 20,
+        "label": "Finish",
+        "elapsed": 1782
+      },
+      {
+        "from": 20,
+        "to": 19,
+        "label": "Camera",
+        "elapsed": 1917
+      },
+      {
+        "from": 19,
+        "to": 18,
+        "label": "Shade",
+        "elapsed": 1787
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Bank",
+        "elapsed": 1772
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Stripe",
+        "elapsed": 1782
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1781
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Start",
+        "elapsed": 1814
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Velocity",
+        "elapsed": 1783
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Beacon",
+        "elapsed": 1798
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Detail",
+        "elapsed": 1781
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Grain",
+        "elapsed": 1782
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Surface",
+        "elapsed": 1797
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Width",
+        "elapsed": 1815
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Livery",
+        "elapsed": 1780
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Bow wave",
+        "elapsed": 1781
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Hull",
+        "elapsed": 1782
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Buoys",
+        "elapsed": 1765
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Chassis",
+        "elapsed": 1782
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "Discipline",
+        "elapsed": 1782
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Launch",
+        "elapsed": 1783
+      }
+    ],
+    "errors": []
+  },
+  {
+    "bank": "vector",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1725,
+    "median": 1781,
+    "max": 1986,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "Discipline",
+        "elapsed": 1777
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Chassis",
+        "elapsed": 1758
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Airspace",
+        "elapsed": 1761
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Wing tips",
+        "elapsed": 1775
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Contrails",
+        "elapsed": 1773
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Livery",
+        "elapsed": 1779
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Width",
+        "elapsed": 1782
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Surface",
+        "elapsed": 1783
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Grain",
+        "elapsed": 1826
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Detail",
+        "elapsed": 1986
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Beacon",
+        "elapsed": 1863
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Velocity",
+        "elapsed": 1795
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Start",
+        "elapsed": 1769
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1773
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Stripe",
+        "elapsed": 1760
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Bank",
+        "elapsed": 1833
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Shade",
+        "elapsed": 1772
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "label": "Camera",
+        "elapsed": 1776
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "label": "Finish",
+        "elapsed": 1765
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "label": "Gate",
+        "elapsed": 1750
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "label": "Weather",
+        "elapsed": 1806
+      },
+      {
+        "from": 22,
+        "to": 23,
+        "label": "Course",
+        "elapsed": 1779
+      },
+      {
+        "from": 23,
+        "to": 24,
+        "label": "Trail",
+        "elapsed": 1754
+      },
+      {
+        "from": 24,
+        "to": 25,
+        "label": "Tempo",
+        "elapsed": 1749
+      },
+      {
+        "from": 25,
+        "to": 26,
+        "label": "Scale",
+        "elapsed": 1764
+      },
+      {
+        "from": 26,
+        "to": 27,
+        "label": "Bearing",
+        "elapsed": 1782
+      },
+      {
+        "from": 27,
+        "to": 28,
+        "label": "Snapshot",
+        "elapsed": 1763
+      },
+      {
+        "from": 28,
+        "to": 29,
+        "label": "Takeoff",
+        "elapsed": 1765
+      },
+      {
+        "from": 29,
+        "to": 30,
+        "label": "Midpoint",
+        "elapsed": 1764
+      },
+      {
+        "from": 30,
+        "to": 31,
+        "label": "Finish line",
+        "elapsed": 1761
+      },
+      {
+        "from": 31,
+        "to": 32,
+        "label": "Triptych",
+        "elapsed": 1769
+      },
+      {
+        "from": 32,
+        "to": 33,
+        "label": "Credit",
+        "elapsed": 1725
+      },
+      {
+        "from": 33,
+        "to": 34,
+        "label": "Telemetry",
+        "elapsed": 1828
+      },
+      {
+        "from": 34,
+        "to": 35,
+        "label": "Motion lab",
+        "elapsed": 1746
+      },
+      {
+        "from": 35,
+        "to": 36,
+        "label": "Next race",
+        "elapsed": 1753
+      },
+      {
+        "from": 36,
+        "to": 37,
+        "label": "Next series",
+        "elapsed": 1747
+      },
+      {
+        "from": 37,
+        "to": 38,
+        "label": "Directory",
+        "elapsed": 1777
+      },
+      {
+        "from": 38,
+        "to": 37,
+        "label": "Next series",
+        "elapsed": 1769
+      },
+      {
+        "from": 37,
+        "to": 36,
+        "label": "Next race",
+        "elapsed": 1848
+      },
+      {
+        "from": 36,
+        "to": 35,
+        "label": "Motion lab",
+        "elapsed": 1782
+      },
+      {
+        "from": 35,
+        "to": 34,
+        "label": "Telemetry",
+        "elapsed": 1780
+      },
+      {
+        "from": 34,
+        "to": 33,
+        "label": "Credit",
+        "elapsed": 1794
+      },
+      {
+        "from": 33,
+        "to": 32,
+        "label": "Triptych",
+        "elapsed": 1756
+      },
+      {
+        "from": 32,
+        "to": 31,
+        "label": "Finish line",
+        "elapsed": 1862
+      },
+      {
+        "from": 31,
+        "to": 30,
+        "label": "Midpoint",
+        "elapsed": 1781
+      },
+      {
+        "from": 30,
+        "to": 29,
+        "label": "Takeoff",
+        "elapsed": 1780
+      },
+      {
+        "from": 29,
+        "to": 28,
+        "label": "Snapshot",
+        "elapsed": 1781
+      },
+      {
+        "from": 28,
+        "to": 27,
+        "label": "Bearing",
+        "elapsed": 1783
+      },
+      {
+        "from": 27,
+        "to": 26,
+        "label": "Scale",
+        "elapsed": 1779
+      },
+      {
+        "from": 26,
+        "to": 25,
+        "label": "Tempo",
+        "elapsed": 1832
+      },
+      {
+        "from": 25,
+        "to": 24,
+        "label": "Trail",
+        "elapsed": 1784
+      },
+      {
+        "from": 24,
+        "to": 23,
+        "label": "Course",
+        "elapsed": 1777
+      },
+      {
+        "from": 23,
+        "to": 22,
+        "label": "Weather",
+        "elapsed": 1782
+      },
+      {
+        "from": 22,
+        "to": 21,
+        "label": "Gate",
+        "elapsed": 1800
+      },
+      {
+        "from": 21,
+        "to": 20,
+        "label": "Finish",
+        "elapsed": 1787
+      },
+      {
+        "from": 20,
+        "to": 19,
+        "label": "Camera",
+        "elapsed": 1940
+      },
+      {
+        "from": 19,
+        "to": 18,
+        "label": "Shade",
+        "elapsed": 1782
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Bank",
+        "elapsed": 1780
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Stripe",
+        "elapsed": 1782
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1782
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Start",
+        "elapsed": 1817
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Velocity",
+        "elapsed": 1781
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Beacon",
+        "elapsed": 1831
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Detail",
+        "elapsed": 1782
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Grain",
+        "elapsed": 1783
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Surface",
+        "elapsed": 1797
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Width",
+        "elapsed": 1814
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Livery",
+        "elapsed": 1784
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Contrails",
+        "elapsed": 1780
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Wing tips",
+        "elapsed": 1781
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Airspace",
+        "elapsed": 1781
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Chassis",
+        "elapsed": 1782
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "Discipline",
+        "elapsed": 1782
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Launch",
+        "elapsed": 1783
+      }
+    ],
+    "errors": []
+  },
+  {
+    "bank": "bolt",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1706,
+    "median": 1781,
+    "max": 1986,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "Discipline",
+        "elapsed": 1762
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Chassis",
+        "elapsed": 1760
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Sleepers",
+        "elapsed": 1762
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Couplings",
+        "elapsed": 1772
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Headlights",
+        "elapsed": 1773
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Livery",
+        "elapsed": 1776
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Width",
+        "elapsed": 1761
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Surface",
+        "elapsed": 1790
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Grain",
+        "elapsed": 1844
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Detail",
+        "elapsed": 1986
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Beacon",
+        "elapsed": 1859
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Velocity",
+        "elapsed": 1794
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Start",
+        "elapsed": 1750
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1768
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Stripe",
+        "elapsed": 1786
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Bank",
+        "elapsed": 1792
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Shade",
+        "elapsed": 1770
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "label": "Camera",
+        "elapsed": 1748
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "label": "Finish",
+        "elapsed": 1737
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "label": "Gate",
+        "elapsed": 1745
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "label": "Weather",
+        "elapsed": 1784
+      },
+      {
+        "from": 22,
+        "to": 23,
+        "label": "Course",
+        "elapsed": 1811
+      },
+      {
+        "from": 23,
+        "to": 24,
+        "label": "Trail",
+        "elapsed": 1752
+      },
+      {
+        "from": 24,
+        "to": 25,
+        "label": "Tempo",
+        "elapsed": 1761
+      },
+      {
+        "from": 25,
+        "to": 26,
+        "label": "Scale",
+        "elapsed": 1769
+      },
+      {
+        "from": 26,
+        "to": 27,
+        "label": "Bearing",
+        "elapsed": 1772
+      },
+      {
+        "from": 27,
+        "to": 28,
+        "label": "Snapshot",
+        "elapsed": 1765
+      },
+      {
+        "from": 28,
+        "to": 29,
+        "label": "Takeoff",
+        "elapsed": 1750
+      },
+      {
+        "from": 29,
+        "to": 30,
+        "label": "Midpoint",
+        "elapsed": 1774
+      },
+      {
+        "from": 30,
+        "to": 31,
+        "label": "Finish line",
+        "elapsed": 1753
+      },
+      {
+        "from": 31,
+        "to": 32,
+        "label": "Triptych",
+        "elapsed": 1761
+      },
+      {
+        "from": 32,
+        "to": 33,
+        "label": "Credit",
+        "elapsed": 1706
+      },
+      {
+        "from": 33,
+        "to": 34,
+        "label": "Telemetry",
+        "elapsed": 1819
+      },
+      {
+        "from": 34,
+        "to": 35,
+        "label": "Motion lab",
+        "elapsed": 1748
+      },
+      {
+        "from": 35,
+        "to": 36,
+        "label": "Next race",
+        "elapsed": 1754
+      },
+      {
+        "from": 36,
+        "to": 37,
+        "label": "Next series",
+        "elapsed": 1756
+      },
+      {
+        "from": 37,
+        "to": 38,
+        "label": "Directory",
+        "elapsed": 1770
+      },
+      {
+        "from": 38,
+        "to": 37,
+        "label": "Next series",
+        "elapsed": 1772
+      },
+      {
+        "from": 37,
+        "to": 36,
+        "label": "Next race",
+        "elapsed": 1848
+      },
+      {
+        "from": 36,
+        "to": 35,
+        "label": "Motion lab",
+        "elapsed": 1781
+      },
+      {
+        "from": 35,
+        "to": 34,
+        "label": "Telemetry",
+        "elapsed": 1782
+      },
+      {
+        "from": 34,
+        "to": 33,
+        "label": "Credit",
+        "elapsed": 1784
+      },
+      {
+        "from": 33,
+        "to": 32,
+        "label": "Triptych",
+        "elapsed": 1774
+      },
+      {
+        "from": 32,
+        "to": 31,
+        "label": "Finish line",
+        "elapsed": 1846
+      },
+      {
+        "from": 31,
+        "to": 30,
+        "label": "Midpoint",
+        "elapsed": 1782
+      },
+      {
+        "from": 30,
+        "to": 29,
+        "label": "Takeoff",
+        "elapsed": 1782
+      },
+      {
+        "from": 29,
+        "to": 28,
+        "label": "Snapshot",
+        "elapsed": 1785
+      },
+      {
+        "from": 28,
+        "to": 27,
+        "label": "Bearing",
+        "elapsed": 1778
+      },
+      {
+        "from": 27,
+        "to": 26,
+        "label": "Scale",
+        "elapsed": 1782
+      },
+      {
+        "from": 26,
+        "to": 25,
+        "label": "Tempo",
+        "elapsed": 1832
+      },
+      {
+        "from": 25,
+        "to": 24,
+        "label": "Trail",
+        "elapsed": 1782
+      },
+      {
+        "from": 24,
+        "to": 23,
+        "label": "Course",
+        "elapsed": 1781
+      },
+      {
+        "from": 23,
+        "to": 22,
+        "label": "Weather",
+        "elapsed": 1783
+      },
+      {
+        "from": 22,
+        "to": 21,
+        "label": "Gate",
+        "elapsed": 1798
+      },
+      {
+        "from": 21,
+        "to": 20,
+        "label": "Finish",
+        "elapsed": 1781
+      },
+      {
+        "from": 20,
+        "to": 19,
+        "label": "Camera",
+        "elapsed": 1914
+      },
+      {
+        "from": 19,
+        "to": 18,
+        "label": "Shade",
+        "elapsed": 1782
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Bank",
+        "elapsed": 1782
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Stripe",
+        "elapsed": 1781
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1781
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Start",
+        "elapsed": 1815
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Velocity",
+        "elapsed": 1782
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Beacon",
+        "elapsed": 1815
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Detail",
+        "elapsed": 1782
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Grain",
+        "elapsed": 1779
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Surface",
+        "elapsed": 1799
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Width",
+        "elapsed": 1815
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Livery",
+        "elapsed": 1784
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Headlights",
+        "elapsed": 1778
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Couplings",
+        "elapsed": 1785
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Sleepers",
+        "elapsed": 1762
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Chassis",
+        "elapsed": 1783
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "Discipline",
+        "elapsed": 1781
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Launch",
+        "elapsed": 1782
+      }
+    ],
+    "errors": []
+  },
+  {
+    "bank": "frost",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1731,
+    "median": 1780,
+    "max": 1993,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "Discipline",
+        "elapsed": 1768
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Chassis",
+        "elapsed": 1761
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Ice wall",
+        "elapsed": 1780
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Runners",
+        "elapsed": 1775
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Crew",
+        "elapsed": 1770
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Livery",
+        "elapsed": 1762
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Width",
+        "elapsed": 1765
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Surface",
+        "elapsed": 1771
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Grain",
+        "elapsed": 1845
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Detail",
+        "elapsed": 1993
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Beacon",
+        "elapsed": 1843
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Velocity",
+        "elapsed": 1778
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Start",
+        "elapsed": 1752
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1761
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Stripe",
+        "elapsed": 1781
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Bank",
+        "elapsed": 1805
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Shade",
+        "elapsed": 1758
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "label": "Camera",
+        "elapsed": 1748
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "label": "Finish",
+        "elapsed": 1762
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "label": "Gate",
+        "elapsed": 1761
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "label": "Weather",
+        "elapsed": 1753
+      },
+      {
+        "from": 22,
+        "to": 23,
+        "label": "Course",
+        "elapsed": 1807
+      },
+      {
+        "from": 23,
+        "to": 24,
+        "label": "Trail",
+        "elapsed": 1742
+      },
+      {
+        "from": 24,
+        "to": 25,
+        "label": "Tempo",
+        "elapsed": 1769
+      },
+      {
+        "from": 25,
+        "to": 26,
+        "label": "Scale",
+        "elapsed": 1769
+      },
+      {
+        "from": 26,
+        "to": 27,
+        "label": "Bearing",
+        "elapsed": 1777
+      },
+      {
+        "from": 27,
+        "to": 28,
+        "label": "Snapshot",
+        "elapsed": 1758
+      },
+      {
+        "from": 28,
+        "to": 29,
+        "label": "Takeoff",
+        "elapsed": 1768
+      },
+      {
+        "from": 29,
+        "to": 30,
+        "label": "Midpoint",
+        "elapsed": 1772
+      },
+      {
+        "from": 30,
+        "to": 31,
+        "label": "Finish line",
+        "elapsed": 1751
+      },
+      {
+        "from": 31,
+        "to": 32,
+        "label": "Triptych",
+        "elapsed": 1778
+      },
+      {
+        "from": 32,
+        "to": 33,
+        "label": "Credit",
+        "elapsed": 1731
+      },
+      {
+        "from": 33,
+        "to": 34,
+        "label": "Telemetry",
+        "elapsed": 1814
+      },
+      {
+        "from": 34,
+        "to": 35,
+        "label": "Motion lab",
+        "elapsed": 1762
+      },
+      {
+        "from": 35,
+        "to": 36,
+        "label": "Next race",
+        "elapsed": 1741
+      },
+      {
+        "from": 36,
+        "to": 37,
+        "label": "Next series",
+        "elapsed": 1751
+      },
+      {
+        "from": 37,
+        "to": 38,
+        "label": "Directory",
+        "elapsed": 1755
+      },
+      {
+        "from": 38,
+        "to": 37,
+        "label": "Next series",
+        "elapsed": 1779
+      },
+      {
+        "from": 37,
+        "to": 36,
+        "label": "Next race",
+        "elapsed": 1844
+      },
+      {
+        "from": 36,
+        "to": 35,
+        "label": "Motion lab",
+        "elapsed": 1782
+      },
+      {
+        "from": 35,
+        "to": 34,
+        "label": "Telemetry",
+        "elapsed": 1782
+      },
+      {
+        "from": 34,
+        "to": 33,
+        "label": "Credit",
+        "elapsed": 1783
+      },
+      {
+        "from": 33,
+        "to": 32,
+        "label": "Triptych",
+        "elapsed": 1756
+      },
+      {
+        "from": 32,
+        "to": 31,
+        "label": "Finish line",
+        "elapsed": 1847
+      },
+      {
+        "from": 31,
+        "to": 30,
+        "label": "Midpoint",
+        "elapsed": 1783
+      },
+      {
+        "from": 30,
+        "to": 29,
+        "label": "Takeoff",
+        "elapsed": 1783
+      },
+      {
+        "from": 29,
+        "to": 28,
+        "label": "Snapshot",
+        "elapsed": 1782
+      },
+      {
+        "from": 28,
+        "to": 27,
+        "label": "Bearing",
+        "elapsed": 1782
+      },
+      {
+        "from": 27,
+        "to": 26,
+        "label": "Scale",
+        "elapsed": 1780
+      },
+      {
+        "from": 26,
+        "to": 25,
+        "label": "Tempo",
+        "elapsed": 1817
+      },
+      {
+        "from": 25,
+        "to": 24,
+        "label": "Trail",
+        "elapsed": 1817
+      },
+      {
+        "from": 24,
+        "to": 23,
+        "label": "Course",
+        "elapsed": 1780
+      },
+      {
+        "from": 23,
+        "to": 22,
+        "label": "Weather",
+        "elapsed": 1782
+      },
+      {
+        "from": 22,
+        "to": 21,
+        "label": "Gate",
+        "elapsed": 1799
+      },
+      {
+        "from": 21,
+        "to": 20,
+        "label": "Finish",
+        "elapsed": 1780
+      },
+      {
+        "from": 20,
+        "to": 19,
+        "label": "Camera",
+        "elapsed": 1947
+      },
+      {
+        "from": 19,
+        "to": 18,
+        "label": "Shade",
+        "elapsed": 1782
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Bank",
+        "elapsed": 1782
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Stripe",
+        "elapsed": 1780
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1781
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Start",
+        "elapsed": 1797
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Velocity",
+        "elapsed": 1780
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Beacon",
+        "elapsed": 1814
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Detail",
+        "elapsed": 1781
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Grain",
+        "elapsed": 1782
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Surface",
+        "elapsed": 1815
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Width",
+        "elapsed": 1813
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Livery",
+        "elapsed": 1783
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Crew",
+        "elapsed": 1781
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Runners",
+        "elapsed": 1783
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Ice wall",
+        "elapsed": 1763
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Chassis",
+        "elapsed": 1781
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "Discipline",
+        "elapsed": 1780
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Launch",
+        "elapsed": 1802
+      }
+    ],
+    "errors": []
+  },
+  {
+    "bank": "burn",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1734,
+    "median": 1781,
+    "max": 1963,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "Discipline",
+        "elapsed": 1778
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Chassis",
+        "elapsed": 1761
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Orbit",
+        "elapsed": 1776
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Fins",
+        "elapsed": 1773
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Ignition",
+        "elapsed": 1768
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Livery",
+        "elapsed": 1768
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Width",
+        "elapsed": 1761
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Surface",
+        "elapsed": 1794
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Grain",
+        "elapsed": 1845
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Detail",
+        "elapsed": 1963
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Beacon",
+        "elapsed": 1835
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Velocity",
+        "elapsed": 1780
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Start",
+        "elapsed": 1767
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1772
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Stripe",
+        "elapsed": 1746
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Bank",
+        "elapsed": 1813
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Shade",
+        "elapsed": 1759
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "label": "Camera",
+        "elapsed": 1763
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "label": "Finish",
+        "elapsed": 1743
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "label": "Gate",
+        "elapsed": 1741
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "label": "Weather",
+        "elapsed": 1806
+      },
+      {
+        "from": 22,
+        "to": 23,
+        "label": "Course",
+        "elapsed": 1781
+      },
+      {
+        "from": 23,
+        "to": 24,
+        "label": "Trail",
+        "elapsed": 1761
+      },
+      {
+        "from": 24,
+        "to": 25,
+        "label": "Tempo",
+        "elapsed": 1773
+      },
+      {
+        "from": 25,
+        "to": 26,
+        "label": "Scale",
+        "elapsed": 1761
+      },
+      {
+        "from": 26,
+        "to": 27,
+        "label": "Bearing",
+        "elapsed": 1758
+      },
+      {
+        "from": 27,
+        "to": 28,
+        "label": "Snapshot",
+        "elapsed": 1780
+      },
+      {
+        "from": 28,
+        "to": 29,
+        "label": "Takeoff",
+        "elapsed": 1749
+      },
+      {
+        "from": 29,
+        "to": 30,
+        "label": "Midpoint",
+        "elapsed": 1776
+      },
+      {
+        "from": 30,
+        "to": 31,
+        "label": "Finish line",
+        "elapsed": 1751
+      },
+      {
+        "from": 31,
+        "to": 32,
+        "label": "Triptych",
+        "elapsed": 1757
+      },
+      {
+        "from": 32,
+        "to": 33,
+        "label": "Credit",
+        "elapsed": 1734
+      },
+      {
+        "from": 33,
+        "to": 34,
+        "label": "Telemetry",
+        "elapsed": 1810
+      },
+      {
+        "from": 34,
+        "to": 35,
+        "label": "Motion lab",
+        "elapsed": 1755
+      },
+      {
+        "from": 35,
+        "to": 36,
+        "label": "Next race",
+        "elapsed": 1748
+      },
+      {
+        "from": 36,
+        "to": 37,
+        "label": "Next series",
+        "elapsed": 1754
+      },
+      {
+        "from": 37,
+        "to": 38,
+        "label": "Directory",
+        "elapsed": 1770
+      },
+      {
+        "from": 38,
+        "to": 37,
+        "label": "Next series",
+        "elapsed": 1771
+      },
+      {
+        "from": 37,
+        "to": 36,
+        "label": "Next race",
+        "elapsed": 1844
+      },
+      {
+        "from": 36,
+        "to": 35,
+        "label": "Motion lab",
+        "elapsed": 1781
+      },
+      {
+        "from": 35,
+        "to": 34,
+        "label": "Telemetry",
+        "elapsed": 1782
+      },
+      {
+        "from": 34,
+        "to": 33,
+        "label": "Credit",
+        "elapsed": 1784
+      },
+      {
+        "from": 33,
+        "to": 32,
+        "label": "Triptych",
+        "elapsed": 1779
+      },
+      {
+        "from": 32,
+        "to": 31,
+        "label": "Finish line",
+        "elapsed": 1849
+      },
+      {
+        "from": 31,
+        "to": 30,
+        "label": "Midpoint",
+        "elapsed": 1782
+      },
+      {
+        "from": 30,
+        "to": 29,
+        "label": "Takeoff",
+        "elapsed": 1782
+      },
+      {
+        "from": 29,
+        "to": 28,
+        "label": "Snapshot",
+        "elapsed": 1783
+      },
+      {
+        "from": 28,
+        "to": 27,
+        "label": "Bearing",
+        "elapsed": 1782
+      },
+      {
+        "from": 27,
+        "to": 26,
+        "label": "Scale",
+        "elapsed": 1781
+      },
+      {
+        "from": 26,
+        "to": 25,
+        "label": "Tempo",
+        "elapsed": 1832
+      },
+      {
+        "from": 25,
+        "to": 24,
+        "label": "Trail",
+        "elapsed": 1782
+      },
+      {
+        "from": 24,
+        "to": 23,
+        "label": "Course",
+        "elapsed": 1783
+      },
+      {
+        "from": 23,
+        "to": 22,
+        "label": "Weather",
+        "elapsed": 1782
+      },
+      {
+        "from": 22,
+        "to": 21,
+        "label": "Gate",
+        "elapsed": 1800
+      },
+      {
+        "from": 21,
+        "to": 20,
+        "label": "Finish",
+        "elapsed": 1779
+      },
+      {
+        "from": 20,
+        "to": 19,
+        "label": "Camera",
+        "elapsed": 1932
+      },
+      {
+        "from": 19,
+        "to": 18,
+        "label": "Shade",
+        "elapsed": 1783
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Bank",
+        "elapsed": 1782
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Stripe",
+        "elapsed": 1780
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1782
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Start",
+        "elapsed": 1799
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Velocity",
+        "elapsed": 1780
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Beacon",
+        "elapsed": 1833
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Detail",
+        "elapsed": 1780
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Grain",
+        "elapsed": 1781
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Surface",
+        "elapsed": 1800
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Width",
+        "elapsed": 1814
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Livery",
+        "elapsed": 1783
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Ignition",
+        "elapsed": 1781
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Fins",
+        "elapsed": 1783
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Orbit",
+        "elapsed": 1781
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Chassis",
+        "elapsed": 1781
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "Discipline",
+        "elapsed": 1780
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Launch",
+        "elapsed": 1788
+      }
+    ],
+    "errors": []
+  }
+]

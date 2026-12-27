@@ -11,7 +11,14 @@ await sheet.evaluate(
     for (const key of keys) {
       const c = document.createElement("canvas");
       c.width = 1440;
-      c.height = keys.indexOf(key) >= 18 ? 2025 : keys.indexOf(key) >= 6 ? 1800 : 1575;
+      c.height =
+        keys.indexOf(key) >= 30
+          ? 2250
+          : keys.indexOf(key) >= 18
+            ? 2025
+            : keys.indexOf(key) >= 6
+              ? 1800
+              : 1575;
       window.sheets[key] = c;
     }
     window.c = document.createElement("canvas");
@@ -64,14 +71,25 @@ await sheet.evaluate(
     "stack",
     "quay",
     "rotor",
+    "apex",
+    "spray",
+    "vector",
+    "bolt",
+    "frost",
+    "burn",
   ],
 );
+const race = ["apex", "spray", "vector", "bolt", "frost", "burn"];
 const town = ["cove", "pines", "depot", "stack", "quay", "rotor"];
 const night = ["medusa", "echo", "helix", "veil", "corolla", "orrery"];
 const events = ["loop", "quire", "rally", "forma", "spoke", "pivot"];
 const landscapes = ["meridian", "shoal", "alpine", "timber", "metro", "zenith"];
 const studios = ["calibre", "argile", "lumen", "trame", "strata", "flux"];
 const cases = [
+  ...race.flatMap((k) => [
+    [k, 1],
+    [k, "192587769682329600000000000"],
+  ]),
   ...town.flatMap((k) => [
     [k, 1],
     [k, "1604898080686080000000000"],
@@ -130,7 +148,7 @@ function rows(bank, edition) {
   return entries;
 }
 const groups = cases.map(([bank, edition]) => rows(bank, edition));
-async function check(width, height) {
+async function check(width, height, shard) {
   const p = await b.newPage({ viewport: { width, height }, reducedMotion: "reduce" });
   p.setDefaultTimeout(12000);
   const errorsFor = (e) => errors.push([p.url(), String(e).slice(0, 200)]);
@@ -140,7 +158,7 @@ async function check(width, height) {
   });
   const counts = {};
   let checked = 0;
-  for (const group of groups)
+  for (const group of groups.filter((_, j) => j % 2 === shard))
     for (const entry of group) {
       const { bank, section, url } = entry;
       if (section === 1) console.log(width, url);
@@ -157,6 +175,7 @@ async function check(width, height) {
                   main.dataset.afterlight !== undefined ||
                   main.dataset.playbill !== undefined ||
                   main.dataset.nocturne !== undefined ||
+                  main.dataset.overdrive !== undefined ||
                   main.dataset.cutaway !== undefined) &&
                 active?.querySelector("canvas")?.width > 300
               : ["florica", "sidera", "hadal", "prism"].includes(bank)
@@ -197,6 +216,7 @@ async function check(width, height) {
         width === 1440 &&
         (bank === "pleat" ||
           ([
+            ...race,
             ...town,
             ...night,
             ...events,
@@ -258,12 +278,18 @@ try {
       [390, 844],
       [768, 1024],
       [1440, 900],
-    ].map(([w, h]) => check(w, h)),
+    ].map(async ([w, h]) => {
+      const parts = await Promise.all([check(w, h, 0), check(w, h, 1)]);
+      const counts = {};
+      for (const v of parts)
+        for (const [key, n] of Object.entries(v.counts)) counts[key] = (counts[key] ?? 0) + n;
+      return { width: w, height: h, counts, checked: parts[0].checked + parts[1].checked };
+    }),
   );
   assert.deepEqual(errors, []);
-  for (const key of town)
+  for (const key of race)
     fs.writeFileSync(
-      "evidence/cutaway-" + key + ".jpg",
+      "evidence/overdrive-" + key + ".jpg",
       Buffer.from(
         await sheet.evaluate(
           (key) => window.sheets[key].toDataURL("image/jpeg", 0.94).split(",")[1],
@@ -277,7 +303,7 @@ try {
     JSON.stringify(
       {
         method:
-          "Export JSONL, CSV and iframe code for each section in eighty editions. Load each individual URL in Chrome with reduced motion, then PageDown and wheel. Check the chosen section stays active, visible, with no horizontal overflow or page movement.",
+          "Export JSONL, CSV and iframe code for each section in 92 editions. Load each individual URL in Chrome with reduced motion, then PageDown and wheel. Check the chosen section stays active, visible, with no horizontal overflow or page movement.",
         browser: b.version(),
         cases,
         views,

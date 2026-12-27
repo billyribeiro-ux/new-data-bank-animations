@@ -1,0 +1,920 @@
+{
+  "method": "Read all gallery section CSVs. Follow each link via internal navigation in Chrome at 960 × 600 with reduced motion. Require the expected URL, edition ID, active section, label, one isolated panel, no player navigation or scroll offset and an opaque canvas sample.",
+  "browser": "159.0.8154.113",
+  "checked": 54720,
+  "results": [
+    {
+      "file": "apex/01-launch.csv",
+      "count": 240
+    },
+    {
+      "file": "apex/02-discipline.csv",
+      "count": 240
+    },
+    {
+      "file": "apex/03-chassis.csv",
+      "count": 240
+    },
+    {
+      "file": "apex/04-kerb.csv",
+      "count": 240
+    },
+    {
+      "file": "apex/05-downforce.csv",
+      "count": 240
+    },
+    {
+      "file": "apex/06-hairpin.csv",
+      "count": 240
+    },
+    {
+      "file": "apex/07-livery.csv",
+      "count": 240
+    },
+    {
+      "file": "apex/08-width.csv",
+      "count": 240
+    },
+    {
+      "file": "apex/09-surface.csv",
+      "count": 240
+    },
+    {
+      "file": "apex/10-grain.csv",
+      "count": 240
+    },
+    {
+      "file": "apex/11-detail.csv",
+      "count": 240
+    },
+    {
+      "file": "apex/12-beacon.csv",
+      "count": 240
+    },
+    {
+      "file": "apex/13-velocity.csv",
+      "count": 240
+    },
+    {
+      "file": "apex/14-start.csv",
+      "count": 240
+    },
+    {
+      "file": "apex/15-lens.csv",
+      "count": 240
+    },
+    {
+      "file": "apex/16-stripe.csv",
+      "count": 240
+    },
+    {
+      "file": "apex/17-bank.csv",
+      "count": 240
+    },
+    {
+      "file": "apex/18-shade.csv",
+      "count": 240
+    },
+    {
+      "file": "apex/19-camera.csv",
+      "count": 240
+    },
+    {
+      "file": "apex/20-finish.csv",
+      "count": 240
+    },
+    {
+      "file": "apex/21-gate.csv",
+      "count": 240
+    },
+    {
+      "file": "apex/22-weather.csv",
+      "count": 240
+    },
+    {
+      "file": "apex/23-course.csv",
+      "count": 240
+    },
+    {
+      "file": "apex/24-trail.csv",
+      "count": 240
+    },
+    {
+      "file": "apex/25-tempo.csv",
+      "count": 240
+    },
+    {
+      "file": "apex/26-scale.csv",
+      "count": 240
+    },
+    {
+      "file": "apex/27-bearing.csv",
+      "count": 240
+    },
+    {
+      "file": "apex/28-snapshot.csv",
+      "count": 240
+    },
+    {
+      "file": "apex/29-takeoff.csv",
+      "count": 240
+    },
+    {
+      "file": "apex/30-midpoint.csv",
+      "count": 240
+    },
+    {
+      "file": "apex/31-finish-line.csv",
+      "count": 240
+    },
+    {
+      "file": "apex/32-triptych.csv",
+      "count": 240
+    },
+    {
+      "file": "apex/33-credit.csv",
+      "count": 240
+    },
+    {
+      "file": "apex/34-telemetry.csv",
+      "count": 240
+    },
+    {
+      "file": "apex/35-motion-lab.csv",
+      "count": 240
+    },
+    {
+      "file": "apex/36-next-race.csv",
+      "count": 240
+    },
+    {
+      "file": "apex/37-next-series.csv",
+      "count": 240
+    },
+    {
+      "file": "apex/38-directory.csv",
+      "count": 240
+    },
+    {
+      "file": "bolt/01-launch.csv",
+      "count": 240
+    },
+    {
+      "file": "bolt/02-discipline.csv",
+      "count": 240
+    },
+    {
+      "file": "bolt/03-chassis.csv",
+      "count": 240
+    },
+    {
+      "file": "bolt/04-sleepers.csv",
+      "count": 240
+    },
+    {
+      "file": "bolt/05-couplings.csv",
+      "count": 240
+    },
+    {
+      "file": "bolt/06-headlights.csv",
+      "count": 240
+    },
+    {
+      "file": "bolt/07-livery.csv",
+      "count": 240
+    },
+    {
+      "file": "bolt/08-width.csv",
+      "count": 240
+    },
+    {
+      "file": "bolt/09-surface.csv",
+      "count": 240
+    },
+    {
+      "file": "bolt/10-grain.csv",
+      "count": 240
+    },
+    {
+      "file": "bolt/11-detail.csv",
+      "count": 240
+    },
+    {
+      "file": "bolt/12-beacon.csv",
+      "count": 240
+    },
+    {
+      "file": "bolt/13-velocity.csv",
+      "count": 240
+    },
+    {
+      "file": "bolt/14-start.csv",
+      "count": 240
+    },
+    {
+      "file": "bolt/15-lens.csv",
+      "count": 240
+    },
+    {
+      "file": "bolt/16-stripe.csv",
+      "count": 240
+    },
+    {
+      "file": "bolt/17-bank.csv",
+      "count": 240
+    },
+    {
+      "file": "bolt/18-shade.csv",
+      "count": 240
+    },
+    {
+      "file": "bolt/19-camera.csv",
+      "count": 240
+    },
+    {
+      "file": "bolt/20-finish.csv",
+      "count": 240
+    },
+    {
+      "file": "bolt/21-gate.csv",
+      "count": 240
+    },
+    {
+      "file": "bolt/22-weather.csv",
+      "count": 240
+    },
+    {
+      "file": "bolt/23-course.csv",
+      "count": 240
+    },
+    {
+      "file": "bolt/24-trail.csv",
+      "count": 240
+    },
+    {
+      "file": "bolt/25-tempo.csv",
+      "count": 240
+    },
+    {
+      "file": "bolt/26-scale.csv",
+      "count": 240
+    },
+    {
+      "file": "bolt/27-bearing.csv",
+      "count": 240
+    },
+    {
+      "file": "bolt/28-snapshot.csv",
+      "count": 240
+    },
+    {
+      "file": "bolt/29-takeoff.csv",
+      "count": 240
+    },
+    {
+      "file": "bolt/30-midpoint.csv",
+      "count": 240
+    },
+    {
+      "file": "bolt/31-finish-line.csv",
+      "count": 240
+    },
+    {
+      "file": "bolt/32-triptych.csv",
+      "count": 240
+    },
+    {
+      "file": "bolt/33-credit.csv",
+      "count": 240
+    },
+    {
+      "file": "bolt/34-telemetry.csv",
+      "count": 240
+    },
+    {
+      "file": "bolt/35-motion-lab.csv",
+      "count": 240
+    },
+    {
+      "file": "bolt/36-next-race.csv",
+      "count": 240
+    },
+    {
+      "file": "bolt/37-next-series.csv",
+      "count": 240
+    },
+    {
+      "file": "bolt/38-directory.csv",
+      "count": 240
+    },
+    {
+      "file": "burn/01-launch.csv",
+      "count": 240
+    },
+    {
+      "file": "burn/02-discipline.csv",
+      "count": 240
+    },
+    {
+      "file": "burn/03-chassis.csv",
+      "count": 240
+    },
+    {
+      "file": "burn/04-orbit.csv",
+      "count": 240
+    },
+    {
+      "file": "burn/05-fins.csv",
+      "count": 240
+    },
+    {
+      "file": "burn/06-ignition.csv",
+      "count": 240
+    },
+    {
+      "file": "burn/07-livery.csv",
+      "count": 240
+    },
+    {
+      "file": "burn/08-width.csv",
+      "count": 240
+    },
+    {
+      "file": "burn/09-surface.csv",
+      "count": 240
+    },
+    {
+      "file": "burn/10-grain.csv",
+      "count": 240
+    },
+    {
+      "file": "burn/11-detail.csv",
+      "count": 240
+    },
+    {
+      "file": "burn/12-beacon.csv",
+      "count": 240
+    },
+    {
+      "file": "burn/13-velocity.csv",
+      "count": 240
+    },
+    {
+      "file": "burn/14-start.csv",
+      "count": 240
+    },
+    {
+      "file": "burn/15-lens.csv",
+      "count": 240
+    },
+    {
+      "file": "burn/16-stripe.csv",
+      "count": 240
+    },
+    {
+      "file": "burn/17-bank.csv",
+      "count": 240
+    },
+    {
+      "file": "burn/18-shade.csv",
+      "count": 240
+    },
+    {
+      "file": "burn/19-camera.csv",
+      "count": 240
+    },
+    {
+      "file": "burn/20-finish.csv",
+      "count": 240
+    },
+    {
+      "file": "burn/21-gate.csv",
+      "count": 240
+    },
+    {
+      "file": "burn/22-weather.csv",
+      "count": 240
+    },
+    {
+      "file": "burn/23-course.csv",
+      "count": 240
+    },
+    {
+      "file": "burn/24-trail.csv",
+      "count": 240
+    },
+    {
+      "file": "burn/25-tempo.csv",
+      "count": 240
+    },
+    {
+      "file": "burn/26-scale.csv",
+      "count": 240
+    },
+    {
+      "file": "burn/27-bearing.csv",
+      "count": 240
+    },
+    {
+      "file": "burn/28-snapshot.csv",
+      "count": 240
+    },
+    {
+      "file": "burn/29-takeoff.csv",
+      "count": 240
+    },
+    {
+      "file": "burn/30-midpoint.csv",
+      "count": 240
+    },
+    {
+      "file": "burn/31-finish-line.csv",
+      "count": 240
+    },
+    {
+      "file": "burn/32-triptych.csv",
+      "count": 240
+    },
+    {
+      "file": "burn/33-credit.csv",
+      "count": 240
+    },
+    {
+      "file": "burn/34-telemetry.csv",
+      "count": 240
+    },
+    {
+      "file": "burn/35-motion-lab.csv",
+      "count": 240
+    },
+    {
+      "file": "burn/36-next-race.csv",
+      "count": 240
+    },
+    {
+      "file": "burn/37-next-series.csv",
+      "count": 240
+    },
+    {
+      "file": "burn/38-directory.csv",
+      "count": 240
+    },
+    {
+      "file": "frost/01-launch.csv",
+      "count": 240
+    },
+    {
+      "file": "frost/02-discipline.csv",
+      "count": 240
+    },
+    {
+      "file": "frost/03-chassis.csv",
+      "count": 240
+    },
+    {
+      "file": "frost/04-ice-wall.csv",
+      "count": 240
+    },
+    {
+      "file": "frost/05-runners.csv",
+      "count": 240
+    },
+    {
+      "file": "frost/06-crew.csv",
+      "count": 240
+    },
+    {
+      "file": "frost/07-livery.csv",
+      "count": 240
+    },
+    {
+      "file": "frost/08-width.csv",
+      "count": 240
+    },
+    {
+      "file": "frost/09-surface.csv",
+      "count": 240
+    },
+    {
+      "file": "frost/10-grain.csv",
+      "count": 240
+    },
+    {
+      "file": "frost/11-detail.csv",
+      "count": 240
+    },
+    {
+      "file": "frost/12-beacon.csv",
+      "count": 240
+    },
+    {
+      "file": "frost/13-velocity.csv",
+      "count": 240
+    },
+    {
+      "file": "frost/14-start.csv",
+      "count": 240
+    },
+    {
+      "file": "frost/15-lens.csv",
+      "count": 240
+    },
+    {
+      "file": "frost/16-stripe.csv",
+      "count": 240
+    },
+    {
+      "file": "frost/17-bank.csv",
+      "count": 240
+    },
+    {
+      "file": "frost/18-shade.csv",
+      "count": 240
+    },
+    {
+      "file": "frost/19-camera.csv",
+      "count": 240
+    },
+    {
+      "file": "frost/20-finish.csv",
+      "count": 240
+    },
+    {
+      "file": "frost/21-gate.csv",
+      "count": 240
+    },
+    {
+      "file": "frost/22-weather.csv",
+      "count": 240
+    },
+    {
+      "file": "frost/23-course.csv",
+      "count": 240
+    },
+    {
+      "file": "frost/24-trail.csv",
+      "count": 240
+    },
+    {
+      "file": "frost/25-tempo.csv",
+      "count": 240
+    },
+    {
+      "file": "frost/26-scale.csv",
+      "count": 240
+    },
+    {
+      "file": "frost/27-bearing.csv",
+      "count": 240
+    },
+    {
+      "file": "frost/28-snapshot.csv",
+      "count": 240
+    },
+    {
+      "file": "frost/29-takeoff.csv",
+      "count": 240
+    },
+    {
+      "file": "frost/30-midpoint.csv",
+      "count": 240
+    },
+    {
+      "file": "frost/31-finish-line.csv",
+      "count": 240
+    },
+    {
+      "file": "frost/32-triptych.csv",
+      "count": 240
+    },
+    {
+      "file": "frost/33-credit.csv",
+      "count": 240
+    },
+    {
+      "file": "frost/34-telemetry.csv",
+      "count": 240
+    },
+    {
+      "file": "frost/35-motion-lab.csv",
+      "count": 240
+    },
+    {
+      "file": "frost/36-next-race.csv",
+      "count": 240
+    },
+    {
+      "file": "frost/37-next-series.csv",
+      "count": 240
+    },
+    {
+      "file": "frost/38-directory.csv",
+      "count": 240
+    },
+    {
+      "file": "spray/01-launch.csv",
+      "count": 240
+    },
+    {
+      "file": "spray/02-discipline.csv",
+      "count": 240
+    },
+    {
+      "file": "spray/03-chassis.csv",
+      "count": 240
+    },
+    {
+      "file": "spray/04-buoys.csv",
+      "count": 240
+    },
+    {
+      "file": "spray/05-hull.csv",
+      "count": 240
+    },
+    {
+      "file": "spray/06-bow-wave.csv",
+      "count": 240
+    },
+    {
+      "file": "spray/07-livery.csv",
+      "count": 240
+    },
+    {
+      "file": "spray/08-width.csv",
+      "count": 240
+    },
+    {
+      "file": "spray/09-surface.csv",
+      "count": 240
+    },
+    {
+      "file": "spray/10-grain.csv",
+      "count": 240
+    },
+    {
+      "file": "spray/11-detail.csv",
+      "count": 240
+    },
+    {
+      "file": "spray/12-beacon.csv",
+      "count": 240
+    },
+    {
+      "file": "spray/13-velocity.csv",
+      "count": 240
+    },
+    {
+      "file": "spray/14-start.csv",
+      "count": 240
+    },
+    {
+      "file": "spray/15-lens.csv",
+      "count": 240
+    },
+    {
+      "file": "spray/16-stripe.csv",
+      "count": 240
+    },
+    {
+      "file": "spray/17-bank.csv",
+      "count": 240
+    },
+    {
+      "file": "spray/18-shade.csv",
+      "count": 240
+    },
+    {
+      "file": "spray/19-camera.csv",
+      "count": 240
+    },
+    {
+      "file": "spray/20-finish.csv",
+      "count": 240
+    },
+    {
+      "file": "spray/21-gate.csv",
+      "count": 240
+    },
+    {
+      "file": "spray/22-weather.csv",
+      "count": 240
+    },
+    {
+      "file": "spray/23-course.csv",
+      "count": 240
+    },
+    {
+      "file": "spray/24-trail.csv",
+      "count": 240
+    },
+    {
+      "file": "spray/25-tempo.csv",
+      "count": 240
+    },
+    {
+      "file": "spray/26-scale.csv",
+      "count": 240
+    },
+    {
+      "file": "spray/27-bearing.csv",
+      "count": 240
+    },
+    {
+      "file": "spray/28-snapshot.csv",
+      "count": 240
+    },
+    {
+      "file": "spray/29-takeoff.csv",
+      "count": 240
+    },
+    {
+      "file": "spray/30-midpoint.csv",
+      "count": 240
+    },
+    {
+      "file": "spray/31-finish-line.csv",
+      "count": 240
+    },
+    {
+      "file": "spray/32-triptych.csv",
+      "count": 240
+    },
+    {
+      "file": "spray/33-credit.csv",
+      "count": 240
+    },
+    {
+      "file": "spray/34-telemetry.csv",
+      "count": 240
+    },
+    {
+      "file": "spray/35-motion-lab.csv",
+      "count": 240
+    },
+    {
+      "file": "spray/36-next-race.csv",
+      "count": 240
+    },
+    {
+      "file": "spray/37-next-series.csv",
+      "count": 240
+    },
+    {
+      "file": "spray/38-directory.csv",
+      "count": 240
+    },
+    {
+      "file": "vector/01-launch.csv",
+      "count": 240
+    },
+    {
+      "file": "vector/02-discipline.csv",
+      "count": 240
+    },
+    {
+      "file": "vector/03-chassis.csv",
+      "count": 240
+    },
+    {
+      "file": "vector/04-airspace.csv",
+      "count": 240
+    },
+    {
+      "file": "vector/05-wing-tips.csv",
+      "count": 240
+    },
+    {
+      "file": "vector/06-contrails.csv",
+      "count": 240
+    },
+    {
+      "file": "vector/07-livery.csv",
+      "count": 240
+    },
+    {
+      "file": "vector/08-width.csv",
+      "count": 240
+    },
+    {
+      "file": "vector/09-surface.csv",
+      "count": 240
+    },
+    {
+      "file": "vector/10-grain.csv",
+      "count": 240
+    },
+    {
+      "file": "vector/11-detail.csv",
+      "count": 240
+    },
+    {
+      "file": "vector/12-beacon.csv",
+      "count": 240
+    },
+    {
+      "file": "vector/13-velocity.csv",
+      "count": 240
+    },
+    {
+      "file": "vector/14-start.csv",
+      "count": 240
+    },
+    {
+      "file": "vector/15-lens.csv",
+      "count": 240
+    },
+    {
+      "file": "vector/16-stripe.csv",
+      "count": 240
+    },
+    {
+      "file": "vector/17-bank.csv",
+      "count": 240
+    },
+    {
+      "file": "vector/18-shade.csv",
+      "count": 240
+    },
+    {
+      "file": "vector/19-camera.csv",
+      "count": 240
+    },
+    {
+      "file": "vector/20-finish.csv",
+      "count": 240
+    },
+    {
+      "file": "vector/21-gate.csv",
+      "count": 240
+    },
+    {
+      "file": "vector/22-weather.csv",
+      "count": 240
+    },
+    {
+      "file": "vector/23-course.csv",
+      "count": 240
+    },
+    {
+      "file": "vector/24-trail.csv",
+      "count": 240
+    },
+    {
+      "file": "vector/25-tempo.csv",
+      "count": 240
+    },
+    {
+      "file": "vector/26-scale.csv",
+      "count": 240
+    },
+    {
+      "file": "vector/27-bearing.csv",
+      "count": 240
+    },
+    {
+      "file": "vector/28-snapshot.csv",
+      "count": 240
+    },
+    {
+      "file": "vector/29-takeoff.csv",
+      "count": 240
+    },
+    {
+      "file": "vector/30-midpoint.csv",
+      "count": 240
+    },
+    {
+      "file": "vector/31-finish-line.csv",
+      "count": 240
+    },
+    {
+      "file": "vector/32-triptych.csv",
+      "count": 240
+    },
+    {
+      "file": "vector/33-credit.csv",
+      "count": 240
+    },
+    {
+      "file": "vector/34-telemetry.csv",
+      "count": 240
+    },
+    {
+      "file": "vector/35-motion-lab.csv",
+      "count": 240
+    },
+    {
+      "file": "vector/36-next-race.csv",
+      "count": 240
+    },
+    {
+      "file": "vector/37-next-series.csv",
+      "count": 240
+    },
+    {
+      "file": "vector/38-directory.csv",
+      "count": 240
+    }
+  ],
+  "errors": []
+}

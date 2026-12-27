@@ -1,0 +1,37 @@
+{
+  "browser": "159.0.8154.113",
+  "method": "Compare all 38 chapter files for one site per series with the archived HTML, then open these files in Chrome. Check the frame source, displayed chapter, label, absence of gallery navigation and wrapper height.",
+  "results": [
+    {
+      "bank": "apex",
+      "edition": "219096236223513139796594",
+      "checked": 38
+    },
+    {
+      "bank": "bolt",
+      "edition": "678413897245750397943041",
+      "checked": 38
+    },
+    {
+      "bank": "burn",
+      "edition": "410202505084493113929519",
+      "checked": 38
+    },
+    {
+      "bank": "frost",
+      "edition": "525249956641566300616150",
+      "checked": 38
+    },
+    {
+      "bank": "spray",
+      "edition": "106054907268804128133163",
+      "checked": 38
+    },
+    {
+      "bank": "vector",
+      "edition": "793461351730580895686472",
+      "checked": 38
+    }
+  ],
+  "errors": []
+}

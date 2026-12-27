@@ -9,10 +9,10 @@
 <main>
   <nav>
     <a href="/cutaway/plans/">Plan finder ↗</a> <a href="/nocturne/">← Nocturne</a><a
-      href="/sections/"
+      href="/overdrive/"
     >
-      Sections ↗
-    </a><a href="/cutaway/lab/">Motion lab ↗</a>
+      Overdrive ↗
+    </a><a href="/sections/">Sections ↗</a><a href="/cutaway/lab/">Motion lab ↗</a>
   </nav>
   <article>
     <h1>Cutaway<span>◩</span></h1>

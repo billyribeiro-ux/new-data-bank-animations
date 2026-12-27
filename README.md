@@ -1,19 +1,128 @@
 # Sakae motion editions
 
-[Cutaway](http://127.0.0.1:4480/cutaway/) · [Plan finder](http://127.0.0.1:4480/cutaway/plans/) · [Nocturne](http://127.0.0.1:4480/nocturne/) · [Light motion lab](http://127.0.0.1:4480/nocturne/lab/) · [Playbill](http://127.0.0.1:4480/playbill/) · [Event motion lab](http://127.0.0.1:4480/playbill/lab/) · [Afterlight](http://127.0.0.1:4480/afterlight/) · [Landscape motion lab](http://127.0.0.1:4480/afterlight/lab/) · [Motif](http://127.0.0.1:4480/motif/) · [Motif motion lab](http://127.0.0.1:4480/motif/lab/) · [Florica](http://127.0.0.1:4480/florica/) · [Botanical motion lab](http://127.0.0.1:4480/florica/lab/) · [Sidera](http://127.0.0.1:4480/sidera/) · [Orbit motion lab](http://127.0.0.1:4480/sidera/lab/) · [Hadal](http://127.0.0.1:4480/hadal/) · [Dive motion lab](http://127.0.0.1:4480/hadal/lab/) · [Prism](http://127.0.0.1:4480/prism/) · [Print motion lab](http://127.0.0.1:4480/prism/lab/) · [Nightline](http://127.0.0.1:4480/line/) · [Rail motion lab](http://127.0.0.1:4480/line/lab/) · [Section library](http://127.0.0.1:4480/sections/) · [Pleat](http://127.0.0.1:4480/pleat/) · [Textile lab](http://127.0.0.1:4480/pleat/lab/) · [Relief](http://127.0.0.1:4480/relief/) · [Landscape lab](http://127.0.0.1:4480/relief/lab/) · [Kinoscope](http://127.0.0.1:4480/cinema/) · [3D motion lab](http://127.0.0.1:4480/cinema/lab/) · [Atlas](http://127.0.0.1:4480/atlas/) · [Composer](http://127.0.0.1:4480/motion/composer/) · [Original sites](http://127.0.0.1:4480/#sites) · [Original motion library](http://127.0.0.1:4480/motion/)
+[Overdrive](http://127.0.0.1:4480/overdrive/) · [Run finder](http://127.0.0.1:4480/overdrive/plans/) · [Cutaway](http://127.0.0.1:4480/cutaway/) · [Plan finder](http://127.0.0.1:4480/cutaway/plans/) · [Nocturne](http://127.0.0.1:4480/nocturne/) · [Light motion lab](http://127.0.0.1:4480/nocturne/lab/) · [Playbill](http://127.0.0.1:4480/playbill/) · [Event motion lab](http://127.0.0.1:4480/playbill/lab/) · [Afterlight](http://127.0.0.1:4480/afterlight/) · [Landscape motion lab](http://127.0.0.1:4480/afterlight/lab/) · [Motif](http://127.0.0.1:4480/motif/) · [Motif motion lab](http://127.0.0.1:4480/motif/lab/) · [Florica](http://127.0.0.1:4480/florica/) · [Botanical motion lab](http://127.0.0.1:4480/florica/lab/) · [Sidera](http://127.0.0.1:4480/sidera/) · [Orbit motion lab](http://127.0.0.1:4480/sidera/lab/) · [Hadal](http://127.0.0.1:4480/hadal/) · [Dive motion lab](http://127.0.0.1:4480/hadal/lab/) · [Prism](http://127.0.0.1:4480/prism/) · [Print motion lab](http://127.0.0.1:4480/prism/lab/) · [Nightline](http://127.0.0.1:4480/line/) · [Rail motion lab](http://127.0.0.1:4480/line/lab/) · [Section library](http://127.0.0.1:4480/sections/) · [Pleat](http://127.0.0.1:4480/pleat/) · [Textile lab](http://127.0.0.1:4480/pleat/lab/) · [Relief](http://127.0.0.1:4480/relief/) · [Landscape lab](http://127.0.0.1:4480/relief/lab/) · [Kinoscope](http://127.0.0.1:4480/cinema/) · [3D motion lab](http://127.0.0.1:4480/cinema/lab/) · [Atlas](http://127.0.0.1:4480/atlas/) · [Composer](http://127.0.0.1:4480/motion/composer/) · [Original sites](http://127.0.0.1:4480/#sites) · [Original motion library](http://127.0.0.1:4480/motion/)
 
-**232,810 physical edition pages** across 40 collections, up from 231,370 (+0.62%). Tools and directory pages are excluded. Cutaway adds 1,440 pages in six districts with 36 chapters each. At one edition per page there are **3,130,096 section addresses**, up from 3,078,256 (+51,840). The [build inventory](evidence/cutaway-summary.json) lists URL digests by collection under `physicalSectionIndex`.
+**234,250 physical edition pages** across 46 collections, up from 232,810 (+0.62%). The count excludes tools and directory pages. Overdrive adds 1,440 pages across six series with 38 chapters each. Counting one edition per page gives **3,184,816 section addresses**, up from 3,130,096 (+54,720).
 
-[Download the full section index](evidence/sections-physical.zip) for all 40 collections. Its 1,133 CSVs separate the 3,130,096 links by collection and chapter number. The [export check](evidence/sections-physical.json) uses one edition per path with all query controls set to zero. The district ZIPs below use the featured gallery settings, so the same path can look different.
+[Download the full section index](evidence/sections-physical.zip) to get 1,361 CSVs grouped by collection and chapter number. This index uses one edition per path with all query controls set to zero. Compare the [export digests](evidence/sections-physical.json) with the [production inventory](evidence/overdrive-summary.json). The featured editions in the galleries use their own settings.
 
-The following table measures selectable combinations. Many settings share the same layout, motion code and assets. The categories overlap and the multiples are rounded to four decimal places. Compare the [previous inventory](evidence/nocturne-summary.json) and [new settings audit](evidence/cutaway-counts.json).
+The following table measures settings and selectors. Many combinations share the same template, code and assets. The categories overlap and the multiples are rounded to four decimal places. Compare the [previous inventory](evidence/cutaway-summary.json) with the [new settings audit](evidence/overdrive-counts.json).
 
-| Counted item                            |             Baseline at `0d3a917` |                               Added |                               Total |  Multiple |
-| --------------------------------------- | --------------------------------: | ----------------------------------: | ----------------------------------: | --------: |
-| Website configurations                  |    80,919,231,002,765,639,444,200 |   9,629,388,484,116,480,000,000,000 |   9,710,307,715,119,245,639,444,200 | 120.0000× |
-| Section addresses across configurations | 2,749,893,866,666,948,864,629,936 | 346,657,985,428,193,280,000,000,000 | 349,407,879,294,860,228,864,629,936 | 127.0623× |
-| Motion settings                         | 7,768,246,176,265,499,983,211,056 | 924,421,294,475,182,080,000,000,000 | 932,189,540,651,447,579,983,211,056 | 120.0000× |
-| Transition settings                     |     5,178,830,784,177,001,110,440 |     616,280,862,983,454,720,000,000 |     621,459,693,767,631,721,110,440 | 120.0000× |
+| Counted item                            |               Baseline at `f49a8d8` |                                   Added |                                   Total |  Multiple |
+| --------------------------------------- | ----------------------------------: | --------------------------------------: | --------------------------------------: | --------: |
+| Website configurations                  |   9,710,307,715,119,245,639,444,200 |   1,155,526,618,093,977,600,000,000,000 |   1,165,236,925,809,096,845,639,444,200 | 120.0000× |
+| Section addresses across configurations | 349,407,879,294,860,228,864,629,936 |  43,910,011,487,571,148,800,000,000,000 |  44,259,419,366,866,009,028,864,629,936 | 126.6698× |
+| Motion settings                         | 932,189,540,651,447,579,983,211,056 | 110,930,555,337,021,849,600,000,000,000 | 111,862,744,877,673,297,179,983,211,056 | 120.0000× |
+| Transition settings                     |     621,459,693,767,631,721,110,440 |      73,953,703,558,014,566,400,000,000 |      74,575,163,251,782,198,121,110,440 | 120.0000× |
+
+## Overdrive
+
+[![Overdrive racing series](evidence/overdrive-home-1440.jpg)](http://127.0.0.1:4480/overdrive/)
+
+[Phone layout](evidence/overdrive-home-360.jpg) · [Run finder preview](evidence/overdrive-finder.jpg)
+
+Start at [Zero Rush](http://127.0.0.1:4480/overdrive/apex/zero-rush/) and follow a single-seater into the first bend. Scroll to change chapters, use the pointer to bank the chase camera, or select a shot from the top menu. The course and trail chapters introduce a scrolling title strip. Chapters 25–27 set speed, scale and bearing. Pick three frames and download a contact sheet, a poster, production notes or a JSON file with all 38 links. Scrub and reverse a cut in the [motion lab](http://127.0.0.1:4480/overdrive/lab/), or mix sequences in the [section library](http://127.0.0.1:4480/sections/).
+
+| Series                                            | Subject           | First race                                                      | 24 covers                              | 38 chapters                               | 9,120 HTML files                          | 1,094,400 variation links                         |
+| ------------------------------------------------- | ----------------- | --------------------------------------------------------------- | -------------------------------------- | ----------------------------------------- | ----------------------------------------- | ------------------------------------------------- |
+| [Apex](http://127.0.0.1:4480/overdrive/apex/)     | Open-wheel racing | [Zero Rush](http://127.0.0.1:4480/overdrive/apex/zero-rush/)    | [Covers](evidence/overdrive-art-0.jpg) | [Chapters](evidence/overdrive-apex.jpg)   | [HTML ZIP](evidence/overdrive-apex.zip)   | [CSV ZIP](evidence/overdrive-variants-apex.zip)   |
+| [Spray](http://127.0.0.1:4480/overdrive/spray/)   | Offshore racing   | [Ultra Line](http://127.0.0.1:4480/overdrive/spray/ultra-line/) | [Covers](evidence/overdrive-art-1.jpg) | [Chapters](evidence/overdrive-spray.jpg)  | [HTML ZIP](evidence/overdrive-spray.zip)  | [CSV ZIP](evidence/overdrive-variants-spray.zip)  |
+| [Vector](http://127.0.0.1:4480/overdrive/vector/) | Aerobatic flight  | [Blue Run](http://127.0.0.1:4480/overdrive/vector/blue-run/)    | [Covers](evidence/overdrive-art-2.jpg) | [Chapters](evidence/overdrive-vector.jpg) | [HTML ZIP](evidence/overdrive-vector.zip) | [CSV ZIP](evidence/overdrive-variants-vector.zip) |
+| [Bolt](http://127.0.0.1:4480/overdrive/bolt/)     | Express rail      | [Wild Drive](http://127.0.0.1:4480/overdrive/bolt/wild-drive/)  | [Covers](evidence/overdrive-art-3.jpg) | [Chapters](evidence/overdrive-bolt.jpg)   | [HTML ZIP](evidence/overdrive-bolt.zip)   | [CSV ZIP](evidence/overdrive-variants-bolt.zip)   |
+| [Frost](http://127.0.0.1:4480/overdrive/frost/)   | Ice racing        | [Neon Arc](http://127.0.0.1:4480/overdrive/frost/neon-arc/)     | [Covers](evidence/overdrive-art-4.jpg) | [Chapters](evidence/overdrive-frost.jpg)  | [HTML ZIP](evidence/overdrive-frost.zip)  | [CSV ZIP](evidence/overdrive-variants-frost.zip)  |
+| [Burn](http://127.0.0.1:4480/overdrive/burn/)     | Orbital sprint    | [Red Peak](http://127.0.0.1:4480/overdrive/burn/red-peak/)      | [Covers](evidence/overdrive-art-5.jpg) | [Chapters](evidence/overdrive-burn.jpg)   | [HTML ZIP](evidence/overdrive-burn.zip)   | [CSV ZIP](evidence/overdrive-variants-burn.zip)   |
+
+### Individual Overdrive sections
+
+Keep the preview running at http://127.0.0.1:4480/ for the files in these archives. The HTML ZIPs contain **54,720 separate live chapter files**. Each file loads one scene from the server. The [archive test](evidence/overdrive-archives.json) verifies every decompressed file against its source. Chrome [opens 228 of the files](evidence/overdrive-embeds.json).
+
+The variation ZIPs group **6,566,400 chapter URLs** into 228 CSVs, one per series and chapter number. Each contains 28,800 links from 240 pages × 12 courses × ten trails. These include the featured settings. The smaller CSVs below have 240 featured editions each and include sequence keys, motion IDs and outgoing transition IDs. Import IDs as text to keep all digits.
+
+| No. | Apex                                                               | Spray                                                               | Vector                                                               | Bolt                                                               | Frost                                                               | Burn                                                               |
+| --- | ------------------------------------------------------------------ | ------------------------------------------------------------------- | -------------------------------------------------------------------- | ------------------------------------------------------------------ | ------------------------------------------------------------------- | ------------------------------------------------------------------ |
+| 01  | [Launch](evidence/overdrive-sections/apex/01-launch.csv)           | [Launch](evidence/overdrive-sections/spray/01-launch.csv)           | [Launch](evidence/overdrive-sections/vector/01-launch.csv)           | [Launch](evidence/overdrive-sections/bolt/01-launch.csv)           | [Launch](evidence/overdrive-sections/frost/01-launch.csv)           | [Launch](evidence/overdrive-sections/burn/01-launch.csv)           |
+| 02  | [Discipline](evidence/overdrive-sections/apex/02-discipline.csv)   | [Discipline](evidence/overdrive-sections/spray/02-discipline.csv)   | [Discipline](evidence/overdrive-sections/vector/02-discipline.csv)   | [Discipline](evidence/overdrive-sections/bolt/02-discipline.csv)   | [Discipline](evidence/overdrive-sections/frost/02-discipline.csv)   | [Discipline](evidence/overdrive-sections/burn/02-discipline.csv)   |
+| 03  | [Chassis](evidence/overdrive-sections/apex/03-chassis.csv)         | [Chassis](evidence/overdrive-sections/spray/03-chassis.csv)         | [Chassis](evidence/overdrive-sections/vector/03-chassis.csv)         | [Chassis](evidence/overdrive-sections/bolt/03-chassis.csv)         | [Chassis](evidence/overdrive-sections/frost/03-chassis.csv)         | [Chassis](evidence/overdrive-sections/burn/03-chassis.csv)         |
+| 04  | [Kerb](evidence/overdrive-sections/apex/04-kerb.csv)               | [Buoys](evidence/overdrive-sections/spray/04-buoys.csv)             | [Airspace](evidence/overdrive-sections/vector/04-airspace.csv)       | [Sleepers](evidence/overdrive-sections/bolt/04-sleepers.csv)       | [Ice wall](evidence/overdrive-sections/frost/04-ice-wall.csv)       | [Orbit](evidence/overdrive-sections/burn/04-orbit.csv)             |
+| 05  | [Downforce](evidence/overdrive-sections/apex/05-downforce.csv)     | [Hull](evidence/overdrive-sections/spray/05-hull.csv)               | [Wing tips](evidence/overdrive-sections/vector/05-wing-tips.csv)     | [Couplings](evidence/overdrive-sections/bolt/05-couplings.csv)     | [Runners](evidence/overdrive-sections/frost/05-runners.csv)         | [Fins](evidence/overdrive-sections/burn/05-fins.csv)               |
+| 06  | [Hairpin](evidence/overdrive-sections/apex/06-hairpin.csv)         | [Bow wave](evidence/overdrive-sections/spray/06-bow-wave.csv)       | [Contrails](evidence/overdrive-sections/vector/06-contrails.csv)     | [Headlights](evidence/overdrive-sections/bolt/06-headlights.csv)   | [Crew](evidence/overdrive-sections/frost/06-crew.csv)               | [Ignition](evidence/overdrive-sections/burn/06-ignition.csv)       |
+| 07  | [Livery](evidence/overdrive-sections/apex/07-livery.csv)           | [Livery](evidence/overdrive-sections/spray/07-livery.csv)           | [Livery](evidence/overdrive-sections/vector/07-livery.csv)           | [Livery](evidence/overdrive-sections/bolt/07-livery.csv)           | [Livery](evidence/overdrive-sections/frost/07-livery.csv)           | [Livery](evidence/overdrive-sections/burn/07-livery.csv)           |
+| 08  | [Width](evidence/overdrive-sections/apex/08-width.csv)             | [Width](evidence/overdrive-sections/spray/08-width.csv)             | [Width](evidence/overdrive-sections/vector/08-width.csv)             | [Width](evidence/overdrive-sections/bolt/08-width.csv)             | [Width](evidence/overdrive-sections/frost/08-width.csv)             | [Width](evidence/overdrive-sections/burn/08-width.csv)             |
+| 09  | [Surface](evidence/overdrive-sections/apex/09-surface.csv)         | [Surface](evidence/overdrive-sections/spray/09-surface.csv)         | [Surface](evidence/overdrive-sections/vector/09-surface.csv)         | [Surface](evidence/overdrive-sections/bolt/09-surface.csv)         | [Surface](evidence/overdrive-sections/frost/09-surface.csv)         | [Surface](evidence/overdrive-sections/burn/09-surface.csv)         |
+| 10  | [Grain](evidence/overdrive-sections/apex/10-grain.csv)             | [Grain](evidence/overdrive-sections/spray/10-grain.csv)             | [Grain](evidence/overdrive-sections/vector/10-grain.csv)             | [Grain](evidence/overdrive-sections/bolt/10-grain.csv)             | [Grain](evidence/overdrive-sections/frost/10-grain.csv)             | [Grain](evidence/overdrive-sections/burn/10-grain.csv)             |
+| 11  | [Detail](evidence/overdrive-sections/apex/11-detail.csv)           | [Detail](evidence/overdrive-sections/spray/11-detail.csv)           | [Detail](evidence/overdrive-sections/vector/11-detail.csv)           | [Detail](evidence/overdrive-sections/bolt/11-detail.csv)           | [Detail](evidence/overdrive-sections/frost/11-detail.csv)           | [Detail](evidence/overdrive-sections/burn/11-detail.csv)           |
+| 12  | [Beacon](evidence/overdrive-sections/apex/12-beacon.csv)           | [Beacon](evidence/overdrive-sections/spray/12-beacon.csv)           | [Beacon](evidence/overdrive-sections/vector/12-beacon.csv)           | [Beacon](evidence/overdrive-sections/bolt/12-beacon.csv)           | [Beacon](evidence/overdrive-sections/frost/12-beacon.csv)           | [Beacon](evidence/overdrive-sections/burn/12-beacon.csv)           |
+| 13  | [Velocity](evidence/overdrive-sections/apex/13-velocity.csv)       | [Velocity](evidence/overdrive-sections/spray/13-velocity.csv)       | [Velocity](evidence/overdrive-sections/vector/13-velocity.csv)       | [Velocity](evidence/overdrive-sections/bolt/13-velocity.csv)       | [Velocity](evidence/overdrive-sections/frost/13-velocity.csv)       | [Velocity](evidence/overdrive-sections/burn/13-velocity.csv)       |
+| 14  | [Start](evidence/overdrive-sections/apex/14-start.csv)             | [Start](evidence/overdrive-sections/spray/14-start.csv)             | [Start](evidence/overdrive-sections/vector/14-start.csv)             | [Start](evidence/overdrive-sections/bolt/14-start.csv)             | [Start](evidence/overdrive-sections/frost/14-start.csv)             | [Start](evidence/overdrive-sections/burn/14-start.csv)             |
+| 15  | [Lens](evidence/overdrive-sections/apex/15-lens.csv)               | [Lens](evidence/overdrive-sections/spray/15-lens.csv)               | [Lens](evidence/overdrive-sections/vector/15-lens.csv)               | [Lens](evidence/overdrive-sections/bolt/15-lens.csv)               | [Lens](evidence/overdrive-sections/frost/15-lens.csv)               | [Lens](evidence/overdrive-sections/burn/15-lens.csv)               |
+| 16  | [Stripe](evidence/overdrive-sections/apex/16-stripe.csv)           | [Stripe](evidence/overdrive-sections/spray/16-stripe.csv)           | [Stripe](evidence/overdrive-sections/vector/16-stripe.csv)           | [Stripe](evidence/overdrive-sections/bolt/16-stripe.csv)           | [Stripe](evidence/overdrive-sections/frost/16-stripe.csv)           | [Stripe](evidence/overdrive-sections/burn/16-stripe.csv)           |
+| 17  | [Bank](evidence/overdrive-sections/apex/17-bank.csv)               | [Bank](evidence/overdrive-sections/spray/17-bank.csv)               | [Bank](evidence/overdrive-sections/vector/17-bank.csv)               | [Bank](evidence/overdrive-sections/bolt/17-bank.csv)               | [Bank](evidence/overdrive-sections/frost/17-bank.csv)               | [Bank](evidence/overdrive-sections/burn/17-bank.csv)               |
+| 18  | [Shade](evidence/overdrive-sections/apex/18-shade.csv)             | [Shade](evidence/overdrive-sections/spray/18-shade.csv)             | [Shade](evidence/overdrive-sections/vector/18-shade.csv)             | [Shade](evidence/overdrive-sections/bolt/18-shade.csv)             | [Shade](evidence/overdrive-sections/frost/18-shade.csv)             | [Shade](evidence/overdrive-sections/burn/18-shade.csv)             |
+| 19  | [Camera](evidence/overdrive-sections/apex/19-camera.csv)           | [Camera](evidence/overdrive-sections/spray/19-camera.csv)           | [Camera](evidence/overdrive-sections/vector/19-camera.csv)           | [Camera](evidence/overdrive-sections/bolt/19-camera.csv)           | [Camera](evidence/overdrive-sections/frost/19-camera.csv)           | [Camera](evidence/overdrive-sections/burn/19-camera.csv)           |
+| 20  | [Finish](evidence/overdrive-sections/apex/20-finish.csv)           | [Finish](evidence/overdrive-sections/spray/20-finish.csv)           | [Finish](evidence/overdrive-sections/vector/20-finish.csv)           | [Finish](evidence/overdrive-sections/bolt/20-finish.csv)           | [Finish](evidence/overdrive-sections/frost/20-finish.csv)           | [Finish](evidence/overdrive-sections/burn/20-finish.csv)           |
+| 21  | [Gate](evidence/overdrive-sections/apex/21-gate.csv)               | [Gate](evidence/overdrive-sections/spray/21-gate.csv)               | [Gate](evidence/overdrive-sections/vector/21-gate.csv)               | [Gate](evidence/overdrive-sections/bolt/21-gate.csv)               | [Gate](evidence/overdrive-sections/frost/21-gate.csv)               | [Gate](evidence/overdrive-sections/burn/21-gate.csv)               |
+| 22  | [Weather](evidence/overdrive-sections/apex/22-weather.csv)         | [Weather](evidence/overdrive-sections/spray/22-weather.csv)         | [Weather](evidence/overdrive-sections/vector/22-weather.csv)         | [Weather](evidence/overdrive-sections/bolt/22-weather.csv)         | [Weather](evidence/overdrive-sections/frost/22-weather.csv)         | [Weather](evidence/overdrive-sections/burn/22-weather.csv)         |
+| 23  | [Course](evidence/overdrive-sections/apex/23-course.csv)           | [Course](evidence/overdrive-sections/spray/23-course.csv)           | [Course](evidence/overdrive-sections/vector/23-course.csv)           | [Course](evidence/overdrive-sections/bolt/23-course.csv)           | [Course](evidence/overdrive-sections/frost/23-course.csv)           | [Course](evidence/overdrive-sections/burn/23-course.csv)           |
+| 24  | [Trail](evidence/overdrive-sections/apex/24-trail.csv)             | [Trail](evidence/overdrive-sections/spray/24-trail.csv)             | [Trail](evidence/overdrive-sections/vector/24-trail.csv)             | [Trail](evidence/overdrive-sections/bolt/24-trail.csv)             | [Trail](evidence/overdrive-sections/frost/24-trail.csv)             | [Trail](evidence/overdrive-sections/burn/24-trail.csv)             |
+| 25  | [Tempo](evidence/overdrive-sections/apex/25-tempo.csv)             | [Tempo](evidence/overdrive-sections/spray/25-tempo.csv)             | [Tempo](evidence/overdrive-sections/vector/25-tempo.csv)             | [Tempo](evidence/overdrive-sections/bolt/25-tempo.csv)             | [Tempo](evidence/overdrive-sections/frost/25-tempo.csv)             | [Tempo](evidence/overdrive-sections/burn/25-tempo.csv)             |
+| 26  | [Scale](evidence/overdrive-sections/apex/26-scale.csv)             | [Scale](evidence/overdrive-sections/spray/26-scale.csv)             | [Scale](evidence/overdrive-sections/vector/26-scale.csv)             | [Scale](evidence/overdrive-sections/bolt/26-scale.csv)             | [Scale](evidence/overdrive-sections/frost/26-scale.csv)             | [Scale](evidence/overdrive-sections/burn/26-scale.csv)             |
+| 27  | [Bearing](evidence/overdrive-sections/apex/27-bearing.csv)         | [Bearing](evidence/overdrive-sections/spray/27-bearing.csv)         | [Bearing](evidence/overdrive-sections/vector/27-bearing.csv)         | [Bearing](evidence/overdrive-sections/bolt/27-bearing.csv)         | [Bearing](evidence/overdrive-sections/frost/27-bearing.csv)         | [Bearing](evidence/overdrive-sections/burn/27-bearing.csv)         |
+| 28  | [Snapshot](evidence/overdrive-sections/apex/28-snapshot.csv)       | [Snapshot](evidence/overdrive-sections/spray/28-snapshot.csv)       | [Snapshot](evidence/overdrive-sections/vector/28-snapshot.csv)       | [Snapshot](evidence/overdrive-sections/bolt/28-snapshot.csv)       | [Snapshot](evidence/overdrive-sections/frost/28-snapshot.csv)       | [Snapshot](evidence/overdrive-sections/burn/28-snapshot.csv)       |
+| 29  | [Takeoff](evidence/overdrive-sections/apex/29-takeoff.csv)         | [Takeoff](evidence/overdrive-sections/spray/29-takeoff.csv)         | [Takeoff](evidence/overdrive-sections/vector/29-takeoff.csv)         | [Takeoff](evidence/overdrive-sections/bolt/29-takeoff.csv)         | [Takeoff](evidence/overdrive-sections/frost/29-takeoff.csv)         | [Takeoff](evidence/overdrive-sections/burn/29-takeoff.csv)         |
+| 30  | [Midpoint](evidence/overdrive-sections/apex/30-midpoint.csv)       | [Midpoint](evidence/overdrive-sections/spray/30-midpoint.csv)       | [Midpoint](evidence/overdrive-sections/vector/30-midpoint.csv)       | [Midpoint](evidence/overdrive-sections/bolt/30-midpoint.csv)       | [Midpoint](evidence/overdrive-sections/frost/30-midpoint.csv)       | [Midpoint](evidence/overdrive-sections/burn/30-midpoint.csv)       |
+| 31  | [Finish line](evidence/overdrive-sections/apex/31-finish-line.csv) | [Finish line](evidence/overdrive-sections/spray/31-finish-line.csv) | [Finish line](evidence/overdrive-sections/vector/31-finish-line.csv) | [Finish line](evidence/overdrive-sections/bolt/31-finish-line.csv) | [Finish line](evidence/overdrive-sections/frost/31-finish-line.csv) | [Finish line](evidence/overdrive-sections/burn/31-finish-line.csv) |
+| 32  | [Triptych](evidence/overdrive-sections/apex/32-triptych.csv)       | [Triptych](evidence/overdrive-sections/spray/32-triptych.csv)       | [Triptych](evidence/overdrive-sections/vector/32-triptych.csv)       | [Triptych](evidence/overdrive-sections/bolt/32-triptych.csv)       | [Triptych](evidence/overdrive-sections/frost/32-triptych.csv)       | [Triptych](evidence/overdrive-sections/burn/32-triptych.csv)       |
+| 33  | [Credit](evidence/overdrive-sections/apex/33-credit.csv)           | [Credit](evidence/overdrive-sections/spray/33-credit.csv)           | [Credit](evidence/overdrive-sections/vector/33-credit.csv)           | [Credit](evidence/overdrive-sections/bolt/33-credit.csv)           | [Credit](evidence/overdrive-sections/frost/33-credit.csv)           | [Credit](evidence/overdrive-sections/burn/33-credit.csv)           |
+| 34  | [Telemetry](evidence/overdrive-sections/apex/34-telemetry.csv)     | [Telemetry](evidence/overdrive-sections/spray/34-telemetry.csv)     | [Telemetry](evidence/overdrive-sections/vector/34-telemetry.csv)     | [Telemetry](evidence/overdrive-sections/bolt/34-telemetry.csv)     | [Telemetry](evidence/overdrive-sections/frost/34-telemetry.csv)     | [Telemetry](evidence/overdrive-sections/burn/34-telemetry.csv)     |
+| 35  | [Motion lab](evidence/overdrive-sections/apex/35-motion-lab.csv)   | [Motion lab](evidence/overdrive-sections/spray/35-motion-lab.csv)   | [Motion lab](evidence/overdrive-sections/vector/35-motion-lab.csv)   | [Motion lab](evidence/overdrive-sections/bolt/35-motion-lab.csv)   | [Motion lab](evidence/overdrive-sections/frost/35-motion-lab.csv)   | [Motion lab](evidence/overdrive-sections/burn/35-motion-lab.csv)   |
+| 36  | [Next race](evidence/overdrive-sections/apex/36-next-race.csv)     | [Next race](evidence/overdrive-sections/spray/36-next-race.csv)     | [Next race](evidence/overdrive-sections/vector/36-next-race.csv)     | [Next race](evidence/overdrive-sections/bolt/36-next-race.csv)     | [Next race](evidence/overdrive-sections/frost/36-next-race.csv)     | [Next race](evidence/overdrive-sections/burn/36-next-race.csv)     |
+| 37  | [Next series](evidence/overdrive-sections/apex/37-next-series.csv) | [Next series](evidence/overdrive-sections/spray/37-next-series.csv) | [Next series](evidence/overdrive-sections/vector/37-next-series.csv) | [Next series](evidence/overdrive-sections/bolt/37-next-series.csv) | [Next series](evidence/overdrive-sections/frost/37-next-series.csv) | [Next series](evidence/overdrive-sections/burn/37-next-series.csv) |
+| 38  | [Directory](evidence/overdrive-sections/apex/38-directory.csv)     | [Directory](evidence/overdrive-sections/spray/38-directory.csv)     | [Directory](evidence/overdrive-sections/vector/38-directory.csv)     | [Directory](evidence/overdrive-sections/bolt/38-directory.csv)     | [Directory](evidence/overdrive-sections/frost/38-directory.csv)     | [Directory](evidence/overdrive-sections/burn/38-directory.csv)     |
+
+### Numbered runs
+
+The [run finder](http://127.0.0.1:4480/overdrive/plans/?run=3456000000&section=38) gives direct access to 3,456,000,000 presets and 131,328,000,000 chapter positions. Choose a run, then open a single scene or download all 38 live HTML files from your own server. The run count is 120 times Cutaway's 28,800,000 numbered plans. Each page offers 20 liveries × 20 widths × ten stripes × five weather settings × 12 courses × ten trails. Numbered runs are included in the table above.
+
+The [numbering audit](evidence/overdrive-plans.json) verifies the arithmetic for every run number. On each page it tests all 20,000 combinations in the first four fields at fixed course and trail, all 120 combinations in the last two fields at fixed body settings, and the last run. These 28,972,800 URL checks include decoding the settings and recovering the run number. The chapter total uses the fixed count of 38, with all chapter links checked on each page's first and last run. [Direct position checks](evidence/overdrive-run-sections.json) include the final position.
+
+### Rendering and motion checks
+
+- The [address checks](evidence/overdrive-counts.json) exercise 164,160 chapter selectors and 356,344 grouped query values. Each motion prefix maps 22,800 chapter assignments into 57,600 possible suffixes. The motion lab also exposes the unused settings.
+- The [control checks](evidence/overdrive-controls.json) compare 2,934 frames at 400 × 250, varying one of 23 motion controls per series at a time. The [opening frame checks](evidence/overdrive-samples.json) found 172,800 distinct moving pairs at 160 × 100. Small pixel differences can be imperceptible. The [variation index](evidence/overdrive-index.json) contains the chapter and ZIP digests.
+- Chrome checks [gallery links](evidence/overdrive-gallery.json), [the run finder](evidence/overdrive-finder.json), [cover playback](evidence/overdrive-playback.json), [page titles](evidence/overdrive-routes.json), [downloads](evidence/overdrive.json), [layouts](evidence/overdrive.jpg), [scroll timing](evidence/overdrive-scroll.json), [section isolation](evidence/sections-isolation.json) and [sequence sharing](evidence/sections-browser.json). [Transitions](evidence/overdrive-cuts.json) and [lab reversals](evidence/overdrive-return.json) allow a return frame error below 1% of the measured forward change.
+
+### Reproduce the Overdrive checks
+
+Use Node 26, Chrome and pnpm. Run the first three scripts with the development server on port 4494. Build, then use the production preview on port 4480. The shared Playbill checks accept `--overdrive` to select the six series.
+
+```sh
+node evidence/overdrive-art.mjs
+node evidence/overdrive-controls.mjs
+node evidence/overdrive-samples.mjs
+NODE_OPTIONS=--max-old-space-size=12288 pnpm exec vp build
+# Start pnpm exec vp preview --host 127.0.0.1 --port 4480 --strictPort in another terminal
+node evidence/overdrive-counts.mjs
+node evidence/overdrive-sections.mjs
+node --max-old-space-size=6144 evidence/overdrive-index.mjs
+node evidence/overdrive-plans.mjs
+node evidence/overdrive-archives.mjs
+node evidence/overdrive-embeds.mjs
+node evidence/overdrive-finder.mjs
+node evidence/playbill-gallery.mjs --overdrive
+node evidence/playbill-routes.mjs --overdrive
+node evidence/playbill-playback.mjs --overdrive
+node evidence/overdrive.mjs
+node evidence/playbill-return.mjs --overdrive
+node evidence/playbill-cuts.mjs --overdrive
+node evidence/florica-scroll.mjs --overdrive
+node evidence/sections-browser.mjs
+node evidence/sections-isolation.mjs
+node evidence/section-ranges.mjs
+node evidence/sections.mjs --audit
+node evidence/overdrive-run-sections.mjs
+node --max-old-space-size=6144 evidence/sections-physical.mjs
+node evidence/overdrive-summary.mjs
+```
 
 ## Cutaway
 
@@ -710,54 +819,62 @@ Use the [build and preview commands](#verify) with Chrome installed. The browser
 
 [Choose a collection](http://127.0.0.1:4480/sections/), enter an edition number and select a section. Open the section alone or copy its URL or iframe. To mix collections, add sections to a sequence, move them with the arrows, then play, share or save the JSON. The player supports up to 64 entries. Each entry starts with its own defaults. Sequences use local storage when available. A recipient needs access to the same site origin.
 
-| Collection |                  Website editions | Sections per edition |  Individually addressable sections |
-| ---------- | --------------------------------: | -------------------: | ---------------------------------: |
-| Originals  |                               200 |                 5–10 |                              1,936 |
-| Atlas      |                             4,000 |                   12 |                             48,000 |
-| Kinoscope  |                            40,000 |                   12 |                            480,000 |
-| Relief     |                           180,000 |                   13 |                          2,340,000 |
-| Pleat      |                         2,100,000 |                   16 |                         33,600,000 |
-| Nightline  |                        69,120,000 |                   18 |                      1,244,160,000 |
-| Prism      |                     2,304,000,000 |                   20 |                     46,080,000,000 |
-| Hadal      |                    73,728,000,000 |                   22 |                  1,622,016,000,000 |
-| Sidera     |                 3,981,312,000,000 |                   24 |                 95,551,488,000,000 |
-| Florica    |               429,981,696,000,000 |                   26 |             11,179,524,096,000,000 |
-| Calibre    |             7,739,670,528,000,000 |                   28 |            216,710,774,784,000,000 |
-| Argile     |             7,739,670,528,000,000 |                   28 |            216,710,774,784,000,000 |
-| Lumen      |             7,739,670,528,000,000 |                   28 |            216,710,774,784,000,000 |
-| Trame      |             7,739,670,528,000,000 |                   28 |            216,710,774,784,000,000 |
-| Strata     |             7,739,670,528,000,000 |                   28 |            216,710,774,784,000,000 |
-| Flux       |             7,739,670,528,000,000 |                   28 |            216,710,774,784,000,000 |
-| Meridian   |           928,760,463,360,000,000 |                   30 |         27,862,813,900,800,000,000 |
-| Shoal      |           928,760,463,360,000,000 |                   30 |         27,862,813,900,800,000,000 |
-| Alpine     |           928,760,463,360,000,000 |                   30 |         27,862,813,900,800,000,000 |
-| Timber     |           928,760,463,360,000,000 |                   30 |         27,862,813,900,800,000,000 |
-| Metro      |           928,760,463,360,000,000 |                   30 |         27,862,813,900,800,000,000 |
-| Zenith     |           928,760,463,360,000,000 |                   30 |         27,862,813,900,800,000,000 |
-| Loop       |       111,451,255,603,200,000,000 |                   32 |      3,566,440,179,302,400,000,000 |
-| Quire      |       111,451,255,603,200,000,000 |                   32 |      3,566,440,179,302,400,000,000 |
-| Rally      |       111,451,255,603,200,000,000 |                   32 |      3,566,440,179,302,400,000,000 |
-| Forma      |       111,451,255,603,200,000,000 |                   32 |      3,566,440,179,302,400,000,000 |
-| Spoke      |       111,451,255,603,200,000,000 |                   32 |      3,566,440,179,302,400,000,000 |
-| Pivot      |       111,451,255,603,200,000,000 |                   32 |      3,566,440,179,302,400,000,000 |
-| Medusa     |    13,374,150,672,384,000,000,000 |                   34 |    454,721,122,861,056,000,000,000 |
-| Echo       |    13,374,150,672,384,000,000,000 |                   34 |    454,721,122,861,056,000,000,000 |
-| Helix      |    13,374,150,672,384,000,000,000 |                   34 |    454,721,122,861,056,000,000,000 |
-| Veil       |    13,374,150,672,384,000,000,000 |                   34 |    454,721,122,861,056,000,000,000 |
-| Corolla    |    13,374,150,672,384,000,000,000 |                   34 |    454,721,122,861,056,000,000,000 |
-| Orrery     |    13,374,150,672,384,000,000,000 |                   34 |    454,721,122,861,056,000,000,000 |
-| Cove       | 1,604,898,080,686,080,000,000,000 |                   36 | 57,776,330,904,698,880,000,000,000 |
-| Pines      | 1,604,898,080,686,080,000,000,000 |                   36 | 57,776,330,904,698,880,000,000,000 |
-| Depot      | 1,604,898,080,686,080,000,000,000 |                   36 | 57,776,330,904,698,880,000,000,000 |
-| Stack      | 1,604,898,080,686,080,000,000,000 |                   36 | 57,776,330,904,698,880,000,000,000 |
-| Quay       | 1,604,898,080,686,080,000,000,000 |                   36 | 57,776,330,904,698,880,000,000,000 |
-| Rotor      | 1,604,898,080,686,080,000,000,000 |                   36 | 57,776,330,904,698,880,000,000,000 |
+| Collection |                    Website editions | Sections per edition |     Individually addressable sections |
+| ---------- | ----------------------------------: | -------------------: | ------------------------------------: |
+| Originals  |                                 200 |                 5–10 |                                 1,936 |
+| Atlas      |                               4,000 |                   12 |                                48,000 |
+| Kinoscope  |                              40,000 |                   12 |                               480,000 |
+| Relief     |                             180,000 |                   13 |                             2,340,000 |
+| Pleat      |                           2,100,000 |                   16 |                            33,600,000 |
+| Nightline  |                          69,120,000 |                   18 |                         1,244,160,000 |
+| Prism      |                       2,304,000,000 |                   20 |                        46,080,000,000 |
+| Hadal      |                      73,728,000,000 |                   22 |                     1,622,016,000,000 |
+| Sidera     |                   3,981,312,000,000 |                   24 |                    95,551,488,000,000 |
+| Florica    |                 429,981,696,000,000 |                   26 |                11,179,524,096,000,000 |
+| Calibre    |               7,739,670,528,000,000 |                   28 |               216,710,774,784,000,000 |
+| Argile     |               7,739,670,528,000,000 |                   28 |               216,710,774,784,000,000 |
+| Lumen      |               7,739,670,528,000,000 |                   28 |               216,710,774,784,000,000 |
+| Trame      |               7,739,670,528,000,000 |                   28 |               216,710,774,784,000,000 |
+| Strata     |               7,739,670,528,000,000 |                   28 |               216,710,774,784,000,000 |
+| Flux       |               7,739,670,528,000,000 |                   28 |               216,710,774,784,000,000 |
+| Meridian   |             928,760,463,360,000,000 |                   30 |            27,862,813,900,800,000,000 |
+| Shoal      |             928,760,463,360,000,000 |                   30 |            27,862,813,900,800,000,000 |
+| Alpine     |             928,760,463,360,000,000 |                   30 |            27,862,813,900,800,000,000 |
+| Timber     |             928,760,463,360,000,000 |                   30 |            27,862,813,900,800,000,000 |
+| Metro      |             928,760,463,360,000,000 |                   30 |            27,862,813,900,800,000,000 |
+| Zenith     |             928,760,463,360,000,000 |                   30 |            27,862,813,900,800,000,000 |
+| Loop       |         111,451,255,603,200,000,000 |                   32 |         3,566,440,179,302,400,000,000 |
+| Quire      |         111,451,255,603,200,000,000 |                   32 |         3,566,440,179,302,400,000,000 |
+| Rally      |         111,451,255,603,200,000,000 |                   32 |         3,566,440,179,302,400,000,000 |
+| Forma      |         111,451,255,603,200,000,000 |                   32 |         3,566,440,179,302,400,000,000 |
+| Spoke      |         111,451,255,603,200,000,000 |                   32 |         3,566,440,179,302,400,000,000 |
+| Pivot      |         111,451,255,603,200,000,000 |                   32 |         3,566,440,179,302,400,000,000 |
+| Medusa     |      13,374,150,672,384,000,000,000 |                   34 |       454,721,122,861,056,000,000,000 |
+| Echo       |      13,374,150,672,384,000,000,000 |                   34 |       454,721,122,861,056,000,000,000 |
+| Helix      |      13,374,150,672,384,000,000,000 |                   34 |       454,721,122,861,056,000,000,000 |
+| Veil       |      13,374,150,672,384,000,000,000 |                   34 |       454,721,122,861,056,000,000,000 |
+| Corolla    |      13,374,150,672,384,000,000,000 |                   34 |       454,721,122,861,056,000,000,000 |
+| Orrery     |      13,374,150,672,384,000,000,000 |                   34 |       454,721,122,861,056,000,000,000 |
+| Cove       |   1,604,898,080,686,080,000,000,000 |                   36 |    57,776,330,904,698,880,000,000,000 |
+| Pines      |   1,604,898,080,686,080,000,000,000 |                   36 |    57,776,330,904,698,880,000,000,000 |
+| Depot      |   1,604,898,080,686,080,000,000,000 |                   36 |    57,776,330,904,698,880,000,000,000 |
+| Stack      |   1,604,898,080,686,080,000,000,000 |                   36 |    57,776,330,904,698,880,000,000,000 |
+| Quay       |   1,604,898,080,686,080,000,000,000 |                   36 |    57,776,330,904,698,880,000,000,000 |
+| Rotor      |   1,604,898,080,686,080,000,000,000 |                   36 |    57,776,330,904,698,880,000,000,000 |
+| Apex       | 192,587,769,682,329,600,000,000,000 |                   38 | 7,318,335,247,928,524,800,000,000,000 |
+| Spray      | 192,587,769,682,329,600,000,000,000 |                   38 | 7,318,335,247,928,524,800,000,000,000 |
+| Vector     | 192,587,769,682,329,600,000,000,000 |                   38 | 7,318,335,247,928,524,800,000,000,000 |
+| Bolt       | 192,587,769,682,329,600,000,000,000 |                   38 | 7,318,335,247,928,524,800,000,000,000 |
+| Frost      | 192,587,769,682,329,600,000,000,000 |                   38 | 7,318,335,247,928,524,800,000,000,000 |
+| Burn       | 192,587,769,682,329,600,000,000,000 |                   38 | 7,318,335,247,928,524,800,000,000,000 |
 
-Each full site and each section has its own link. Append `section=1` through the number of chapters as a query parameter. Examples include [Casa Lume, Sea passage](http://127.0.0.1:4480/?section=3), [Vesper Ice, Light](http://127.0.0.1:4480/relief/000001-vesper-ice-first-light-location-scout/?section=3) and [Pleat, Colour](http://127.0.0.1:4480/pleat/dahlia/?ink=1&print=8&piece=6&section=4). To browse multiple sections together, try [this 40-collection sequence](http://127.0.0.1:4480/sections/?reel=39-1604898080686079999999999-35,38-1604898080686079999999999-35,37-1604898080686079999999999-35,36-1604898080686079999999999-35,35-1604898080686079999999999-35,34-1604898080686079999999999-35,33-13374150672383999999999-33,32-13374150672383999999999-33,31-13374150672383999999999-33,30-13374150672383999999999-33,29-13374150672383999999999-33,28-13374150672383999999999-33,27-111451255603199999999-31,26-111451255603199999999-31,25-111451255603199999999-31,24-111451255603199999999-31,23-111451255603199999999-31,22-111451255603199999999-31,21-928760463359999999-29,20-928760463359999999-29,19-928760463359999999-29,18-928760463359999999-29,17-928760463359999999-29,16-928760463359999999-29,15-7739670527999999-27,14-7739670527999999-27,13-7739670527999999-27,12-7739670527999999-27,11-7739670527999999-27,10-7739670527999999-27,9-429981695999999-25,8-3981311999999-23,7-73727999999-21,6-2303999999-19,5-0-0,0-0-0,1-0-2,2-0-3,3-0-2,4-0-2) and select Play.
+Each full site and each section has its own link. Append `section=1` through the number of chapters as a query parameter. Examples include [Casa Lume, Sea passage](http://127.0.0.1:4480/?section=3), [Vesper Ice, Light](http://127.0.0.1:4480/relief/000001-vesper-ice-first-light-location-scout/?section=3) and [Pleat, Colour](http://127.0.0.1:4480/pleat/dahlia/?ink=1&print=8&piece=6&section=4). To browse multiple sections together, try [this 46-collection sequence](http://127.0.0.1:4480/sections/?reel=45-192587769682329599999999999-37,44-192587769682329599999999999-37,43-192587769682329599999999999-37,42-192587769682329599999999999-37,41-192587769682329599999999999-37,40-192587769682329599999999999-37,39-1604898080686079999999999-35,38-1604898080686079999999999-35,37-1604898080686079999999999-35,36-1604898080686079999999999-35,35-1604898080686079999999999-35,34-1604898080686079999999999-35,33-13374150672383999999999-33,32-13374150672383999999999-33,31-13374150672383999999999-33,30-13374150672383999999999-33,29-13374150672383999999999-33,28-13374150672383999999999-33,27-111451255603199999999-31,26-111451255603199999999-31,25-111451255603199999999-31,24-111451255603199999999-31,23-111451255603199999999-31,22-111451255603199999999-31,21-928760463359999999-29,20-928760463359999999-29,19-928760463359999999-29,18-928760463359999999-29,17-928760463359999999-29,16-928760463359999999-29,15-7739670527999999-27,14-7739670527999999-27,13-7739670527999999-27,12-7739670527999999-27,11-7739670527999999-27,10-7739670527999999-27,9-429981695999999-25,8-3981311999999-23,7-73727999999-21,6-2303999999-19,5-0-0,0-0-0,1-0-2,2-0-3,3-0-2,4-0-2) and select Play.
 
 ![All sixteen Cinder sections](evidence/sections.jpg)
 
 ### Export individual records
+
+Use `--run` for a numbered Overdrive preset, with an optional `--section` to export one scene. Use `--run-section` for a single chapter by position in run order. The first run occupies positions 1–38 and the second occupies 39–76.
 
 Use `--physical` to visit one edition per physical page, with all query controls set to zero. In this mode `--from-section` uses the one-based positions in the [full section index](evidence/sections-physical.zip). The section positions in the configuration table and the physical index are different.
 
@@ -768,6 +885,11 @@ To select an individual section by position, use `--from-section` with a one-bas
 Use Node 26 at the repository root. These commands stream records from the same catalogs as the browser. The default limit is 100 rows. The CLI uses one-based edition and section numbers. Motion IDs, transition IDs and internal sequence keys are zero-based. The CSV and JSONL contain references. The iframe embeds need a running copy of the site. Set `--origin` to its HTTP or HTTPS origin for use outside localhost.
 
 ```sh
+node evidence/sections.mjs --run 3456000000 --output-dir ./burn-scenes
+node evidence/sections.mjs --run-section 131328000000
+node evidence/sections.mjs --from-section 44259419366866009028864629936
+node evidence/sections.mjs --bank burn --edition 192587769682329600000000000 --section 38
+node evidence/sections.mjs --physical --from-section 3184816
 node evidence/sections.mjs --physical --from-section 3130096
 node evidence/sections.mjs --physical --from-section 3078257 --limit 36 --output-dir ./cove-scenes
 node evidence/sections.mjs --physical --bank rotor --section 36 --format csv --limit 240
@@ -802,7 +924,7 @@ node evidence/sections.mjs --bank cinema --edition 4 --section 6 --format iframe
 node evidence/sections.mjs --audit
 ```
 
-Use `original`, `atlas`, `cinema`, `relief`, `pleat`, `line`, `prism`, `hadal`, `sidera`, `florica`, `calibre`, `argile`, `lumen`, `trame`, `strata`, `flux`, `meridian`, `shoal`, `alpine`, `timber`, `metro`, `zenith`, `loop`, `quire`, `rally`, `forma`, `spoke`, `pivot`, `medusa`, `echo`, `helix`, `veil`, `corolla`, `orrery`, `cove`, `pines`, `depot`, `stack`, `quay` or `rotor` as the bank. The [per-label breakdown](evidence/sections.json) counts occurrences by the displayed chapter name within each collection. The same layout can carry different labels.
+Use `original`, `atlas`, `cinema`, `relief`, `pleat`, `line`, `prism`, `hadal`, `sidera`, `florica`, `calibre`, `argile`, `lumen`, `trame`, `strata`, `flux`, `meridian`, `shoal`, `alpine`, `timber`, `metro`, `zenith`, `loop`, `quire`, `rally`, `forma`, `spoke`, `pivot`, `medusa`, `echo`, `helix`, `veil`, `corolla`, `orrery`, `cove`, `pines`, `depot`, `stack`, `quay`, `rotor`, `apex`, `spray`, `vector`, `bolt`, `frost` or `burn` as the bank. The [per-label breakdown](evidence/sections.json) counts occurrences by the displayed chapter name within each collection. The same layout can carry different labels.
 
 ## Pleat
 
@@ -813,7 +935,7 @@ Open [Cinder](http://127.0.0.1:4480/pleat/cinder/?ink=0&print=0&piece=0) or [Dah
 - `src/lib/pleat/collection.ts` combines 210 designs, 20 inks, 20 print patterns and 25 objects. Each of the 16 section types occurs 2,100,000 times. The individual section URLs point to those same instances and do not add to the count.
 - `silk.ts` maps a rectangular mesh to 21 surfaces and shades the cloth in WebGL 2. `renderer.ts` supplies the camera and light inputs and a simplified Canvas 2D fallback. Explore the [surface contact sheet](evidence/pleat-art.jpg).
 - `motion.ts` combines 21 forms × 20 prints × 20 deformations × 20 camera moves × 10 light positions × 10 pleat profiles × 8 rhythms. The transition controls combine 24 masks × 24 departures × 24 entrances × 10 letter motions. Use the [lab](http://127.0.0.1:4480/pleat/lab/) to scrub or share settings.
-- `Show.svelte` uses native scroll distance, controlled acceleration and braking, and a direct switch when reduced motion is enabled. `src/lib/sections.ts` maps the 40 catalogs to the same section picker and export format.
+- `Show.svelte` uses native scroll distance, controlled acceleration and braking, and a direct switch when reduced motion is enabled. `src/lib/sections.ts` maps the 46 catalogs to the same section picker and export format.
 
 ### Reproduce the checks
 

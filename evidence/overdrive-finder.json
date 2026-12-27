@@ -1,0 +1,28 @@
+{
+  "browser": "159.0.8154.113",
+  "method": "Test site and series boundaries, download all 38 chapter links for the last plan, check all 38 HTML files, open the directory, restore a URL selection, and reject zero.",
+  "views": [
+    {
+      "width": 360,
+      "height": 740,
+      "verified": 16,
+      "downloads": 38,
+      "html": 38
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "verified": 16,
+      "downloads": 38,
+      "html": 38
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "verified": 16,
+      "downloads": 38,
+      "html": 38
+    }
+  ],
+  "errors": []
+}

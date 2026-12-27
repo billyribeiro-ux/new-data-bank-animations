@@ -27,6 +27,8 @@ const hadal = await import("../src/lib/hadal/motion.ts");
 const { perWork: perDive } = await import("../src/lib/hadal/catalog.ts");
 const after = await import("../src/lib/afterlight/catalog.ts");
 const film = await import("../src/lib/afterlight/motion.ts");
+const race = await import("../src/lib/overdrive/catalog.ts"),
+  drive = await import("../src/lib/overdrive/motion.ts");
 const town = await import("../src/lib/cutaway/catalog.ts"),
   mini = await import("../src/lib/cutaway/motion.ts");
 const night = await import("../src/lib/nocturne/catalog.ts"),
@@ -38,6 +40,8 @@ const exact = (n) => (n > BigInt(Number.MAX_SAFE_INTEGER) ? String(n) : Number(n
 const { values: o } = parseArgs({
   options: {
     bank: { type: "string" },
+    "run-section": { type: "string" },
+    run: { type: "string" },
     plan: { type: "string" },
     physical: { type: "boolean" },
     "output-dir": { type: "string" },
@@ -54,8 +58,38 @@ const { values: o } = parseArgs({
 // Jump directly to a one-based position in the whole inventory. Only Originals
 // has variable chapter counts, and that collection has just 200 routes.
 const from = o["from-section"];
-if (o.physical && (o.audit || o.edition !== undefined || o.plan !== undefined))
-  throw Error("Select --physical without --audit, --edition or --plan");
+if (
+  o.physical &&
+  (o.audit || o.edition !== undefined || o.plan !== undefined || o.run !== undefined)
+)
+  throw Error("Select --physical without --audit, --edition or --plan or --run");
+const runPosition = o["run-section"];
+if (runPosition !== undefined) {
+  if (
+    o.run !== undefined ||
+    o.section !== undefined ||
+    o.physical ||
+    !/^[1-9]\d{0,11}$/.test(runPosition)
+  )
+    throw Error("Use a positive one-based --run-section without --run, --section or --physical");
+  const index = Number(runPosition) - 1;
+  o.run = String(Math.floor(index / 38) + 1);
+  o.section = String((index % 38) + 1);
+}
+if (o.run !== undefined) {
+  if (
+    o.bank !== undefined ||
+    o.edition !== undefined ||
+    from !== undefined ||
+    o.plan !== undefined ||
+    o.audit ||
+    !/^[1-9]\d{0,9}$/.test(o.run)
+  )
+    throw Error("Use an Overdrive run number alone or with --section");
+  const p = race.plan(Number(o.run));
+  o.bank = race.worlds[p.r].key;
+  o.edition = String(p.id + 1n);
+}
 if (o.plan !== undefined) {
   if (
     o.bank !== undefined ||
@@ -73,11 +107,11 @@ let skip = 0n;
 if (from !== undefined) {
   if (o.audit || o.bank !== undefined || o.edition !== undefined || o.section !== undefined)
     throw Error("Use --from-section without edition, bank, section or audit filters");
-  if (!/^[1-9]\d{0,26}$/.test(from)) throw Error("Expected a positive whole section number");
+  if (!/^[1-9]\d{0,28}$/.test(from)) throw Error("Expected a positive whole section number");
   skip = BigInt(from) - 1n;
 }
 const limit = Number(o.limit ?? (from === undefined ? 100 : 1));
-if (o.edition !== undefined && !/^[1-9]\d{0,24}$/.test(o.edition))
+if (o.edition !== undefined && !/^[1-9]\d{0,26}$/.test(o.edition))
   throw Error("Use a positive whole edition number");
 for (const value of [o.section, limit])
   if (value !== undefined && (!Number.isSafeInteger(Number(value)) || Number(value) < 1))
@@ -116,7 +150,9 @@ function row(item) {
 const folder = o["output-dir"];
 if (folder !== undefined) {
   if (o.audit || o.format !== "jsonl" || (!from && !o.physical && (!o.bank || !o.edition)))
-    throw Error("Use --output-dir with --bank and --edition, --plan, --physical or --from-section");
+    throw Error(
+      "Use --output-dir with --bank and --edition, --plan, --run, --run-section, --physical or --from-section",
+    );
   if (!folder || fs.existsSync(folder)) throw Error("Choose a new directory for the section files");
 }
 function saveEmbed(item) {
@@ -145,11 +181,12 @@ for (const [i, b] of banks.entries()) {
     editions = 0n;
   // These collections share constant labels across all configurations of a path.
   const studio = rooms.findIndex((room) => room.key === b.key);
-  const isTown = town.worlds.some((w) => w.key === b.key),
+  const isRace = race.worlds.some((w) => w.key === b.key),
+    isTown = town.worlds.some((w) => w.key === b.key),
     newRoom = night.worlds.some((w) => w.key === b.key),
     event = pb.worlds.findIndex((w) => w.key === b.key),
-    catalog = isTown ? town : newRoom ? night : event >= 0 ? pb : after,
-    engine = isTown ? mini : newRoom ? light : event >= 0 ? show : film;
+    catalog = isRace ? race : isTown ? town : newRoom ? night : event >= 0 ? pb : after,
+    engine = isRace ? drive : isTown ? mini : newRoom ? light : event >= 0 ? show : film;
   const world = catalog.worlds.findIndex((w) => w.key === b.key);
   const batch = BigInt(
     o.audit || o.physical
@@ -282,7 +319,7 @@ if (o.audit) {
   const report = {
     source: o.prerendered ? "SvelteKit prerendered pages" : "build",
     method:
-      "Group by displayed label within each collection and inspect each physical edition path. For fixed-label Pleat, Nightline, Prism, Hadal, Sidera, Florica, Motif, Afterlight, Playbill, Nocturne and Cutaway, check the first and last configuration of each path and weight by the number of query configurations. Excludes tools and indexes. Totals beyond safe integers use decimal strings.",
+      "Group by displayed label within each collection and inspect each physical edition path. For fixed-label Pleat, Nightline, Prism, Hadal, Sidera, Florica, Motif, Afterlight, Playbill, Nocturne, Cutaway and Overdrive, check the first and last configuration of each path and weight by the number of query configurations. Excludes tools and indexes. Totals beyond safe integers use decimal strings.",
     staticPages: results.reduce((a, b) => a + b.staticPages, 0),
     editions: String(results.reduce((a, b) => a + BigInt(b.editions), 0n)),
     sections: String(results.reduce((a, b) => a + BigInt(b.sections), 0n)),

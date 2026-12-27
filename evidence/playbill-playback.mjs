@@ -1,9 +1,10 @@
 import { chromium } from "playwright-core";
 import fs from "node:fs";
 import assert from "node:assert/strict";
-const town = process.argv.includes("--cutaway"),
+const race = process.argv.includes("--overdrive"),
+  town = race || process.argv.includes("--cutaway"),
   night = process.argv.includes("--nocturne"),
-  bank = town ? "cutaway" : night ? "nocturne" : "playbill";
+  bank = race ? "overdrive" : town ? "cutaway" : night ? "nocturne" : "playbill";
 const base = "http://127.0.0.1:4480/" + bank + "/";
 const browser = await chromium.launch({ channel: "chrome", headless: true });
 const errors = [];
@@ -90,11 +91,13 @@ async function play([width, height, room]) {
 }
 try {
   const views = [];
-  for (const key of town
-    ? ["cove", "pines", "depot", "stack", "quay", "rotor"]
-    : night
-      ? ["medusa", "echo", "helix", "veil", "corolla", "orrery"]
-      : ["loop", "quire", "rally", "forma", "spoke", "pivot"])
+  for (const key of race
+    ? ["apex", "spray", "vector", "bolt", "frost", "burn"]
+    : town
+      ? ["cove", "pines", "depot", "stack", "quay", "rotor"]
+      : night
+        ? ["medusa", "echo", "helix", "veil", "corolla", "orrery"]
+        : ["loop", "quire", "rally", "forma", "spoke", "pivot"])
     views.push(
       ...(await Promise.all(
         [

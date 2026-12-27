@@ -8,10 +8,11 @@ const hooks = registerHooks({
   },
 });
 const { editions, address } = await import("../src/lib/catalog.ts");
-const town = process.argv.includes("--cutaway"),
+const race = process.argv.includes("--overdrive"),
+  town = race || process.argv.includes("--cutaway"),
   night = process.argv.includes("--nocturne"),
-  bank = town ? "cutaway" : night ? "nocturne" : "playbill",
-  title = town ? "Cutaway" : night ? "Nocturne" : "Playbill",
+  bank = race ? "overdrive" : town ? "cutaway" : night ? "nocturne" : "playbill",
+  title = race ? "Overdrive" : town ? "Cutaway" : night ? "Nocturne" : "Playbill",
   root = "/" + bank + "/";
 const { worlds, edition, link, sample } = await import("../src/lib/" + bank + "/catalog.ts");
 hooks.deregister();
@@ -24,10 +25,16 @@ const expected = [
       edition(r, sample(r, d)).title + " — " + title,
     ]),
   ]),
-  ...(town ? [[root + "plans/", "Cutaway — Plan finder"]] : []),
+  ...(town ? [[root + "plans/", race ? "Overdrive — Run finder" : "Cutaway — Plan finder"]] : []),
   [
     root,
-    town ? "Cutaway — Six districts" : night ? "Nocturne — Six studies" : "Playbill — Six events",
+    race
+      ? "Overdrive — Six races"
+      : town
+        ? "Cutaway — Six districts"
+        : night
+          ? "Nocturne — Six studies"
+          : "Playbill — Six events",
   ],
   [root + "lab/", title + " — Motion lab"],
 ];

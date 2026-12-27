@@ -1,7 +1,19 @@
 {
-  "method": "Export JSONL, CSV and iframe code for each section in eighty editions. Load each individual URL in Chrome with reduced motion, then PageDown and wheel. Check the chosen section stays active, visible, with no horizontal overflow or page movement.",
+  "method": "Export JSONL, CSV and iframe code for each section in 92 editions. Load each individual URL in Chrome with reduced motion, then PageDown and wheel. Check the chosen section stays active, visible, with no horizontal overflow or page movement.",
   "browser": "159.0.8154.113",
   "cases": [
+    ["apex", 1],
+    ["apex", "192587769682329600000000000"],
+    ["spray", 1],
+    ["spray", "192587769682329600000000000"],
+    ["vector", 1],
+    ["vector", "192587769682329600000000000"],
+    ["bolt", 1],
+    ["bolt", "192587769682329600000000000"],
+    ["frost", 1],
+    ["frost", "192587769682329600000000000"],
+    ["burn", 1],
+    ["burn", "192587769682329600000000000"],
     ["cove", 1],
     ["cove", "1604898080686080000000000"],
     ["pines", 1],
@@ -88,6 +100,12 @@
       "width": 390,
       "height": 844,
       "counts": {
+        "apex": 76,
+        "spray": 76,
+        "vector": 76,
+        "bolt": 76,
+        "frost": 76,
+        "burn": 76,
         "cove": 72,
         "pines": 72,
         "depot": 72,
@@ -119,22 +137,28 @@
         "strata": 56,
         "flux": 56,
         "pleat": 16,
-        "line": 36,
         "florica": 52,
         "sidera": 48,
         "hadal": 44,
         "prism": 40,
-        "relief": 13,
+        "line": 36,
         "cinema": 12,
-        "atlas": 12,
-        "original": 47
+        "original": 47,
+        "relief": 13,
+        "atlas": 12
       },
-      "checked": 2240
+      "checked": 2696
     },
     {
       "width": 768,
       "height": 1024,
       "counts": {
+        "apex": 76,
+        "spray": 76,
+        "vector": 76,
+        "bolt": 76,
+        "frost": 76,
+        "burn": 76,
         "cove": 72,
         "pines": 72,
         "depot": 72,
@@ -166,22 +190,28 @@
         "strata": 56,
         "flux": 56,
         "pleat": 16,
-        "line": 36,
         "florica": 52,
         "sidera": 48,
         "hadal": 44,
         "prism": 40,
-        "relief": 13,
+        "line": 36,
         "cinema": 12,
-        "atlas": 12,
-        "original": 47
+        "original": 47,
+        "relief": 13,
+        "atlas": 12
       },
-      "checked": 2240
+      "checked": 2696
     },
     {
       "width": 1440,
       "height": 900,
       "counts": {
+        "apex": 76,
+        "spray": 76,
+        "vector": 76,
+        "bolt": 76,
+        "frost": 76,
+        "burn": 76,
         "cove": 72,
         "pines": 72,
         "depot": 72,
@@ -213,17 +243,17 @@
         "strata": 56,
         "flux": 56,
         "pleat": 16,
-        "line": 36,
         "florica": 52,
         "sidera": 48,
         "hadal": 44,
         "prism": 40,
-        "relief": 13,
+        "line": 36,
         "cinema": 12,
-        "atlas": 12,
-        "original": 47
+        "original": 47,
+        "relief": 13,
+        "atlas": 12
       },
-      "checked": 2240
+      "checked": 2696
     }
   ],
   "errors": []

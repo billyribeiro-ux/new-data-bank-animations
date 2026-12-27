@@ -1,0 +1,48 @@
+{
+  "method": "Check every URL in the gallery CSVs against its catalog entry. Build one live HTML file per section, then decompress each ZIP and compare all files with their inputs. Chrome navigation is tested separately.",
+  "total": 54720,
+  "results": [
+    {
+      "key": "apex",
+      "sites": 240,
+      "files": 9120,
+      "filename": "evidence/overdrive-apex.zip",
+      "sha256": "42fdfbe3c7e4edeb725741be3d705a64c07c835456a7ec602291dd452e5ca9d2"
+    },
+    {
+      "key": "spray",
+      "sites": 240,
+      "files": 9120,
+      "filename": "evidence/overdrive-spray.zip",
+      "sha256": "55762022e7d11e9c101407ff5fd9c73383f3820e4eede58339d7638a5d44df6a"
+    },
+    {
+      "key": "vector",
+      "sites": 240,
+      "files": 9120,
+      "filename": "evidence/overdrive-vector.zip",
+      "sha256": "67d4c60784aa6fe71b7c02b31ca56e3ba3f8a1013cbe0e06a6dd13cf66ff5af5"
+    },
+    {
+      "key": "bolt",
+      "sites": 240,
+      "files": 9120,
+      "filename": "evidence/overdrive-bolt.zip",
+      "sha256": "e533a232fc68f8d0544168a33b9ffcc7bf0c43158d18b5adbd17917615be5028"
+    },
+    {
+      "key": "frost",
+      "sites": 240,
+      "files": 9120,
+      "filename": "evidence/overdrive-frost.zip",
+      "sha256": "03d7e59c2c326ff16abff2fcb18ec17cccc321b0126542877333bb76f502d315"
+    },
+    {
+      "key": "burn",
+      "sites": 240,
+      "files": 9120,
+      "filename": "evidence/overdrive-burn.zip",
+      "sha256": "9942aadd400cb251fc669c6161c2d2f23beaad4e41f5f14d8253a687095903aa"
+    }
+  ]
+}

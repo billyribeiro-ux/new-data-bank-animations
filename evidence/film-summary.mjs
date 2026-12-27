@@ -1,3 +1,4 @@
+import { unzipSync } from "fflate";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import { registerHooks } from "node:module";
@@ -12,7 +13,8 @@ export async function verify({ collection, previous, baseline, labelsExpected, i
   const { worlds, pages, perWork } = await import("../src/lib/" + collection + "/catalog.ts");
   const { source, sectionFor, banks: allBanks } = await import("../src/lib/sections.ts");
   hooks.deregister();
-  const isTown = collection === "cutaway";
+  const race = collection === "overdrive",
+    isTown = collection === "cutaway" || race;
   const read = (n) => JSON.parse(fs.readFileSync("evidence/" + n + ".json", "utf8"));
   const prev = read(previous + "-summary"),
     report = read("sections"),
@@ -238,9 +240,9 @@ export async function verify({ collection, previous, baseline, labelsExpected, i
     const controls = read(collection + "-controls"),
       embeds = read(collection + "-embeds");
     assert.equal(controls.result.length, 6);
-    assert.equal(controls.frames, isTown ? 2802 : 2670);
+    assert.equal(controls.frames, race ? 2934 : isTown ? 2802 : 2670);
     for (const group of controls.result) {
-      assert.equal(group.checks.length, isTown ? 21 : 19);
+      assert.equal(group.checks.length, race ? 23 : isTown ? 21 : 19);
       for (const a of group.checks) assert.equal(a.images, a.settings);
     }
     assert.deepEqual(embeds.errors, []);
@@ -259,24 +261,57 @@ export async function verify({ collection, previous, baseline, labelsExpected, i
       collections: pathSections,
     };
     assert.equal(checks.physicalSectionIndex.added, gallery.checked);
-    assert.equal(checks.physicalSectionIndex.total, isTown ? 3130096 : 3078256);
+    assert.equal(checks.physicalSectionIndex.total, race ? 3184816 : isTown ? 3130096 : 3078256);
     checks.controlFrames = controls.frames;
     checks.htmlEmbeds = embeds.results.reduce((n, v) => n + v.checked, 0);
   }
   if (isTown) {
     const physical = read("sections-physical");
     assert.equal(physical.sha256, digest("evidence/sections-physical.zip"));
+    if (!current) {
+      physical.physicalSectionIndex = physical.physicalSectionIndex.slice(0, banks.length);
+      physical.sections = physical.physicalSectionIndex.reduce((n, s) => n + s.sections, 0);
+      let csv = 0;
+      unzipSync(fs.readFileSync("evidence/sections-physical.zip"), {
+        filter: ({ name }) => {
+          if (banks.some((b) => name.startsWith(b.key + "/")) && name.endsWith(".csv")) csv++;
+          return false;
+        },
+      });
+      physical.csvFiles = csv;
+    }
     assert.deepEqual(physical.physicalSectionIndex, pathSections);
     assert.equal(physical.sections, checks.physicalSectionIndex.total);
-    assert.equal(physical.boundaries, 2 * banks.length);
+    assert.equal(physical.boundaries, 2 * allBanks.length);
     checks.physicalCSVFiles = physical.csvFiles;
-    const plans = read("cutaway-plans"),
-      finder = read("cutaway-finder"),
-      archives = read("cutaway-archives");
-    assert.equal(plans.count, 28800000);
+    const plans = read(collection + "-plans"),
+      finder = read(collection + "-finder"),
+      archives = read(collection + "-archives");
+    assert.equal(plans.count, race ? 3456000000 : 28800000);
+    if (race) {
+      assert.equal(plans.urlChecks, 28972800);
+      assert.equal(plans.count, prev.checks.numberedPlans * 120);
+      assert.equal(plans.sections, 131328000000);
+      checks.runUrlChecks = plans.urlChecks;
+      assert.deepEqual(
+        indexed.archives.map((x) => x.key),
+        worlds.map((w) => w.key),
+      );
+      for (const a of indexed.archives) {
+        assert.equal(a.files, size);
+        assert.equal(a.rows, 240 * 120 * size);
+        assert.equal(digest(a.filename), a.sha256);
+      }
+      checks.variantCSVFiles = indexed.archives.reduce((n, a) => n + a.files, 0);
+      assert.equal(physical.csvFiles, 1361);
+      const exported = read("overdrive-run-sections");
+      assert.equal(exported.last, plans.sections);
+      assert.equal(exported.boundaries, 12);
+      checks.testedRunPositions = exported.checked;
+    }
     assert.equal(plans.sections, plans.count * size);
     assert.deepEqual(
-      plans.districts.map((x) => x.key),
+      (plans.series ?? plans.districts).map((x) => x.key),
       worlds.map((w) => w.key),
     );
     assert.equal(archives.total, gallery.checked);
@@ -286,12 +321,13 @@ export async function verify({ collection, previous, baseline, labelsExpected, i
     );
     for (const a of archives.results) {
       assert.equal(a.sha256, digest(a.filename));
-      assert.equal(a.files, 8640);
+      assert.equal(a.files, 240 * size);
     }
     assert.deepEqual(finder.errors, []);
     assert.equal(finder.views.length, 3);
     for (const v of finder.views) {
       assert.equal(v.downloads, size);
+      if (race) assert.equal(v.html, size);
       assert(v.verified > 0);
     }
     checks.numberedPlans = plans.count;

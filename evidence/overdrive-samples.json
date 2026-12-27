@@ -1,0 +1,56 @@
+{
+  "browser": "159.0.8154.113",
+  "method": "For each gallery study, keep its default controls except for all 12 course and 10 trail combinations. Round-trip the query and render two opening frames at times 0.46 and 2.12 with the studio renderer on a 160 × 100 software canvas. Check for stationary pairs. Count distinct SHA-256 values of the concatenated RGBA frames. Each studio digest hashes its ordered lowercase hex hashes in work and move order. Different pixels do not measure perceived similarity.",
+  "distinctPairs": 172800,
+  "results": [
+    {
+      "studio": "Apex",
+      "studies": 240,
+      "compared": 28800,
+      "different": 28800,
+      "stationary": 0,
+      "digest": "61c475f3207085b61e95aa0f95b58d707c84af077dd9046fd489ff0186c89178"
+    },
+    {
+      "studio": "Spray",
+      "studies": 240,
+      "compared": 28800,
+      "different": 28800,
+      "stationary": 0,
+      "digest": "3098ba787a0bc4c85daedfe545c21206172291b0778da99e2f5bc6169f9e91fb"
+    },
+    {
+      "studio": "Vector",
+      "studies": 240,
+      "compared": 28800,
+      "different": 28800,
+      "stationary": 0,
+      "digest": "cdfaee9089543c8c438247cc2bb307533f3086a18503c7bcdded43f468936af9"
+    },
+    {
+      "studio": "Bolt",
+      "studies": 240,
+      "compared": 28800,
+      "different": 28800,
+      "stationary": 0,
+      "digest": "2a27fc756a42e6c04dbe2dc79930516caed4e92b8624b1f010300ad706d2bc28"
+    },
+    {
+      "studio": "Frost",
+      "studies": 240,
+      "compared": 28800,
+      "different": 28800,
+      "stationary": 0,
+      "digest": "7b72be98ffff70411947361e6713dd929132b8ebabc46f4c9584f08f6c960156"
+    },
+    {
+      "studio": "Burn",
+      "studies": 240,
+      "compared": 28800,
+      "different": 28800,
+      "stationary": 0,
+      "digest": "f9bef847009c4b8a3acded61708f42fa181a45bfa07e45795e77ec3f17aa27bd"
+    }
+  ],
+  "errors": []
+}

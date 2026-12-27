@@ -1,6 +1,6 @@
 {
   "method": "One-based inclusive ranges in collection, edition and section order. Verify direct CLI access at each boundary and across 2^53 and stream all variable-length originals.",
-  "total": "349407879294860228864629936",
+  "total": "44259419366866009028864629936",
   "ranges": [
     {
       "bank": "pleat",
@@ -321,6 +321,54 @@
       "count": "57776330904698880000000000",
       "firstURL": "http://127.0.0.1:4480/cutaway/rotor/cape-end/?tint=0&rise=0&paper=0&grain=0&detail=0&sun=0&flow=0&start=0&lens=0&wall=0&align=0&shade=0&camera=0&fabric=0&street=0&weather=0&score=0&section=1",
       "lastURL": "http://127.0.0.1:4480/cutaway/rotor/port-vale/?tint=19&rise=19&paper=19&grain=19&detail=31&sun=53&flow=107&start=17&lens=11&wall=9&align=11&shade=9&camera=11&fabric=9&street=11&weather=9&score=59&section=36"
+    },
+    {
+      "bank": "apex",
+      "first": "349407879294860228864629937",
+      "last": "7667743127223385028864629936",
+      "count": "7318335247928524800000000000",
+      "firstURL": "http://127.0.0.1:4480/overdrive/apex/zero-rush/?ink=0&width=0&surface=0&grain=0&detail=0&beacon=0&velocity=0&start=0&lens=0&stripe=0&bank=0&shade=0&camera=0&finish=0&gate=0&weather=0&course=0&trail=0&score=0&section=1",
+      "lastURL": "http://127.0.0.1:4480/overdrive/apex/hyper-drive/?ink=19&width=19&surface=19&grain=19&detail=31&beacon=53&velocity=107&start=17&lens=11&stripe=9&bank=11&shade=9&camera=11&finish=9&gate=11&weather=9&course=11&trail=9&score=59&section=38"
+    },
+    {
+      "bank": "spray",
+      "first": "7667743127223385028864629937",
+      "last": "14986078375151909828864629936",
+      "count": "7318335247928524800000000000",
+      "firstURL": "http://127.0.0.1:4480/overdrive/spray/ultra-line/?ink=0&width=0&surface=0&grain=0&detail=0&beacon=0&velocity=0&start=0&lens=0&stripe=0&bank=0&shade=0&camera=0&finish=0&gate=0&weather=0&course=0&trail=0&score=0&section=1",
+      "lastURL": "http://127.0.0.1:4480/overdrive/spray/sonic-arc/?ink=19&width=19&surface=19&grain=19&detail=31&beacon=53&velocity=107&start=17&lens=11&stripe=9&bank=11&shade=9&camera=11&finish=9&gate=11&weather=9&course=11&trail=9&score=59&section=38"
+    },
+    {
+      "bank": "vector",
+      "first": "14986078375151909828864629937",
+      "last": "22304413623080434628864629936",
+      "count": "7318335247928524800000000000",
+      "firstURL": "http://127.0.0.1:4480/overdrive/vector/blue-run/?ink=0&width=0&surface=0&grain=0&detail=0&beacon=0&velocity=0&start=0&lens=0&stripe=0&bank=0&shade=0&camera=0&finish=0&gate=0&weather=0&course=0&trail=0&score=0&section=1",
+      "lastURL": "http://127.0.0.1:4480/overdrive/vector/high-peak/?ink=19&width=19&surface=19&grain=19&detail=31&beacon=53&velocity=107&start=17&lens=11&stripe=9&bank=11&shade=9&camera=11&finish=9&gate=11&weather=9&course=11&trail=9&score=59&section=38"
+    },
+    {
+      "bank": "bolt",
+      "first": "22304413623080434628864629937",
+      "last": "29622748871008959428864629936",
+      "count": "7318335247928524800000000000",
+      "firstURL": "http://127.0.0.1:4480/overdrive/bolt/wild-drive/?ink=0&width=0&surface=0&grain=0&detail=0&beacon=0&velocity=0&start=0&lens=0&stripe=0&bank=0&shade=0&camera=0&finish=0&gate=0&weather=0&course=0&trail=0&score=0&section=1",
+      "lastURL": "http://127.0.0.1:4480/overdrive/bolt/final-loop/?ink=19&width=19&surface=19&grain=19&detail=31&beacon=53&velocity=107&start=17&lens=11&stripe=9&bank=11&shade=9&camera=11&finish=9&gate=11&weather=9&course=11&trail=9&score=59&section=38"
+    },
+    {
+      "bank": "frost",
+      "first": "29622748871008959428864629937",
+      "last": "36941084118937484228864629936",
+      "count": "7318335247928524800000000000",
+      "firstURL": "http://127.0.0.1:4480/overdrive/frost/neon-arc/?ink=0&width=0&surface=0&grain=0&detail=0&beacon=0&velocity=0&start=0&lens=0&stripe=0&bank=0&shade=0&camera=0&finish=0&gate=0&weather=0&course=0&trail=0&score=0&section=1",
+      "lastURL": "http://127.0.0.1:4480/overdrive/frost/gold-shift/?ink=19&width=19&surface=19&grain=19&detail=31&beacon=53&velocity=107&start=17&lens=11&stripe=9&bank=11&shade=9&camera=11&finish=9&gate=11&weather=9&course=11&trail=9&score=59&section=38"
+    },
+    {
+      "bank": "burn",
+      "first": "36941084118937484228864629937",
+      "last": "44259419366866009028864629936",
+      "count": "7318335247928524800000000000",
+      "firstURL": "http://127.0.0.1:4480/overdrive/burn/red-peak/?ink=0&width=0&surface=0&grain=0&detail=0&beacon=0&velocity=0&start=0&lens=0&stripe=0&bank=0&shade=0&camera=0&finish=0&gate=0&weather=0&course=0&trail=0&score=0&section=1",
+      "lastURL": "http://127.0.0.1:4480/overdrive/burn/zero-pulse/?ink=19&width=19&surface=19&grain=19&detail=31&beacon=53&velocity=107&start=17&lens=11&stripe=9&bank=11&shade=9&camera=11&finish=9&gate=11&weather=9&course=11&trail=9&score=59&section=38"
     }
   ]
 }
