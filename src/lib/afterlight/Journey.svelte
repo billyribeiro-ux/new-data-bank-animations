@@ -112,7 +112,7 @@
     "Sign the postcard.",
     "Take a moment with the landscape.",
     "Choose the instant to print.",
-    "Save a 2400 × 1600 still.",
+    "Print the still from chapter 24 at 2400 × 1600.",
     "Save all 30 section links and motion settings.",
     "Change the camera and transition in the lab.",
     "Keep these settings at the next location.",
@@ -180,12 +180,14 @@
       inert={active !== i}
       data-scene={i}
       style:clip-path={tr.mask}
-      class:reverse={i % 5 === 2 || i % 5 === 4}
-      class:center={i % 5 === 1 || i === 29}
-      class:display={i === 0 || i === 29}
+      class={{
+        reverse: i % 5 === 2 || i % 5 === 4,
+        center: i % 5 === 1 || i === 29,
+        display: i === 0 || i === 29,
+      }}
     >
       <div class="vista" style:transform={tr.art}>
-        <View frame={i === 24 ? frame(23) : frame(i)} />
+        <View frame={frame(i)} />
       </div>
       <div class="veil" style:background={tr.veil} style:opacity={tr.strength}></div>
       <div class="info" style:opacity={tr.alpha}>

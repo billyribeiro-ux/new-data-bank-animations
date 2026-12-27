@@ -1,7 +1,7 @@
 <script lang="ts">
   import "#lib/base.css";
   import { page } from "$app/state";
-  import { browser } from "$app/environment";
+  import { browser } from "$app/env";
   import { read, edition } from "#lib/afterlight/catalog";
   import { selected } from "#lib/isolated";
   import Journey from "#lib/afterlight/Journey.svelte";
