@@ -1,0 +1,403 @@
+{
+  "baseline": "dbd3ca008a1d7b95bb6b3ccb4657c2abbbf24d16",
+  "method": "Add the Nocturne address audit to the Playbill totals. Check every physical edition path is unique and nonempty. Compare configurable pages with prerendered HTML. Count distinct hashes of new pages and covers. Count settings independently of physical files. Samples test browser rendering and interaction. Totals use exact decimal strings.",
+  "physicalPages": 231370,
+  "counts": [
+    {
+      "collection": "Pleat",
+      "pages": 210
+    },
+    {
+      "collection": "Relief",
+      "pages": 180000
+    },
+    {
+      "collection": "Kinoscope",
+      "pages": 40000
+    },
+    {
+      "collection": "Atlas",
+      "pages": 4000
+    },
+    {
+      "collection": "Originals",
+      "pages": 200
+    },
+    {
+      "collection": "Nightline",
+      "pages": 240
+    },
+    {
+      "collection": "Prism",
+      "pages": 240
+    },
+    {
+      "collection": "Hadal",
+      "pages": 240
+    },
+    {
+      "collection": "Sidera",
+      "pages": 240
+    },
+    {
+      "collection": "Florica",
+      "pages": 240
+    },
+    {
+      "collection": "Calibre",
+      "pages": 240
+    },
+    {
+      "collection": "Argile",
+      "pages": 240
+    },
+    {
+      "collection": "Lumen",
+      "pages": 240
+    },
+    {
+      "collection": "Trame",
+      "pages": 240
+    },
+    {
+      "collection": "Strata",
+      "pages": 240
+    },
+    {
+      "collection": "Flux",
+      "pages": 240
+    },
+    {
+      "collection": "Meridian",
+      "pages": 240
+    },
+    {
+      "collection": "Shoal",
+      "pages": 240
+    },
+    {
+      "collection": "Alpine",
+      "pages": 240
+    },
+    {
+      "collection": "Timber",
+      "pages": 240
+    },
+    {
+      "collection": "Metro",
+      "pages": 240
+    },
+    {
+      "collection": "Zenith",
+      "pages": 240
+    },
+    {
+      "collection": "Loop",
+      "pages": 240
+    },
+    {
+      "collection": "Quire",
+      "pages": 240
+    },
+    {
+      "collection": "Rally",
+      "pages": 240
+    },
+    {
+      "collection": "Forma",
+      "pages": 240
+    },
+    {
+      "collection": "Spoke",
+      "pages": 240
+    },
+    {
+      "collection": "Pivot",
+      "pages": 240
+    },
+    {
+      "collection": "Medusa",
+      "pages": 240
+    },
+    {
+      "collection": "Echo",
+      "pages": 240
+    },
+    {
+      "collection": "Helix",
+      "pages": 240
+    },
+    {
+      "collection": "Veil",
+      "pages": 240
+    },
+    {
+      "collection": "Corolla",
+      "pages": 240
+    },
+    {
+      "collection": "Orrery",
+      "pages": 240
+    }
+  ],
+  "totals": {
+    "editions": {
+      "previous": "674326968461639444200",
+      "added": "80244904034304000000000",
+      "total": "80919231002765639444200",
+      "multiple": 120
+    },
+    "sections": {
+      "previous": "21567129500612864629936",
+      "added": "2728326737166336000000000",
+      "total": "2749893866666948864629936",
+      "multiple": 127.5039
+    },
+    "motionSettings": {
+      "previous": "64735388972315983211056",
+      "added": "7703510787293184000000000",
+      "total": "7768246176265499983211056",
+      "multiple": 120
+    },
+    "transitionSettings": {
+      "previous": "43156925981545110440",
+      "added": "5135673858195456000000",
+      "total": "5178830784177001110440",
+      "multiple": 120
+    }
+  },
+  "checks": {
+    "indexedSectionAddresses": 5875200,
+    "labelsAcrossCollections": 2287,
+    "distinctStudyHTML": 1440,
+    "distinctCoverFiles": 1440,
+    "pageTitleChecks": 1648,
+    "gallerySectionURLs": 48960,
+    "sectionFiles": 204,
+    "distinctOpeningFramePairs": 172800,
+    "normalSpeedSteps": 396,
+    "medianStepMs": [1782, 1782, 1782, 1782, 1781, 1781],
+    "coverPlayback": 4320,
+    "workflowSectionVisits": 12240,
+    "downloads": 288,
+    "isolationVisits": 5424,
+    "transitionSamples": 120,
+    "nonIdenticalReturns": 57,
+    "maxReturnRatio": 0.008896126832115594,
+    "maxLabReturnRatio": 0.0017065006912738562,
+    "physicalSectionIndex": {
+      "method": "One edition per physical page. Enumerate chapter URLs in page and section order with all query controls set to zero. Verify unique paths across the collection and unique URLs within each page. Each digest covers relative URLs with an LF after each.",
+      "previous": 3029296,
+      "added": 48960,
+      "total": 3078256,
+      "collections": [
+        {
+          "bank": "pleat",
+          "pages": 210,
+          "sections": 3360,
+          "urlDigest": "fcae55618033f7cbd34087a8a2a78743e9d3ab129383fc45cddb275d6a70b57c"
+        },
+        {
+          "bank": "relief",
+          "pages": 180000,
+          "sections": 2340000,
+          "urlDigest": "1e5d306a6e07b16f71b35cf2c4a1f5e1c18369778b965818c420a0806278b2d7"
+        },
+        {
+          "bank": "cinema",
+          "pages": 40000,
+          "sections": 480000,
+          "urlDigest": "bdcaec018901a4f53e4ea843048d278967d8d3af8c5f4138b7d9fdc8aa0e9fde"
+        },
+        {
+          "bank": "atlas",
+          "pages": 4000,
+          "sections": 48000,
+          "urlDigest": "94ce250d0f954af685f9d3fbab1ad7a83a1761e05e3ffab1556069c242314216"
+        },
+        {
+          "bank": "original",
+          "pages": 200,
+          "sections": 1936,
+          "urlDigest": "709c567df2a7705d3ed6a532f0cf3b085f8ad7a702da5cd17952adc5b49f35f2"
+        },
+        {
+          "bank": "line",
+          "pages": 240,
+          "sections": 4320,
+          "urlDigest": "836fa98f85e290a2094c7970fb16f7697b1c70bc489d135b7b3c95632fb94e19"
+        },
+        {
+          "bank": "prism",
+          "pages": 240,
+          "sections": 4800,
+          "urlDigest": "d9fbe79ce10a54bae5a121ad8c658dd478f6d8fc85bfdf60db9cf4f67d70bd5b"
+        },
+        {
+          "bank": "hadal",
+          "pages": 240,
+          "sections": 5280,
+          "urlDigest": "e3d1ec4539370d457bc1da57c085e6d9b57c0f07e786c4c602187b0a2eb5e46e"
+        },
+        {
+          "bank": "sidera",
+          "pages": 240,
+          "sections": 5760,
+          "urlDigest": "6e89b25786d827da9b21942a6e9467dcc87c71b8b0a21b624c24f1d81c4ad0ca"
+        },
+        {
+          "bank": "florica",
+          "pages": 240,
+          "sections": 6240,
+          "urlDigest": "122b11919d5d58a538e0371e17fa9c0b9da1ff35150c69eff3ee67637464de68"
+        },
+        {
+          "bank": "calibre",
+          "pages": 240,
+          "sections": 6720,
+          "urlDigest": "8a3272253d958f274a234fc7f5f87c5d57e9688abe39286c73503f752dbad83c"
+        },
+        {
+          "bank": "argile",
+          "pages": 240,
+          "sections": 6720,
+          "urlDigest": "d8f226252b0e984e830a78e33e386356371c477d54952efac0cfb0c61d43b8cd"
+        },
+        {
+          "bank": "lumen",
+          "pages": 240,
+          "sections": 6720,
+          "urlDigest": "a83f4d7daeb959e5ee98929c2dea192e68f94990302dbcd821b3dd29af81b193"
+        },
+        {
+          "bank": "trame",
+          "pages": 240,
+          "sections": 6720,
+          "urlDigest": "1ae38a45c980a7e8f53de68606cf8d0de617282174cc82aebb5be1a2547b477a"
+        },
+        {
+          "bank": "strata",
+          "pages": 240,
+          "sections": 6720,
+          "urlDigest": "0e4ec7874475078ab264b75e8b3aed0aefaf7994994f18f2de748fdf8c710237"
+        },
+        {
+          "bank": "flux",
+          "pages": 240,
+          "sections": 6720,
+          "urlDigest": "02db1a330376f6ceaf0b87818a8a9c30937ca3d3f836ba6fdc7e0227b06f349a"
+        },
+        {
+          "bank": "meridian",
+          "pages": 240,
+          "sections": 7200,
+          "urlDigest": "a0711f745dad0be527784ed0eade2564e5ac9e9371bc2310c917d78e44b7ce77"
+        },
+        {
+          "bank": "shoal",
+          "pages": 240,
+          "sections": 7200,
+          "urlDigest": "2ca830170fb74bcb24ec5aa6a657423e50fc6021ba92796d29cbc00070b121a5"
+        },
+        {
+          "bank": "alpine",
+          "pages": 240,
+          "sections": 7200,
+          "urlDigest": "78b3dd093edd4ceaeb6787045f9b29e1c70b0468fe1bb7fbf0a32edc3c4dcf61"
+        },
+        {
+          "bank": "timber",
+          "pages": 240,
+          "sections": 7200,
+          "urlDigest": "86c88c2a7c0bc53cd240d28d61f14b4da5ab9fc068514fabc8c3f9d801e709e2"
+        },
+        {
+          "bank": "metro",
+          "pages": 240,
+          "sections": 7200,
+          "urlDigest": "7c95cce983df3cb66c95ddd86784164738df4947c410f738fd8246d6a22a6b04"
+        },
+        {
+          "bank": "zenith",
+          "pages": 240,
+          "sections": 7200,
+          "urlDigest": "4329cbb8b98d7d2eaaaefbfb8bb746e9f36f52a7f8aa4a54c1574c6ebce81b40"
+        },
+        {
+          "bank": "loop",
+          "pages": 240,
+          "sections": 7680,
+          "urlDigest": "d4511ae0a377aa800d084f50fdfba6f46c6d1df863389921712ee09cddb2808f"
+        },
+        {
+          "bank": "quire",
+          "pages": 240,
+          "sections": 7680,
+          "urlDigest": "f1d6b5a801e9f9fb34d90239878497912f746508e084c2eb3602f7c425805b52"
+        },
+        {
+          "bank": "rally",
+          "pages": 240,
+          "sections": 7680,
+          "urlDigest": "40c9a1e82dbe86eea228e16ca521209c9a7e43f33cb8619df885fba6add76054"
+        },
+        {
+          "bank": "forma",
+          "pages": 240,
+          "sections": 7680,
+          "urlDigest": "8c14151f97a517ad14dbb2343be305896f6681ef8f9c131d31b551061c4697f2"
+        },
+        {
+          "bank": "spoke",
+          "pages": 240,
+          "sections": 7680,
+          "urlDigest": "a1735f9f8a9076166a041d278fffa1a3f553bb0b2baff714eaf126297fd9274b"
+        },
+        {
+          "bank": "pivot",
+          "pages": 240,
+          "sections": 7680,
+          "urlDigest": "95229320f5814fb42638cc03c11b8fe73c339fd0a8f5e66d7823a5824ccf198b"
+        },
+        {
+          "bank": "medusa",
+          "pages": 240,
+          "sections": 8160,
+          "urlDigest": "17fdeff8531af7e48d0940109c97091211abb0eab85a86e60077145aa8938c1b"
+        },
+        {
+          "bank": "echo",
+          "pages": 240,
+          "sections": 8160,
+          "urlDigest": "41e45c6f2f590219d9ace990e85e77055260cdb04f9b867666c552f232d1f6b3"
+        },
+        {
+          "bank": "helix",
+          "pages": 240,
+          "sections": 8160,
+          "urlDigest": "06ed44797c1336693f9d263ef52758657979e259dc48ab7ee3a4481faf8e57f1"
+        },
+        {
+          "bank": "veil",
+          "pages": 240,
+          "sections": 8160,
+          "urlDigest": "5391bbb1b645162f444e64ba1cdc7ab758c425af50d35e6a44167c49df56c03b"
+        },
+        {
+          "bank": "corolla",
+          "pages": 240,
+          "sections": 8160,
+          "urlDigest": "cdca31536e8dad3f7961b635245e73977cb2ab56a8f128d9f72b8ae7ad191bce"
+        },
+        {
+          "bank": "orrery",
+          "pages": 240,
+          "sections": 8160,
+          "urlDigest": "c02e39ee42bc95e1e2db0ae8d7656ef7bc8852a2f50c5c5e05befa7f4273cff7"
+        }
+      ]
+    },
+    "controlFrames": 2670,
+    "htmlEmbeds": 204
+  }
+}

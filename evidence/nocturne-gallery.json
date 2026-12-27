@@ -1,0 +1,824 @@
+{
+  "method": "Read all gallery section CSVs. Follow each link via internal navigation in Chrome at 960 × 600 with reduced motion. Require the expected URL, edition ID, active section, label, one isolated panel, no player navigation or scroll offset and an opaque canvas sample.",
+  "browser": "159.0.8154.113",
+  "checked": 48960,
+  "results": [
+    {
+      "file": "corolla/01-prelude.csv",
+      "count": 240
+    },
+    {
+      "file": "corolla/02-study.csv",
+      "count": 240
+    },
+    {
+      "file": "corolla/03-structure.csv",
+      "count": 240
+    },
+    {
+      "file": "corolla/04-whorl.csv",
+      "count": 240
+    },
+    {
+      "file": "corolla/05-petals.csv",
+      "count": 240
+    },
+    {
+      "file": "corolla/06-bloom.csv",
+      "count": 240
+    },
+    {
+      "file": "corolla/07-palette.csv",
+      "count": 240
+    },
+    {
+      "file": "corolla/08-incline.csv",
+      "count": 240
+    },
+    {
+      "file": "corolla/09-backdrop.csv",
+      "count": 240
+    },
+    {
+      "file": "corolla/10-dust.csv",
+      "count": 240
+    },
+    {
+      "file": "corolla/11-density.csv",
+      "count": 240
+    },
+    {
+      "file": "corolla/12-key-light.csv",
+      "count": 240
+    },
+    {
+      "file": "corolla/13-oscillation.csv",
+      "count": 240
+    },
+    {
+      "file": "corolla/14-origin.csv",
+      "count": 240
+    },
+    {
+      "file": "corolla/15-lens.csv",
+      "count": 240
+    },
+    {
+      "file": "corolla/16-surface.csv",
+      "count": 240
+    },
+    {
+      "file": "corolla/17-distortion.csv",
+      "count": 240
+    },
+    {
+      "file": "corolla/18-shutter.csv",
+      "count": 240
+    },
+    {
+      "file": "corolla/19-trajectory.csv",
+      "count": 240
+    },
+    {
+      "file": "corolla/20-constellation.csv",
+      "count": 240
+    },
+    {
+      "file": "corolla/21-tempo.csv",
+      "count": 240
+    },
+    {
+      "file": "corolla/22-scale.csv",
+      "count": 240
+    },
+    {
+      "file": "corolla/23-viewpoint.csv",
+      "count": 240
+    },
+    {
+      "file": "corolla/24-exposure.csv",
+      "count": 240
+    },
+    {
+      "file": "corolla/25-cue-one.csv",
+      "count": 240
+    },
+    {
+      "file": "corolla/26-cue-two.csv",
+      "count": 240
+    },
+    {
+      "file": "corolla/27-cue-three.csv",
+      "count": 240
+    },
+    {
+      "file": "corolla/28-contact-sheet.csv",
+      "count": 240
+    },
+    {
+      "file": "corolla/29-notes.csv",
+      "count": 240
+    },
+    {
+      "file": "corolla/30-shot-list.csv",
+      "count": 240
+    },
+    {
+      "file": "corolla/31-motion-lab.csv",
+      "count": 240
+    },
+    {
+      "file": "corolla/32-next-study.csv",
+      "count": 240
+    },
+    {
+      "file": "corolla/33-next-room.csv",
+      "count": 240
+    },
+    {
+      "file": "corolla/34-credits.csv",
+      "count": 240
+    },
+    {
+      "file": "echo/01-prelude.csv",
+      "count": 240
+    },
+    {
+      "file": "echo/02-study.csv",
+      "count": 240
+    },
+    {
+      "file": "echo/03-structure.csv",
+      "count": 240
+    },
+    {
+      "file": "echo/04-carrier.csv",
+      "count": 240
+    },
+    {
+      "file": "echo/05-amplitude.csv",
+      "count": 240
+    },
+    {
+      "file": "echo/06-afterimage.csv",
+      "count": 240
+    },
+    {
+      "file": "echo/07-palette.csv",
+      "count": 240
+    },
+    {
+      "file": "echo/08-incline.csv",
+      "count": 240
+    },
+    {
+      "file": "echo/09-backdrop.csv",
+      "count": 240
+    },
+    {
+      "file": "echo/10-dust.csv",
+      "count": 240
+    },
+    {
+      "file": "echo/11-density.csv",
+      "count": 240
+    },
+    {
+      "file": "echo/12-key-light.csv",
+      "count": 240
+    },
+    {
+      "file": "echo/13-oscillation.csv",
+      "count": 240
+    },
+    {
+      "file": "echo/14-origin.csv",
+      "count": 240
+    },
+    {
+      "file": "echo/15-lens.csv",
+      "count": 240
+    },
+    {
+      "file": "echo/16-surface.csv",
+      "count": 240
+    },
+    {
+      "file": "echo/17-distortion.csv",
+      "count": 240
+    },
+    {
+      "file": "echo/18-shutter.csv",
+      "count": 240
+    },
+    {
+      "file": "echo/19-trajectory.csv",
+      "count": 240
+    },
+    {
+      "file": "echo/20-constellation.csv",
+      "count": 240
+    },
+    {
+      "file": "echo/21-tempo.csv",
+      "count": 240
+    },
+    {
+      "file": "echo/22-scale.csv",
+      "count": 240
+    },
+    {
+      "file": "echo/23-viewpoint.csv",
+      "count": 240
+    },
+    {
+      "file": "echo/24-exposure.csv",
+      "count": 240
+    },
+    {
+      "file": "echo/25-cue-one.csv",
+      "count": 240
+    },
+    {
+      "file": "echo/26-cue-two.csv",
+      "count": 240
+    },
+    {
+      "file": "echo/27-cue-three.csv",
+      "count": 240
+    },
+    {
+      "file": "echo/28-contact-sheet.csv",
+      "count": 240
+    },
+    {
+      "file": "echo/29-notes.csv",
+      "count": 240
+    },
+    {
+      "file": "echo/30-shot-list.csv",
+      "count": 240
+    },
+    {
+      "file": "echo/31-motion-lab.csv",
+      "count": 240
+    },
+    {
+      "file": "echo/32-next-study.csv",
+      "count": 240
+    },
+    {
+      "file": "echo/33-next-room.csv",
+      "count": 240
+    },
+    {
+      "file": "echo/34-credits.csv",
+      "count": 240
+    },
+    {
+      "file": "helix/01-prelude.csv",
+      "count": 240
+    },
+    {
+      "file": "helix/02-study.csv",
+      "count": 240
+    },
+    {
+      "file": "helix/03-structure.csv",
+      "count": 240
+    },
+    {
+      "file": "helix/04-coils.csv",
+      "count": 240
+    },
+    {
+      "file": "helix/05-bridges.csv",
+      "count": 240
+    },
+    {
+      "file": "helix/06-torque.csv",
+      "count": 240
+    },
+    {
+      "file": "helix/07-palette.csv",
+      "count": 240
+    },
+    {
+      "file": "helix/08-incline.csv",
+      "count": 240
+    },
+    {
+      "file": "helix/09-backdrop.csv",
+      "count": 240
+    },
+    {
+      "file": "helix/10-dust.csv",
+      "count": 240
+    },
+    {
+      "file": "helix/11-density.csv",
+      "count": 240
+    },
+    {
+      "file": "helix/12-key-light.csv",
+      "count": 240
+    },
+    {
+      "file": "helix/13-oscillation.csv",
+      "count": 240
+    },
+    {
+      "file": "helix/14-origin.csv",
+      "count": 240
+    },
+    {
+      "file": "helix/15-lens.csv",
+      "count": 240
+    },
+    {
+      "file": "helix/16-surface.csv",
+      "count": 240
+    },
+    {
+      "file": "helix/17-distortion.csv",
+      "count": 240
+    },
+    {
+      "file": "helix/18-shutter.csv",
+      "count": 240
+    },
+    {
+      "file": "helix/19-trajectory.csv",
+      "count": 240
+    },
+    {
+      "file": "helix/20-constellation.csv",
+      "count": 240
+    },
+    {
+      "file": "helix/21-tempo.csv",
+      "count": 240
+    },
+    {
+      "file": "helix/22-scale.csv",
+      "count": 240
+    },
+    {
+      "file": "helix/23-viewpoint.csv",
+      "count": 240
+    },
+    {
+      "file": "helix/24-exposure.csv",
+      "count": 240
+    },
+    {
+      "file": "helix/25-cue-one.csv",
+      "count": 240
+    },
+    {
+      "file": "helix/26-cue-two.csv",
+      "count": 240
+    },
+    {
+      "file": "helix/27-cue-three.csv",
+      "count": 240
+    },
+    {
+      "file": "helix/28-contact-sheet.csv",
+      "count": 240
+    },
+    {
+      "file": "helix/29-notes.csv",
+      "count": 240
+    },
+    {
+      "file": "helix/30-shot-list.csv",
+      "count": 240
+    },
+    {
+      "file": "helix/31-motion-lab.csv",
+      "count": 240
+    },
+    {
+      "file": "helix/32-next-study.csv",
+      "count": 240
+    },
+    {
+      "file": "helix/33-next-room.csv",
+      "count": 240
+    },
+    {
+      "file": "helix/34-credits.csv",
+      "count": 240
+    },
+    {
+      "file": "medusa/01-prelude.csv",
+      "count": 240
+    },
+    {
+      "file": "medusa/02-study.csv",
+      "count": 240
+    },
+    {
+      "file": "medusa/03-structure.csv",
+      "count": 240
+    },
+    {
+      "file": "medusa/04-bell.csv",
+      "count": 240
+    },
+    {
+      "file": "medusa/05-pulse.csv",
+      "count": 240
+    },
+    {
+      "file": "medusa/06-filaments.csv",
+      "count": 240
+    },
+    {
+      "file": "medusa/07-palette.csv",
+      "count": 240
+    },
+    {
+      "file": "medusa/08-incline.csv",
+      "count": 240
+    },
+    {
+      "file": "medusa/09-backdrop.csv",
+      "count": 240
+    },
+    {
+      "file": "medusa/10-dust.csv",
+      "count": 240
+    },
+    {
+      "file": "medusa/11-density.csv",
+      "count": 240
+    },
+    {
+      "file": "medusa/12-key-light.csv",
+      "count": 240
+    },
+    {
+      "file": "medusa/13-oscillation.csv",
+      "count": 240
+    },
+    {
+      "file": "medusa/14-origin.csv",
+      "count": 240
+    },
+    {
+      "file": "medusa/15-lens.csv",
+      "count": 240
+    },
+    {
+      "file": "medusa/16-surface.csv",
+      "count": 240
+    },
+    {
+      "file": "medusa/17-distortion.csv",
+      "count": 240
+    },
+    {
+      "file": "medusa/18-shutter.csv",
+      "count": 240
+    },
+    {
+      "file": "medusa/19-trajectory.csv",
+      "count": 240
+    },
+    {
+      "file": "medusa/20-constellation.csv",
+      "count": 240
+    },
+    {
+      "file": "medusa/21-tempo.csv",
+      "count": 240
+    },
+    {
+      "file": "medusa/22-scale.csv",
+      "count": 240
+    },
+    {
+      "file": "medusa/23-viewpoint.csv",
+      "count": 240
+    },
+    {
+      "file": "medusa/24-exposure.csv",
+      "count": 240
+    },
+    {
+      "file": "medusa/25-cue-one.csv",
+      "count": 240
+    },
+    {
+      "file": "medusa/26-cue-two.csv",
+      "count": 240
+    },
+    {
+      "file": "medusa/27-cue-three.csv",
+      "count": 240
+    },
+    {
+      "file": "medusa/28-contact-sheet.csv",
+      "count": 240
+    },
+    {
+      "file": "medusa/29-notes.csv",
+      "count": 240
+    },
+    {
+      "file": "medusa/30-shot-list.csv",
+      "count": 240
+    },
+    {
+      "file": "medusa/31-motion-lab.csv",
+      "count": 240
+    },
+    {
+      "file": "medusa/32-next-study.csv",
+      "count": 240
+    },
+    {
+      "file": "medusa/33-next-room.csv",
+      "count": 240
+    },
+    {
+      "file": "medusa/34-credits.csv",
+      "count": 240
+    },
+    {
+      "file": "orrery/01-prelude.csv",
+      "count": 240
+    },
+    {
+      "file": "orrery/02-study.csv",
+      "count": 240
+    },
+    {
+      "file": "orrery/03-structure.csv",
+      "count": 240
+    },
+    {
+      "file": "orrery/04-orbit.csv",
+      "count": 240
+    },
+    {
+      "file": "orrery/05-inclination.csv",
+      "count": 240
+    },
+    {
+      "file": "orrery/06-transit.csv",
+      "count": 240
+    },
+    {
+      "file": "orrery/07-palette.csv",
+      "count": 240
+    },
+    {
+      "file": "orrery/08-incline.csv",
+      "count": 240
+    },
+    {
+      "file": "orrery/09-backdrop.csv",
+      "count": 240
+    },
+    {
+      "file": "orrery/10-dust.csv",
+      "count": 240
+    },
+    {
+      "file": "orrery/11-density.csv",
+      "count": 240
+    },
+    {
+      "file": "orrery/12-key-light.csv",
+      "count": 240
+    },
+    {
+      "file": "orrery/13-oscillation.csv",
+      "count": 240
+    },
+    {
+      "file": "orrery/14-origin.csv",
+      "count": 240
+    },
+    {
+      "file": "orrery/15-lens.csv",
+      "count": 240
+    },
+    {
+      "file": "orrery/16-surface.csv",
+      "count": 240
+    },
+    {
+      "file": "orrery/17-distortion.csv",
+      "count": 240
+    },
+    {
+      "file": "orrery/18-shutter.csv",
+      "count": 240
+    },
+    {
+      "file": "orrery/19-trajectory.csv",
+      "count": 240
+    },
+    {
+      "file": "orrery/20-constellation.csv",
+      "count": 240
+    },
+    {
+      "file": "orrery/21-tempo.csv",
+      "count": 240
+    },
+    {
+      "file": "orrery/22-scale.csv",
+      "count": 240
+    },
+    {
+      "file": "orrery/23-viewpoint.csv",
+      "count": 240
+    },
+    {
+      "file": "orrery/24-exposure.csv",
+      "count": 240
+    },
+    {
+      "file": "orrery/25-cue-one.csv",
+      "count": 240
+    },
+    {
+      "file": "orrery/26-cue-two.csv",
+      "count": 240
+    },
+    {
+      "file": "orrery/27-cue-three.csv",
+      "count": 240
+    },
+    {
+      "file": "orrery/28-contact-sheet.csv",
+      "count": 240
+    },
+    {
+      "file": "orrery/29-notes.csv",
+      "count": 240
+    },
+    {
+      "file": "orrery/30-shot-list.csv",
+      "count": 240
+    },
+    {
+      "file": "orrery/31-motion-lab.csv",
+      "count": 240
+    },
+    {
+      "file": "orrery/32-next-study.csv",
+      "count": 240
+    },
+    {
+      "file": "orrery/33-next-room.csv",
+      "count": 240
+    },
+    {
+      "file": "orrery/34-credits.csv",
+      "count": 240
+    },
+    {
+      "file": "veil/01-prelude.csv",
+      "count": 240
+    },
+    {
+      "file": "veil/02-study.csv",
+      "count": 240
+    },
+    {
+      "file": "veil/03-structure.csv",
+      "count": 240
+    },
+    {
+      "file": "veil/04-horizon.csv",
+      "count": 240
+    },
+    {
+      "file": "veil/05-fold.csv",
+      "count": 240
+    },
+    {
+      "file": "veil/06-radiance.csv",
+      "count": 240
+    },
+    {
+      "file": "veil/07-palette.csv",
+      "count": 240
+    },
+    {
+      "file": "veil/08-incline.csv",
+      "count": 240
+    },
+    {
+      "file": "veil/09-backdrop.csv",
+      "count": 240
+    },
+    {
+      "file": "veil/10-dust.csv",
+      "count": 240
+    },
+    {
+      "file": "veil/11-density.csv",
+      "count": 240
+    },
+    {
+      "file": "veil/12-key-light.csv",
+      "count": 240
+    },
+    {
+      "file": "veil/13-oscillation.csv",
+      "count": 240
+    },
+    {
+      "file": "veil/14-origin.csv",
+      "count": 240
+    },
+    {
+      "file": "veil/15-lens.csv",
+      "count": 240
+    },
+    {
+      "file": "veil/16-surface.csv",
+      "count": 240
+    },
+    {
+      "file": "veil/17-distortion.csv",
+      "count": 240
+    },
+    {
+      "file": "veil/18-shutter.csv",
+      "count": 240
+    },
+    {
+      "file": "veil/19-trajectory.csv",
+      "count": 240
+    },
+    {
+      "file": "veil/20-constellation.csv",
+      "count": 240
+    },
+    {
+      "file": "veil/21-tempo.csv",
+      "count": 240
+    },
+    {
+      "file": "veil/22-scale.csv",
+      "count": 240
+    },
+    {
+      "file": "veil/23-viewpoint.csv",
+      "count": 240
+    },
+    {
+      "file": "veil/24-exposure.csv",
+      "count": 240
+    },
+    {
+      "file": "veil/25-cue-one.csv",
+      "count": 240
+    },
+    {
+      "file": "veil/26-cue-two.csv",
+      "count": 240
+    },
+    {
+      "file": "veil/27-cue-three.csv",
+      "count": 240
+    },
+    {
+      "file": "veil/28-contact-sheet.csv",
+      "count": 240
+    },
+    {
+      "file": "veil/29-notes.csv",
+      "count": 240
+    },
+    {
+      "file": "veil/30-shot-list.csv",
+      "count": 240
+    },
+    {
+      "file": "veil/31-motion-lab.csv",
+      "count": 240
+    },
+    {
+      "file": "veil/32-next-study.csv",
+      "count": 240
+    },
+    {
+      "file": "veil/33-next-room.csv",
+      "count": 240
+    },
+    {
+      "file": "veil/34-credits.csv",
+      "count": 240
+    }
+  ],
+  "errors": []
+}

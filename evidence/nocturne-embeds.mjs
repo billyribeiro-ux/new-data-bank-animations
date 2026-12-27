@@ -38,7 +38,22 @@ try {
         assert.equal(await p.locator("iframe").getAttribute("src"), item.url);
         const frame = p.frameLocator("iframe");
         const section = frame.locator("main[data-nocturne] > section:not([inert])");
-        await section.locator("canvas").first().waitFor();
+        await section
+          .locator("canvas")
+          .first()
+          .waitFor()
+          .catch((e) => {
+            throw Error(
+              item.url +
+                " " +
+                p
+                  .frames()
+                  .map((f) => f.url())
+                  .join(" ") +
+                " " +
+                e.message,
+            );
+          });
         await frame.locator('main[data-active="' + i + '"]').waitFor();
         assert.equal(await section.getAttribute("aria-label"), item.label);
         assert.equal(await frame.locator("main > section").count(), 1);

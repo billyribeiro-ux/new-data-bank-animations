@@ -1,0 +1,2444 @@
+[
+  {
+    "bank": "medusa",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1753,
+    "median": 1782,
+    "max": 2042,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "Study",
+        "elapsed": 2042
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Structure",
+        "elapsed": 1777
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Bell",
+        "elapsed": 1780
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Pulse",
+        "elapsed": 1783
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Filaments",
+        "elapsed": 1779
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Palette",
+        "elapsed": 1781
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Incline",
+        "elapsed": 1782
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Backdrop",
+        "elapsed": 1780
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Dust",
+        "elapsed": 1782
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Density",
+        "elapsed": 1782
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Key light",
+        "elapsed": 1782
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Oscillation",
+        "elapsed": 1782
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Origin",
+        "elapsed": 1780
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1782
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Surface",
+        "elapsed": 1782
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Distortion",
+        "elapsed": 1783
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Shutter",
+        "elapsed": 1772
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "label": "Trajectory",
+        "elapsed": 1783
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "label": "Constellation",
+        "elapsed": 1780
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "label": "Tempo",
+        "elapsed": 1779
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "label": "Scale",
+        "elapsed": 1782
+      },
+      {
+        "from": 22,
+        "to": 23,
+        "label": "Viewpoint",
+        "elapsed": 1781
+      },
+      {
+        "from": 23,
+        "to": 24,
+        "label": "Exposure",
+        "elapsed": 1782
+      },
+      {
+        "from": 24,
+        "to": 25,
+        "label": "Cue one",
+        "elapsed": 1782
+      },
+      {
+        "from": 25,
+        "to": 26,
+        "label": "Cue two",
+        "elapsed": 1783
+      },
+      {
+        "from": 26,
+        "to": 27,
+        "label": "Cue three",
+        "elapsed": 1815
+      },
+      {
+        "from": 27,
+        "to": 28,
+        "label": "Contact sheet",
+        "elapsed": 1777
+      },
+      {
+        "from": 28,
+        "to": 29,
+        "label": "Notes",
+        "elapsed": 1774
+      },
+      {
+        "from": 29,
+        "to": 30,
+        "label": "Shot list",
+        "elapsed": 1775
+      },
+      {
+        "from": 30,
+        "to": 31,
+        "label": "Motion lab",
+        "elapsed": 1784
+      },
+      {
+        "from": 31,
+        "to": 32,
+        "label": "Next study",
+        "elapsed": 1774
+      },
+      {
+        "from": 32,
+        "to": 33,
+        "label": "Next room",
+        "elapsed": 1753
+      },
+      {
+        "from": 33,
+        "to": 34,
+        "label": "Credits",
+        "elapsed": 1781
+      },
+      {
+        "from": 34,
+        "to": 33,
+        "label": "Next room",
+        "elapsed": 1764
+      },
+      {
+        "from": 33,
+        "to": 32,
+        "label": "Next study",
+        "elapsed": 1780
+      },
+      {
+        "from": 32,
+        "to": 31,
+        "label": "Motion lab",
+        "elapsed": 1781
+      },
+      {
+        "from": 31,
+        "to": 30,
+        "label": "Shot list",
+        "elapsed": 1782
+      },
+      {
+        "from": 30,
+        "to": 29,
+        "label": "Notes",
+        "elapsed": 1781
+      },
+      {
+        "from": 29,
+        "to": 28,
+        "label": "Contact sheet",
+        "elapsed": 1921
+      },
+      {
+        "from": 28,
+        "to": 27,
+        "label": "Cue three",
+        "elapsed": 1776
+      },
+      {
+        "from": 27,
+        "to": 26,
+        "label": "Cue two",
+        "elapsed": 1782
+      },
+      {
+        "from": 26,
+        "to": 25,
+        "label": "Cue one",
+        "elapsed": 1782
+      },
+      {
+        "from": 25,
+        "to": 24,
+        "label": "Exposure",
+        "elapsed": 1781
+      },
+      {
+        "from": 24,
+        "to": 23,
+        "label": "Viewpoint",
+        "elapsed": 1782
+      },
+      {
+        "from": 23,
+        "to": 22,
+        "label": "Scale",
+        "elapsed": 1782
+      },
+      {
+        "from": 22,
+        "to": 21,
+        "label": "Tempo",
+        "elapsed": 1784
+      },
+      {
+        "from": 21,
+        "to": 20,
+        "label": "Constellation",
+        "elapsed": 1786
+      },
+      {
+        "from": 20,
+        "to": 19,
+        "label": "Trajectory",
+        "elapsed": 1771
+      },
+      {
+        "from": 19,
+        "to": 18,
+        "label": "Shutter",
+        "elapsed": 1798
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Distortion",
+        "elapsed": 1784
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Surface",
+        "elapsed": 1780
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1782
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Origin",
+        "elapsed": 1782
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Oscillation",
+        "elapsed": 1782
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Key light",
+        "elapsed": 1780
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Density",
+        "elapsed": 1783
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Dust",
+        "elapsed": 1781
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Backdrop",
+        "elapsed": 1782
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Incline",
+        "elapsed": 1781
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Palette",
+        "elapsed": 1782
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Filaments",
+        "elapsed": 1781
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Pulse",
+        "elapsed": 1783
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Bell",
+        "elapsed": 1778
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Structure",
+        "elapsed": 1799
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "Study",
+        "elapsed": 1781
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Prelude",
+        "elapsed": 1782
+      }
+    ],
+    "errors": []
+  },
+  {
+    "bank": "echo",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1753,
+    "median": 1782,
+    "max": 1930,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "Study",
+        "elapsed": 1910
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Structure",
+        "elapsed": 1778
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Carrier",
+        "elapsed": 1780
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Amplitude",
+        "elapsed": 1783
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Afterimage",
+        "elapsed": 1781
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Palette",
+        "elapsed": 1776
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Incline",
+        "elapsed": 1782
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Backdrop",
+        "elapsed": 1782
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Dust",
+        "elapsed": 1780
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Density",
+        "elapsed": 1782
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Key light",
+        "elapsed": 1781
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Oscillation",
+        "elapsed": 1782
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Origin",
+        "elapsed": 1780
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1780
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Surface",
+        "elapsed": 1782
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Distortion",
+        "elapsed": 1784
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Shutter",
+        "elapsed": 1778
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "label": "Trajectory",
+        "elapsed": 1784
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "label": "Constellation",
+        "elapsed": 1779
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "label": "Tempo",
+        "elapsed": 1781
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "label": "Scale",
+        "elapsed": 1782
+      },
+      {
+        "from": 22,
+        "to": 23,
+        "label": "Viewpoint",
+        "elapsed": 1779
+      },
+      {
+        "from": 23,
+        "to": 24,
+        "label": "Exposure",
+        "elapsed": 1782
+      },
+      {
+        "from": 24,
+        "to": 25,
+        "label": "Cue one",
+        "elapsed": 1780
+      },
+      {
+        "from": 25,
+        "to": 26,
+        "label": "Cue two",
+        "elapsed": 1783
+      },
+      {
+        "from": 26,
+        "to": 27,
+        "label": "Cue three",
+        "elapsed": 1798
+      },
+      {
+        "from": 27,
+        "to": 28,
+        "label": "Contact sheet",
+        "elapsed": 1772
+      },
+      {
+        "from": 28,
+        "to": 29,
+        "label": "Notes",
+        "elapsed": 1794
+      },
+      {
+        "from": 29,
+        "to": 30,
+        "label": "Shot list",
+        "elapsed": 1775
+      },
+      {
+        "from": 30,
+        "to": 31,
+        "label": "Motion lab",
+        "elapsed": 1782
+      },
+      {
+        "from": 31,
+        "to": 32,
+        "label": "Next study",
+        "elapsed": 1774
+      },
+      {
+        "from": 32,
+        "to": 33,
+        "label": "Next room",
+        "elapsed": 1753
+      },
+      {
+        "from": 33,
+        "to": 34,
+        "label": "Credits",
+        "elapsed": 1773
+      },
+      {
+        "from": 34,
+        "to": 33,
+        "label": "Next room",
+        "elapsed": 1769
+      },
+      {
+        "from": 33,
+        "to": 32,
+        "label": "Next study",
+        "elapsed": 1776
+      },
+      {
+        "from": 32,
+        "to": 31,
+        "label": "Motion lab",
+        "elapsed": 1783
+      },
+      {
+        "from": 31,
+        "to": 30,
+        "label": "Shot list",
+        "elapsed": 1782
+      },
+      {
+        "from": 30,
+        "to": 29,
+        "label": "Notes",
+        "elapsed": 1784
+      },
+      {
+        "from": 29,
+        "to": 28,
+        "label": "Contact sheet",
+        "elapsed": 1930
+      },
+      {
+        "from": 28,
+        "to": 27,
+        "label": "Cue three",
+        "elapsed": 1780
+      },
+      {
+        "from": 27,
+        "to": 26,
+        "label": "Cue two",
+        "elapsed": 1783
+      },
+      {
+        "from": 26,
+        "to": 25,
+        "label": "Cue one",
+        "elapsed": 1779
+      },
+      {
+        "from": 25,
+        "to": 24,
+        "label": "Exposure",
+        "elapsed": 1782
+      },
+      {
+        "from": 24,
+        "to": 23,
+        "label": "Viewpoint",
+        "elapsed": 1783
+      },
+      {
+        "from": 23,
+        "to": 22,
+        "label": "Scale",
+        "elapsed": 1778
+      },
+      {
+        "from": 22,
+        "to": 21,
+        "label": "Tempo",
+        "elapsed": 1780
+      },
+      {
+        "from": 21,
+        "to": 20,
+        "label": "Constellation",
+        "elapsed": 1783
+      },
+      {
+        "from": 20,
+        "to": 19,
+        "label": "Trajectory",
+        "elapsed": 1782
+      },
+      {
+        "from": 19,
+        "to": 18,
+        "label": "Shutter",
+        "elapsed": 1796
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Distortion",
+        "elapsed": 1780
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Surface",
+        "elapsed": 1780
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1782
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Origin",
+        "elapsed": 1808
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Oscillation",
+        "elapsed": 1767
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Key light",
+        "elapsed": 1781
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Density",
+        "elapsed": 1782
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Dust",
+        "elapsed": 1783
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Backdrop",
+        "elapsed": 1782
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Incline",
+        "elapsed": 1780
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Palette",
+        "elapsed": 1783
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Afterimage",
+        "elapsed": 1781
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Amplitude",
+        "elapsed": 1781
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Carrier",
+        "elapsed": 1783
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Structure",
+        "elapsed": 1797
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "Study",
+        "elapsed": 1781
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Prelude",
+        "elapsed": 1804
+      }
+    ],
+    "errors": []
+  },
+  {
+    "bank": "helix",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1762,
+    "median": 1782,
+    "max": 1915,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "Study",
+        "elapsed": 1915
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Structure",
+        "elapsed": 1780
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Coils",
+        "elapsed": 1779
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Bridges",
+        "elapsed": 1782
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Torque",
+        "elapsed": 1781
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Palette",
+        "elapsed": 1778
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Incline",
+        "elapsed": 1782
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Backdrop",
+        "elapsed": 1780
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Dust",
+        "elapsed": 1780
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Density",
+        "elapsed": 1784
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Key light",
+        "elapsed": 1781
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Oscillation",
+        "elapsed": 1781
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Origin",
+        "elapsed": 1782
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1781
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Surface",
+        "elapsed": 1783
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Distortion",
+        "elapsed": 1782
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Shutter",
+        "elapsed": 1775
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "label": "Trajectory",
+        "elapsed": 1783
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "label": "Constellation",
+        "elapsed": 1780
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "label": "Tempo",
+        "elapsed": 1782
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "label": "Scale",
+        "elapsed": 1780
+      },
+      {
+        "from": 22,
+        "to": 23,
+        "label": "Viewpoint",
+        "elapsed": 1783
+      },
+      {
+        "from": 23,
+        "to": 24,
+        "label": "Exposure",
+        "elapsed": 1782
+      },
+      {
+        "from": 24,
+        "to": 25,
+        "label": "Cue one",
+        "elapsed": 1781
+      },
+      {
+        "from": 25,
+        "to": 26,
+        "label": "Cue two",
+        "elapsed": 1785
+      },
+      {
+        "from": 26,
+        "to": 27,
+        "label": "Cue three",
+        "elapsed": 1797
+      },
+      {
+        "from": 27,
+        "to": 28,
+        "label": "Contact sheet",
+        "elapsed": 1788
+      },
+      {
+        "from": 28,
+        "to": 29,
+        "label": "Notes",
+        "elapsed": 1764
+      },
+      {
+        "from": 29,
+        "to": 30,
+        "label": "Shot list",
+        "elapsed": 1775
+      },
+      {
+        "from": 30,
+        "to": 31,
+        "label": "Motion lab",
+        "elapsed": 1782
+      },
+      {
+        "from": 31,
+        "to": 32,
+        "label": "Next study",
+        "elapsed": 1776
+      },
+      {
+        "from": 32,
+        "to": 33,
+        "label": "Next room",
+        "elapsed": 1768
+      },
+      {
+        "from": 33,
+        "to": 34,
+        "label": "Credits",
+        "elapsed": 1762
+      },
+      {
+        "from": 34,
+        "to": 33,
+        "label": "Next room",
+        "elapsed": 1782
+      },
+      {
+        "from": 33,
+        "to": 32,
+        "label": "Next study",
+        "elapsed": 1777
+      },
+      {
+        "from": 32,
+        "to": 31,
+        "label": "Motion lab",
+        "elapsed": 1782
+      },
+      {
+        "from": 31,
+        "to": 30,
+        "label": "Shot list",
+        "elapsed": 1783
+      },
+      {
+        "from": 30,
+        "to": 29,
+        "label": "Notes",
+        "elapsed": 1782
+      },
+      {
+        "from": 29,
+        "to": 28,
+        "label": "Contact sheet",
+        "elapsed": 1913
+      },
+      {
+        "from": 28,
+        "to": 27,
+        "label": "Cue three",
+        "elapsed": 1781
+      },
+      {
+        "from": 27,
+        "to": 26,
+        "label": "Cue two",
+        "elapsed": 1782
+      },
+      {
+        "from": 26,
+        "to": 25,
+        "label": "Cue one",
+        "elapsed": 1782
+      },
+      {
+        "from": 25,
+        "to": 24,
+        "label": "Exposure",
+        "elapsed": 1782
+      },
+      {
+        "from": 24,
+        "to": 23,
+        "label": "Viewpoint",
+        "elapsed": 1782
+      },
+      {
+        "from": 23,
+        "to": 22,
+        "label": "Scale",
+        "elapsed": 1781
+      },
+      {
+        "from": 22,
+        "to": 21,
+        "label": "Tempo",
+        "elapsed": 1781
+      },
+      {
+        "from": 21,
+        "to": 20,
+        "label": "Constellation",
+        "elapsed": 1781
+      },
+      {
+        "from": 20,
+        "to": 19,
+        "label": "Trajectory",
+        "elapsed": 1784
+      },
+      {
+        "from": 19,
+        "to": 18,
+        "label": "Shutter",
+        "elapsed": 1780
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Distortion",
+        "elapsed": 1782
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Surface",
+        "elapsed": 1781
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1782
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Origin",
+        "elapsed": 1781
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Oscillation",
+        "elapsed": 1783
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Key light",
+        "elapsed": 1781
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Density",
+        "elapsed": 1782
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Dust",
+        "elapsed": 1782
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Backdrop",
+        "elapsed": 1782
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Incline",
+        "elapsed": 1781
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Palette",
+        "elapsed": 1782
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Torque",
+        "elapsed": 1782
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Bridges",
+        "elapsed": 1780
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Coils",
+        "elapsed": 1784
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Structure",
+        "elapsed": 1798
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "Study",
+        "elapsed": 1783
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Prelude",
+        "elapsed": 1800
+      }
+    ],
+    "errors": []
+  },
+  {
+    "bank": "veil",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1758,
+    "median": 1782,
+    "max": 1906,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "Study",
+        "elapsed": 1905
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Structure",
+        "elapsed": 1782
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Horizon",
+        "elapsed": 1778
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Fold",
+        "elapsed": 1781
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Radiance",
+        "elapsed": 1781
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Palette",
+        "elapsed": 1776
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Incline",
+        "elapsed": 1781
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Backdrop",
+        "elapsed": 1780
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Dust",
+        "elapsed": 1781
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Density",
+        "elapsed": 1782
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Key light",
+        "elapsed": 1782
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Oscillation",
+        "elapsed": 1782
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Origin",
+        "elapsed": 1780
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1780
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Surface",
+        "elapsed": 1782
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Distortion",
+        "elapsed": 1783
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Shutter",
+        "elapsed": 1778
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "label": "Trajectory",
+        "elapsed": 1782
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "label": "Constellation",
+        "elapsed": 1779
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "label": "Tempo",
+        "elapsed": 1781
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "label": "Scale",
+        "elapsed": 1782
+      },
+      {
+        "from": 22,
+        "to": 23,
+        "label": "Viewpoint",
+        "elapsed": 1782
+      },
+      {
+        "from": 23,
+        "to": 24,
+        "label": "Exposure",
+        "elapsed": 1782
+      },
+      {
+        "from": 24,
+        "to": 25,
+        "label": "Cue one",
+        "elapsed": 1782
+      },
+      {
+        "from": 25,
+        "to": 26,
+        "label": "Cue two",
+        "elapsed": 1783
+      },
+      {
+        "from": 26,
+        "to": 27,
+        "label": "Cue three",
+        "elapsed": 1822
+      },
+      {
+        "from": 27,
+        "to": 28,
+        "label": "Contact sheet",
+        "elapsed": 1764
+      },
+      {
+        "from": 28,
+        "to": 29,
+        "label": "Notes",
+        "elapsed": 1772
+      },
+      {
+        "from": 29,
+        "to": 30,
+        "label": "Shot list",
+        "elapsed": 1763
+      },
+      {
+        "from": 30,
+        "to": 31,
+        "label": "Motion lab",
+        "elapsed": 1785
+      },
+      {
+        "from": 31,
+        "to": 32,
+        "label": "Next study",
+        "elapsed": 1768
+      },
+      {
+        "from": 32,
+        "to": 33,
+        "label": "Next room",
+        "elapsed": 1758
+      },
+      {
+        "from": 33,
+        "to": 34,
+        "label": "Credits",
+        "elapsed": 1776
+      },
+      {
+        "from": 34,
+        "to": 33,
+        "label": "Next room",
+        "elapsed": 1782
+      },
+      {
+        "from": 33,
+        "to": 32,
+        "label": "Next study",
+        "elapsed": 1777
+      },
+      {
+        "from": 32,
+        "to": 31,
+        "label": "Motion lab",
+        "elapsed": 1782
+      },
+      {
+        "from": 31,
+        "to": 30,
+        "label": "Shot list",
+        "elapsed": 1783
+      },
+      {
+        "from": 30,
+        "to": 29,
+        "label": "Notes",
+        "elapsed": 1789
+      },
+      {
+        "from": 29,
+        "to": 28,
+        "label": "Contact sheet",
+        "elapsed": 1906
+      },
+      {
+        "from": 28,
+        "to": 27,
+        "label": "Cue three",
+        "elapsed": 1780
+      },
+      {
+        "from": 27,
+        "to": 26,
+        "label": "Cue two",
+        "elapsed": 1782
+      },
+      {
+        "from": 26,
+        "to": 25,
+        "label": "Cue one",
+        "elapsed": 1782
+      },
+      {
+        "from": 25,
+        "to": 24,
+        "label": "Exposure",
+        "elapsed": 1782
+      },
+      {
+        "from": 24,
+        "to": 23,
+        "label": "Viewpoint",
+        "elapsed": 1783
+      },
+      {
+        "from": 23,
+        "to": 22,
+        "label": "Scale",
+        "elapsed": 1781
+      },
+      {
+        "from": 22,
+        "to": 21,
+        "label": "Tempo",
+        "elapsed": 1782
+      },
+      {
+        "from": 21,
+        "to": 20,
+        "label": "Constellation",
+        "elapsed": 1783
+      },
+      {
+        "from": 20,
+        "to": 19,
+        "label": "Trajectory",
+        "elapsed": 1780
+      },
+      {
+        "from": 19,
+        "to": 18,
+        "label": "Shutter",
+        "elapsed": 1798
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Distortion",
+        "elapsed": 1782
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Surface",
+        "elapsed": 1782
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1782
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Origin",
+        "elapsed": 1782
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Oscillation",
+        "elapsed": 1781
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Key light",
+        "elapsed": 1783
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Density",
+        "elapsed": 1781
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Dust",
+        "elapsed": 1782
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Backdrop",
+        "elapsed": 1781
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Incline",
+        "elapsed": 1782
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Palette",
+        "elapsed": 1782
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Radiance",
+        "elapsed": 1780
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Fold",
+        "elapsed": 1781
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Horizon",
+        "elapsed": 1783
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Structure",
+        "elapsed": 1799
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "Study",
+        "elapsed": 1782
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Prelude",
+        "elapsed": 1811
+      }
+    ],
+    "errors": []
+  },
+  {
+    "bank": "corolla",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1753,
+    "median": 1781,
+    "max": 1914,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "Study",
+        "elapsed": 1914
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Structure",
+        "elapsed": 1777
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Whorl",
+        "elapsed": 1781
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Petals",
+        "elapsed": 1784
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Bloom",
+        "elapsed": 1781
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Palette",
+        "elapsed": 1777
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Incline",
+        "elapsed": 1781
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Backdrop",
+        "elapsed": 1781
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Dust",
+        "elapsed": 1779
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Density",
+        "elapsed": 1782
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Key light",
+        "elapsed": 1781
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Oscillation",
+        "elapsed": 1782
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Origin",
+        "elapsed": 1779
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1781
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Surface",
+        "elapsed": 1781
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Distortion",
+        "elapsed": 1783
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Shutter",
+        "elapsed": 1777
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "label": "Trajectory",
+        "elapsed": 1784
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "label": "Constellation",
+        "elapsed": 1778
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "label": "Tempo",
+        "elapsed": 1779
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "label": "Scale",
+        "elapsed": 1780
+      },
+      {
+        "from": 22,
+        "to": 23,
+        "label": "Viewpoint",
+        "elapsed": 1780
+      },
+      {
+        "from": 23,
+        "to": 24,
+        "label": "Exposure",
+        "elapsed": 1782
+      },
+      {
+        "from": 24,
+        "to": 25,
+        "label": "Cue one",
+        "elapsed": 1781
+      },
+      {
+        "from": 25,
+        "to": 26,
+        "label": "Cue two",
+        "elapsed": 1783
+      },
+      {
+        "from": 26,
+        "to": 27,
+        "label": "Cue three",
+        "elapsed": 1797
+      },
+      {
+        "from": 27,
+        "to": 28,
+        "label": "Contact sheet",
+        "elapsed": 1775
+      },
+      {
+        "from": 28,
+        "to": 29,
+        "label": "Notes",
+        "elapsed": 1768
+      },
+      {
+        "from": 29,
+        "to": 30,
+        "label": "Shot list",
+        "elapsed": 1763
+      },
+      {
+        "from": 30,
+        "to": 31,
+        "label": "Motion lab",
+        "elapsed": 1784
+      },
+      {
+        "from": 31,
+        "to": 32,
+        "label": "Next study",
+        "elapsed": 1772
+      },
+      {
+        "from": 32,
+        "to": 33,
+        "label": "Next room",
+        "elapsed": 1753
+      },
+      {
+        "from": 33,
+        "to": 34,
+        "label": "Credits",
+        "elapsed": 1779
+      },
+      {
+        "from": 34,
+        "to": 33,
+        "label": "Next room",
+        "elapsed": 1779
+      },
+      {
+        "from": 33,
+        "to": 32,
+        "label": "Next study",
+        "elapsed": 1781
+      },
+      {
+        "from": 32,
+        "to": 31,
+        "label": "Motion lab",
+        "elapsed": 1781
+      },
+      {
+        "from": 31,
+        "to": 30,
+        "label": "Shot list",
+        "elapsed": 1782
+      },
+      {
+        "from": 30,
+        "to": 29,
+        "label": "Notes",
+        "elapsed": 1783
+      },
+      {
+        "from": 29,
+        "to": 28,
+        "label": "Contact sheet",
+        "elapsed": 1902
+      },
+      {
+        "from": 28,
+        "to": 27,
+        "label": "Cue three",
+        "elapsed": 1782
+      },
+      {
+        "from": 27,
+        "to": 26,
+        "label": "Cue two",
+        "elapsed": 1780
+      },
+      {
+        "from": 26,
+        "to": 25,
+        "label": "Cue one",
+        "elapsed": 1780
+      },
+      {
+        "from": 25,
+        "to": 24,
+        "label": "Exposure",
+        "elapsed": 1782
+      },
+      {
+        "from": 24,
+        "to": 23,
+        "label": "Viewpoint",
+        "elapsed": 1781
+      },
+      {
+        "from": 23,
+        "to": 22,
+        "label": "Scale",
+        "elapsed": 1781
+      },
+      {
+        "from": 22,
+        "to": 21,
+        "label": "Tempo",
+        "elapsed": 1782
+      },
+      {
+        "from": 21,
+        "to": 20,
+        "label": "Constellation",
+        "elapsed": 1784
+      },
+      {
+        "from": 20,
+        "to": 19,
+        "label": "Trajectory",
+        "elapsed": 1776
+      },
+      {
+        "from": 19,
+        "to": 18,
+        "label": "Shutter",
+        "elapsed": 1797
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Distortion",
+        "elapsed": 1782
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Surface",
+        "elapsed": 1782
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1782
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Origin",
+        "elapsed": 1781
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Oscillation",
+        "elapsed": 1781
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Key light",
+        "elapsed": 1780
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Density",
+        "elapsed": 1781
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Dust",
+        "elapsed": 1784
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Backdrop",
+        "elapsed": 1780
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Incline",
+        "elapsed": 1783
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Palette",
+        "elapsed": 1785
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Bloom",
+        "elapsed": 1780
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Petals",
+        "elapsed": 1781
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Whorl",
+        "elapsed": 1783
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Structure",
+        "elapsed": 1796
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "Study",
+        "elapsed": 1780
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Prelude",
+        "elapsed": 1820
+      }
+    ],
+    "errors": []
+  },
+  {
+    "bank": "orrery",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1759,
+    "median": 1781,
+    "max": 1928,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "Study",
+        "elapsed": 1904
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Structure",
+        "elapsed": 1780
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Orbit",
+        "elapsed": 1781
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Inclination",
+        "elapsed": 1782
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Transit",
+        "elapsed": 1784
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Palette",
+        "elapsed": 1774
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Incline",
+        "elapsed": 1781
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Backdrop",
+        "elapsed": 1779
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Dust",
+        "elapsed": 1781
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Density",
+        "elapsed": 1780
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Key light",
+        "elapsed": 1779
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Oscillation",
+        "elapsed": 1782
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Origin",
+        "elapsed": 1778
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1781
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Surface",
+        "elapsed": 1783
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Distortion",
+        "elapsed": 1782
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Shutter",
+        "elapsed": 1779
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "label": "Trajectory",
+        "elapsed": 1781
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "label": "Constellation",
+        "elapsed": 1778
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "label": "Tempo",
+        "elapsed": 1780
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "label": "Scale",
+        "elapsed": 1780
+      },
+      {
+        "from": 22,
+        "to": 23,
+        "label": "Viewpoint",
+        "elapsed": 1779
+      },
+      {
+        "from": 23,
+        "to": 24,
+        "label": "Exposure",
+        "elapsed": 1782
+      },
+      {
+        "from": 24,
+        "to": 25,
+        "label": "Cue one",
+        "elapsed": 1782
+      },
+      {
+        "from": 25,
+        "to": 26,
+        "label": "Cue two",
+        "elapsed": 1783
+      },
+      {
+        "from": 26,
+        "to": 27,
+        "label": "Cue three",
+        "elapsed": 1796
+      },
+      {
+        "from": 27,
+        "to": 28,
+        "label": "Contact sheet",
+        "elapsed": 1771
+      },
+      {
+        "from": 28,
+        "to": 29,
+        "label": "Notes",
+        "elapsed": 1765
+      },
+      {
+        "from": 29,
+        "to": 30,
+        "label": "Shot list",
+        "elapsed": 1772
+      },
+      {
+        "from": 30,
+        "to": 31,
+        "label": "Motion lab",
+        "elapsed": 1780
+      },
+      {
+        "from": 31,
+        "to": 32,
+        "label": "Next study",
+        "elapsed": 1769
+      },
+      {
+        "from": 32,
+        "to": 33,
+        "label": "Next room",
+        "elapsed": 1759
+      },
+      {
+        "from": 33,
+        "to": 34,
+        "label": "Credits",
+        "elapsed": 1776
+      },
+      {
+        "from": 34,
+        "to": 33,
+        "label": "Next room",
+        "elapsed": 1766
+      },
+      {
+        "from": 33,
+        "to": 32,
+        "label": "Next study",
+        "elapsed": 1776
+      },
+      {
+        "from": 32,
+        "to": 31,
+        "label": "Motion lab",
+        "elapsed": 1781
+      },
+      {
+        "from": 31,
+        "to": 30,
+        "label": "Shot list",
+        "elapsed": 1780
+      },
+      {
+        "from": 30,
+        "to": 29,
+        "label": "Notes",
+        "elapsed": 1782
+      },
+      {
+        "from": 29,
+        "to": 28,
+        "label": "Contact sheet",
+        "elapsed": 1928
+      },
+      {
+        "from": 28,
+        "to": 27,
+        "label": "Cue three",
+        "elapsed": 1783
+      },
+      {
+        "from": 27,
+        "to": 26,
+        "label": "Cue two",
+        "elapsed": 1777
+      },
+      {
+        "from": 26,
+        "to": 25,
+        "label": "Cue one",
+        "elapsed": 1781
+      },
+      {
+        "from": 25,
+        "to": 24,
+        "label": "Exposure",
+        "elapsed": 1781
+      },
+      {
+        "from": 24,
+        "to": 23,
+        "label": "Viewpoint",
+        "elapsed": 1782
+      },
+      {
+        "from": 23,
+        "to": 22,
+        "label": "Scale",
+        "elapsed": 1778
+      },
+      {
+        "from": 22,
+        "to": 21,
+        "label": "Tempo",
+        "elapsed": 1782
+      },
+      {
+        "from": 21,
+        "to": 20,
+        "label": "Constellation",
+        "elapsed": 1782
+      },
+      {
+        "from": 20,
+        "to": 19,
+        "label": "Trajectory",
+        "elapsed": 1777
+      },
+      {
+        "from": 19,
+        "to": 18,
+        "label": "Shutter",
+        "elapsed": 1794
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Distortion",
+        "elapsed": 1783
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Surface",
+        "elapsed": 1780
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1780
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Origin",
+        "elapsed": 1780
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Oscillation",
+        "elapsed": 1778
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Key light",
+        "elapsed": 1781
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Density",
+        "elapsed": 1782
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Dust",
+        "elapsed": 1785
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Backdrop",
+        "elapsed": 1777
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Incline",
+        "elapsed": 1782
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Palette",
+        "elapsed": 1781
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Transit",
+        "elapsed": 1782
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Inclination",
+        "elapsed": 1778
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Orbit",
+        "elapsed": 1780
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Structure",
+        "elapsed": 1796
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "Study",
+        "elapsed": 1782
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Prelude",
+        "elapsed": 1823
+      }
+    ],
+    "errors": []
+  }
+]

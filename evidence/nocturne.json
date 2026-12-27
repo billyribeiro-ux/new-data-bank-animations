@@ -1,0 +1,521 @@
+{
+  "browser": "159.0.8154.113",
+  "method": "Live Chrome at three simulated sizes. 120 editions per size spanning six rooms and all individual query values. Check text bounds and choices, download JSON, text notes and two PNGs (2400 × 1600) for 24 editions per size. Restore highest lab IDs. Reduced motion for the workflow. Separate real-time wheel and simulated touch tests.",
+  "views": [
+    {
+      "width": 1440,
+      "height": 900,
+      "checks": 4080,
+      "downloads": 96,
+      "examples": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "checks": 4080,
+      "downloads": 96,
+      "examples": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "checks": 4080,
+      "downloads": 96,
+      "examples": []
+    }
+  ],
+  "proofs": [
+    {
+      "href": "/nocturne/medusa/blue-hour/?tint=0&incline=0&back=0&dust=0&density=0&light=0&wave=0&start=0&lens=0&surface=0&warp=0&shutter=0&path=0&swarm=0&score=0",
+      "title": "Medusa · Blue Hour · 1 — Nocturne"
+    },
+    {
+      "href": "/nocturne/echo/pale-trace/?tint=1&incline=1&back=1&dust=1&density=1&light=1&wave=1&start=1&lens=1&surface=1&warp=1&shutter=1&path=1&swarm=1&score=1",
+      "title": "Echo · Pale Trace · 2932920535678063862 — Nocturne"
+    },
+    {
+      "href": "/nocturne/helix/dark-rain/?tint=2&incline=2&back=2&dust=2&density=2&light=2&wave=2&start=2&lens=2&surface=2&warp=2&shutter=2&path=2&swarm=2&score=2",
+      "title": "Helix · Dark Rain · 5865841071356127723 — Nocturne"
+    },
+    {
+      "href": "/nocturne/veil/quiet-light/?tint=3&incline=3&back=3&dust=3&density=3&light=3&wave=3&start=3&lens=3&surface=3&warp=3&shutter=3&path=3&swarm=3&score=3",
+      "title": "Veil · Quiet Light · 8798761607034191584 — Nocturne"
+    },
+    {
+      "href": "/nocturne/corolla/black-arc/?tint=4&incline=4&back=4&dust=4&density=4&light=4&wave=4&start=4&lens=4&surface=4&warp=4&shutter=4&path=4&swarm=4&score=4",
+      "title": "Corolla · Black Arc · 11731682142712255445 — Nocturne"
+    },
+    {
+      "href": "/nocturne/orrery/glass-air/?tint=5&incline=5&back=5&dust=5&density=5&light=5&wave=5&start=5&lens=5&surface=5&warp=5&shutter=5&path=5&swarm=5&score=5",
+      "title": "Orrery · Glass Air · 14664602678390319306 — Nocturne"
+    },
+    {
+      "href": "/nocturne/medusa/gold-current/?tint=6&incline=6&back=6&dust=6&density=6&light=6&wave=6&start=6&lens=6&surface=6&warp=6&shutter=6&path=6&swarm=6&score=6",
+      "title": "Medusa · Gold Current · 6203142209191668383167 — Nocturne"
+    },
+    {
+      "href": "/nocturne/echo/red-tide/?tint=7&incline=7&back=7&dust=7&density=7&light=7&wave=7&start=7&lens=7&surface=7&warp=7&shutter=7&path=7&swarm=7&score=7",
+      "title": "Echo · Red Tide · 6206075129727346447028 — Nocturne"
+    },
+    {
+      "href": "/nocturne/helix/pure-wake/?tint=8&incline=8&back=8&dust=8&density=8&light=8&wave=8&start=8&lens=8&surface=8&warp=8&shutter=8&path=8&swarm=8&score=8",
+      "title": "Helix · Pure Wake · 6209008050263024510889 — Nocturne"
+    },
+    {
+      "href": "/nocturne/veil/amber-hour/?tint=9&incline=9&back=9&dust=9&density=9&light=9&wave=9&start=9&lens=9&surface=9&warp=9&shutter=9&path=9&swarm=9&score=9",
+      "title": "Veil · Amber Hour · 6211940970798702574750 — Nocturne"
+    },
+    {
+      "href": "/nocturne/corolla/cold-trace/?tint=10&incline=10&back=10&dust=10&density=10&light=10&wave=10&start=10&lens=10&surface=0&warp=10&shutter=0&path=10&swarm=0&score=10",
+      "title": "Corolla · Cold Trace · 6214873891334371926011 — Nocturne"
+    },
+    {
+      "href": "/nocturne/orrery/still-rain/?tint=11&incline=11&back=11&dust=11&density=11&light=11&wave=11&start=11&lens=11&surface=1&warp=11&shutter=1&path=11&swarm=1&score=11",
+      "title": "Orrery · Still Rain · 6217806811870049989872 — Nocturne"
+    },
+    {
+      "href": "/nocturne/medusa/slow-arc/?tint=12&incline=12&back=12&dust=12&density=12&light=12&wave=12&start=12&lens=0&surface=2&warp=0&shutter=2&path=0&swarm=2&score=12",
+      "title": "Medusa · Slow Arc · 12406284418383223502533 — Nocturne"
+    },
+    {
+      "href": "/nocturne/echo/silent-air/?tint=13&incline=13&back=13&dust=13&density=13&light=13&wave=13&start=13&lens=1&surface=3&warp=1&shutter=3&path=1&swarm=3&score=13",
+      "title": "Echo · Silent Air · 12409217338918901566394 — Nocturne"
+    },
+    {
+      "href": "/nocturne/helix/lost-dust/?tint=14&incline=14&back=14&dust=14&density=14&light=14&wave=14&start=14&lens=2&surface=4&warp=2&shutter=4&path=2&swarm=4&score=14",
+      "title": "Helix · Lost Dust · 12412150259454579630255 — Nocturne"
+    },
+    {
+      "href": "/nocturne/veil/deep-current/?tint=15&incline=15&back=15&dust=15&density=15&light=15&wave=15&start=15&lens=3&surface=5&warp=3&shutter=5&path=3&swarm=5&score=15",
+      "title": "Veil · Deep Current · 12415083179990257694116 — Nocturne"
+    },
+    {
+      "href": "/nocturne/corolla/soft-tide/?tint=16&incline=16&back=16&dust=16&density=16&light=16&wave=16&start=16&lens=4&surface=6&warp=4&shutter=6&path=4&swarm=6&score=16",
+      "title": "Corolla · Soft Tide · 12418016100525935757977 — Nocturne"
+    },
+    {
+      "href": "/nocturne/orrery/wild-wake/?tint=17&incline=17&back=17&dust=17&density=17&light=17&wave=17&start=17&lens=5&surface=7&warp=5&shutter=7&path=5&swarm=7&score=17",
+      "title": "Orrery · Wild Wake · 12420949021061613821838 — Nocturne"
+    },
+    {
+      "href": "/nocturne/medusa/low-hour/?tint=18&incline=18&back=18&dust=18&density=18&light=18&wave=18&start=0&lens=6&surface=8&warp=6&shutter=8&path=6&swarm=8&score=18",
+      "title": "Medusa · Low Hour · 5068099071784225645699 — Nocturne"
+    },
+    {
+      "href": "/nocturne/echo/last-trace/?tint=19&incline=19&back=19&dust=19&density=19&light=19&wave=19&start=1&lens=7&surface=9&warp=7&shutter=9&path=7&swarm=9&score=19",
+      "title": "Echo · Last Trace · 5071031992319903709560 — Nocturne"
+    },
+    {
+      "href": "/nocturne/helix/neon-rain/?tint=0&incline=0&back=0&dust=0&density=20&light=20&wave=20&start=2&lens=8&surface=0&warp=8&shutter=0&path=8&swarm=0&score=20",
+      "title": "Helix · Neon Rain · 5015306723890913860821 — Nocturne"
+    },
+    {
+      "href": "/nocturne/veil/blue-light/?tint=1&incline=1&back=1&dust=1&density=21&light=21&wave=21&start=3&lens=9&surface=1&warp=9&shutter=1&path=9&swarm=1&score=21",
+      "title": "Veil · Blue Light · 5018239644426591924682 — Nocturne"
+    },
+    {
+      "href": "/nocturne/corolla/pale-arc/?tint=2&incline=2&back=2&dust=2&density=22&light=22&wave=22&start=4&lens=10&surface=2&warp=10&shutter=2&path=10&swarm=2&score=22",
+      "title": "Corolla · Pale Arc · 5021172564962269988543 — Nocturne"
+    },
+    {
+      "href": "/nocturne/orrery/dark-air/?tint=3&incline=3&back=3&dust=3&density=23&light=23&wave=23&start=5&lens=11&surface=3&warp=11&shutter=3&path=11&swarm=3&score=23",
+      "title": "Orrery · Dark Air · 5024105485497948052404 — Nocturne"
+    },
+    {
+      "href": "/nocturne/medusa/black-current/?tint=4&incline=4&back=4&dust=4&density=24&light=24&wave=24&start=6&lens=0&surface=4&warp=0&shutter=4&path=0&swarm=4&score=24",
+      "title": "Medusa · Black Current · 11212583092011121565065 — Nocturne"
+    },
+    {
+      "href": "/nocturne/echo/glass-tide/?tint=5&incline=5&back=5&dust=5&density=25&light=25&wave=25&start=7&lens=1&surface=5&warp=1&shutter=5&path=1&swarm=5&score=25",
+      "title": "Echo · Glass Tide · 11215516012546799628926 — Nocturne"
+    },
+    {
+      "href": "/nocturne/helix/silver-wake/?tint=6&incline=6&back=6&dust=6&density=26&light=26&wave=26&start=8&lens=2&surface=6&warp=2&shutter=6&path=2&swarm=6&score=26",
+      "title": "Helix · Silver Wake · 11218448933082477692787 — Nocturne"
+    },
+    {
+      "href": "/nocturne/veil/gold-hour/?tint=7&incline=7&back=7&dust=7&density=27&light=27&wave=27&start=9&lens=3&surface=7&warp=3&shutter=7&path=3&swarm=7&score=27",
+      "title": "Veil · Gold Hour · 11221381853618155756648 — Nocturne"
+    },
+    {
+      "href": "/nocturne/corolla/red-trace/?tint=8&incline=8&back=8&dust=8&density=28&light=28&wave=28&start=10&lens=4&surface=8&warp=4&shutter=8&path=4&swarm=8&score=28",
+      "title": "Corolla · Red Trace · 11224314774153833820509 — Nocturne"
+    },
+    {
+      "href": "/nocturne/orrery/pure-rain/?tint=9&incline=9&back=9&dust=9&density=29&light=29&wave=29&start=11&lens=5&surface=9&warp=5&shutter=9&path=5&swarm=9&score=29",
+      "title": "Orrery · Pure Rain · 11227247694689511884370 — Nocturne"
+    },
+    {
+      "href": "/nocturne/medusa/cold-light/?tint=10&incline=10&back=10&dust=10&density=30&light=30&wave=30&start=12&lens=6&surface=0&warp=6&shutter=0&path=6&swarm=0&score=30",
+      "title": "Medusa · Cold Light · 4431654023429981235631 — Nocturne"
+    },
+    {
+      "href": "/nocturne/echo/still-arc/?tint=11&incline=11&back=11&dust=11&density=31&light=31&wave=31&start=13&lens=7&surface=1&warp=7&shutter=1&path=7&swarm=1&score=31",
+      "title": "Echo · Still Arc · 4434586943965659299492 — Nocturne"
+    },
+    {
+      "href": "/nocturne/helix/white-air/?tint=12&incline=12&back=12&dust=12&density=0&light=32&wave=32&start=14&lens=8&surface=2&warp=8&shutter=2&path=8&swarm=2&score=32",
+      "title": "Helix · White Air · 4437519516216163603353 — Nocturne"
+    },
+    {
+      "href": "/nocturne/veil/slow-dust/?tint=13&incline=13&back=13&dust=13&density=1&light=33&wave=33&start=15&lens=9&surface=3&warp=9&shutter=3&path=9&swarm=3&score=33",
+      "title": "Veil · Slow Dust · 4440452436751841667214 — Nocturne"
+    },
+    {
+      "href": "/nocturne/corolla/silent-current/?tint=14&incline=14&back=14&dust=14&density=2&light=34&wave=34&start=16&lens=10&surface=4&warp=10&shutter=4&path=10&swarm=4&score=34",
+      "title": "Corolla · Silent Current · 4443385357287519731075 — Nocturne"
+    },
+    {
+      "href": "/nocturne/orrery/lost-tide/?tint=15&incline=15&back=15&dust=15&density=3&light=35&wave=35&start=17&lens=11&surface=5&warp=11&shutter=5&path=11&swarm=5&score=35",
+      "title": "Orrery · Lost Tide · 4446318277823197794936 — Nocturne"
+    },
+    {
+      "href": "/nocturne/medusa/soft-hour/?tint=16&incline=16&back=16&dust=16&density=4&light=36&wave=36&start=0&lens=0&surface=6&warp=0&shutter=6&path=0&swarm=6&score=36",
+      "title": "Medusa · Soft Hour · 10077539606318505067597 — Nocturne"
+    },
+    {
+      "href": "/nocturne/echo/wild-trace/?tint=17&incline=17&back=17&dust=17&density=5&light=37&wave=37&start=1&lens=1&surface=7&warp=1&shutter=7&path=1&swarm=7&score=37",
+      "title": "Echo · Wild Trace · 10080472526854183131458 — Nocturne"
+    },
+    {
+      "href": "/nocturne/helix/pearl-rain/?tint=18&incline=18&back=18&dust=18&density=6&light=38&wave=38&start=2&lens=2&surface=8&warp=2&shutter=8&path=2&swarm=8&score=38",
+      "title": "Helix · Pearl Rain · 10083405447389861195319 — Nocturne"
+    },
+    {
+      "href": "/nocturne/veil/low-light/?tint=19&incline=19&back=19&dust=19&density=7&light=39&wave=39&start=3&lens=3&surface=9&warp=3&shutter=9&path=3&swarm=9&score=39",
+      "title": "Veil · Low Light · 10086338367925539259180 — Nocturne"
+    },
+    {
+      "href": "/nocturne/corolla/last-arc/?tint=0&incline=0&back=0&dust=0&density=8&light=40&wave=40&start=4&lens=4&surface=0&warp=4&shutter=0&path=4&swarm=0&score=40",
+      "title": "Corolla · Last Arc · 10030613099496549410441 — Nocturne"
+    },
+    {
+      "href": "/nocturne/orrery/neon-air/?tint=1&incline=1&back=1&dust=1&density=9&light=41&wave=41&start=5&lens=5&surface=1&warp=5&shutter=1&path=5&swarm=1&score=41",
+      "title": "Orrery · Neon Air · 10033546020032227474302 — Nocturne"
+    },
+    {
+      "href": "/nocturne/medusa/pale-dust/?tint=2&incline=2&back=2&dust=2&density=10&light=42&wave=42&start=6&lens=6&surface=2&warp=6&shutter=2&path=6&swarm=2&score=42",
+      "title": "Medusa · Pale Dust · 3237952348772705538163 — Nocturne"
+    },
+    {
+      "href": "/nocturne/echo/dark-current/?tint=3&incline=3&back=3&dust=3&density=11&light=43&wave=43&start=7&lens=7&surface=3&warp=7&shutter=3&path=7&swarm=3&score=43",
+      "title": "Echo · Dark Current · 3240885269308383602024 — Nocturne"
+    },
+    {
+      "href": "/nocturne/helix/quiet-tide/?tint=4&incline=4&back=4&dust=4&density=12&light=44&wave=44&start=8&lens=8&surface=4&warp=8&shutter=4&path=8&swarm=4&score=44",
+      "title": "Helix · Quiet Tide · 3243818189844061665885 — Nocturne"
+    },
+    {
+      "href": "/nocturne/veil/black-wake/?tint=5&incline=5&back=5&dust=5&density=13&light=45&wave=45&start=9&lens=9&surface=5&warp=9&shutter=5&path=9&swarm=5&score=45",
+      "title": "Veil · Black Wake · 3246751110379739729746 — Nocturne"
+    },
+    {
+      "href": "/nocturne/corolla/glass-hour/?tint=6&incline=6&back=6&dust=6&density=14&light=46&wave=46&start=10&lens=10&surface=6&warp=10&shutter=6&path=10&swarm=6&score=46",
+      "title": "Corolla · Glass Hour · 3249684030915417793607 — Nocturne"
+    },
+    {
+      "href": "/nocturne/orrery/silver-trace/?tint=7&incline=7&back=7&dust=7&density=15&light=47&wave=47&start=11&lens=11&surface=7&warp=11&shutter=7&path=11&swarm=7&score=47",
+      "title": "Orrery · Silver Trace · 3252616951451095857468 — Nocturne"
+    },
+    {
+      "href": "/nocturne/medusa/red-light/?tint=8&incline=8&back=8&dust=8&density=16&light=48&wave=48&start=12&lens=0&surface=8&warp=0&shutter=8&path=0&swarm=8&score=48",
+      "title": "Medusa · Red Light · 9441094557964269370129 — Nocturne"
+    },
+    {
+      "href": "/nocturne/echo/pure-arc/?tint=9&incline=9&back=9&dust=9&density=17&light=49&wave=49&start=13&lens=1&surface=9&warp=1&shutter=9&path=1&swarm=9&score=49",
+      "title": "Echo · Pure Arc · 9444027478499947433990 — Nocturne"
+    },
+    {
+      "href": "/nocturne/helix/amber-air/?tint=10&incline=10&back=10&dust=10&density=18&light=50&wave=50&start=14&lens=2&surface=0&warp=2&shutter=0&path=2&swarm=0&score=50",
+      "title": "Helix · Amber Air · 9446960399035616785251 — Nocturne"
+    },
+    {
+      "href": "/nocturne/veil/cold-dust/?tint=11&incline=11&back=11&dust=11&density=19&light=51&wave=51&start=15&lens=3&surface=1&warp=3&shutter=1&path=3&swarm=1&score=51",
+      "title": "Veil · Cold Dust · 9449893319571294849112 — Nocturne"
+    },
+    {
+      "href": "/nocturne/corolla/still-current/?tint=12&incline=12&back=12&dust=12&density=20&light=52&wave=52&start=16&lens=4&surface=2&warp=4&shutter=2&path=4&swarm=2&score=52",
+      "title": "Corolla · Still Current · 9452826240106972912973 — Nocturne"
+    },
+    {
+      "href": "/nocturne/orrery/white-tide/?tint=13&incline=13&back=13&dust=13&density=21&light=53&wave=53&start=17&lens=5&surface=3&warp=5&shutter=3&path=5&swarm=3&score=53",
+      "title": "Orrery · White Tide · 9455759160642650976834 — Nocturne"
+    },
+    {
+      "href": "/nocturne/medusa/silent-wake/?tint=14&incline=14&back=14&dust=14&density=22&light=0&wave=54&start=0&lens=6&surface=4&warp=6&shutter=4&path=6&swarm=4&score=54",
+      "title": "Medusa · Silent Wake · 2102909200481351120695 — Nocturne"
+    },
+    {
+      "href": "/nocturne/echo/lost-hour/?tint=15&incline=15&back=15&dust=15&density=23&light=1&wave=55&start=1&lens=7&surface=5&warp=7&shutter=5&path=7&swarm=5&score=55",
+      "title": "Echo · Lost Hour · 2105842121017029184556 — Nocturne"
+    },
+    {
+      "href": "/nocturne/helix/deep-trace/?tint=16&incline=16&back=16&dust=16&density=24&light=2&wave=56&start=2&lens=8&surface=6&warp=8&shutter=6&path=8&swarm=6&score=56",
+      "title": "Helix · Deep Trace · 2108775041552707248417 — Nocturne"
+    },
+    {
+      "href": "/nocturne/veil/soft-rain/?tint=17&incline=17&back=17&dust=17&density=25&light=3&wave=57&start=3&lens=9&surface=7&warp=9&shutter=7&path=9&swarm=7&score=57",
+      "title": "Veil · Soft Rain · 2111707962088385312278 — Nocturne"
+    },
+    {
+      "href": "/nocturne/corolla/wild-light/?tint=18&incline=18&back=18&dust=18&density=26&light=4&wave=58&start=4&lens=10&surface=8&warp=10&shutter=8&path=10&swarm=8&score=58",
+      "title": "Corolla · Wild Light · 2114640882624063376139 — Nocturne"
+    },
+    {
+      "href": "/nocturne/orrery/pearl-arc/?tint=19&incline=19&back=19&dust=19&density=27&light=5&wave=59&start=5&lens=11&surface=9&warp=11&shutter=9&path=11&swarm=9&score=59",
+      "title": "Orrery · Pearl Arc · 2117573803159741440000 — Nocturne"
+    },
+    {
+      "href": "/nocturne/medusa/last-dust/?tint=0&incline=0&back=0&dust=0&density=28&light=6&wave=60&start=6&lens=0&surface=0&warp=0&shutter=0&path=0&swarm=0&score=0",
+      "title": "Medusa · Last Dust · 8247393220708247040001 — Nocturne"
+    },
+    {
+      "href": "/nocturne/echo/neon-current/?tint=1&incline=1&back=1&dust=1&density=29&light=7&wave=61&start=7&lens=1&surface=1&warp=1&shutter=1&path=1&swarm=1&score=1",
+      "title": "Echo · Neon Current · 8250326141243925103862 — Nocturne"
+    },
+    {
+      "href": "/nocturne/helix/blue-tide/?tint=2&incline=2&back=2&dust=2&density=30&light=8&wave=62&start=8&lens=2&surface=2&warp=2&shutter=2&path=2&swarm=2&score=2",
+      "title": "Helix · Blue Tide · 8253259061779603167723 — Nocturne"
+    },
+    {
+      "href": "/nocturne/veil/pale-wake/?tint=3&incline=3&back=3&dust=3&density=31&light=9&wave=63&start=9&lens=3&surface=3&warp=3&shutter=3&path=3&swarm=3&score=3",
+      "title": "Veil · Pale Wake · 8256191982315281231584 — Nocturne"
+    },
+    {
+      "href": "/nocturne/corolla/dark-hour/?tint=4&incline=4&back=4&dust=4&density=0&light=10&wave=64&start=10&lens=4&surface=4&warp=4&shutter=4&path=4&swarm=4&score=4",
+      "title": "Corolla · Dark Hour · 8259124554565785535445 — Nocturne"
+    },
+    {
+      "href": "/nocturne/orrery/quiet-trace/?tint=5&incline=5&back=5&dust=5&density=1&light=11&wave=65&start=11&lens=5&surface=5&warp=5&shutter=5&path=5&swarm=5&score=5",
+      "title": "Orrery · Quiet Trace · 8262057475101463599306 — Nocturne"
+    },
+    {
+      "href": "/nocturne/medusa/glass-rain/?tint=6&incline=6&back=6&dust=6&density=2&light=12&wave=66&start=12&lens=6&surface=6&warp=6&shutter=6&path=6&swarm=6&score=6",
+      "title": "Medusa · Glass Rain · 909207525825941663167 — Nocturne"
+    },
+    {
+      "href": "/nocturne/echo/silver-light/?tint=7&incline=7&back=7&dust=7&density=3&light=13&wave=67&start=13&lens=7&surface=7&warp=7&shutter=7&path=7&swarm=7&score=7",
+      "title": "Echo · Silver Light · 912140446361619727028 — Nocturne"
+    },
+    {
+      "href": "/nocturne/helix/gold-arc/?tint=8&incline=8&back=8&dust=8&density=4&light=14&wave=68&start=14&lens=8&surface=8&warp=8&shutter=8&path=8&swarm=8&score=8",
+      "title": "Helix · Gold Arc · 915073366897297790889 — Nocturne"
+    },
+    {
+      "href": "/nocturne/veil/red-air/?tint=9&incline=9&back=9&dust=9&density=5&light=15&wave=69&start=15&lens=9&surface=9&warp=9&shutter=9&path=9&swarm=9&score=9",
+      "title": "Veil · Red Air · 918006287432975854750 — Nocturne"
+    },
+    {
+      "href": "/nocturne/corolla/pure-dust/?tint=10&incline=10&back=10&dust=10&density=6&light=16&wave=70&start=16&lens=10&surface=0&warp=10&shutter=0&path=10&swarm=0&score=10",
+      "title": "Corolla · Pure Dust · 920939207968645206011 — Nocturne"
+    },
+    {
+      "href": "/nocturne/orrery/amber-current/?tint=11&incline=11&back=11&dust=11&density=7&light=17&wave=71&start=17&lens=11&surface=1&warp=11&shutter=1&path=11&swarm=1&score=11",
+      "title": "Orrery · Amber Current · 923872128504323269872 — Nocturne"
+    },
+    {
+      "href": "/nocturne/medusa/still-wake/?tint=12&incline=12&back=12&dust=12&density=8&light=18&wave=72&start=0&lens=0&surface=2&warp=0&shutter=2&path=0&swarm=2&score=12",
+      "title": "Medusa · Still Wake · 7112349735015630542533 — Nocturne"
+    },
+    {
+      "href": "/nocturne/echo/white-hour/?tint=13&incline=13&back=13&dust=13&density=9&light=19&wave=73&start=1&lens=1&surface=3&warp=1&shutter=3&path=1&swarm=3&score=13",
+      "title": "Echo · White Hour · 7115282655551308606394 — Nocturne"
+    },
+    {
+      "href": "/nocturne/helix/slow-trace/?tint=14&incline=14&back=14&dust=14&density=10&light=20&wave=74&start=2&lens=2&surface=4&warp=2&shutter=4&path=2&swarm=4&score=14",
+      "title": "Helix · Slow Trace · 7118215576086986670255 — Nocturne"
+    },
+    {
+      "href": "/nocturne/veil/silent-rain/?tint=15&incline=15&back=15&dust=15&density=11&light=21&wave=75&start=3&lens=3&surface=5&warp=3&shutter=5&path=3&swarm=5&score=15",
+      "title": "Veil · Silent Rain · 7121148496622664734116 — Nocturne"
+    },
+    {
+      "href": "/nocturne/corolla/lost-light/?tint=16&incline=16&back=16&dust=16&density=12&light=22&wave=76&start=4&lens=4&surface=6&warp=4&shutter=6&path=4&swarm=6&score=16",
+      "title": "Corolla · Lost Light · 7124081417158342797977 — Nocturne"
+    },
+    {
+      "href": "/nocturne/orrery/deep-arc/?tint=17&incline=17&back=17&dust=17&density=13&light=23&wave=77&start=5&lens=5&surface=7&warp=5&shutter=7&path=5&swarm=7&score=17",
+      "title": "Orrery · Deep Arc · 7127014337694020861838 — Nocturne"
+    },
+    {
+      "href": "/nocturne/medusa/wild-dust/?tint=18&incline=18&back=18&dust=18&density=14&light=24&wave=78&start=6&lens=6&surface=8&warp=6&shutter=8&path=6&swarm=8&score=18",
+      "title": "Medusa · Wild Dust · 13315491944207298925699 — Nocturne"
+    },
+    {
+      "href": "/nocturne/echo/pearl-current/?tint=19&incline=19&back=19&dust=19&density=15&light=25&wave=79&start=7&lens=7&surface=9&warp=7&shutter=9&path=7&swarm=9&score=19",
+      "title": "Echo · Pearl Current · 13318424864742976989560 — Nocturne"
+    },
+    {
+      "href": "/nocturne/helix/low-tide/?tint=0&incline=0&back=0&dust=0&density=16&light=26&wave=80&start=8&lens=8&surface=0&warp=8&shutter=0&path=8&swarm=0&score=20",
+      "title": "Helix · Low Tide · 13262699596313987140821 — Nocturne"
+    },
+    {
+      "href": "/nocturne/veil/last-wake/?tint=1&incline=1&back=1&dust=1&density=17&light=27&wave=81&start=9&lens=9&surface=1&warp=9&shutter=1&path=9&swarm=1&score=21",
+      "title": "Veil · Last Wake · 13265632516849665204682 — Nocturne"
+    },
+    {
+      "href": "/nocturne/corolla/neon-hour/?tint=2&incline=2&back=2&dust=2&density=18&light=28&wave=82&start=10&lens=10&surface=2&warp=10&shutter=2&path=10&swarm=2&score=22",
+      "title": "Corolla · Neon Hour · 13268565437385343268543 — Nocturne"
+    },
+    {
+      "href": "/nocturne/orrery/blue-trace/?tint=3&incline=3&back=3&dust=3&density=19&light=29&wave=83&start=11&lens=11&surface=3&warp=11&shutter=3&path=11&swarm=3&score=23",
+      "title": "Orrery · Blue Trace · 13271498357921021332404 — Nocturne"
+    },
+    {
+      "href": "/nocturne/medusa/dark-rain/?tint=4&incline=4&back=4&dust=4&density=20&light=30&wave=84&start=12&lens=0&surface=4&warp=0&shutter=4&path=0&swarm=4&score=24",
+      "title": "Medusa · Dark Rain · 5918648408645394845065 — Nocturne"
+    },
+    {
+      "href": "/nocturne/echo/quiet-light/?tint=5&incline=5&back=5&dust=5&density=21&light=31&wave=85&start=13&lens=1&surface=5&warp=1&shutter=5&path=1&swarm=5&score=25",
+      "title": "Echo · Quiet Light · 5921581329181072908926 — Nocturne"
+    },
+    {
+      "href": "/nocturne/helix/black-arc/?tint=6&incline=6&back=6&dust=6&density=22&light=32&wave=86&start=14&lens=2&surface=6&warp=2&shutter=6&path=2&swarm=6&score=26",
+      "title": "Helix · Black Arc · 5924514249716750972787 — Nocturne"
+    },
+    {
+      "href": "/nocturne/veil/glass-air/?tint=7&incline=7&back=7&dust=7&density=23&light=33&wave=87&start=15&lens=3&surface=7&warp=3&shutter=7&path=3&swarm=7&score=27",
+      "title": "Veil · Glass Air · 5927447170252429036648 — Nocturne"
+    },
+    {
+      "href": "/nocturne/corolla/silver-dust/?tint=8&incline=8&back=8&dust=8&density=24&light=34&wave=88&start=16&lens=4&surface=8&warp=4&shutter=8&path=4&swarm=8&score=28",
+      "title": "Corolla · Silver Dust · 5930380090788107100509 — Nocturne"
+    },
+    {
+      "href": "/nocturne/orrery/gold-current/?tint=9&incline=9&back=9&dust=9&density=25&light=35&wave=89&start=17&lens=5&surface=9&warp=5&shutter=9&path=5&swarm=9&score=29",
+      "title": "Orrery · Gold Current · 5933313011323785164370 — Nocturne"
+    },
+    {
+      "href": "/nocturne/medusa/pure-wake/?tint=10&incline=10&back=10&dust=10&density=26&light=36&wave=90&start=0&lens=6&surface=0&warp=6&shutter=0&path=6&swarm=0&score=30",
+      "title": "Medusa · Pure Wake · 12121790617835188275631 — Nocturne"
+    },
+    {
+      "href": "/nocturne/echo/amber-hour/?tint=11&incline=11&back=11&dust=11&density=27&light=37&wave=91&start=1&lens=7&surface=1&warp=7&shutter=1&path=7&swarm=1&score=31",
+      "title": "Echo · Amber Hour · 12124723538370866339492 — Nocturne"
+    },
+    {
+      "href": "/nocturne/helix/cold-trace/?tint=12&incline=12&back=12&dust=12&density=28&light=38&wave=92&start=2&lens=8&surface=2&warp=8&shutter=2&path=8&swarm=2&score=32",
+      "title": "Helix · Cold Trace · 12127656458906544403353 — Nocturne"
+    },
+    {
+      "href": "/nocturne/veil/still-rain/?tint=13&incline=13&back=13&dust=13&density=29&light=39&wave=93&start=3&lens=9&surface=3&warp=9&shutter=3&path=9&swarm=3&score=33",
+      "title": "Veil · Still Rain · 12130589379442222467214 — Nocturne"
+    },
+    {
+      "href": "/nocturne/corolla/white-light/?tint=14&incline=14&back=14&dust=14&density=30&light=40&wave=94&start=4&lens=10&surface=4&warp=10&shutter=4&path=10&swarm=4&score=34",
+      "title": "Corolla · White Light · 12133522299977900531075 — Nocturne"
+    },
+    {
+      "href": "/nocturne/orrery/slow-arc/?tint=15&incline=15&back=15&dust=15&density=31&light=41&wave=95&start=5&lens=11&surface=5&warp=11&shutter=5&path=11&swarm=5&score=35",
+      "title": "Orrery · Slow Arc · 12136455220513578594936 — Nocturne"
+    },
+    {
+      "href": "/nocturne/medusa/lost-air/?tint=16&incline=16&back=16&dust=16&density=0&light=42&wave=96&start=6&lens=0&surface=6&warp=0&shutter=6&path=0&swarm=6&score=36",
+      "title": "Medusa · Lost Air · 4783604922952778347597 — Nocturne"
+    },
+    {
+      "href": "/nocturne/echo/deep-dust/?tint=17&incline=17&back=17&dust=17&density=1&light=43&wave=97&start=7&lens=1&surface=7&warp=1&shutter=7&path=1&swarm=7&score=37",
+      "title": "Echo · Deep Dust · 4786537843488456411458 — Nocturne"
+    },
+    {
+      "href": "/nocturne/helix/soft-current/?tint=18&incline=18&back=18&dust=18&density=2&light=44&wave=98&start=8&lens=2&surface=8&warp=2&shutter=8&path=2&swarm=8&score=38",
+      "title": "Helix · Soft Current · 4789470764024134475319 — Nocturne"
+    },
+    {
+      "href": "/nocturne/veil/wild-tide/?tint=19&incline=19&back=19&dust=19&density=3&light=45&wave=99&start=9&lens=3&surface=9&warp=3&shutter=9&path=3&swarm=9&score=39",
+      "title": "Veil · Wild Tide · 4792403684559812539180 — Nocturne"
+    },
+    {
+      "href": "/nocturne/corolla/pearl-wake/?tint=0&incline=0&back=0&dust=0&density=4&light=46&wave=100&start=10&lens=4&surface=0&warp=4&shutter=0&path=4&swarm=0&score=40",
+      "title": "Corolla · Pearl Wake · 4736678416130822690441 — Nocturne"
+    },
+    {
+      "href": "/nocturne/orrery/low-hour/?tint=1&incline=1&back=1&dust=1&density=5&light=47&wave=101&start=11&lens=5&surface=1&warp=5&shutter=1&path=5&swarm=1&score=41",
+      "title": "Orrery · Low Hour · 4739611336666500754302 — Nocturne"
+    },
+    {
+      "href": "/nocturne/medusa/neon-rain/?tint=2&incline=2&back=2&dust=2&density=6&light=48&wave=102&start=12&lens=6&surface=2&warp=6&shutter=2&path=6&swarm=2&score=42",
+      "title": "Medusa · Neon Rain · 10928088943179778818163 — Nocturne"
+    },
+    {
+      "href": "/nocturne/echo/blue-light/?tint=3&incline=3&back=3&dust=3&density=7&light=49&wave=103&start=13&lens=7&surface=3&warp=7&shutter=3&path=7&swarm=3&score=43",
+      "title": "Echo · Blue Light · 10931021863715456882024 — Nocturne"
+    },
+    {
+      "href": "/nocturne/helix/pale-arc/?tint=4&incline=4&back=4&dust=4&density=8&light=50&wave=104&start=14&lens=8&surface=4&warp=8&shutter=4&path=8&swarm=4&score=44",
+      "title": "Helix · Pale Arc · 10933954784251134945885 — Nocturne"
+    },
+    {
+      "href": "/nocturne/veil/dark-air/?tint=5&incline=5&back=5&dust=5&density=9&light=51&wave=105&start=15&lens=9&surface=5&warp=9&shutter=5&path=9&swarm=5&score=45",
+      "title": "Veil · Dark Air · 10936887704786813009746 — Nocturne"
+    },
+    {
+      "href": "/nocturne/corolla/quiet-dust/?tint=6&incline=6&back=6&dust=6&density=10&light=52&wave=106&start=16&lens=10&surface=6&warp=10&shutter=6&path=10&swarm=6&score=46",
+      "title": "Corolla · Quiet Dust · 10939820625322491073607 — Nocturne"
+    },
+    {
+      "href": "/nocturne/orrery/black-current/?tint=7&incline=7&back=7&dust=7&density=11&light=53&wave=107&start=17&lens=11&surface=7&warp=11&shutter=7&path=11&swarm=7&score=47",
+      "title": "Orrery · Black Current · 10942753545858169137468 — Nocturne"
+    },
+    {
+      "href": "/nocturne/medusa/silver-tide/?tint=8&incline=8&back=8&dust=8&density=12&light=0&wave=0&start=0&lens=0&surface=8&warp=0&shutter=8&path=0&swarm=8&score=48",
+      "title": "Medusa · Silver Tide · 3589903585495210810129 — Nocturne"
+    },
+    {
+      "href": "/nocturne/echo/gold-wake/?tint=9&incline=9&back=9&dust=9&density=13&light=1&wave=1&start=1&lens=1&surface=9&warp=1&shutter=9&path=1&swarm=9&score=49",
+      "title": "Echo · Gold Wake · 3592836506030888873990 — Nocturne"
+    },
+    {
+      "href": "/nocturne/helix/red-hour/?tint=10&incline=10&back=10&dust=10&density=14&light=2&wave=2&start=2&lens=2&surface=0&warp=2&shutter=0&path=2&swarm=0&score=50",
+      "title": "Helix · Red Hour · 3595769426566558225251 — Nocturne"
+    },
+    {
+      "href": "/nocturne/veil/pure-trace/?tint=11&incline=11&back=11&dust=11&density=15&light=3&wave=3&start=3&lens=3&surface=1&warp=3&shutter=1&path=3&swarm=1&score=51",
+      "title": "Veil · Pure Trace · 3598702347102236289112 — Nocturne"
+    },
+    {
+      "href": "/nocturne/corolla/amber-rain/?tint=12&incline=12&back=12&dust=12&density=16&light=4&wave=4&start=4&lens=4&surface=2&warp=4&shutter=2&path=4&swarm=2&score=52",
+      "title": "Corolla · Amber Rain · 3601635267637914352973 — Nocturne"
+    },
+    {
+      "href": "/nocturne/orrery/cold-light/?tint=13&incline=13&back=13&dust=13&density=17&light=5&wave=5&start=5&lens=5&surface=3&warp=5&shutter=3&path=5&swarm=3&score=53",
+      "title": "Orrery · Cold Light · 3604568188173592416834 — Nocturne"
+    },
+    {
+      "href": "/nocturne/medusa/white-air/?tint=14&incline=14&back=14&dust=14&density=18&light=6&wave=6&start=6&lens=6&surface=4&warp=6&shutter=4&path=6&swarm=4&score=54",
+      "title": "Medusa · White Air · 9793045794686870480695 — Nocturne"
+    },
+    {
+      "href": "/nocturne/echo/slow-dust/?tint=15&incline=15&back=15&dust=15&density=19&light=7&wave=7&start=7&lens=7&surface=5&warp=7&shutter=5&path=7&swarm=5&score=55",
+      "title": "Echo · Slow Dust · 9795978715222548544556 — Nocturne"
+    },
+    {
+      "href": "/nocturne/helix/silent-current/?tint=16&incline=16&back=16&dust=16&density=20&light=8&wave=8&start=8&lens=8&surface=6&warp=8&shutter=6&path=8&swarm=6&score=56",
+      "title": "Helix · Silent Current · 9798911635758226608417 — Nocturne"
+    },
+    {
+      "href": "/nocturne/veil/lost-tide/?tint=17&incline=17&back=17&dust=17&density=21&light=9&wave=9&start=9&lens=9&surface=7&warp=9&shutter=7&path=9&swarm=7&score=57",
+      "title": "Veil · Lost Tide · 9801844556293904672278 — Nocturne"
+    },
+    {
+      "href": "/nocturne/corolla/deep-wake/?tint=18&incline=18&back=18&dust=18&density=22&light=10&wave=10&start=10&lens=10&surface=8&warp=10&shutter=8&path=10&swarm=8&score=58",
+      "title": "Corolla · Deep Wake · 9804777476829582736139 — Nocturne"
+    },
+    {
+      "href": "/nocturne/orrery/soft-hour/?tint=19&incline=19&back=19&dust=19&density=23&light=11&wave=11&start=11&lens=11&surface=9&warp=11&shutter=9&path=11&swarm=9&score=59",
+      "title": "Orrery · Soft Hour · 9807710397365260800000 — Nocturne"
+    }
+  ],
+  "link": "http://127.0.0.1:4480/nocturne/lab/?m=7703510787293183999999999&c=5135673858195455999999&chapter=0&seed=0&time=0.4600&p=0.416",
+  "motion": [
+    {
+      "touch": false,
+      "elapsed": [1917, 1915]
+    },
+    {
+      "touch": true,
+      "elapsed": [2347, 2350]
+    }
+  ],
+  "errors": []
+}

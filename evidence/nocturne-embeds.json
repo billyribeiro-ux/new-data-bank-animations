@@ -1,0 +1,37 @@
+{
+  "browser": "159.0.8154.113",
+  "method": "Open each exported HTML wrapper as a local file. Check the frame source, displayed chapter, label, absence of gallery navigation and wrapper height. Test ZIP integrity.",
+  "results": [
+    {
+      "bank": "corolla",
+      "edition": "33689410043362104190",
+      "checked": 34
+    },
+    {
+      "bank": "echo",
+      "edition": "4578642725809175563",
+      "checked": 34
+    },
+    {
+      "bank": "helix",
+      "edition": "52315201368988117752",
+      "checked": 34
+    },
+    {
+      "bank": "medusa",
+      "edition": "12428735014330634714",
+      "checked": 34
+    },
+    {
+      "bank": "orrery",
+      "edition": "25700003685232021839",
+      "checked": 34
+    },
+    {
+      "bank": "veil",
+      "edition": "44325794807541555401",
+      "checked": 34
+    }
+  ],
+  "errors": []
+}

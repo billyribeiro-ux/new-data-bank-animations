@@ -1,7 +1,19 @@
 {
-  "method": "Export JSONL, CSV and iframe code for each section in fifty-six editions. Load each individual URL in Chrome with reduced motion, then PageDown and wheel. Check the chosen section stays active, visible, with no horizontal overflow or page movement.",
+  "method": "Export JSONL, CSV and iframe code for each section in sixty-eight editions. Load each individual URL in Chrome with reduced motion, then PageDown and wheel. Check the chosen section stays active, visible, with no horizontal overflow or page movement.",
   "browser": "159.0.8154.113",
   "cases": [
+    ["medusa", 1],
+    ["medusa", "13374150672384000000000"],
+    ["echo", 1],
+    ["echo", "13374150672384000000000"],
+    ["helix", 1],
+    ["helix", "13374150672384000000000"],
+    ["veil", 1],
+    ["veil", "13374150672384000000000"],
+    ["corolla", 1],
+    ["corolla", "13374150672384000000000"],
+    ["orrery", 1],
+    ["orrery", "13374150672384000000000"],
     ["loop", 1],
     ["loop", "111451255603200000000"],
     ["quire", 1],
@@ -64,6 +76,12 @@
       "width": 390,
       "height": 844,
       "counts": {
+        "medusa": 68,
+        "echo": 68,
+        "helix": 68,
+        "veil": 68,
+        "corolla": 68,
+        "orrery": 68,
         "loop": 64,
         "quire": 64,
         "rally": 64,
@@ -93,12 +111,18 @@
         "atlas": 12,
         "original": 47
       },
-      "checked": 1400
+      "checked": 1808
     },
     {
       "width": 768,
       "height": 1024,
       "counts": {
+        "medusa": 68,
+        "echo": 68,
+        "helix": 68,
+        "veil": 68,
+        "corolla": 68,
+        "orrery": 68,
         "loop": 64,
         "quire": 64,
         "rally": 64,
@@ -128,12 +152,18 @@
         "atlas": 12,
         "original": 47
       },
-      "checked": 1400
+      "checked": 1808
     },
     {
       "width": 1440,
       "height": 900,
       "counts": {
+        "medusa": 68,
+        "echo": 68,
+        "helix": 68,
+        "veil": 68,
+        "corolla": 68,
+        "orrery": 68,
         "loop": 64,
         "quire": 64,
         "rally": 64,
@@ -163,7 +193,7 @@
         "atlas": 12,
         "original": 47
       },
-      "checked": 1400
+      "checked": 1808
     }
   ],
   "errors": []
