@@ -1,0 +1,48 @@
+{
+  "method": "Check every URL in the gallery CSVs against its catalog entry. Build one live HTML file per section, then decompress each ZIP and compare all files with their inputs. Chrome navigation is tested separately.",
+  "total": 60480,
+  "results": [
+    {
+      "key": "fells",
+      "sites": 240,
+      "files": 10080,
+      "filename": "evidence/wildlight-fells.zip",
+      "sha256": "c782f7d8a43bab05971e571a7b0fa0ece08f9b6bf8c6b7014f7fa7e4a42d9ac7"
+    },
+    {
+      "key": "skerry",
+      "sites": 240,
+      "files": 10080,
+      "filename": "evidence/wildlight-skerry.zip",
+      "sha256": "9d691383aafffd433adf44a17246f9750dba1268d2115da752761a516faf25a9"
+    },
+    {
+      "key": "erg",
+      "sites": 240,
+      "files": 10080,
+      "filename": "evidence/wildlight-erg.zip",
+      "sha256": "4c005db038ac87910055ceffce51462960e1629bc4853c243e120c74e3d27205"
+    },
+    {
+      "key": "taiga",
+      "sites": 240,
+      "files": 10080,
+      "filename": "evidence/wildlight-taiga.zip",
+      "sha256": "12885abfb7b350e7b56981ee25eb4625a1972ccc885fa696b853cc57c6e11c5d"
+    },
+    {
+      "key": "cinderfall",
+      "sites": 240,
+      "files": 10080,
+      "filename": "evidence/wildlight-cinderfall.zip",
+      "sha256": "557c2e764a462f0223c97c7a81a9b005f083f039ab079f30f45673f8d06638b9"
+    },
+    {
+      "key": "boreal",
+      "sites": 240,
+      "files": 10080,
+      "filename": "evidence/wildlight-boreal.zip",
+      "sha256": "34d0fd19d09fe7a4a3565bdee313097d8aa761e93990485004e96c1943eff2e6"
+    }
+  ]
+}

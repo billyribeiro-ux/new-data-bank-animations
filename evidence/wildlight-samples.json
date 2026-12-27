@@ -1,0 +1,56 @@
+{
+  "browser": "159.0.8154.113",
+  "method": "For each gallery study, keep its default controls except for all 12 beacon and 10 orbit combinations. Round-trip the query and render two opening frames at times 0.46 and 2.12 with the studio renderer on a 160 × 100 software canvas. Check for stationary pairs. Count distinct SHA-256 values of the concatenated RGBA frames. Each studio digest hashes its ordered lowercase hex hashes in work and move order. Different pixels do not measure perceived similarity.",
+  "distinctPairs": 172800,
+  "results": [
+    {
+      "studio": "Fells",
+      "studies": 240,
+      "compared": 28800,
+      "different": 28800,
+      "stationary": 0,
+      "digest": "de25641646af7c198b40ac6250949af1b60c515094dcdba33ac11a4a35d64746"
+    },
+    {
+      "studio": "Skerry",
+      "studies": 240,
+      "compared": 28800,
+      "different": 28800,
+      "stationary": 0,
+      "digest": "b5e26505551a9b0ef01735201e7d5e1f10782d4e41f156c5ae67ac078faab3fb"
+    },
+    {
+      "studio": "Erg",
+      "studies": 240,
+      "compared": 28800,
+      "different": 28800,
+      "stationary": 0,
+      "digest": "1f07de9840cfc0c5222a2bec3814c417b6c075267896820c3ce0510ca08c635e"
+    },
+    {
+      "studio": "Taiga",
+      "studies": 240,
+      "compared": 28800,
+      "different": 28800,
+      "stationary": 0,
+      "digest": "93b6d37db226b07ff487c747d9841cd5f56f06d8a98af07f6461f47fa9dc103d"
+    },
+    {
+      "studio": "Cinderfall",
+      "studies": 240,
+      "compared": 28800,
+      "different": 28800,
+      "stationary": 0,
+      "digest": "6c66b8ed4247c225cf10c9bc2e34ff56185cb38c7f1bae7fca6fe0ec9b5dfa70"
+    },
+    {
+      "studio": "Boreal",
+      "studies": 240,
+      "compared": 28800,
+      "different": 28800,
+      "stationary": 0,
+      "digest": "e79f7eba877c389ccff5145e4b23be06c427e42d606fb5ad4983e99200216b95"
+    }
+  ],
+  "errors": []
+}

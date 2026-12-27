@@ -1,0 +1,521 @@
+{
+  "browser": "159.0.8154.113",
+  "method": "Live Chrome at three simulated sizes. 120 editions per size spanning six series and all individual query values. Check text bounds and choices, download JSON, text notes and two PNGs (2400 × 1600) for 24 editions per size. Restore highest lab IDs. Reduced motion for the workflow. Separate real-time wheel and simulated touch tests.",
+  "views": [
+    {
+      "width": 390,
+      "height": 844,
+      "checks": 5040,
+      "downloads": 96,
+      "examples": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "checks": 5040,
+      "downloads": 96,
+      "examples": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "checks": 5040,
+      "downloads": 96,
+      "examples": []
+    }
+  ],
+  "proofs": [
+    {
+      "href": "/wildlight/fells/amber-reach/?ink=0&peak=0&sky=0&texture=0&strata=0&azimuth=0&wind=0&hour=0&lens=0&sun=0&slope=0&depth=0&drift=0&haze=0&clouds=0&spray=0&edge=0&glow=0&flight=0&weather=0&beacon=0&orbit=0&score=0",
+      "title": "Fells · Amber Reach · 1 — Wildlight"
+    },
+    {
+      "href": "/wildlight/skerry/twin-light/?ink=1&peak=1&sky=1&texture=1&strata=1&azimuth=1&wind=1&hour=1&lens=1&sun=1&slope=1&depth=1&drift=1&haze=1&clouds=1&spray=1&edge=1&glow=1&flight=1&weather=1&beacon=1&orbit=1&score=1",
+      "title": "Skerry · Twin Light · 608170402278203323159663862 — Wildlight"
+    },
+    {
+      "href": "/wildlight/erg/dark-line/?ink=2&peak=2&sky=2&texture=2&strata=2&azimuth=2&wind=2&hour=2&lens=2&sun=2&slope=2&depth=2&drift=2&haze=2&clouds=2&spray=2&edge=2&glow=2&flight=2&weather=2&beacon=2&orbit=2&score=2",
+      "title": "Erg · Dark Line · 1216340804556406646319327723 — Wildlight"
+    },
+    {
+      "href": "/wildlight/taiga/deep-rise/?ink=3&peak=3&sky=3&texture=3&strata=3&azimuth=3&wind=3&hour=3&lens=3&sun=3&slope=3&depth=3&drift=3&haze=3&clouds=3&spray=3&edge=3&glow=3&flight=3&weather=3&beacon=3&orbit=3&score=3",
+      "title": "Taiga · Deep Rise · 1824511206834609969478991584 — Wildlight"
+    },
+    {
+      "href": "/wildlight/cinderfall/echo-pass/?ink=4&peak=4&sky=4&texture=4&strata=4&azimuth=4&wind=4&hour=4&lens=4&sun=4&slope=4&depth=4&drift=4&haze=4&clouds=4&spray=4&edge=4&glow=4&flight=4&weather=4&beacon=4&orbit=4&score=4",
+      "title": "Cinderfall · Echo Pass · 2432681609112813292638655445 — Wildlight"
+    },
+    {
+      "href": "/wildlight/boreal/still-bend/?ink=5&peak=5&sky=5&texture=5&strata=5&azimuth=5&wind=5&hour=5&lens=5&sun=5&slope=5&depth=5&drift=5&haze=5&clouds=5&spray=5&edge=5&glow=5&flight=5&weather=5&beacon=5&orbit=5&score=5",
+      "title": "Boreal · Still Bend · 3040852011391016615798319306 — Wildlight"
+    },
+    {
+      "href": "/wildlight/fells/oak-run/?ink=6&peak=6&sky=6&texture=6&strata=6&azimuth=6&wind=6&hour=6&lens=6&sun=6&slope=6&depth=6&drift=6&haze=6&clouds=6&spray=6&edge=6&glow=6&flight=6&weather=6&beacon=6&orbit=6&score=6",
+      "title": "Fells · Oak Run · 1286283568497984355938957983167 — Wildlight"
+    },
+    {
+      "href": "/wildlight/skerry/sun-way/?ink=7&peak=7&sky=7&texture=7&strata=7&azimuth=7&wind=7&hour=7&lens=7&sun=7&slope=7&depth=7&drift=7&haze=7&clouds=7&spray=7&edge=7&glow=7&flight=7&weather=7&beacon=7&orbit=7&score=7",
+      "title": "Skerry · Sun Way · 1286891738900262559262117647028 — Wildlight"
+    },
+    {
+      "href": "/wildlight/erg/grey-veil/?ink=8&peak=8&sky=8&texture=8&strata=8&azimuth=8&wind=8&hour=8&lens=8&sun=8&slope=8&depth=8&drift=8&haze=8&clouds=8&spray=8&edge=8&glow=8&flight=8&weather=8&beacon=8&orbit=8&score=8",
+      "title": "Erg · Grey Veil · 1287499909302540762585277310889 — Wildlight"
+    },
+    {
+      "href": "/wildlight/taiga/raven-reach/?ink=9&peak=9&sky=9&texture=9&strata=9&azimuth=9&wind=9&hour=9&lens=9&sun=9&slope=9&depth=9&drift=9&haze=9&clouds=9&spray=9&edge=9&glow=9&flight=9&weather=9&beacon=9&orbit=9&score=9",
+      "title": "Taiga · Raven Reach · 1288108079704818965908436974750 — Wildlight"
+    },
+    {
+      "href": "/wildlight/cinderfall/red-light/?ink=10&peak=10&sky=10&texture=10&strata=10&azimuth=10&wind=10&hour=10&lens=10&sun=0&slope=10&depth=0&drift=10&haze=0&clouds=10&spray=0&edge=10&glow=0&flight=10&weather=0&beacon=10&orbit=0&score=10",
+      "title": "Cinderfall · Red Light · 1288716250107095362585815126011 — Wildlight"
+    },
+    {
+      "href": "/wildlight/boreal/long-line/?ink=11&peak=11&sky=11&texture=11&strata=11&azimuth=11&wind=11&hour=11&lens=11&sun=1&slope=11&depth=1&drift=11&haze=1&clouds=11&spray=1&edge=11&glow=1&flight=11&weather=1&beacon=11&orbit=1&score=11",
+      "title": "Boreal · Long Line · 1289324420509373565908974789872 — Wildlight"
+    },
+    {
+      "href": "/wildlight/fells/high-pass/?ink=12&peak=12&sky=12&texture=12&strata=12&azimuth=12&wind=12&hour=12&lens=0&sun=2&slope=0&depth=2&drift=0&haze=2&clouds=0&spray=2&edge=0&glow=2&flight=0&weather=2&beacon=0&orbit=2&score=12",
+      "title": "Fells · High Pass · 2572567136995945225482756302533 — Wildlight"
+    },
+    {
+      "href": "/wildlight/skerry/north-bend/?ink=13&peak=13&sky=13&texture=13&strata=13&azimuth=13&wind=13&hour=13&lens=1&sun=3&slope=1&depth=3&drift=1&haze=3&clouds=1&spray=3&edge=1&glow=3&flight=1&weather=3&beacon=1&orbit=3&score=13",
+      "title": "Skerry · North Bend · 2573175307398223428805915966394 — Wildlight"
+    },
+    {
+      "href": "/wildlight/erg/pale-lake/?ink=14&peak=14&sky=14&texture=14&strata=14&azimuth=14&wind=14&hour=14&lens=2&sun=4&slope=2&depth=4&drift=2&haze=4&clouds=2&spray=4&edge=2&glow=4&flight=2&weather=4&beacon=2&orbit=4&score=14",
+      "title": "Erg · Pale Lake · 2573783477800501632129075630255 — Wildlight"
+    },
+    {
+      "href": "/wildlight/taiga/white-run/?ink=15&peak=15&sky=15&texture=15&strata=15&azimuth=15&wind=15&hour=15&lens=3&sun=5&slope=3&depth=5&drift=3&haze=5&clouds=3&spray=5&edge=3&glow=5&flight=3&weather=5&beacon=3&orbit=5&score=15",
+      "title": "Taiga · White Run · 2574391648202779835452235294116 — Wildlight"
+    },
+    {
+      "href": "/wildlight/cinderfall/soft-way/?ink=16&peak=16&sky=16&texture=16&strata=16&azimuth=16&wind=16&hour=16&lens=4&sun=6&slope=4&depth=6&drift=4&haze=6&clouds=4&spray=6&edge=4&glow=6&flight=4&weather=6&beacon=4&orbit=6&score=16",
+      "title": "Cinderfall · Soft Way · 2574999818605058038775394957977 — Wildlight"
+    },
+    {
+      "href": "/wildlight/boreal/last-veil/?ink=17&peak=17&sky=17&texture=17&strata=17&azimuth=17&wind=17&hour=17&lens=5&sun=7&slope=5&depth=7&drift=5&haze=7&clouds=5&spray=7&edge=5&glow=7&flight=5&weather=7&beacon=5&orbit=7&score=17",
+      "title": "Boreal · Last Veil · 2575607989007336242098554621838 — Wildlight"
+    },
+    {
+      "href": "/wildlight/fells/lone-reach/?ink=18&peak=18&sky=18&texture=18&strata=18&azimuth=18&wind=18&hour=0&lens=6&sun=8&slope=6&depth=8&drift=6&haze=8&clouds=6&spray=8&edge=6&glow=8&flight=6&weather=8&beacon=6&orbit=8&score=18",
+      "title": "Fells · Lone Reach · 1050921023525177029895314285699 — Wildlight"
+    },
+    {
+      "href": "/wildlight/skerry/wolf-light/?ink=19&peak=19&sky=19&texture=19&strata=19&azimuth=19&wind=19&hour=1&lens=7&sun=9&slope=7&depth=9&drift=7&haze=9&clouds=7&spray=9&edge=7&glow=9&flight=7&weather=9&beacon=7&orbit=9&score=19",
+      "title": "Skerry · Wolf Light · 1051529193927455233218473949560 — Wildlight"
+    },
+    {
+      "href": "/wildlight/erg/blue-line/?ink=0&peak=0&sky=0&texture=0&strata=20&azimuth=20&wind=20&hour=2&lens=8&sun=0&slope=8&depth=0&drift=8&haze=0&clouds=8&spray=0&edge=8&glow=0&flight=8&weather=0&beacon=8&orbit=0&score=20",
+      "title": "Erg · Blue Line · 1039974002266019898183852100821 — Wildlight"
+    },
+    {
+      "href": "/wildlight/taiga/amber-rise/?ink=1&peak=1&sky=1&texture=1&strata=21&azimuth=21&wind=21&hour=3&lens=9&sun=1&slope=9&depth=1&drift=9&haze=1&clouds=9&spray=1&edge=9&glow=1&flight=9&weather=1&beacon=9&orbit=1&score=21",
+      "title": "Taiga · Amber Rise · 1040582172668298101507011764682 — Wildlight"
+    },
+    {
+      "href": "/wildlight/cinderfall/twin-pass/?ink=2&peak=2&sky=2&texture=2&strata=22&azimuth=22&wind=22&hour=4&lens=10&sun=2&slope=10&depth=2&drift=10&haze=2&clouds=10&spray=2&edge=10&glow=2&flight=10&weather=2&beacon=10&orbit=2&score=22",
+      "title": "Cinderfall · Twin Pass · 1041190343070576304830171428543 — Wildlight"
+    },
+    {
+      "href": "/wildlight/boreal/dark-bend/?ink=3&peak=3&sky=3&texture=3&strata=23&azimuth=23&wind=23&hour=5&lens=11&sun=3&slope=11&depth=3&drift=11&haze=3&clouds=11&spray=3&edge=11&glow=3&flight=11&weather=3&beacon=11&orbit=3&score=23",
+      "title": "Boreal · Dark Bend · 1041798513472854508153331092404 — Wildlight"
+    },
+    {
+      "href": "/wildlight/fells/echo-run/?ink=4&peak=4&sky=4&texture=4&strata=24&azimuth=24&wind=24&hour=6&lens=0&sun=4&slope=0&depth=4&drift=0&haze=4&clouds=0&spray=4&edge=0&glow=4&flight=0&weather=4&beacon=0&orbit=4&score=24",
+      "title": "Fells · Echo Run · 2325041229959426167727112605065 — Wildlight"
+    },
+    {
+      "href": "/wildlight/skerry/still-way/?ink=5&peak=5&sky=5&texture=5&strata=25&azimuth=25&wind=25&hour=7&lens=1&sun=5&slope=1&depth=5&drift=1&haze=5&clouds=1&spray=5&edge=1&glow=5&flight=1&weather=5&beacon=1&orbit=5&score=25",
+      "title": "Skerry · Still Way · 2325649400361704371050272268926 — Wildlight"
+    },
+    {
+      "href": "/wildlight/erg/hidden-veil/?ink=6&peak=6&sky=6&texture=6&strata=26&azimuth=26&wind=26&hour=8&lens=2&sun=6&slope=2&depth=6&drift=2&haze=6&clouds=2&spray=6&edge=2&glow=6&flight=2&weather=6&beacon=2&orbit=6&score=26",
+      "title": "Erg · Hidden Veil · 2326257570763982574373431932787 — Wildlight"
+    },
+    {
+      "href": "/wildlight/taiga/oak-reach/?ink=7&peak=7&sky=7&texture=7&strata=27&azimuth=27&wind=27&hour=9&lens=3&sun=7&slope=3&depth=7&drift=3&haze=7&clouds=3&spray=7&edge=3&glow=7&flight=3&weather=7&beacon=3&orbit=7&score=27",
+      "title": "Taiga · Oak Reach · 2326865741166260777696591596648 — Wildlight"
+    },
+    {
+      "href": "/wildlight/cinderfall/sun-light/?ink=8&peak=8&sky=8&texture=8&strata=28&azimuth=28&wind=28&hour=10&lens=4&sun=8&slope=4&depth=8&drift=4&haze=8&clouds=4&spray=8&edge=4&glow=8&flight=4&weather=8&beacon=4&orbit=8&score=28",
+      "title": "Cinderfall · Sun Light · 2327473911568538981019751260509 — Wildlight"
+    },
+    {
+      "href": "/wildlight/boreal/grey-line/?ink=9&peak=9&sky=9&texture=9&strata=29&azimuth=29&wind=29&hour=11&lens=5&sun=9&slope=5&depth=9&drift=5&haze=9&clouds=5&spray=9&edge=5&glow=9&flight=5&weather=9&beacon=5&orbit=9&score=29",
+      "title": "Boreal · Grey Line · 2328082081970817184342910924370 — Wildlight"
+    },
+    {
+      "href": "/wildlight/fells/red-rise/?ink=10&peak=10&sky=10&texture=10&strata=30&azimuth=30&wind=30&hour=12&lens=6&sun=0&slope=6&depth=0&drift=6&haze=0&clouds=6&spray=0&edge=6&glow=0&flight=6&weather=0&beacon=6&orbit=0&score=30",
+      "title": "Fells · Red Rise · 918947778298440909020289075631 — Wildlight"
+    },
+    {
+      "href": "/wildlight/skerry/long-pass/?ink=11&peak=11&sky=11&texture=11&strata=31&azimuth=31&wind=31&hour=13&lens=7&sun=1&slope=7&depth=1&drift=7&haze=1&clouds=7&spray=1&edge=7&glow=1&flight=7&weather=1&beacon=7&orbit=1&score=31",
+      "title": "Skerry · Long Pass · 919555948700719112343448739492 — Wildlight"
+    },
+    {
+      "href": "/wildlight/erg/stone-bend/?ink=12&peak=12&sky=12&texture=12&strata=0&azimuth=32&wind=32&hour=14&lens=8&sun=2&slope=8&depth=2&drift=8&haze=2&clouds=8&spray=2&edge=8&glow=2&flight=8&weather=2&beacon=8&orbit=2&score=32",
+      "title": "Erg · Stone Bend · 920164046882583684793008403353 — Wildlight"
+    },
+    {
+      "href": "/wildlight/taiga/high-lake/?ink=13&peak=13&sky=13&texture=13&strata=1&azimuth=33&wind=33&hour=15&lens=9&sun=3&slope=9&depth=3&drift=9&haze=3&clouds=9&spray=3&edge=9&glow=3&flight=9&weather=3&beacon=9&orbit=3&score=33",
+      "title": "Taiga · High Lake · 920772217284861888116168067214 — Wildlight"
+    },
+    {
+      "href": "/wildlight/cinderfall/north-run/?ink=14&peak=14&sky=14&texture=14&strata=2&azimuth=34&wind=34&hour=16&lens=10&sun=4&slope=10&depth=4&drift=10&haze=4&clouds=10&spray=4&edge=10&glow=4&flight=10&weather=4&beacon=10&orbit=4&score=34",
+      "title": "Cinderfall · North Run · 921380387687140091439327731075 — Wildlight"
+    },
+    {
+      "href": "/wildlight/boreal/pale-way/?ink=15&peak=15&sky=15&texture=15&strata=3&azimuth=35&wind=35&hour=17&lens=11&sun=5&slope=11&depth=5&drift=11&haze=5&clouds=11&spray=5&edge=11&glow=5&flight=11&weather=5&beacon=11&orbit=5&score=35",
+      "title": "Boreal · Pale Way · 921988558089418294762487394936 — Wildlight"
+    },
+    {
+      "href": "/wildlight/fells/soft-reach/?ink=16&peak=16&sky=16&texture=16&strata=4&azimuth=36&wind=36&hour=0&lens=0&sun=6&slope=0&depth=6&drift=0&haze=6&clouds=0&spray=6&edge=0&glow=6&flight=0&weather=6&beacon=0&orbit=6&score=36",
+      "title": "Fells · Soft Reach · 2089678612766205210809868907597 — Wildlight"
+    },
+    {
+      "href": "/wildlight/skerry/last-light/?ink=17&peak=17&sky=17&texture=17&strata=5&azimuth=37&wind=37&hour=1&lens=1&sun=7&slope=1&depth=7&drift=1&haze=7&clouds=1&spray=7&edge=1&glow=7&flight=1&weather=7&beacon=1&orbit=7&score=37",
+      "title": "Skerry · Last Light · 2090286783168483414133028571458 — Wildlight"
+    },
+    {
+      "href": "/wildlight/erg/elder-line/?ink=18&peak=18&sky=18&texture=18&strata=6&azimuth=38&wind=38&hour=2&lens=2&sun=8&slope=2&depth=8&drift=2&haze=8&clouds=2&spray=8&edge=2&glow=8&flight=2&weather=8&beacon=2&orbit=8&score=38",
+      "title": "Erg · Elder Line · 2090894953570761617456188235319 — Wildlight"
+    },
+    {
+      "href": "/wildlight/taiga/lone-rise/?ink=19&peak=19&sky=19&texture=19&strata=7&azimuth=39&wind=39&hour=3&lens=3&sun=9&slope=3&depth=9&drift=3&haze=9&clouds=3&spray=9&edge=3&glow=9&flight=3&weather=9&beacon=3&orbit=9&score=39",
+      "title": "Taiga · Lone Rise · 2091503123973039820779347899180 — Wildlight"
+    },
+    {
+      "href": "/wildlight/cinderfall/wolf-pass/?ink=0&peak=0&sky=0&texture=0&strata=8&azimuth=40&wind=40&hour=4&lens=4&sun=0&slope=4&depth=0&drift=4&haze=0&clouds=4&spray=0&edge=4&glow=0&flight=4&weather=0&beacon=4&orbit=0&score=40",
+      "title": "Cinderfall · Wolf Pass · 2079947932311604485744726050441 — Wildlight"
+    },
+    {
+      "href": "/wildlight/boreal/blue-bend/?ink=1&peak=1&sky=1&texture=1&strata=9&azimuth=41&wind=41&hour=5&lens=5&sun=1&slope=5&depth=1&drift=5&haze=1&clouds=5&spray=1&edge=5&glow=1&flight=5&weather=1&beacon=5&orbit=1&score=41",
+      "title": "Boreal · Blue Bend · 2080556102713882689067885714302 — Wildlight"
+    },
+    {
+      "href": "/wildlight/fells/twin-lake/?ink=2&peak=2&sky=2&texture=2&strata=10&azimuth=42&wind=42&hour=6&lens=6&sun=2&slope=6&depth=2&drift=6&haze=2&clouds=6&spray=2&edge=6&glow=2&flight=6&weather=2&beacon=6&orbit=2&score=42",
+      "title": "Fells · Twin Lake · 671421799041508220391045378163 — Wildlight"
+    },
+    {
+      "href": "/wildlight/skerry/dark-run/?ink=3&peak=3&sky=3&texture=3&strata=11&azimuth=43&wind=43&hour=7&lens=7&sun=3&slope=7&depth=3&drift=7&haze=3&clouds=7&spray=3&edge=7&glow=3&flight=7&weather=3&beacon=7&orbit=3&score=43",
+      "title": "Skerry · Dark Run · 672029969443786423714205042024 — Wildlight"
+    },
+    {
+      "href": "/wildlight/erg/deep-way/?ink=4&peak=4&sky=4&texture=4&strata=12&azimuth=44&wind=44&hour=8&lens=8&sun=4&slope=8&depth=4&drift=8&haze=4&clouds=8&spray=4&edge=8&glow=4&flight=8&weather=4&beacon=8&orbit=4&score=44",
+      "title": "Erg · Deep Way · 672638139846064627037364705885 — Wildlight"
+    },
+    {
+      "href": "/wildlight/taiga/echo-veil/?ink=5&peak=5&sky=5&texture=5&strata=13&azimuth=45&wind=45&hour=9&lens=9&sun=5&slope=9&depth=5&drift=9&haze=5&clouds=9&spray=5&edge=9&glow=5&flight=9&weather=5&beacon=9&orbit=5&score=45",
+      "title": "Taiga · Echo Veil · 673246310248342830360524369746 — Wildlight"
+    },
+    {
+      "href": "/wildlight/cinderfall/still-reach/?ink=6&peak=6&sky=6&texture=6&strata=14&azimuth=46&wind=46&hour=10&lens=10&sun=6&slope=10&depth=6&drift=10&haze=6&clouds=10&spray=6&edge=10&glow=6&flight=10&weather=6&beacon=10&orbit=6&score=46",
+      "title": "Cinderfall · Still Reach · 673854480650621033683684033607 — Wildlight"
+    },
+    {
+      "href": "/wildlight/boreal/hidden-light/?ink=7&peak=7&sky=7&texture=7&strata=15&azimuth=47&wind=47&hour=11&lens=11&sun=7&slope=11&depth=7&drift=11&haze=7&clouds=11&spray=7&edge=11&glow=7&flight=11&weather=7&beacon=11&orbit=7&score=47",
+      "title": "Boreal · Hidden Light · 674462651052899237006843697468 — Wildlight"
+    },
+    {
+      "href": "/wildlight/fells/sun-rise/?ink=8&peak=8&sky=8&texture=8&strata=16&azimuth=48&wind=48&hour=12&lens=0&sun=8&slope=0&depth=8&drift=0&haze=8&clouds=0&spray=8&edge=0&glow=8&flight=0&weather=8&beacon=0&orbit=8&score=48",
+      "title": "Fells · Sun Rise · 1957705367539470896580625210129 — Wildlight"
+    },
+    {
+      "href": "/wildlight/skerry/grey-pass/?ink=9&peak=9&sky=9&texture=9&strata=17&azimuth=49&wind=49&hour=13&lens=1&sun=9&slope=1&depth=9&drift=1&haze=9&clouds=1&spray=9&edge=1&glow=9&flight=1&weather=9&beacon=1&orbit=9&score=49",
+      "title": "Skerry · Grey Pass · 1958313537941749099903784873990 — Wildlight"
+    },
+    {
+      "href": "/wildlight/erg/raven-bend/?ink=10&peak=10&sky=10&texture=10&strata=18&azimuth=50&wind=50&hour=14&lens=2&sun=0&slope=2&depth=0&drift=2&haze=0&clouds=2&spray=0&edge=2&glow=0&flight=2&weather=0&beacon=2&orbit=0&score=50",
+      "title": "Erg · Raven Bend · 1958921708344025496581163025251 — Wildlight"
+    },
+    {
+      "href": "/wildlight/taiga/red-lake/?ink=11&peak=11&sky=11&texture=11&strata=19&azimuth=51&wind=51&hour=15&lens=3&sun=1&slope=3&depth=1&drift=3&haze=1&clouds=3&spray=1&edge=3&glow=1&flight=3&weather=1&beacon=3&orbit=1&score=51",
+      "title": "Taiga · Red Lake · 1959529878746303699904322689112 — Wildlight"
+    },
+    {
+      "href": "/wildlight/cinderfall/long-run/?ink=12&peak=12&sky=12&texture=12&strata=20&azimuth=52&wind=52&hour=16&lens=4&sun=2&slope=4&depth=2&drift=4&haze=2&clouds=4&spray=2&edge=4&glow=2&flight=4&weather=2&beacon=4&orbit=2&score=52",
+      "title": "Cinderfall · Long Run · 1960138049148581903227482352973 — Wildlight"
+    },
+    {
+      "href": "/wildlight/boreal/stone-way/?ink=13&peak=13&sky=13&texture=13&strata=21&azimuth=53&wind=53&hour=17&lens=5&sun=3&slope=5&depth=3&drift=5&haze=3&clouds=5&spray=3&edge=5&glow=3&flight=5&weather=3&beacon=5&orbit=3&score=53",
+      "title": "Boreal · Stone Way · 1960746219550860106550642016834 — Wildlight"
+    },
+    {
+      "href": "/wildlight/fells/north-veil/?ink=14&peak=14&sky=14&texture=14&strata=22&azimuth=0&wind=54&hour=0&lens=6&sun=4&slope=6&depth=4&drift=6&haze=4&clouds=6&spray=4&edge=6&glow=4&flight=6&weather=4&beacon=6&orbit=4&score=54",
+      "title": "Fells · North Veil · 436059251811812968382601680695 — Wildlight"
+    },
+    {
+      "href": "/wildlight/skerry/pale-reach/?ink=15&peak=15&sky=15&texture=15&strata=23&azimuth=1&wind=55&hour=1&lens=7&sun=5&slope=7&depth=5&drift=7&haze=5&clouds=7&spray=5&edge=7&glow=5&flight=7&weather=5&beacon=7&orbit=5&score=55",
+      "title": "Skerry · Pale Reach · 436667422214091171705761344556 — Wildlight"
+    },
+    {
+      "href": "/wildlight/erg/white-light/?ink=16&peak=16&sky=16&texture=16&strata=24&azimuth=2&wind=56&hour=2&lens=8&sun=6&slope=8&depth=6&drift=8&haze=6&clouds=8&spray=6&edge=8&glow=6&flight=8&weather=6&beacon=8&orbit=6&score=56",
+      "title": "Erg · White Light · 437275592616369375028921008417 — Wildlight"
+    },
+    {
+      "href": "/wildlight/taiga/soft-line/?ink=17&peak=17&sky=17&texture=17&strata=25&azimuth=3&wind=57&hour=3&lens=9&sun=7&slope=9&depth=7&drift=9&haze=7&clouds=9&spray=7&edge=9&glow=7&flight=9&weather=7&beacon=9&orbit=7&score=57",
+      "title": "Taiga · Soft Line · 437883763018647578352080672278 — Wildlight"
+    },
+    {
+      "href": "/wildlight/cinderfall/last-rise/?ink=18&peak=18&sky=18&texture=18&strata=26&azimuth=4&wind=58&hour=4&lens=10&sun=8&slope=10&depth=8&drift=10&haze=8&clouds=10&spray=8&edge=10&glow=8&flight=10&weather=8&beacon=10&orbit=8&score=58",
+      "title": "Cinderfall · Last Rise · 438491933420925781675240336139 — Wildlight"
+    },
+    {
+      "href": "/wildlight/boreal/elder-pass/?ink=19&peak=19&sky=19&texture=19&strata=27&azimuth=5&wind=59&hour=5&lens=11&sun=9&slope=11&depth=9&drift=11&haze=9&clouds=11&spray=9&edge=11&glow=9&flight=11&weather=9&beacon=11&orbit=9&score=59",
+      "title": "Boreal · Elder Pass · 439100103823203984998400000000 — Wildlight"
+    },
+    {
+      "href": "/wildlight/fells/wolf-lake/?ink=0&peak=0&sky=0&texture=0&strata=28&azimuth=6&wind=60&hour=6&lens=0&sun=0&slope=0&depth=0&drift=0&haze=0&clouds=0&spray=0&edge=0&glow=0&flight=0&weather=0&beacon=0&orbit=0&score=0",
+      "title": "Fells · Wolf Lake · 1710179458246062106214400000001 — Wildlight"
+    },
+    {
+      "href": "/wildlight/skerry/blue-run/?ink=1&peak=1&sky=1&texture=1&strata=29&azimuth=7&wind=61&hour=7&lens=1&sun=1&slope=1&depth=1&drift=1&haze=1&clouds=1&spray=1&edge=1&glow=1&flight=1&weather=1&beacon=1&orbit=1&score=1",
+      "title": "Skerry · Blue Run · 1710787628648340309537559663862 — Wildlight"
+    },
+    {
+      "href": "/wildlight/erg/amber-way/?ink=2&peak=2&sky=2&texture=2&strata=30&azimuth=8&wind=62&hour=8&lens=2&sun=2&slope=2&depth=2&drift=2&haze=2&clouds=2&spray=2&edge=2&glow=2&flight=2&weather=2&beacon=2&orbit=2&score=2",
+      "title": "Erg · Amber Way · 1711395799050618512860719327723 — Wildlight"
+    },
+    {
+      "href": "/wildlight/taiga/twin-veil/?ink=3&peak=3&sky=3&texture=3&strata=31&azimuth=9&wind=63&hour=9&lens=3&sun=3&slope=3&depth=3&drift=3&haze=3&clouds=3&spray=3&edge=3&glow=3&flight=3&weather=3&beacon=3&orbit=3&score=3",
+      "title": "Taiga · Twin Veil · 1712003969452896716183878991584 — Wildlight"
+    },
+    {
+      "href": "/wildlight/cinderfall/dark-reach/?ink=4&peak=4&sky=4&texture=4&strata=0&azimuth=10&wind=64&hour=10&lens=4&sun=4&slope=4&depth=4&drift=4&haze=4&clouds=4&spray=4&edge=4&glow=4&flight=4&weather=4&beacon=4&orbit=4&score=4",
+      "title": "Cinderfall · Dark Reach · 1712612067634761288633438655445 — Wildlight"
+    },
+    {
+      "href": "/wildlight/boreal/deep-light/?ink=5&peak=5&sky=5&texture=5&strata=1&azimuth=11&wind=65&hour=11&lens=5&sun=5&slope=5&depth=5&drift=5&haze=5&clouds=5&spray=5&edge=5&glow=5&flight=5&weather=5&beacon=5&orbit=5&score=5",
+      "title": "Boreal · Deep Light · 1713220238037039491956598319306 — Wildlight"
+    },
+    {
+      "href": "/wildlight/fells/still-line/?ink=6&peak=6&sky=6&texture=6&strata=2&azimuth=12&wind=66&hour=12&lens=6&sun=6&slope=6&depth=6&drift=6&haze=6&clouds=6&spray=6&edge=6&glow=6&flight=6&weather=6&beacon=6&orbit=6&score=6",
+      "title": "Fells · Still Line · 188533272555267263279757983167 — Wildlight"
+    },
+    {
+      "href": "/wildlight/skerry/hidden-rise/?ink=7&peak=7&sky=7&texture=7&strata=3&azimuth=13&wind=67&hour=13&lens=7&sun=7&slope=7&depth=7&drift=7&haze=7&clouds=7&spray=7&edge=7&glow=7&flight=7&weather=7&beacon=7&orbit=7&score=7",
+      "title": "Skerry · Hidden Rise · 189141442957545466602917647028 — Wildlight"
+    },
+    {
+      "href": "/wildlight/erg/oak-pass/?ink=8&peak=8&sky=8&texture=8&strata=4&azimuth=14&wind=68&hour=14&lens=8&sun=8&slope=8&depth=8&drift=8&haze=8&clouds=8&spray=8&edge=8&glow=8&flight=8&weather=8&beacon=8&orbit=8&score=8",
+      "title": "Erg · Oak Pass · 189749613359823669926077310889 — Wildlight"
+    },
+    {
+      "href": "/wildlight/taiga/sun-bend/?ink=9&peak=9&sky=9&texture=9&strata=5&azimuth=15&wind=69&hour=15&lens=9&sun=9&slope=9&depth=9&drift=9&haze=9&clouds=9&spray=9&edge=9&glow=9&flight=9&weather=9&beacon=9&orbit=9&score=9",
+      "title": "Taiga · Sun Bend · 190357783762101873249236974750 — Wildlight"
+    },
+    {
+      "href": "/wildlight/cinderfall/grey-lake/?ink=10&peak=10&sky=10&texture=10&strata=6&azimuth=16&wind=70&hour=16&lens=10&sun=0&slope=10&depth=0&drift=10&haze=0&clouds=10&spray=0&edge=10&glow=0&flight=10&weather=0&beacon=10&orbit=0&score=10",
+      "title": "Cinderfall · Grey Lake · 190965954164378269926615126011 — Wildlight"
+    },
+    {
+      "href": "/wildlight/boreal/raven-run/?ink=11&peak=11&sky=11&texture=11&strata=7&azimuth=17&wind=71&hour=17&lens=11&sun=1&slope=11&depth=1&drift=11&haze=1&clouds=11&spray=1&edge=11&glow=1&flight=11&weather=1&beacon=11&orbit=1&score=11",
+      "title": "Boreal · Raven Run · 191574124566656473249774789872 — Wildlight"
+    },
+    {
+      "href": "/wildlight/fells/long-veil/?ink=12&peak=12&sky=12&texture=12&strata=8&azimuth=18&wind=72&hour=0&lens=0&sun=2&slope=0&depth=2&drift=0&haze=2&clouds=0&spray=2&edge=0&glow=2&flight=0&weather=2&beacon=0&orbit=2&score=12",
+      "title": "Fells · Long Veil · 1474816841052841149297156302533 — Wildlight"
+    },
+    {
+      "href": "/wildlight/skerry/stone-reach/?ink=13&peak=13&sky=13&texture=13&strata=9&azimuth=19&wind=73&hour=1&lens=1&sun=3&slope=1&depth=3&drift=1&haze=3&clouds=1&spray=3&edge=1&glow=3&flight=1&weather=3&beacon=1&orbit=3&score=13",
+      "title": "Skerry · Stone Reach · 1475425011455119352620315966394 — Wildlight"
+    },
+    {
+      "href": "/wildlight/erg/high-light/?ink=14&peak=14&sky=14&texture=14&strata=10&azimuth=20&wind=74&hour=2&lens=2&sun=4&slope=2&depth=4&drift=2&haze=4&clouds=2&spray=4&edge=2&glow=4&flight=2&weather=4&beacon=2&orbit=4&score=14",
+      "title": "Erg · High Light · 1476033181857397555943475630255 — Wildlight"
+    },
+    {
+      "href": "/wildlight/taiga/north-line/?ink=15&peak=15&sky=15&texture=15&strata=11&azimuth=21&wind=75&hour=3&lens=3&sun=5&slope=3&depth=5&drift=3&haze=5&clouds=3&spray=5&edge=3&glow=5&flight=3&weather=5&beacon=3&orbit=5&score=15",
+      "title": "Taiga · North Line · 1476641352259675759266635294116 — Wildlight"
+    },
+    {
+      "href": "/wildlight/cinderfall/pale-rise/?ink=16&peak=16&sky=16&texture=16&strata=12&azimuth=22&wind=76&hour=4&lens=4&sun=6&slope=4&depth=6&drift=4&haze=6&clouds=4&spray=6&edge=4&glow=6&flight=4&weather=6&beacon=4&orbit=6&score=16",
+      "title": "Cinderfall · Pale Rise · 1477249522661953962589794957977 — Wildlight"
+    },
+    {
+      "href": "/wildlight/boreal/white-pass/?ink=17&peak=17&sky=17&texture=17&strata=13&azimuth=23&wind=77&hour=5&lens=5&sun=7&slope=5&depth=7&drift=5&haze=7&clouds=5&spray=7&edge=5&glow=7&flight=5&weather=7&beacon=5&orbit=7&score=17",
+      "title": "Boreal · White Pass · 1477857693064232165912954621838 — Wildlight"
+    },
+    {
+      "href": "/wildlight/fells/last-lake/?ink=18&peak=18&sky=18&texture=18&strata=14&azimuth=24&wind=78&hour=6&lens=6&sun=8&slope=6&depth=8&drift=6&haze=8&clouds=6&spray=8&edge=6&glow=8&flight=6&weather=8&beacon=6&orbit=8&score=18",
+      "title": "Fells · Last Lake · 2761100409550825505236114285699 — Wildlight"
+    },
+    {
+      "href": "/wildlight/skerry/elder-run/?ink=19&peak=19&sky=19&texture=19&strata=15&azimuth=25&wind=79&hour=7&lens=7&sun=9&slope=7&depth=9&drift=7&haze=9&clouds=7&spray=9&edge=7&glow=9&flight=7&weather=9&beacon=7&orbit=9&score=19",
+      "title": "Skerry · Elder Run · 2761708579953103708559273949560 — Wildlight"
+    },
+    {
+      "href": "/wildlight/erg/lone-way/?ink=0&peak=0&sky=0&texture=0&strata=16&azimuth=26&wind=80&hour=8&lens=8&sun=0&slope=8&depth=0&drift=8&haze=0&clouds=8&spray=0&edge=8&glow=0&flight=8&weather=0&beacon=8&orbit=0&score=20",
+      "title": "Erg · Lone Way · 2750153388291668373524652100821 — Wildlight"
+    },
+    {
+      "href": "/wildlight/taiga/wolf-veil/?ink=1&peak=1&sky=1&texture=1&strata=17&azimuth=27&wind=81&hour=9&lens=9&sun=1&slope=9&depth=1&drift=9&haze=1&clouds=9&spray=1&edge=9&glow=1&flight=9&weather=1&beacon=9&orbit=1&score=21",
+      "title": "Taiga · Wolf Veil · 2750761558693946576847811764682 — Wildlight"
+    },
+    {
+      "href": "/wildlight/cinderfall/blue-reach/?ink=2&peak=2&sky=2&texture=2&strata=18&azimuth=28&wind=82&hour=10&lens=10&sun=2&slope=10&depth=2&drift=10&haze=2&clouds=10&spray=2&edge=10&glow=2&flight=10&weather=2&beacon=10&orbit=2&score=22",
+      "title": "Cinderfall · Blue Reach · 2751369729096224780170971428543 — Wildlight"
+    },
+    {
+      "href": "/wildlight/boreal/amber-light/?ink=3&peak=3&sky=3&texture=3&strata=19&azimuth=29&wind=83&hour=11&lens=11&sun=3&slope=11&depth=3&drift=11&haze=3&clouds=11&spray=3&edge=11&glow=3&flight=11&weather=3&beacon=11&orbit=3&score=23",
+      "title": "Boreal · Amber Light · 2751977899498502983494131092404 — Wildlight"
+    },
+    {
+      "href": "/wildlight/fells/dark-line/?ink=4&peak=4&sky=4&texture=4&strata=20&azimuth=30&wind=84&hour=12&lens=0&sun=4&slope=0&depth=4&drift=0&haze=4&clouds=0&spray=4&edge=0&glow=4&flight=0&weather=4&beacon=0&orbit=4&score=24",
+      "title": "Fells · Dark Line · 1227290934016709075067912605065 — Wildlight"
+    },
+    {
+      "href": "/wildlight/skerry/deep-rise/?ink=5&peak=5&sky=5&texture=5&strata=21&azimuth=31&wind=85&hour=13&lens=1&sun=5&slope=1&depth=5&drift=1&haze=5&clouds=1&spray=5&edge=1&glow=5&flight=1&weather=5&beacon=1&orbit=5&score=25",
+      "title": "Skerry · Deep Rise · 1227899104418987278391072268926 — Wildlight"
+    },
+    {
+      "href": "/wildlight/erg/echo-pass/?ink=6&peak=6&sky=6&texture=6&strata=22&azimuth=32&wind=86&hour=14&lens=2&sun=6&slope=2&depth=6&drift=2&haze=6&clouds=2&spray=6&edge=2&glow=6&flight=2&weather=6&beacon=2&orbit=6&score=26",
+      "title": "Erg · Echo Pass · 1228507274821265481714231932787 — Wildlight"
+    },
+    {
+      "href": "/wildlight/taiga/still-bend/?ink=7&peak=7&sky=7&texture=7&strata=23&azimuth=33&wind=87&hour=15&lens=3&sun=7&slope=3&depth=7&drift=3&haze=7&clouds=3&spray=7&edge=3&glow=7&flight=3&weather=7&beacon=3&orbit=7&score=27",
+      "title": "Taiga · Still Bend · 1229115445223543685037391596648 — Wildlight"
+    },
+    {
+      "href": "/wildlight/cinderfall/hidden-lake/?ink=8&peak=8&sky=8&texture=8&strata=24&azimuth=34&wind=88&hour=16&lens=4&sun=8&slope=4&depth=8&drift=4&haze=8&clouds=4&spray=8&edge=4&glow=8&flight=4&weather=8&beacon=4&orbit=8&score=28",
+      "title": "Cinderfall · Hidden Lake · 1229723615625821888360551260509 — Wildlight"
+    },
+    {
+      "href": "/wildlight/boreal/oak-run/?ink=9&peak=9&sky=9&texture=9&strata=25&azimuth=35&wind=89&hour=17&lens=5&sun=9&slope=5&depth=9&drift=5&haze=9&clouds=5&spray=9&edge=5&glow=9&flight=5&weather=9&beacon=5&orbit=9&score=29",
+      "title": "Boreal · Oak Run · 1230331786028100091683710924370 — Wildlight"
+    },
+    {
+      "href": "/wildlight/fells/grey-veil/?ink=10&peak=10&sky=10&texture=10&strata=26&azimuth=36&wind=90&hour=0&lens=6&sun=0&slope=6&depth=0&drift=6&haze=0&clouds=6&spray=0&edge=6&glow=0&flight=6&weather=0&beacon=6&orbit=0&score=30",
+      "title": "Fells · Grey Veil · 2513574502514304640834689075631 — Wildlight"
+    },
+    {
+      "href": "/wildlight/skerry/raven-reach/?ink=11&peak=11&sky=11&texture=11&strata=27&azimuth=37&wind=91&hour=1&lens=7&sun=1&slope=7&depth=1&drift=7&haze=1&clouds=7&spray=1&edge=7&glow=1&flight=7&weather=1&beacon=7&orbit=1&score=31",
+      "title": "Skerry · Raven Reach · 2514182672916582844157848739492 — Wildlight"
+    },
+    {
+      "href": "/wildlight/erg/red-light/?ink=12&peak=12&sky=12&texture=12&strata=28&azimuth=38&wind=92&hour=2&lens=8&sun=2&slope=8&depth=2&drift=8&haze=2&clouds=8&spray=2&edge=8&glow=2&flight=8&weather=2&beacon=8&orbit=2&score=32",
+      "title": "Erg · Red Light · 2514790843318861047481008403353 — Wildlight"
+    },
+    {
+      "href": "/wildlight/taiga/long-line/?ink=13&peak=13&sky=13&texture=13&strata=29&azimuth=39&wind=93&hour=3&lens=9&sun=3&slope=9&depth=3&drift=9&haze=3&clouds=9&spray=3&edge=9&glow=3&flight=9&weather=3&beacon=9&orbit=3&score=33",
+      "title": "Taiga · Long Line · 2515399013721139250804168067214 — Wildlight"
+    },
+    {
+      "href": "/wildlight/cinderfall/stone-rise/?ink=14&peak=14&sky=14&texture=14&strata=30&azimuth=40&wind=94&hour=4&lens=10&sun=4&slope=10&depth=4&drift=10&haze=4&clouds=10&spray=4&edge=10&glow=4&flight=10&weather=4&beacon=10&orbit=4&score=34",
+      "title": "Cinderfall · Stone Rise · 2516007184123417454127327731075 — Wildlight"
+    },
+    {
+      "href": "/wildlight/boreal/high-pass/?ink=15&peak=15&sky=15&texture=15&strata=31&azimuth=41&wind=95&hour=5&lens=11&sun=5&slope=11&depth=5&drift=11&haze=5&clouds=11&spray=5&edge=11&glow=5&flight=11&weather=5&beacon=11&orbit=5&score=35",
+      "title": "Boreal · High Pass · 2516615354525695657450487394936 — Wildlight"
+    },
+    {
+      "href": "/wildlight/fells/pale-bend/?ink=16&peak=16&sky=16&texture=16&strata=0&azimuth=42&wind=96&hour=6&lens=0&sun=6&slope=0&depth=6&drift=0&haze=6&clouds=0&spray=6&edge=0&glow=6&flight=0&weather=6&beacon=0&orbit=6&score=36",
+      "title": "Fells · Pale Bend · 991928316823488118150668907597 — Wildlight"
+    },
+    {
+      "href": "/wildlight/skerry/white-lake/?ink=17&peak=17&sky=17&texture=17&strata=1&azimuth=43&wind=97&hour=7&lens=1&sun=7&slope=1&depth=7&drift=1&haze=7&clouds=1&spray=7&edge=1&glow=7&flight=1&weather=7&beacon=1&orbit=7&score=37",
+      "title": "Skerry · White Lake · 992536487225766321473828571458 — Wildlight"
+    },
+    {
+      "href": "/wildlight/erg/soft-run/?ink=18&peak=18&sky=18&texture=18&strata=2&azimuth=44&wind=98&hour=8&lens=2&sun=8&slope=2&depth=8&drift=2&haze=8&clouds=2&spray=8&edge=2&glow=8&flight=2&weather=8&beacon=2&orbit=8&score=38",
+      "title": "Erg · Soft Run · 993144657628044524796988235319 — Wildlight"
+    },
+    {
+      "href": "/wildlight/taiga/last-way/?ink=19&peak=19&sky=19&texture=19&strata=3&azimuth=45&wind=99&hour=9&lens=3&sun=9&slope=3&depth=9&drift=3&haze=9&clouds=3&spray=9&edge=3&glow=9&flight=3&weather=9&beacon=3&orbit=9&score=39",
+      "title": "Taiga · Last Way · 993752828030322728120147899180 — Wildlight"
+    },
+    {
+      "href": "/wildlight/cinderfall/elder-veil/?ink=0&peak=0&sky=0&texture=0&strata=4&azimuth=46&wind=100&hour=10&lens=4&sun=0&slope=4&depth=0&drift=4&haze=0&clouds=4&spray=0&edge=4&glow=0&flight=4&weather=0&beacon=4&orbit=0&score=40",
+      "title": "Cinderfall · Elder Veil · 982197636368887393085526050441 — Wildlight"
+    },
+    {
+      "href": "/wildlight/boreal/lone-reach/?ink=1&peak=1&sky=1&texture=1&strata=5&azimuth=47&wind=101&hour=11&lens=5&sun=1&slope=5&depth=1&drift=5&haze=1&clouds=5&spray=1&edge=5&glow=1&flight=5&weather=1&beacon=5&orbit=1&score=41",
+      "title": "Boreal · Lone Reach · 982805806771165596408685714302 — Wildlight"
+    },
+    {
+      "href": "/wildlight/fells/blue-line/?ink=2&peak=2&sky=2&texture=2&strata=6&azimuth=48&wind=102&hour=12&lens=6&sun=2&slope=6&depth=2&drift=6&haze=2&clouds=6&spray=2&edge=6&glow=2&flight=6&weather=2&beacon=6&orbit=2&score=42",
+      "title": "Fells · Blue Line · 2266048523257758935731845378163 — Wildlight"
+    },
+    {
+      "href": "/wildlight/skerry/amber-rise/?ink=3&peak=3&sky=3&texture=3&strata=7&azimuth=49&wind=103&hour=13&lens=7&sun=3&slope=7&depth=3&drift=7&haze=3&clouds=7&spray=3&edge=7&glow=3&flight=7&weather=3&beacon=7&orbit=3&score=43",
+      "title": "Skerry · Amber Rise · 2266656693660037139055005042024 — Wildlight"
+    },
+    {
+      "href": "/wildlight/erg/twin-pass/?ink=4&peak=4&sky=4&texture=4&strata=8&azimuth=50&wind=104&hour=14&lens=8&sun=4&slope=8&depth=4&drift=8&haze=4&clouds=8&spray=4&edge=8&glow=4&flight=8&weather=4&beacon=8&orbit=4&score=44",
+      "title": "Erg · Twin Pass · 2267264864062315342378164705885 — Wildlight"
+    },
+    {
+      "href": "/wildlight/taiga/dark-bend/?ink=5&peak=5&sky=5&texture=5&strata=9&azimuth=51&wind=105&hour=15&lens=9&sun=5&slope=9&depth=5&drift=9&haze=5&clouds=9&spray=5&edge=9&glow=5&flight=9&weather=5&beacon=9&orbit=5&score=45",
+      "title": "Taiga · Dark Bend · 2267873034464593545701324369746 — Wildlight"
+    },
+    {
+      "href": "/wildlight/cinderfall/deep-lake/?ink=6&peak=6&sky=6&texture=6&strata=10&azimuth=52&wind=106&hour=16&lens=10&sun=6&slope=10&depth=6&drift=10&haze=6&clouds=10&spray=6&edge=10&glow=6&flight=10&weather=6&beacon=10&orbit=6&score=46",
+      "title": "Cinderfall · Deep Lake · 2268481204866871749024484033607 — Wildlight"
+    },
+    {
+      "href": "/wildlight/boreal/echo-run/?ink=7&peak=7&sky=7&texture=7&strata=11&azimuth=53&wind=107&hour=17&lens=11&sun=7&slope=11&depth=7&drift=11&haze=7&clouds=11&spray=7&edge=11&glow=7&flight=11&weather=7&beacon=11&orbit=7&score=47",
+      "title": "Boreal · Echo Run · 2269089375269149952347643697468 — Wildlight"
+    },
+    {
+      "href": "/wildlight/fells/hidden-way/?ink=8&peak=8&sky=8&texture=8&strata=12&azimuth=0&wind=0&hour=0&lens=0&sun=8&slope=0&depth=8&drift=0&haze=8&clouds=0&spray=8&edge=0&glow=8&flight=0&weather=8&beacon=0&orbit=8&score=48",
+      "title": "Fells · Hidden Way · 744402407488286913579025210129 — Wildlight"
+    },
+    {
+      "href": "/wildlight/skerry/oak-veil/?ink=9&peak=9&sky=9&texture=9&strata=13&azimuth=1&wind=1&hour=1&lens=1&sun=9&slope=1&depth=9&drift=1&haze=9&clouds=1&spray=9&edge=1&glow=9&flight=1&weather=9&beacon=1&orbit=9&score=49",
+      "title": "Skerry · Oak Veil · 745010577890565116902184873990 — Wildlight"
+    },
+    {
+      "href": "/wildlight/erg/sun-reach/?ink=10&peak=10&sky=10&texture=10&strata=14&azimuth=2&wind=2&hour=2&lens=2&sun=0&slope=2&depth=0&drift=2&haze=0&clouds=2&spray=0&edge=2&glow=0&flight=2&weather=0&beacon=2&orbit=0&score=50",
+      "title": "Erg · Sun Reach · 745618748292841513579563025251 — Wildlight"
+    },
+    {
+      "href": "/wildlight/taiga/grey-light/?ink=11&peak=11&sky=11&texture=11&strata=15&azimuth=3&wind=3&hour=3&lens=3&sun=1&slope=3&depth=1&drift=3&haze=1&clouds=3&spray=1&edge=3&glow=1&flight=3&weather=1&beacon=3&orbit=1&score=51",
+      "title": "Taiga · Grey Light · 746226918695119716902722689112 — Wildlight"
+    },
+    {
+      "href": "/wildlight/cinderfall/raven-line/?ink=12&peak=12&sky=12&texture=12&strata=16&azimuth=4&wind=4&hour=4&lens=4&sun=2&slope=4&depth=2&drift=4&haze=2&clouds=4&spray=2&edge=4&glow=2&flight=4&weather=2&beacon=4&orbit=2&score=52",
+      "title": "Cinderfall · Raven Line · 746835089097397920225882352973 — Wildlight"
+    },
+    {
+      "href": "/wildlight/boreal/red-rise/?ink=13&peak=13&sky=13&texture=13&strata=17&azimuth=5&wind=5&hour=5&lens=5&sun=3&slope=5&depth=3&drift=5&haze=3&clouds=5&spray=3&edge=5&glow=3&flight=5&weather=3&beacon=5&orbit=3&score=53",
+      "title": "Boreal · Red Rise · 747443259499676123549042016834 — Wildlight"
+    },
+    {
+      "href": "/wildlight/fells/stone-bend/?ink=14&peak=14&sky=14&texture=14&strata=18&azimuth=6&wind=6&hour=6&lens=6&sun=4&slope=6&depth=4&drift=6&haze=4&clouds=6&spray=4&edge=6&glow=4&flight=6&weather=4&beacon=6&orbit=4&score=54",
+      "title": "Fells · Stone Bend · 2030685975986269462872201680695 — Wildlight"
+    },
+    {
+      "href": "/wildlight/skerry/high-lake/?ink=15&peak=15&sky=15&texture=15&strata=19&azimuth=7&wind=7&hour=7&lens=7&sun=5&slope=7&depth=5&drift=7&haze=5&clouds=7&spray=5&edge=7&glow=5&flight=7&weather=5&beacon=7&orbit=5&score=55",
+      "title": "Skerry · High Lake · 2031294146388547666195361344556 — Wildlight"
+    },
+    {
+      "href": "/wildlight/erg/north-run/?ink=16&peak=16&sky=16&texture=16&strata=20&azimuth=8&wind=8&hour=8&lens=8&sun=6&slope=8&depth=6&drift=8&haze=6&clouds=8&spray=6&edge=8&glow=6&flight=8&weather=6&beacon=8&orbit=6&score=56",
+      "title": "Erg · North Run · 2031902316790825869518521008417 — Wildlight"
+    },
+    {
+      "href": "/wildlight/taiga/pale-way/?ink=17&peak=17&sky=17&texture=17&strata=21&azimuth=9&wind=9&hour=9&lens=9&sun=7&slope=9&depth=7&drift=9&haze=7&clouds=9&spray=7&edge=9&glow=7&flight=9&weather=7&beacon=9&orbit=7&score=57",
+      "title": "Taiga · Pale Way · 2032510487193104072841680672278 — Wildlight"
+    },
+    {
+      "href": "/wildlight/cinderfall/white-veil/?ink=18&peak=18&sky=18&texture=18&strata=22&azimuth=10&wind=10&hour=10&lens=10&sun=8&slope=10&depth=8&drift=10&haze=8&clouds=10&spray=8&edge=10&glow=8&flight=10&weather=8&beacon=10&orbit=8&score=58",
+      "title": "Cinderfall · White Veil · 2033118657595382276164840336139 — Wildlight"
+    },
+    {
+      "href": "/wildlight/boreal/soft-reach/?ink=19&peak=19&sky=19&texture=19&strata=23&azimuth=11&wind=11&hour=11&lens=11&sun=9&slope=11&depth=9&drift=11&haze=9&clouds=11&spray=9&edge=11&glow=9&flight=11&weather=9&beacon=11&orbit=9&score=59",
+      "title": "Boreal · Soft Reach · 2033726827997660479488000000000 — Wildlight"
+    }
+  ],
+  "link": "http://127.0.0.1:4480/wildlight/lab/?m=1597399996853114634239999999999999&c=1064933331235409756159999999999&chapter=0&seed=0&time=0.4600&p=0.416",
+  "motion": [
+    {
+      "touch": false,
+      "elapsed": [1909, 1951]
+    },
+    {
+      "touch": true,
+      "elapsed": [2373, 2448]
+    }
+  ],
+  "errors": []
+}

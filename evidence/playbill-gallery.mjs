@@ -1,12 +1,23 @@
 import { chromium } from "playwright-core";
 import fs from "node:fs";
 import assert from "node:assert/strict";
-const gem = process.argv.includes("--vitrine"),
+const wild = process.argv.includes("--wildlight"),
+  gem = wild || process.argv.includes("--vitrine"),
   race = gem || process.argv.includes("--overdrive"),
   town = race || process.argv.includes("--cutaway"),
   night = process.argv.includes("--nocturne"),
-  bank = gem ? "vitrine" : race ? "overdrive" : town ? "cutaway" : night ? "nocturne" : "playbill",
-  size = gem ? 40 : race ? 38 : town ? 36 : night ? 34 : 32,
+  bank = wild
+    ? "wildlight"
+    : gem
+      ? "vitrine"
+      : race
+        ? "overdrive"
+        : town
+          ? "cutaway"
+          : night
+            ? "nocturne"
+            : "playbill",
+  size = wild ? 42 : gem ? 40 : race ? 38 : town ? 36 : night ? 34 : 32,
   dir = "evidence/" + bank + "-sections/";
 const files = fs
   .readdirSync(dir, { recursive: true })
@@ -26,7 +37,17 @@ try {
     await page.goto(
       "http://127.0.0.1:4480/" +
         bank +
-        (gem ? "/brio/" : race ? "/apex/" : town ? "/cove/" : night ? "/medusa/" : "/loop/"),
+        (wild
+          ? "/fells/"
+          : gem
+            ? "/brio/"
+            : race
+              ? "/apex/"
+              : town
+                ? "/cove/"
+                : night
+                  ? "/medusa/"
+                  : "/loop/"),
     );
     await page.waitForSelector("main[data-ready=true]");
     for (let s = start; s < files.length; s += 12) {

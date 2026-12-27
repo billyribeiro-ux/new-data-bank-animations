@@ -1,0 +1,3020 @@
+[
+  {
+    "bank": "fells",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1736,
+    "median": 1777.5,
+    "max": 1917,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "Collection",
+        "elapsed": 1795
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Series",
+        "elapsed": 1787
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Pass",
+        "elapsed": 1736
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Arete",
+        "elapsed": 1762
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Snowline",
+        "elapsed": 1790
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Palette",
+        "elapsed": 1796
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Summit",
+        "elapsed": 1824
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Sky",
+        "elapsed": 1818
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Texture",
+        "elapsed": 1781
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Strata",
+        "elapsed": 1784
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Azimuth",
+        "elapsed": 1743
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Wind",
+        "elapsed": 1746
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Hour",
+        "elapsed": 1766
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1745
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Sun",
+        "elapsed": 1778
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Slope",
+        "elapsed": 1769
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Depth",
+        "elapsed": 1746
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "label": "Drift",
+        "elapsed": 1761
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "label": "Haze",
+        "elapsed": 1767
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "label": "Clouds",
+        "elapsed": 1813
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "label": "Spindrift",
+        "elapsed": 1785
+      },
+      {
+        "from": 22,
+        "to": 23,
+        "label": "Edge",
+        "elapsed": 1787
+      },
+      {
+        "from": 23,
+        "to": 24,
+        "label": "Glow",
+        "elapsed": 1755
+      },
+      {
+        "from": 24,
+        "to": 25,
+        "label": "Flight",
+        "elapsed": 1766
+      },
+      {
+        "from": 25,
+        "to": 26,
+        "label": "Weather",
+        "elapsed": 1768
+      },
+      {
+        "from": 26,
+        "to": 27,
+        "label": "Beacon",
+        "elapsed": 1755
+      },
+      {
+        "from": 27,
+        "to": 28,
+        "label": "Orbit",
+        "elapsed": 1841
+      },
+      {
+        "from": 28,
+        "to": 29,
+        "label": "Tempo",
+        "elapsed": 1783
+      },
+      {
+        "from": 29,
+        "to": 30,
+        "label": "Scale",
+        "elapsed": 1761
+      },
+      {
+        "from": 30,
+        "to": 31,
+        "label": "Bearing",
+        "elapsed": 1753
+      },
+      {
+        "from": 31,
+        "to": 32,
+        "label": "Snapshot",
+        "elapsed": 1772
+      },
+      {
+        "from": 32,
+        "to": 33,
+        "label": "Opening",
+        "elapsed": 1749
+      },
+      {
+        "from": 33,
+        "to": 34,
+        "label": "Midpoint",
+        "elapsed": 1879
+      },
+      {
+        "from": 34,
+        "to": 35,
+        "label": "Finale",
+        "elapsed": 1744
+      },
+      {
+        "from": 35,
+        "to": 36,
+        "label": "Triptych",
+        "elapsed": 1755
+      },
+      {
+        "from": 36,
+        "to": 37,
+        "label": "Credit",
+        "elapsed": 1757
+      },
+      {
+        "from": 37,
+        "to": 38,
+        "label": "Shot list",
+        "elapsed": 1795
+      },
+      {
+        "from": 38,
+        "to": 39,
+        "label": "Motion lab",
+        "elapsed": 1771
+      },
+      {
+        "from": 39,
+        "to": 40,
+        "label": "Next trail",
+        "elapsed": 1766
+      },
+      {
+        "from": 40,
+        "to": 41,
+        "label": "Next collection",
+        "elapsed": 1747
+      },
+      {
+        "from": 41,
+        "to": 42,
+        "label": "Directory",
+        "elapsed": 1764
+      },
+      {
+        "from": 42,
+        "to": 41,
+        "label": "Next collection",
+        "elapsed": 1777
+      },
+      {
+        "from": 41,
+        "to": 40,
+        "label": "Next trail",
+        "elapsed": 1819
+      },
+      {
+        "from": 40,
+        "to": 39,
+        "label": "Motion lab",
+        "elapsed": 1790
+      },
+      {
+        "from": 39,
+        "to": 38,
+        "label": "Shot list",
+        "elapsed": 1740
+      },
+      {
+        "from": 38,
+        "to": 37,
+        "label": "Credit",
+        "elapsed": 1758
+      },
+      {
+        "from": 37,
+        "to": 36,
+        "label": "Triptych",
+        "elapsed": 1766
+      },
+      {
+        "from": 36,
+        "to": 35,
+        "label": "Finale",
+        "elapsed": 1806
+      },
+      {
+        "from": 35,
+        "to": 34,
+        "label": "Midpoint",
+        "elapsed": 1775
+      },
+      {
+        "from": 34,
+        "to": 33,
+        "label": "Opening",
+        "elapsed": 1773
+      },
+      {
+        "from": 33,
+        "to": 32,
+        "label": "Snapshot",
+        "elapsed": 1776
+      },
+      {
+        "from": 32,
+        "to": 31,
+        "label": "Bearing",
+        "elapsed": 1779
+      },
+      {
+        "from": 31,
+        "to": 30,
+        "label": "Scale",
+        "elapsed": 1778
+      },
+      {
+        "from": 30,
+        "to": 29,
+        "label": "Tempo",
+        "elapsed": 1776
+      },
+      {
+        "from": 29,
+        "to": 28,
+        "label": "Orbit",
+        "elapsed": 1917
+      },
+      {
+        "from": 28,
+        "to": 27,
+        "label": "Beacon",
+        "elapsed": 1782
+      },
+      {
+        "from": 27,
+        "to": 26,
+        "label": "Weather",
+        "elapsed": 1777
+      },
+      {
+        "from": 26,
+        "to": 25,
+        "label": "Flight",
+        "elapsed": 1783
+      },
+      {
+        "from": 25,
+        "to": 24,
+        "label": "Glow",
+        "elapsed": 1899
+      },
+      {
+        "from": 24,
+        "to": 23,
+        "label": "Edge",
+        "elapsed": 1785
+      },
+      {
+        "from": 23,
+        "to": 22,
+        "label": "Spindrift",
+        "elapsed": 1775
+      },
+      {
+        "from": 22,
+        "to": 21,
+        "label": "Clouds",
+        "elapsed": 1782
+      },
+      {
+        "from": 21,
+        "to": 20,
+        "label": "Haze",
+        "elapsed": 1792
+      },
+      {
+        "from": 20,
+        "to": 19,
+        "label": "Drift",
+        "elapsed": 1754
+      },
+      {
+        "from": 19,
+        "to": 18,
+        "label": "Depth",
+        "elapsed": 1801
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Slope",
+        "elapsed": 1771
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Sun",
+        "elapsed": 1770
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1783
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Hour",
+        "elapsed": 1776
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Wind",
+        "elapsed": 1784
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Azimuth",
+        "elapsed": 1877
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Strata",
+        "elapsed": 1783
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Texture",
+        "elapsed": 1781
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Sky",
+        "elapsed": 1785
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Summit",
+        "elapsed": 1795
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Palette",
+        "elapsed": 1810
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Snowline",
+        "elapsed": 1787
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Arete",
+        "elapsed": 1776
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Pass",
+        "elapsed": 1794
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Series",
+        "elapsed": 1778
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "Collection",
+        "elapsed": 1787
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Prelude",
+        "elapsed": 1774
+      }
+    ],
+    "errors": []
+  },
+  {
+    "bank": "skerry",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1723,
+    "median": 1777.5,
+    "max": 1935,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "Collection",
+        "elapsed": 1769
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Series",
+        "elapsed": 1777
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Sound",
+        "elapsed": 1757
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Reef",
+        "elapsed": 1763
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Channel",
+        "elapsed": 1759
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Palette",
+        "elapsed": 1791
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Summit",
+        "elapsed": 1789
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Sky",
+        "elapsed": 1804
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Texture",
+        "elapsed": 1786
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Strata",
+        "elapsed": 1780
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Azimuth",
+        "elapsed": 1749
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Wind",
+        "elapsed": 1748
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Hour",
+        "elapsed": 1764
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1749
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Sun",
+        "elapsed": 1780
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Slope",
+        "elapsed": 1765
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Depth",
+        "elapsed": 1747
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "label": "Drift",
+        "elapsed": 1759
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "label": "Haze",
+        "elapsed": 1757
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "label": "Clouds",
+        "elapsed": 1780
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "label": "Spindrift",
+        "elapsed": 1779
+      },
+      {
+        "from": 22,
+        "to": 23,
+        "label": "Edge",
+        "elapsed": 1776
+      },
+      {
+        "from": 23,
+        "to": 24,
+        "label": "Glow",
+        "elapsed": 1765
+      },
+      {
+        "from": 24,
+        "to": 25,
+        "label": "Flight",
+        "elapsed": 1779
+      },
+      {
+        "from": 25,
+        "to": 26,
+        "label": "Weather",
+        "elapsed": 1757
+      },
+      {
+        "from": 26,
+        "to": 27,
+        "label": "Beacon",
+        "elapsed": 1747
+      },
+      {
+        "from": 27,
+        "to": 28,
+        "label": "Orbit",
+        "elapsed": 1857
+      },
+      {
+        "from": 28,
+        "to": 29,
+        "label": "Tempo",
+        "elapsed": 1760
+      },
+      {
+        "from": 29,
+        "to": 30,
+        "label": "Scale",
+        "elapsed": 1747
+      },
+      {
+        "from": 30,
+        "to": 31,
+        "label": "Bearing",
+        "elapsed": 1737
+      },
+      {
+        "from": 31,
+        "to": 32,
+        "label": "Snapshot",
+        "elapsed": 1746
+      },
+      {
+        "from": 32,
+        "to": 33,
+        "label": "Opening",
+        "elapsed": 1762
+      },
+      {
+        "from": 33,
+        "to": 34,
+        "label": "Midpoint",
+        "elapsed": 1884
+      },
+      {
+        "from": 34,
+        "to": 35,
+        "label": "Finale",
+        "elapsed": 1737
+      },
+      {
+        "from": 35,
+        "to": 36,
+        "label": "Triptych",
+        "elapsed": 1723
+      },
+      {
+        "from": 36,
+        "to": 37,
+        "label": "Credit",
+        "elapsed": 1762
+      },
+      {
+        "from": 37,
+        "to": 38,
+        "label": "Shot list",
+        "elapsed": 1763
+      },
+      {
+        "from": 38,
+        "to": 39,
+        "label": "Motion lab",
+        "elapsed": 1761
+      },
+      {
+        "from": 39,
+        "to": 40,
+        "label": "Next trail",
+        "elapsed": 1736
+      },
+      {
+        "from": 40,
+        "to": 41,
+        "label": "Next collection",
+        "elapsed": 1763
+      },
+      {
+        "from": 41,
+        "to": 42,
+        "label": "Directory",
+        "elapsed": 1729
+      },
+      {
+        "from": 42,
+        "to": 41,
+        "label": "Next collection",
+        "elapsed": 1784
+      },
+      {
+        "from": 41,
+        "to": 40,
+        "label": "Next trail",
+        "elapsed": 1759
+      },
+      {
+        "from": 40,
+        "to": 39,
+        "label": "Motion lab",
+        "elapsed": 1794
+      },
+      {
+        "from": 39,
+        "to": 38,
+        "label": "Shot list",
+        "elapsed": 1766
+      },
+      {
+        "from": 38,
+        "to": 37,
+        "label": "Credit",
+        "elapsed": 1780
+      },
+      {
+        "from": 37,
+        "to": 36,
+        "label": "Triptych",
+        "elapsed": 1761
+      },
+      {
+        "from": 36,
+        "to": 35,
+        "label": "Finale",
+        "elapsed": 1760
+      },
+      {
+        "from": 35,
+        "to": 34,
+        "label": "Midpoint",
+        "elapsed": 1822
+      },
+      {
+        "from": 34,
+        "to": 33,
+        "label": "Opening",
+        "elapsed": 1780
+      },
+      {
+        "from": 33,
+        "to": 32,
+        "label": "Snapshot",
+        "elapsed": 1783
+      },
+      {
+        "from": 32,
+        "to": 31,
+        "label": "Bearing",
+        "elapsed": 1780
+      },
+      {
+        "from": 31,
+        "to": 30,
+        "label": "Scale",
+        "elapsed": 1782
+      },
+      {
+        "from": 30,
+        "to": 29,
+        "label": "Tempo",
+        "elapsed": 1784
+      },
+      {
+        "from": 29,
+        "to": 28,
+        "label": "Orbit",
+        "elapsed": 1935
+      },
+      {
+        "from": 28,
+        "to": 27,
+        "label": "Beacon",
+        "elapsed": 1780
+      },
+      {
+        "from": 27,
+        "to": 26,
+        "label": "Weather",
+        "elapsed": 1768
+      },
+      {
+        "from": 26,
+        "to": 25,
+        "label": "Flight",
+        "elapsed": 1781
+      },
+      {
+        "from": 25,
+        "to": 24,
+        "label": "Glow",
+        "elapsed": 1783
+      },
+      {
+        "from": 24,
+        "to": 23,
+        "label": "Edge",
+        "elapsed": 1900
+      },
+      {
+        "from": 23,
+        "to": 22,
+        "label": "Spindrift",
+        "elapsed": 1774
+      },
+      {
+        "from": 22,
+        "to": 21,
+        "label": "Clouds",
+        "elapsed": 1787
+      },
+      {
+        "from": 21,
+        "to": 20,
+        "label": "Haze",
+        "elapsed": 1775
+      },
+      {
+        "from": 20,
+        "to": 19,
+        "label": "Drift",
+        "elapsed": 1777
+      },
+      {
+        "from": 19,
+        "to": 18,
+        "label": "Depth",
+        "elapsed": 1783
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Slope",
+        "elapsed": 1788
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Sun",
+        "elapsed": 1767
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1780
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Hour",
+        "elapsed": 1781
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Wind",
+        "elapsed": 1782
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Azimuth",
+        "elapsed": 1882
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Strata",
+        "elapsed": 1782
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Texture",
+        "elapsed": 1797
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Sky",
+        "elapsed": 1783
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Summit",
+        "elapsed": 1782
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Palette",
+        "elapsed": 1778
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Channel",
+        "elapsed": 1790
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Reef",
+        "elapsed": 1781
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Sound",
+        "elapsed": 1798
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Series",
+        "elapsed": 1781
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "Collection",
+        "elapsed": 1768
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Prelude",
+        "elapsed": 1762
+      }
+    ],
+    "errors": []
+  },
+  {
+    "bank": "erg",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1730,
+    "median": 1777,
+    "max": 1926,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "Collection",
+        "elapsed": 1798
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Series",
+        "elapsed": 1778
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Caravan",
+        "elapsed": 1730
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Windward",
+        "elapsed": 1764
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Slip face",
+        "elapsed": 1786
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Palette",
+        "elapsed": 1759
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Summit",
+        "elapsed": 1849
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Sky",
+        "elapsed": 1788
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Texture",
+        "elapsed": 1782
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Strata",
+        "elapsed": 1765
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Azimuth",
+        "elapsed": 1744
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Wind",
+        "elapsed": 1758
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Hour",
+        "elapsed": 1764
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1745
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Sun",
+        "elapsed": 1786
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Slope",
+        "elapsed": 1772
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Depth",
+        "elapsed": 1749
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "label": "Drift",
+        "elapsed": 1777
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "label": "Haze",
+        "elapsed": 1781
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "label": "Clouds",
+        "elapsed": 1802
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "label": "Spindrift",
+        "elapsed": 1776
+      },
+      {
+        "from": 22,
+        "to": 23,
+        "label": "Edge",
+        "elapsed": 1777
+      },
+      {
+        "from": 23,
+        "to": 24,
+        "label": "Glow",
+        "elapsed": 1768
+      },
+      {
+        "from": 24,
+        "to": 25,
+        "label": "Flight",
+        "elapsed": 1776
+      },
+      {
+        "from": 25,
+        "to": 26,
+        "label": "Weather",
+        "elapsed": 1766
+      },
+      {
+        "from": 26,
+        "to": 27,
+        "label": "Beacon",
+        "elapsed": 1759
+      },
+      {
+        "from": 27,
+        "to": 28,
+        "label": "Orbit",
+        "elapsed": 1816
+      },
+      {
+        "from": 28,
+        "to": 29,
+        "label": "Tempo",
+        "elapsed": 1779
+      },
+      {
+        "from": 29,
+        "to": 30,
+        "label": "Scale",
+        "elapsed": 1742
+      },
+      {
+        "from": 30,
+        "to": 31,
+        "label": "Bearing",
+        "elapsed": 1758
+      },
+      {
+        "from": 31,
+        "to": 32,
+        "label": "Snapshot",
+        "elapsed": 1751
+      },
+      {
+        "from": 32,
+        "to": 33,
+        "label": "Opening",
+        "elapsed": 1740
+      },
+      {
+        "from": 33,
+        "to": 34,
+        "label": "Midpoint",
+        "elapsed": 1863
+      },
+      {
+        "from": 34,
+        "to": 35,
+        "label": "Finale",
+        "elapsed": 1752
+      },
+      {
+        "from": 35,
+        "to": 36,
+        "label": "Triptych",
+        "elapsed": 1752
+      },
+      {
+        "from": 36,
+        "to": 37,
+        "label": "Credit",
+        "elapsed": 1776
+      },
+      {
+        "from": 37,
+        "to": 38,
+        "label": "Shot list",
+        "elapsed": 1808
+      },
+      {
+        "from": 38,
+        "to": 39,
+        "label": "Motion lab",
+        "elapsed": 1745
+      },
+      {
+        "from": 39,
+        "to": 40,
+        "label": "Next trail",
+        "elapsed": 1755
+      },
+      {
+        "from": 40,
+        "to": 41,
+        "label": "Next collection",
+        "elapsed": 1746
+      },
+      {
+        "from": 41,
+        "to": 42,
+        "label": "Directory",
+        "elapsed": 1743
+      },
+      {
+        "from": 42,
+        "to": 41,
+        "label": "Next collection",
+        "elapsed": 1768
+      },
+      {
+        "from": 41,
+        "to": 40,
+        "label": "Next trail",
+        "elapsed": 1798
+      },
+      {
+        "from": 40,
+        "to": 39,
+        "label": "Motion lab",
+        "elapsed": 1791
+      },
+      {
+        "from": 39,
+        "to": 38,
+        "label": "Shot list",
+        "elapsed": 1772
+      },
+      {
+        "from": 38,
+        "to": 37,
+        "label": "Credit",
+        "elapsed": 1792
+      },
+      {
+        "from": 37,
+        "to": 36,
+        "label": "Triptych",
+        "elapsed": 1750
+      },
+      {
+        "from": 36,
+        "to": 35,
+        "label": "Finale",
+        "elapsed": 1804
+      },
+      {
+        "from": 35,
+        "to": 34,
+        "label": "Midpoint",
+        "elapsed": 1776
+      },
+      {
+        "from": 34,
+        "to": 33,
+        "label": "Opening",
+        "elapsed": 1781
+      },
+      {
+        "from": 33,
+        "to": 32,
+        "label": "Snapshot",
+        "elapsed": 1785
+      },
+      {
+        "from": 32,
+        "to": 31,
+        "label": "Bearing",
+        "elapsed": 1776
+      },
+      {
+        "from": 31,
+        "to": 30,
+        "label": "Scale",
+        "elapsed": 1786
+      },
+      {
+        "from": 30,
+        "to": 29,
+        "label": "Tempo",
+        "elapsed": 1777
+      },
+      {
+        "from": 29,
+        "to": 28,
+        "label": "Orbit",
+        "elapsed": 1918
+      },
+      {
+        "from": 28,
+        "to": 27,
+        "label": "Beacon",
+        "elapsed": 1778
+      },
+      {
+        "from": 27,
+        "to": 26,
+        "label": "Weather",
+        "elapsed": 1775
+      },
+      {
+        "from": 26,
+        "to": 25,
+        "label": "Flight",
+        "elapsed": 1785
+      },
+      {
+        "from": 25,
+        "to": 24,
+        "label": "Glow",
+        "elapsed": 1926
+      },
+      {
+        "from": 24,
+        "to": 23,
+        "label": "Edge",
+        "elapsed": 1769
+      },
+      {
+        "from": 23,
+        "to": 22,
+        "label": "Spindrift",
+        "elapsed": 1777
+      },
+      {
+        "from": 22,
+        "to": 21,
+        "label": "Clouds",
+        "elapsed": 1778
+      },
+      {
+        "from": 21,
+        "to": 20,
+        "label": "Haze",
+        "elapsed": 1791
+      },
+      {
+        "from": 20,
+        "to": 19,
+        "label": "Drift",
+        "elapsed": 1762
+      },
+      {
+        "from": 19,
+        "to": 18,
+        "label": "Depth",
+        "elapsed": 1801
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Slope",
+        "elapsed": 1777
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Sun",
+        "elapsed": 1766
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1780
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Hour",
+        "elapsed": 1781
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Wind",
+        "elapsed": 1780
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Azimuth",
+        "elapsed": 1898
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Strata",
+        "elapsed": 1784
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Texture",
+        "elapsed": 1812
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Sky",
+        "elapsed": 1785
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Summit",
+        "elapsed": 1775
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Palette",
+        "elapsed": 1830
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Slip face",
+        "elapsed": 1788
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Windward",
+        "elapsed": 1777
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Caravan",
+        "elapsed": 1780
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Series",
+        "elapsed": 1773
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "Collection",
+        "elapsed": 1790
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Prelude",
+        "elapsed": 1761
+      }
+    ],
+    "errors": []
+  },
+  {
+    "bank": "taiga",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1730,
+    "median": 1776,
+    "max": 1916,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "Collection",
+        "elapsed": 1806
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Series",
+        "elapsed": 1784
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Clearing",
+        "elapsed": 1740
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Canopy",
+        "elapsed": 1777
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Tree line",
+        "elapsed": 1767
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Palette",
+        "elapsed": 1776
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Summit",
+        "elapsed": 1833
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Sky",
+        "elapsed": 1805
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Texture",
+        "elapsed": 1773
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Strata",
+        "elapsed": 1776
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Azimuth",
+        "elapsed": 1755
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Wind",
+        "elapsed": 1740
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Hour",
+        "elapsed": 1766
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1744
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Sun",
+        "elapsed": 1810
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Slope",
+        "elapsed": 1760
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Depth",
+        "elapsed": 1736
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "label": "Drift",
+        "elapsed": 1780
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "label": "Haze",
+        "elapsed": 1759
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "label": "Clouds",
+        "elapsed": 1818
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "label": "Spindrift",
+        "elapsed": 1771
+      },
+      {
+        "from": 22,
+        "to": 23,
+        "label": "Edge",
+        "elapsed": 1789
+      },
+      {
+        "from": 23,
+        "to": 24,
+        "label": "Glow",
+        "elapsed": 1753
+      },
+      {
+        "from": 24,
+        "to": 25,
+        "label": "Flight",
+        "elapsed": 1769
+      },
+      {
+        "from": 25,
+        "to": 26,
+        "label": "Weather",
+        "elapsed": 1761
+      },
+      {
+        "from": 26,
+        "to": 27,
+        "label": "Beacon",
+        "elapsed": 1763
+      },
+      {
+        "from": 27,
+        "to": 28,
+        "label": "Orbit",
+        "elapsed": 1831
+      },
+      {
+        "from": 28,
+        "to": 29,
+        "label": "Tempo",
+        "elapsed": 1758
+      },
+      {
+        "from": 29,
+        "to": 30,
+        "label": "Scale",
+        "elapsed": 1753
+      },
+      {
+        "from": 30,
+        "to": 31,
+        "label": "Bearing",
+        "elapsed": 1755
+      },
+      {
+        "from": 31,
+        "to": 32,
+        "label": "Snapshot",
+        "elapsed": 1752
+      },
+      {
+        "from": 32,
+        "to": 33,
+        "label": "Opening",
+        "elapsed": 1745
+      },
+      {
+        "from": 33,
+        "to": 34,
+        "label": "Midpoint",
+        "elapsed": 1881
+      },
+      {
+        "from": 34,
+        "to": 35,
+        "label": "Finale",
+        "elapsed": 1748
+      },
+      {
+        "from": 35,
+        "to": 36,
+        "label": "Triptych",
+        "elapsed": 1748
+      },
+      {
+        "from": 36,
+        "to": 37,
+        "label": "Credit",
+        "elapsed": 1758
+      },
+      {
+        "from": 37,
+        "to": 38,
+        "label": "Shot list",
+        "elapsed": 1820
+      },
+      {
+        "from": 38,
+        "to": 39,
+        "label": "Motion lab",
+        "elapsed": 1770
+      },
+      {
+        "from": 39,
+        "to": 40,
+        "label": "Next trail",
+        "elapsed": 1730
+      },
+      {
+        "from": 40,
+        "to": 41,
+        "label": "Next collection",
+        "elapsed": 1771
+      },
+      {
+        "from": 41,
+        "to": 42,
+        "label": "Directory",
+        "elapsed": 1750
+      },
+      {
+        "from": 42,
+        "to": 41,
+        "label": "Next collection",
+        "elapsed": 1770
+      },
+      {
+        "from": 41,
+        "to": 40,
+        "label": "Next trail",
+        "elapsed": 1780
+      },
+      {
+        "from": 40,
+        "to": 39,
+        "label": "Motion lab",
+        "elapsed": 1792
+      },
+      {
+        "from": 39,
+        "to": 38,
+        "label": "Shot list",
+        "elapsed": 1760
+      },
+      {
+        "from": 38,
+        "to": 37,
+        "label": "Credit",
+        "elapsed": 1782
+      },
+      {
+        "from": 37,
+        "to": 36,
+        "label": "Triptych",
+        "elapsed": 1768
+      },
+      {
+        "from": 36,
+        "to": 35,
+        "label": "Finale",
+        "elapsed": 1804
+      },
+      {
+        "from": 35,
+        "to": 34,
+        "label": "Midpoint",
+        "elapsed": 1780
+      },
+      {
+        "from": 34,
+        "to": 33,
+        "label": "Opening",
+        "elapsed": 1783
+      },
+      {
+        "from": 33,
+        "to": 32,
+        "label": "Snapshot",
+        "elapsed": 1775
+      },
+      {
+        "from": 32,
+        "to": 31,
+        "label": "Bearing",
+        "elapsed": 1783
+      },
+      {
+        "from": 31,
+        "to": 30,
+        "label": "Scale",
+        "elapsed": 1781
+      },
+      {
+        "from": 30,
+        "to": 29,
+        "label": "Tempo",
+        "elapsed": 1780
+      },
+      {
+        "from": 29,
+        "to": 28,
+        "label": "Orbit",
+        "elapsed": 1916
+      },
+      {
+        "from": 28,
+        "to": 27,
+        "label": "Beacon",
+        "elapsed": 1792
+      },
+      {
+        "from": 27,
+        "to": 26,
+        "label": "Weather",
+        "elapsed": 1768
+      },
+      {
+        "from": 26,
+        "to": 25,
+        "label": "Flight",
+        "elapsed": 1784
+      },
+      {
+        "from": 25,
+        "to": 24,
+        "label": "Glow",
+        "elapsed": 1885
+      },
+      {
+        "from": 24,
+        "to": 23,
+        "label": "Edge",
+        "elapsed": 1774
+      },
+      {
+        "from": 23,
+        "to": 22,
+        "label": "Spindrift",
+        "elapsed": 1776
+      },
+      {
+        "from": 22,
+        "to": 21,
+        "label": "Clouds",
+        "elapsed": 1792
+      },
+      {
+        "from": 21,
+        "to": 20,
+        "label": "Haze",
+        "elapsed": 1772
+      },
+      {
+        "from": 20,
+        "to": 19,
+        "label": "Drift",
+        "elapsed": 1766
+      },
+      {
+        "from": 19,
+        "to": 18,
+        "label": "Depth",
+        "elapsed": 1804
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Slope",
+        "elapsed": 1757
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Sun",
+        "elapsed": 1775
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1780
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Hour",
+        "elapsed": 1784
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Wind",
+        "elapsed": 1778
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Azimuth",
+        "elapsed": 1880
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Strata",
+        "elapsed": 1787
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Texture",
+        "elapsed": 1788
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Sky",
+        "elapsed": 1780
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Summit",
+        "elapsed": 1791
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Palette",
+        "elapsed": 1788
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Tree line",
+        "elapsed": 1788
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Canopy",
+        "elapsed": 1771
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Clearing",
+        "elapsed": 1804
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Series",
+        "elapsed": 1779
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "Collection",
+        "elapsed": 1787
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Prelude",
+        "elapsed": 1759
+      }
+    ],
+    "errors": []
+  },
+  {
+    "bank": "cinderfall",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1717,
+    "median": 1771.5,
+    "max": 1920,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "Collection",
+        "elapsed": 1768
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Series",
+        "elapsed": 1788
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Crater",
+        "elapsed": 1746
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Fissure",
+        "elapsed": 1766
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Embers",
+        "elapsed": 1756
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Palette",
+        "elapsed": 1775
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Summit",
+        "elapsed": 1822
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Sky",
+        "elapsed": 1810
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Texture",
+        "elapsed": 1770
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Strata",
+        "elapsed": 1777
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Azimuth",
+        "elapsed": 1745
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Wind",
+        "elapsed": 1738
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Hour",
+        "elapsed": 1761
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1740
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Sun",
+        "elapsed": 1783
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Slope",
+        "elapsed": 1767
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Depth",
+        "elapsed": 1741
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "label": "Drift",
+        "elapsed": 1765
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "label": "Haze",
+        "elapsed": 1757
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "label": "Clouds",
+        "elapsed": 1780
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "label": "Spindrift",
+        "elapsed": 1780
+      },
+      {
+        "from": 22,
+        "to": 23,
+        "label": "Edge",
+        "elapsed": 1794
+      },
+      {
+        "from": 23,
+        "to": 24,
+        "label": "Glow",
+        "elapsed": 1745
+      },
+      {
+        "from": 24,
+        "to": 25,
+        "label": "Flight",
+        "elapsed": 1737
+      },
+      {
+        "from": 25,
+        "to": 26,
+        "label": "Weather",
+        "elapsed": 1773
+      },
+      {
+        "from": 26,
+        "to": 27,
+        "label": "Beacon",
+        "elapsed": 1749
+      },
+      {
+        "from": 27,
+        "to": 28,
+        "label": "Orbit",
+        "elapsed": 1817
+      },
+      {
+        "from": 28,
+        "to": 29,
+        "label": "Tempo",
+        "elapsed": 1745
+      },
+      {
+        "from": 29,
+        "to": 30,
+        "label": "Scale",
+        "elapsed": 1746
+      },
+      {
+        "from": 30,
+        "to": 31,
+        "label": "Bearing",
+        "elapsed": 1748
+      },
+      {
+        "from": 31,
+        "to": 32,
+        "label": "Snapshot",
+        "elapsed": 1744
+      },
+      {
+        "from": 32,
+        "to": 33,
+        "label": "Opening",
+        "elapsed": 1762
+      },
+      {
+        "from": 33,
+        "to": 34,
+        "label": "Midpoint",
+        "elapsed": 1893
+      },
+      {
+        "from": 34,
+        "to": 35,
+        "label": "Finale",
+        "elapsed": 1751
+      },
+      {
+        "from": 35,
+        "to": 36,
+        "label": "Triptych",
+        "elapsed": 1717
+      },
+      {
+        "from": 36,
+        "to": 37,
+        "label": "Credit",
+        "elapsed": 1763
+      },
+      {
+        "from": 37,
+        "to": 38,
+        "label": "Shot list",
+        "elapsed": 1770
+      },
+      {
+        "from": 38,
+        "to": 39,
+        "label": "Motion lab",
+        "elapsed": 1747
+      },
+      {
+        "from": 39,
+        "to": 40,
+        "label": "Next trail",
+        "elapsed": 1761
+      },
+      {
+        "from": 40,
+        "to": 41,
+        "label": "Next collection",
+        "elapsed": 1732
+      },
+      {
+        "from": 41,
+        "to": 42,
+        "label": "Directory",
+        "elapsed": 1750
+      },
+      {
+        "from": 42,
+        "to": 41,
+        "label": "Next collection",
+        "elapsed": 1772
+      },
+      {
+        "from": 41,
+        "to": 40,
+        "label": "Next trail",
+        "elapsed": 1748
+      },
+      {
+        "from": 40,
+        "to": 39,
+        "label": "Motion lab",
+        "elapsed": 1796
+      },
+      {
+        "from": 39,
+        "to": 38,
+        "label": "Shot list",
+        "elapsed": 1771
+      },
+      {
+        "from": 38,
+        "to": 37,
+        "label": "Credit",
+        "elapsed": 1782
+      },
+      {
+        "from": 37,
+        "to": 36,
+        "label": "Triptych",
+        "elapsed": 1753
+      },
+      {
+        "from": 36,
+        "to": 35,
+        "label": "Finale",
+        "elapsed": 1745
+      },
+      {
+        "from": 35,
+        "to": 34,
+        "label": "Midpoint",
+        "elapsed": 1791
+      },
+      {
+        "from": 34,
+        "to": 33,
+        "label": "Opening",
+        "elapsed": 1755
+      },
+      {
+        "from": 33,
+        "to": 32,
+        "label": "Snapshot",
+        "elapsed": 1782
+      },
+      {
+        "from": 32,
+        "to": 31,
+        "label": "Bearing",
+        "elapsed": 1778
+      },
+      {
+        "from": 31,
+        "to": 30,
+        "label": "Scale",
+        "elapsed": 1790
+      },
+      {
+        "from": 30,
+        "to": 29,
+        "label": "Tempo",
+        "elapsed": 1781
+      },
+      {
+        "from": 29,
+        "to": 28,
+        "label": "Orbit",
+        "elapsed": 1920
+      },
+      {
+        "from": 28,
+        "to": 27,
+        "label": "Beacon",
+        "elapsed": 1774
+      },
+      {
+        "from": 27,
+        "to": 26,
+        "label": "Weather",
+        "elapsed": 1782
+      },
+      {
+        "from": 26,
+        "to": 25,
+        "label": "Flight",
+        "elapsed": 1778
+      },
+      {
+        "from": 25,
+        "to": 24,
+        "label": "Glow",
+        "elapsed": 1779
+      },
+      {
+        "from": 24,
+        "to": 23,
+        "label": "Edge",
+        "elapsed": 1883
+      },
+      {
+        "from": 23,
+        "to": 22,
+        "label": "Spindrift",
+        "elapsed": 1781
+      },
+      {
+        "from": 22,
+        "to": 21,
+        "label": "Clouds",
+        "elapsed": 1785
+      },
+      {
+        "from": 21,
+        "to": 20,
+        "label": "Haze",
+        "elapsed": 1772
+      },
+      {
+        "from": 20,
+        "to": 19,
+        "label": "Drift",
+        "elapsed": 1791
+      },
+      {
+        "from": 19,
+        "to": 18,
+        "label": "Depth",
+        "elapsed": 1771
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Slope",
+        "elapsed": 1774
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Sun",
+        "elapsed": 1763
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1782
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Hour",
+        "elapsed": 1779
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Wind",
+        "elapsed": 1780
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Azimuth",
+        "elapsed": 1881
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Strata",
+        "elapsed": 1781
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Texture",
+        "elapsed": 1799
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Sky",
+        "elapsed": 1774
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Summit",
+        "elapsed": 1764
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Palette",
+        "elapsed": 1810
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Embers",
+        "elapsed": 1781
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Fissure",
+        "elapsed": 1762
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Crater",
+        "elapsed": 1799
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Series",
+        "elapsed": 1759
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "Collection",
+        "elapsed": 1766
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Prelude",
+        "elapsed": 1767
+      }
+    ],
+    "errors": []
+  },
+  {
+    "bank": "boreal",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1734,
+    "median": 1778,
+    "max": 1932,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "Collection",
+        "elapsed": 1809
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Series",
+        "elapsed": 1771
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Oval",
+        "elapsed": 1739
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Curtain",
+        "elapsed": 1777
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Pack ice",
+        "elapsed": 1786
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Palette",
+        "elapsed": 1778
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Summit",
+        "elapsed": 1818
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Sky",
+        "elapsed": 1788
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Texture",
+        "elapsed": 1782
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Strata",
+        "elapsed": 1763
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Azimuth",
+        "elapsed": 1748
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Wind",
+        "elapsed": 1754
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Hour",
+        "elapsed": 1782
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1747
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Sun",
+        "elapsed": 1803
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Slope",
+        "elapsed": 1763
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Depth",
+        "elapsed": 1736
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "label": "Drift",
+        "elapsed": 1781
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "label": "Haze",
+        "elapsed": 1762
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "label": "Clouds",
+        "elapsed": 1825
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "label": "Spindrift",
+        "elapsed": 1768
+      },
+      {
+        "from": 22,
+        "to": 23,
+        "label": "Edge",
+        "elapsed": 1777
+      },
+      {
+        "from": 23,
+        "to": 24,
+        "label": "Glow",
+        "elapsed": 1760
+      },
+      {
+        "from": 24,
+        "to": 25,
+        "label": "Flight",
+        "elapsed": 1767
+      },
+      {
+        "from": 25,
+        "to": 26,
+        "label": "Weather",
+        "elapsed": 1779
+      },
+      {
+        "from": 26,
+        "to": 27,
+        "label": "Beacon",
+        "elapsed": 1743
+      },
+      {
+        "from": 27,
+        "to": 28,
+        "label": "Orbit",
+        "elapsed": 1833
+      },
+      {
+        "from": 28,
+        "to": 29,
+        "label": "Tempo",
+        "elapsed": 1737
+      },
+      {
+        "from": 29,
+        "to": 30,
+        "label": "Scale",
+        "elapsed": 1773
+      },
+      {
+        "from": 30,
+        "to": 31,
+        "label": "Bearing",
+        "elapsed": 1747
+      },
+      {
+        "from": 31,
+        "to": 32,
+        "label": "Snapshot",
+        "elapsed": 1756
+      },
+      {
+        "from": 32,
+        "to": 33,
+        "label": "Opening",
+        "elapsed": 1748
+      },
+      {
+        "from": 33,
+        "to": 34,
+        "label": "Midpoint",
+        "elapsed": 1855
+      },
+      {
+        "from": 34,
+        "to": 35,
+        "label": "Finale",
+        "elapsed": 1748
+      },
+      {
+        "from": 35,
+        "to": 36,
+        "label": "Triptych",
+        "elapsed": 1747
+      },
+      {
+        "from": 36,
+        "to": 37,
+        "label": "Credit",
+        "elapsed": 1758
+      },
+      {
+        "from": 37,
+        "to": 38,
+        "label": "Shot list",
+        "elapsed": 1804
+      },
+      {
+        "from": 38,
+        "to": 39,
+        "label": "Motion lab",
+        "elapsed": 1761
+      },
+      {
+        "from": 39,
+        "to": 40,
+        "label": "Next trail",
+        "elapsed": 1753
+      },
+      {
+        "from": 40,
+        "to": 41,
+        "label": "Next collection",
+        "elapsed": 1758
+      },
+      {
+        "from": 41,
+        "to": 42,
+        "label": "Directory",
+        "elapsed": 1734
+      },
+      {
+        "from": 42,
+        "to": 41,
+        "label": "Next collection",
+        "elapsed": 1784
+      },
+      {
+        "from": 41,
+        "to": 40,
+        "label": "Next trail",
+        "elapsed": 1791
+      },
+      {
+        "from": 40,
+        "to": 39,
+        "label": "Motion lab",
+        "elapsed": 1797
+      },
+      {
+        "from": 39,
+        "to": 38,
+        "label": "Shot list",
+        "elapsed": 1775
+      },
+      {
+        "from": 38,
+        "to": 37,
+        "label": "Credit",
+        "elapsed": 1783
+      },
+      {
+        "from": 37,
+        "to": 36,
+        "label": "Triptych",
+        "elapsed": 1748
+      },
+      {
+        "from": 36,
+        "to": 35,
+        "label": "Finale",
+        "elapsed": 1802
+      },
+      {
+        "from": 35,
+        "to": 34,
+        "label": "Midpoint",
+        "elapsed": 1773
+      },
+      {
+        "from": 34,
+        "to": 33,
+        "label": "Opening",
+        "elapsed": 1772
+      },
+      {
+        "from": 33,
+        "to": 32,
+        "label": "Snapshot",
+        "elapsed": 1783
+      },
+      {
+        "from": 32,
+        "to": 31,
+        "label": "Bearing",
+        "elapsed": 1778
+      },
+      {
+        "from": 31,
+        "to": 30,
+        "label": "Scale",
+        "elapsed": 1785
+      },
+      {
+        "from": 30,
+        "to": 29,
+        "label": "Tempo",
+        "elapsed": 1776
+      },
+      {
+        "from": 29,
+        "to": 28,
+        "label": "Orbit",
+        "elapsed": 1932
+      },
+      {
+        "from": 28,
+        "to": 27,
+        "label": "Beacon",
+        "elapsed": 1777
+      },
+      {
+        "from": 27,
+        "to": 26,
+        "label": "Weather",
+        "elapsed": 1781
+      },
+      {
+        "from": 26,
+        "to": 25,
+        "label": "Flight",
+        "elapsed": 1783
+      },
+      {
+        "from": 25,
+        "to": 24,
+        "label": "Glow",
+        "elapsed": 1930
+      },
+      {
+        "from": 24,
+        "to": 23,
+        "label": "Edge",
+        "elapsed": 1784
+      },
+      {
+        "from": 23,
+        "to": 22,
+        "label": "Spindrift",
+        "elapsed": 1777
+      },
+      {
+        "from": 22,
+        "to": 21,
+        "label": "Clouds",
+        "elapsed": 1778
+      },
+      {
+        "from": 21,
+        "to": 20,
+        "label": "Haze",
+        "elapsed": 1782
+      },
+      {
+        "from": 20,
+        "to": 19,
+        "label": "Drift",
+        "elapsed": 1762
+      },
+      {
+        "from": 19,
+        "to": 18,
+        "label": "Depth",
+        "elapsed": 1798
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Slope",
+        "elapsed": 1773
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Sun",
+        "elapsed": 1773
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1781
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Hour",
+        "elapsed": 1791
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Wind",
+        "elapsed": 1777
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Azimuth",
+        "elapsed": 1880
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Strata",
+        "elapsed": 1782
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Texture",
+        "elapsed": 1797
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Sky",
+        "elapsed": 1783
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Summit",
+        "elapsed": 1799
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Palette",
+        "elapsed": 1793
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Pack ice",
+        "elapsed": 1786
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Curtain",
+        "elapsed": 1777
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Oval",
+        "elapsed": 1793
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Series",
+        "elapsed": 1780
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "Collection",
+        "elapsed": 1788
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Prelude",
+        "elapsed": 1763
+      }
+    ],
+    "errors": []
+  }
+]

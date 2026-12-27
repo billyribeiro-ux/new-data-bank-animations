@@ -1,0 +1,34 @@
+{
+  "method": "Request first and last complete saved trail and each separate chapter on a third trail per path. Compare HTTP titles, stored IDs, section counts and headings. Hash the response bodies with LF in request order per collection. Open final trail and isolated scene in Chrome. Check CLI positions at both ends of each collection.",
+  "port": 4480,
+  "full": 2880,
+  "singles": 60480,
+  "positions": 36,
+  "errors": [],
+  "results": [
+    {
+      "key": "fells",
+      "sha256": "4d8bf9c04d0eecd8e6d371ecf96e2f69c65315e7eec62dedd100020d205693b4"
+    },
+    {
+      "key": "skerry",
+      "sha256": "886ce12c3a94465ec2ab379d6e338ae0a58fe82f47750a839d8dad626ffa34f2"
+    },
+    {
+      "key": "erg",
+      "sha256": "1b09c446bcc5f37ff45e5ea431e615ed772721efe4d97dbb209286583cf096d0"
+    },
+    {
+      "key": "taiga",
+      "sha256": "6f4eb94118f6c7da2eccb1cedd96c14082f813075d7142b93c5be93af580c4dc"
+    },
+    {
+      "key": "cinderfall",
+      "sha256": "ad44e1802da9b519f487b8c9fdfee19caafd54abb2c805845e3722d6be76dda8"
+    },
+    {
+      "key": "boreal",
+      "sha256": "edbed8fdda0d84cf72ca7e8f97bfde358e1b88fa819ea4a4d9bb2f4566243297"
+    }
+  ]
+}

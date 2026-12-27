@@ -1,0 +1,60 @@
+{
+  "url": "http://127.0.0.1:4480/sections/?bank=fells&id=931225267032309936245280265119&s=4&reel=52-931225267032309936245280265119-4,53-500760607392663386856162178042-5,54-943341945912954375514171307276-4,55-1440949084132685423122353576186-3,56-865178105300972058069833253161-5,57-2208294161414525915093945189122-4",
+  "rows": [
+    {
+      "bank": 52,
+      "id": "931225267032309936245280265119",
+      "s": 4,
+      "edition": "Fells · Pale Reach · 931225267032309936245280265120",
+      "name": "Arete",
+      "key": "52-931225267032309936245280265119-4",
+      "url": "/wildlight/fells/pale-reach/?ink=11&peak=15&sky=10&texture=11&strata=6&azimuth=38&wind=100&hour=15&lens=11&sun=6&slope=3&depth=6&drift=2&haze=1&clouds=11&spray=2&edge=4&glow=9&flight=2&weather=3&beacon=5&orbit=8&score=39&section=5"
+    },
+    {
+      "bank": 53,
+      "id": "500760607392663386856162178042",
+      "s": 5,
+      "edition": "Skerry · Lone Line · 500760607392663386856162178043",
+      "name": "Channel",
+      "key": "53-500760607392663386856162178042-5",
+      "url": "/wildlight/skerry/lone-line/?ink=6&peak=14&sky=9&texture=2&strata=1&azimuth=25&wind=63&hour=10&lens=10&sun=5&slope=10&depth=9&drift=1&haze=6&clouds=10&spray=1&edge=11&glow=2&flight=1&weather=8&beacon=0&orbit=7&score=22&section=6"
+    },
+    {
+      "bank": 54,
+      "id": "943341945912954375514171307276",
+      "s": 4,
+      "edition": "Erg · Soft Veil · 943341945912954375514171307277",
+      "name": "Windward",
+      "key": "54-943341945912954375514171307276-4",
+      "url": "/wildlight/erg/soft-veil/?ink=12&peak=14&sky=19&texture=4&strata=25&azimuth=51&wind=101&hour=14&lens=6&sun=5&slope=8&depth=3&drift=9&haze=2&clouds=6&spray=1&edge=9&glow=6&flight=9&weather=4&beacon=10&orbit=7&score=56&section=5"
+    },
+    {
+      "bank": 55,
+      "id": "1440949084132685423122353576186",
+      "s": 3,
+      "edition": "Taiga · North Light · 1440949084132685423122353576187",
+      "name": "Clearing",
+      "key": "55-1440949084132685423122353576186-3",
+      "url": "/wildlight/taiga/north-light/?ink=14&peak=0&sky=5&texture=2&strata=11&azimuth=1&wind=51&hour=0&lens=4&sun=1&slope=6&depth=3&drift=7&haze=4&clouds=4&spray=7&edge=7&glow=6&flight=7&weather=6&beacon=8&orbit=3&score=6&section=4"
+    },
+    {
+      "bank": 56,
+      "id": "865178105300972058069833253161",
+      "s": 5,
+      "edition": "Cinderfall · North Line · 865178105300972058069833253162",
+      "name": "Embers",
+      "key": "56-865178105300972058069833253161-5",
+      "url": "/wildlight/cinderfall/north-line/?ink=17&peak=9&sky=4&texture=9&strata=4&azimuth=36&wind=50&hour=11&lens=9&sun=0&slope=5&depth=8&drift=0&haze=7&clouds=9&spray=6&edge=6&glow=1&flight=0&weather=9&beacon=7&orbit=2&score=41&section=6"
+    },
+    {
+      "bank": 57,
+      "id": "2208294161414525915093945189122",
+      "s": 4,
+      "edition": "Boreal · Echo Line · 2208294161414525915093945189123",
+      "name": "Curtain",
+      "key": "57-2208294161414525915093945189122-4",
+      "url": "/wildlight/boreal/echo-line/?ink=2&peak=2&sky=17&texture=6&strata=13&azimuth=7&wind=27&hour=16&lens=10&sun=3&slope=10&depth=9&drift=1&haze=2&clouds=10&spray=9&edge=11&glow=2&flight=1&weather=4&beacon=0&orbit=5&score=22&section=5"
+    }
+  ],
+  "errors": []
+}

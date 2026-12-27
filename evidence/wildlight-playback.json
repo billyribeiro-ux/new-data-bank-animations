@@ -1,0 +1,169 @@
+{
+  "method": "Navigate to each of 1440 gallery entries at each size via internal links. Compare 64 × 64 canvas samples, title bounds and canvas removal on route changes.",
+  "browser": "159.0.8154.113",
+  "views": [
+    {
+      "width": 390,
+      "height": 844,
+      "room": "fells",
+      "moving": 240,
+      "detached": 240,
+      "covers": 240,
+      "edges": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "room": "fells",
+      "moving": 240,
+      "detached": 240,
+      "covers": 240,
+      "edges": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "room": "fells",
+      "moving": 240,
+      "detached": 240,
+      "covers": 240,
+      "edges": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "room": "skerry",
+      "moving": 240,
+      "detached": 240,
+      "covers": 240,
+      "edges": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "room": "skerry",
+      "moving": 240,
+      "detached": 240,
+      "covers": 240,
+      "edges": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "room": "skerry",
+      "moving": 240,
+      "detached": 240,
+      "covers": 240,
+      "edges": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "room": "erg",
+      "moving": 240,
+      "detached": 240,
+      "covers": 240,
+      "edges": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "room": "erg",
+      "moving": 240,
+      "detached": 240,
+      "covers": 240,
+      "edges": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "room": "erg",
+      "moving": 240,
+      "detached": 240,
+      "covers": 240,
+      "edges": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "room": "taiga",
+      "moving": 240,
+      "detached": 240,
+      "covers": 240,
+      "edges": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "room": "taiga",
+      "moving": 240,
+      "detached": 240,
+      "covers": 240,
+      "edges": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "room": "taiga",
+      "moving": 240,
+      "detached": 240,
+      "covers": 240,
+      "edges": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "room": "cinderfall",
+      "moving": 240,
+      "detached": 240,
+      "covers": 240,
+      "edges": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "room": "cinderfall",
+      "moving": 240,
+      "detached": 240,
+      "covers": 240,
+      "edges": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "room": "cinderfall",
+      "moving": 240,
+      "detached": 240,
+      "covers": 240,
+      "edges": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "room": "boreal",
+      "moving": 240,
+      "detached": 240,
+      "covers": 240,
+      "edges": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "room": "boreal",
+      "moving": 240,
+      "detached": 240,
+      "covers": 240,
+      "edges": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "room": "boreal",
+      "moving": 240,
+      "detached": 240,
+      "covers": 240,
+      "edges": 0
+    }
+  ],
+  "errors": []
+}

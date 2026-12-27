@@ -1,0 +1,78 @@
+{
+  "method": "Check each re-read ZIP member against the export of the first folio per path. In offline Chrome open two archived HTML files per series and the final folio per series, advance one chapter, check each separate chapter and open the final position without a shared player. Repeat the single-file and full-journey checks on each collection’s final saved trail.",
+  "results": [
+    {
+      "key": "fells",
+      "file": "evidence/wildlight-offline-fells.zip",
+      "sha256": "a42d1adac89a15e2482a4f7ba3737a8265cf93d0d2101154503307f970a57212",
+      "full": 240,
+      "sections": 10080,
+      "folioTested": 96000,
+      "chapterFilesOpened": 42,
+      "singlePosition": 4032000,
+      "trail": 442368000,
+      "trailPosition": 18579456000
+    },
+    {
+      "key": "skerry",
+      "file": "evidence/wildlight-offline-skerry.zip",
+      "sha256": "2d7d34082ea124d88985b76801ec7759db06ab4a4a6b8b37744db3417b47b569",
+      "full": 240,
+      "sections": 10080,
+      "folioTested": 192000,
+      "chapterFilesOpened": 42,
+      "singlePosition": 8064000,
+      "trail": 884736000,
+      "trailPosition": 37158912000
+    },
+    {
+      "key": "erg",
+      "file": "evidence/wildlight-offline-erg.zip",
+      "sha256": "43b36a7c1bb81d2b512fe69a9b987ba446eb284edbb87d3eeccddfc932e57748",
+      "full": 240,
+      "sections": 10080,
+      "folioTested": 288000,
+      "chapterFilesOpened": 42,
+      "singlePosition": 12096000,
+      "trail": 1327104000,
+      "trailPosition": 55738368000
+    },
+    {
+      "key": "taiga",
+      "file": "evidence/wildlight-offline-taiga.zip",
+      "sha256": "a5a1654cd32c6d75bd04e6aea87be373f19b25088f6b89a37c2a9df3fc47e084",
+      "full": 240,
+      "sections": 10080,
+      "folioTested": 384000,
+      "chapterFilesOpened": 42,
+      "singlePosition": 16128000,
+      "trail": 1769472000,
+      "trailPosition": 74317824000
+    },
+    {
+      "key": "cinderfall",
+      "file": "evidence/wildlight-offline-cinderfall.zip",
+      "sha256": "4c768398b18cb0afff3a75ec06b9b118dfcfda5fcfa778c8c6ccb3958b3e1a05",
+      "full": 240,
+      "sections": 10080,
+      "folioTested": 480000,
+      "chapterFilesOpened": 42,
+      "singlePosition": 20160000,
+      "trail": 2211840000,
+      "trailPosition": 92897280000
+    },
+    {
+      "key": "boreal",
+      "file": "evidence/wildlight-offline-boreal.zip",
+      "sha256": "2339935b1e79b022b9ea046801111cfb4c8a16d708ae6a4004df7139c84245f3",
+      "full": 240,
+      "sections": 10080,
+      "folioTested": 576000,
+      "chapterFilesOpened": 42,
+      "singlePosition": 24192000,
+      "trail": 2654208000,
+      "trailPosition": 111476736000
+    }
+  ],
+  "errors": []
+}

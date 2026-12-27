@@ -63,9 +63,9 @@
       return q.has(k) && n >= 0 && n <= max && (!whole || Number.isInteger(n)) ? n : initial;
     }
     const raw = q.get("m") ?? "";
-    m = /^\d{1,32}$/.test(raw) && BigInt(raw) < total ? BigInt(raw).toString() : "23";
+    m = /^\d{1,34}$/.test(raw) && BigInt(raw) < total ? BigInt(raw).toString() : "23";
     const cut = q.get("c") ?? "";
-    c = /^\d{1,28}$/.test(cut) && BigInt(cut) < cuts ? BigInt(cut).toString() : "1053";
+    c = /^\d{1,31}$/.test(cut) && BigInt(cut) < cuts ? BigInt(cut).toString() : "1053";
     chapter = field("chapter", chapters - 1, 0);
     seed = field("seed", 9, 0);
     time = field("time", 1000000, 0.46, false);

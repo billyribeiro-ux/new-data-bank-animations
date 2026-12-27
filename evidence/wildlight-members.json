@@ -1,0 +1,16 @@
+{
+  "baseline": "b0a83e1b7929919dace259007ea9557cc3cc7c6b",
+  "method": "Read the baseline chapter ZIPs and exclude full index pages. Decompress every new tar using Python zstd. Compare the system tar listing to each expected path in order. Exclude new live embed and convenience ZIP copies from the growth calculation.",
+  "baselineChapterFiles": {
+    "cutaway": 51840,
+    "nocturne": 204,
+    "overdrive": 54720,
+    "vitrine": 115200
+  },
+  "baselineCount": 221964,
+  "verifiedTars": 1440,
+  "listingDigest": "412a031527818a0f5a606dfe9e2db2b074ff6d33fd8e30c04177e1202b77c9bb",
+  "newChapters": 24192000,
+  "total": 24413964,
+  "multiple": 109.99064713196735
+}

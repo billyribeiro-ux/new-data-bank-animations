@@ -1,6 +1,6 @@
 {
-  "sha256": "b725cf5943a3d16b8280a79fdbc9607eb3c0b167284e58600d6cd4f9d7fe28cc",
-  "csvFiles": 1601,
+  "sha256": "22552fced609489376b0c79648805cbb266440439ca41f0b9c69c2450bac656c",
+  "csvFiles": 1853,
   "physicalSectionIndex": [
     {
       "bank": "pleat",
@@ -313,11 +313,47 @@
       "pages": 240,
       "sections": 9600,
       "urlDigest": "07ecc7d9ed2968ddd1e51efd8549c738a735c2bb98956b5a2613e276c6612612"
+    },
+    {
+      "bank": "fells",
+      "pages": 240,
+      "sections": 10080,
+      "urlDigest": "e0a02d14c4d7f489cd03d95bd1f6f46db46b388f2711693504d016705d901e28"
+    },
+    {
+      "bank": "skerry",
+      "pages": 240,
+      "sections": 10080,
+      "urlDigest": "7e3d90e2190a715cef3060f6aa3e0404feb312d70d6020cc81ef96069ed1b279"
+    },
+    {
+      "bank": "erg",
+      "pages": 240,
+      "sections": 10080,
+      "urlDigest": "c696c07b771ba6c13df295638a4fa8fe7fa34496bcd62d28f46cfb57c7f9b79e"
+    },
+    {
+      "bank": "taiga",
+      "pages": 240,
+      "sections": 10080,
+      "urlDigest": "f9a0812c1f00d3ac1a1cefedffafa09d01464171d472e37e8c3fd85fdceaf852"
+    },
+    {
+      "bank": "cinderfall",
+      "pages": 240,
+      "sections": 10080,
+      "urlDigest": "d81a72de9362d47fc2439776ad4eb63c73cdca0e8edc1a318b65bff44d392fa1"
+    },
+    {
+      "bank": "boreal",
+      "pages": 240,
+      "sections": 10080,
+      "urlDigest": "8ad1d8d7a64bccc2b42929bd5862293d2fdf2853804aa2e3d5616d5be06c0727"
     }
   ],
-  "method": "Stream physical section records through the CLI, hash ordered relative URLs by collection and verify decompressed CSVs by chapter position. The Vitrine summary checks the URL hashes against the build inventory. Read the first and last section of every collection by position and match the complete JSON record.",
-  "sections": 3242416,
-  "collections": 52,
-  "boundaries": 104,
+  "method": "Stream physical section records through the CLI, hash ordered relative URLs by collection and verify decompressed CSVs by chapter position. The Wildlight summary checks the URL hashes against the build inventory. Read the first and last section of every collection by position and match the complete JSON record.",
+  "sections": 3302896,
+  "collections": 58,
+  "boundaries": 116,
   "filteredCSV": 240
 }

@@ -1,0 +1,23 @@
+{
+  "method": "Verify all paths and three editions per path at every section. Test independent groups of four, three, three, two, two, two, two, two and three query fields at the maximum study. Each motion prefix uses a distinct suffix for every variant, story and chapter. Enumerate every suffix in the highest block. The transition stride is coprime with the count. Visual comparisons are recorded separately.",
+  "pages": 1440,
+  "sectionsChecked": 181440,
+  "queryChecks": 356584,
+  "queryDimensions": [
+    20, 20, 20, 20, 32, 54, 108, 18, 12, 10, 12, 10, 12, 10, 12, 10, 12, 10, 12, 10, 12, 10, 60
+  ],
+  "motionDimensions": [
+    6, 24, 20, 20, 20, 20, 32, 54, 108, 18, 12, 10, 12, 10, 12, 10, 12, 10, 12, 10, 12, 10, 12, 10,
+    20, 16, 15, 12
+  ],
+  "transitionDimensions": [
+    24, 20, 20, 16, 30, 32, 32, 54, 108, 108, 120, 120, 120, 120, 120, 120, 120
+  ],
+  "prefixes": "27732638834255462400000000000",
+  "span": "57600",
+  "assignedSuffixes": 25200,
+  "editions": "16639583300553277440000000000000",
+  "sections": "698862498623237652480000000000000",
+  "motionSettings": "1597399996853114634240000000000000",
+  "transitionSettings": "1064933331235409756160000000000"
+}

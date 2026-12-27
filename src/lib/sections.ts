@@ -9,6 +9,7 @@ import * as hadal from "./hadal/catalog";
 import * as sidera from "./sidera/catalog";
 import * as florica from "./florica/catalog";
 import * as motif from "./motif/catalog";
+import * as wild from "./wildlight/catalog";
 import * as jewel from "./vitrine/catalog";
 import * as race from "./overdrive/catalog";
 import * as town from "./cutaway/catalog";
@@ -50,7 +51,7 @@ export const banks = [
     size: w.labels.length,
     sections: after.pages * BigInt(w.labels.length),
   })),
-  ...[bill, night, town, race, jewel].flatMap((lib) =>
+  ...[bill, night, town, race, jewel, wild].flatMap((lib) =>
     lib.worlds.map((w) => ({
       key: w.key,
       name: w.name,
@@ -72,15 +73,17 @@ export function source(
     value >= banks[bank].count
   )
     throw RangeError("Unknown edition");
-  const lib = jewel.worlds.some((w) => w.key === banks[bank].key)
-    ? jewel
-    : race.worlds.some((w) => w.key === banks[bank].key)
-      ? race
-      : town.worlds.some((w) => w.key === banks[bank].key)
-        ? town
-        : night.worlds.some((w) => w.key === banks[bank].key)
-          ? night
-          : bill;
+  const lib = wild.worlds.some((w) => w.key === banks[bank].key)
+    ? wild
+    : jewel.worlds.some((w) => w.key === banks[bank].key)
+      ? jewel
+      : race.worlds.some((w) => w.key === banks[bank].key)
+        ? race
+        : town.worlds.some((w) => w.key === banks[bank].key)
+          ? town
+          : night.worlds.some((w) => w.key === banks[bank].key)
+            ? night
+            : bill;
   const event = lib.worlds.findIndex((w) => w.key === banks[bank].key);
   if (event >= 0) {
     const id = BigInt(value);
@@ -158,7 +161,7 @@ export type Entry = ReturnType<typeof entry>;
 export function parse(text: string): Entry[] {
   const result: Entry[] = [];
   for (const key of text.split(",").slice(0, 64)) {
-    if (!/^\d{1,2}-\d{1,29}-\d{1,2}$/.test(key)) continue;
+    if (!/^\d{1,2}-\d{1,31}-\d{1,2}$/.test(key)) continue;
     const [b, raw, chapter] = key.split("-"),
       bank = Number(b),
       s = Number(chapter),

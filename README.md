@@ -1,21 +1,161 @@
 # Sakae motion editions
 
-[Vitrine](http://127.0.0.1:4480/vitrine/) · [Piece finder](http://127.0.0.1:4480/vitrine/plans/) · [Overdrive](http://127.0.0.1:4480/overdrive/) · [Run finder](http://127.0.0.1:4480/overdrive/plans/) · [Cutaway](http://127.0.0.1:4480/cutaway/) · [Plan finder](http://127.0.0.1:4480/cutaway/plans/) · [Nocturne](http://127.0.0.1:4480/nocturne/) · [Light motion lab](http://127.0.0.1:4480/nocturne/lab/) · [Playbill](http://127.0.0.1:4480/playbill/) · [Event motion lab](http://127.0.0.1:4480/playbill/lab/) · [Afterlight](http://127.0.0.1:4480/afterlight/) · [Landscape motion lab](http://127.0.0.1:4480/afterlight/lab/) · [Motif](http://127.0.0.1:4480/motif/) · [Motif motion lab](http://127.0.0.1:4480/motif/lab/) · [Florica](http://127.0.0.1:4480/florica/) · [Botanical motion lab](http://127.0.0.1:4480/florica/lab/) · [Sidera](http://127.0.0.1:4480/sidera/) · [Orbit motion lab](http://127.0.0.1:4480/sidera/lab/) · [Hadal](http://127.0.0.1:4480/hadal/) · [Dive motion lab](http://127.0.0.1:4480/hadal/lab/) · [Prism](http://127.0.0.1:4480/prism/) · [Print motion lab](http://127.0.0.1:4480/prism/lab/) · [Nightline](http://127.0.0.1:4480/line/) · [Rail motion lab](http://127.0.0.1:4480/line/lab/) · [Section library](http://127.0.0.1:4480/sections/) · [Pleat](http://127.0.0.1:4480/pleat/) · [Textile lab](http://127.0.0.1:4480/pleat/lab/) · [Relief](http://127.0.0.1:4480/relief/) · [Landscape lab](http://127.0.0.1:4480/relief/lab/) · [Kinoscope](http://127.0.0.1:4480/cinema/) · [3D motion lab](http://127.0.0.1:4480/cinema/lab/) · [Atlas](http://127.0.0.1:4480/atlas/) · [Composer](http://127.0.0.1:4480/motion/composer/) · [Original sites](http://127.0.0.1:4480/#sites) · [Original motion library](http://127.0.0.1:4480/motion/)
+[Wildlight](http://127.0.0.1:4480/wildlight/) · [Trail finder](http://127.0.0.1:4480/wildlight/plans/) · [Vitrine](http://127.0.0.1:4480/vitrine/) · [Piece finder](http://127.0.0.1:4480/vitrine/plans/) · [Overdrive](http://127.0.0.1:4480/overdrive/) · [Run finder](http://127.0.0.1:4480/overdrive/plans/) · [Cutaway](http://127.0.0.1:4480/cutaway/) · [Plan finder](http://127.0.0.1:4480/cutaway/plans/) · [Nocturne](http://127.0.0.1:4480/nocturne/) · [Light motion lab](http://127.0.0.1:4480/nocturne/lab/) · [Playbill](http://127.0.0.1:4480/playbill/) · [Event motion lab](http://127.0.0.1:4480/playbill/lab/) · [Afterlight](http://127.0.0.1:4480/afterlight/) · [Landscape motion lab](http://127.0.0.1:4480/afterlight/lab/) · [Motif](http://127.0.0.1:4480/motif/) · [Motif motion lab](http://127.0.0.1:4480/motif/lab/) · [Florica](http://127.0.0.1:4480/florica/) · [Botanical motion lab](http://127.0.0.1:4480/florica/lab/) · [Sidera](http://127.0.0.1:4480/sidera/) · [Orbit motion lab](http://127.0.0.1:4480/sidera/lab/) · [Hadal](http://127.0.0.1:4480/hadal/) · [Dive motion lab](http://127.0.0.1:4480/hadal/lab/) · [Prism](http://127.0.0.1:4480/prism/) · [Print motion lab](http://127.0.0.1:4480/prism/lab/) · [Nightline](http://127.0.0.1:4480/line/) · [Rail motion lab](http://127.0.0.1:4480/line/lab/) · [Section library](http://127.0.0.1:4480/sections/) · [Pleat](http://127.0.0.1:4480/pleat/) · [Textile lab](http://127.0.0.1:4480/pleat/lab/) · [Relief](http://127.0.0.1:4480/relief/) · [Landscape lab](http://127.0.0.1:4480/relief/lab/) · [Kinoscope](http://127.0.0.1:4480/cinema/) · [3D motion lab](http://127.0.0.1:4480/cinema/lab/) · [Atlas](http://127.0.0.1:4480/atlas/) · [Composer](http://127.0.0.1:4480/motion/composer/) · [Original sites](http://127.0.0.1:4480/#sites) · [Original motion library](http://127.0.0.1:4480/motion/)
 
-**235,690 live edition pages across 52 collections**, up from 234,250 (+0.61%). The production count excludes tools and directories. Vitrine adds 1,440 pages of 40 chapters each. One edition per live path gives **3,242,416 chapter addresses**, up from 3,184,816 (+57,600). The [complete index](evidence/sections-physical.zip) has 1,601 CSVs grouped by collection and chapter. It sets every query control to zero. The galleries use their own settings. Compare [index checksums](evidence/sections-physical.json) with the [production audit](evidence/vitrine-summary.json).
+**237,130 static edition pages across 58 collections**, up from 235,690 (+0.61%). Wildlight adds 1,440 pages with 42 chapters each. The [physical index](evidence/sections-physical.zip) covers **3,302,896 chapter links**, up from 3,242,416 (+60,480). It uses one edition with all query controls at zero per path, grouped into 1,853 CSV files. Gallery links use their own visual settings.
 
-**23,328,000 additional offline HTML documents** are saved in [1,440 compressed archives](evidence/vitrine-books.json). Each document is a numbered variation called a folio. The archives contain 933,120,000 chapter elements and share a player per archive. These documents reuse the Vitrine designs and represent a subset of the settings available online. The six offline ZIPs below also provide the first folio on each path as separate chapter files. These exports overlap with the archives.
+## Wildlight
+
+[Start in the Fells](http://127.0.0.1:4480/wildlight/fells/amber-reach/) and scroll across the ridge. Move the pointer to change the camera angle. Open a chapter by name or move one step with the arrow keys. Try **Tempo** and **Bearing** to control the camera, freeze a frame in **Snapshot**, then set three separate times and download a **Triptych**. The [motion lab](http://127.0.0.1:4480/wildlight/lab/) lets you scrub between scenes. The [section library](http://127.0.0.1:4480/sections/) lets you combine any of the 58 collections.
+
+[Play six landscapes in sequence](http://127.0.0.1:4480/sections/?bank=fells&id=931225267032309936245280265119&s=4&reel=52-931225267032309936245280265119-4,53-500760607392663386856162178042-5,54-943341945912954375514171307276-4,55-1440949084132685423122353576186-3,56-865178105300972058069833253161-5,57-2208294161414525915093945189122-4) or [preview all six frames](evidence/wildlight-reel.jpg). The [saved sequence](evidence/wildlight-reel.json) includes each chapter’s direct URL and key.
+
+![Wildlight landscape selector](evidence/wildlight-home-1200.jpg)
+
+[Phone](evidence/wildlight-home-375.jpg) · [Desktop scene](evidence/wildlight-study-1200.jpg) · [Mobile scene](evidence/wildlight-study-375.jpg) · [Finder](evidence/wildlight-finder.jpg) · [Sample frames](evidence/wildlight.jpg)
+
+### What is saved
+
+| Inventory                          |                             Count | Evidence                                                           |
+| ---------------------------------- | --------------------------------: | ------------------------------------------------------------------ |
+| Wildlight galleries                |       6 collections × 240 studies | [Page and cover checks](evidence/wildlight-summary.json)           |
+| Saved trails                       |                2,654,208,000 rows | [Compressed control data](evidence/wildlight-ledger.json)          |
+| Chapter addresses for saved trails |         111,476,736,000 positions | [HTTP and export checks](evidence/wildlight-trails.json)           |
+| Archived Wildlight journeys        |       576,000 complete HTML files | [Archive manifest](evidence/wildlight-books.json)                  |
+| Archived Wildlight chapters        |    24,192,000 separate HTML files | [Independent tar inventory](evidence/wildlight-members.json)       |
+| Finder presets                     | 49,766,400,000,000 configurations | [49,707,360 URL checks](evidence/wildlight-plans.json)             |
+| Chapter positions in the finder    |   2,090,188,800,000,000 positions | [Direct position checks](evidence/wildlight-journey-sections.json) |
+
+These inventories overlap. The saved trails store terrain controls in five columns for each study. The local development and preview servers verify the corresponding row and generate HTML on request. In the [trail finder](http://127.0.0.1:4480/wildlight/plans/?trail=1), check **Saved trails** to use those numbers. Open [the final trail](http://127.0.0.1:4480/wildlight/trail/2654208000/) or [just chapter 42](http://127.0.0.1:4480/wildlight/trail/2654208000/42/). The numbered trail paths depend on the [preview middleware](wildlight-server.ts) and the ledger files. For static hosting, use the regular gallery URLs or **Open scene** in the finder.
+
+The archived journeys and individual chapters are stored in 1,440 compressed tar files. Each contains 400 journeys and their 16,800 individual chapters with one local player. The earlier commit included 221,964 separate chapter files in ZIPs. Adding the new chapter files gives **24,413,964** (109.99×). This calculation excludes the new live embeds and the sample ZIPs below so that duplicate exports do not inflate the result. The previous Vitrine archives also contain 23,328,000 full HTML documents. Including Wildlight gives 23,904,000 full archived documents.
+
+### Download by landscape
+
+| Landscape                                                 | Subject          | First trail                                                        | Art                                    | Chapters                                       | Offline ZIP                                          | Live ZIP                                    | Variant CSVs                                        | First archive                                                    |
+| --------------------------------------------------------- | ---------------- | ------------------------------------------------------------------ | -------------------------------------- | ---------------------------------------------- | ---------------------------------------------------- | ------------------------------------------- | --------------------------------------------------- | ---------------------------------------------------------------- |
+| [Fells](http://127.0.0.1:4480/wildlight/fells/)           | Alpine crossings | [Amber Reach](http://127.0.0.1:4480/wildlight/fells/amber-reach/)  | [Covers](evidence/wildlight-art-0.jpg) | [42 frames](evidence/wildlight-fells.jpg)      | [Offline](evidence/wildlight-offline-fells.zip)      | [Embeds](evidence/wildlight-fells.zip)      | [Links](evidence/wildlight-variants-fells.zip)      | [tar.zst](evidence/wildlight-books/fells/amber-reach.tar.zst)    |
+| [Skerry](http://127.0.0.1:4480/wildlight/skerry/)         | Island passages  | [Twin Light](http://127.0.0.1:4480/wildlight/skerry/twin-light/)   | [Covers](evidence/wildlight-art-1.jpg) | [42 frames](evidence/wildlight-skerry.jpg)     | [Offline](evidence/wildlight-offline-skerry.zip)     | [Embeds](evidence/wildlight-skerry.zip)     | [Links](evidence/wildlight-variants-skerry.zip)     | [tar.zst](evidence/wildlight-books/skerry/twin-light.tar.zst)    |
+| [Erg](http://127.0.0.1:4480/wildlight/erg/)               | Desert migration | [Dark Line](http://127.0.0.1:4480/wildlight/erg/dark-line/)        | [Covers](evidence/wildlight-art-2.jpg) | [42 frames](evidence/wildlight-erg.jpg)        | [Offline](evidence/wildlight-offline-erg.zip)        | [Embeds](evidence/wildlight-erg.zip)        | [Links](evidence/wildlight-variants-erg.zip)        | [tar.zst](evidence/wildlight-books/erg/dark-line.tar.zst)        |
+| [Taiga](http://127.0.0.1:4480/wildlight/taiga/)           | Boreal trails    | [Deep Rise](http://127.0.0.1:4480/wildlight/taiga/deep-rise/)      | [Covers](evidence/wildlight-art-3.jpg) | [42 frames](evidence/wildlight-taiga.jpg)      | [Offline](evidence/wildlight-offline-taiga.zip)      | [Embeds](evidence/wildlight-taiga.zip)      | [Links](evidence/wildlight-variants-taiga.zip)      | [tar.zst](evidence/wildlight-books/taiga/deep-rise.tar.zst)      |
+| [Cinderfall](http://127.0.0.1:4480/wildlight/cinderfall/) | Volcanic ranges  | [Echo Pass](http://127.0.0.1:4480/wildlight/cinderfall/echo-pass/) | [Covers](evidence/wildlight-art-4.jpg) | [42 frames](evidence/wildlight-cinderfall.jpg) | [Offline](evidence/wildlight-offline-cinderfall.zip) | [Embeds](evidence/wildlight-cinderfall.zip) | [Links](evidence/wildlight-variants-cinderfall.zip) | [tar.zst](evidence/wildlight-books/cinderfall/echo-pass.tar.zst) |
+| [Boreal](http://127.0.0.1:4480/wildlight/boreal/)         | Northern lights  | [Still Bend](http://127.0.0.1:4480/wildlight/boreal/still-bend/)   | [Covers](evidence/wildlight-art-5.jpg) | [42 frames](evidence/wildlight-boreal.jpg)     | [Offline](evidence/wildlight-offline-boreal.zip)     | [Embeds](evidence/wildlight-boreal.zip)     | [Links](evidence/wildlight-variants-boreal.zip)     | [tar.zst](evidence/wildlight-books/boreal/still-bend.tar.zst)    |
+
+For immediate offline playback, extract a whole offline ZIP and open any study’s `index.html`. Each contains the first archived journey per study, 10,080 separate chapters and one shared player. The live ZIP contains 10,080 chapter embeds and needs the preview running on port 4480. Each variant ZIP lists 1,209,600 gallery chapter links across the 120 beacon and orbit combinations. [Offline Chrome checks](evidence/wildlight-offline.json) cover full journeys, separate files and [single-file exports](evidence/wildlight-extract.mjs). Use the live site for editing, the lab and image downloads.
+
+### Extract one journey or chapter
+
+Run these commands from the repository root with Node 26. Choose a fresh directory for each export. Each full export includes a local player, the complete journey and 42 chapter files. A single exported chapter embeds its player so you can move the HTML file anywhere.
+
+```sh
+node evidence/wildlight-extract.mjs --folio 1 --output-dir ./first-journey
+node evidence/wildlight-extract.mjs --folio 576000 --section 36 --output-dir ./triptych
+node evidence/wildlight-extract.mjs --position 24192000 --output-dir ./final-archive-chapter
+node evidence/wildlight-extract.mjs --trail 2654208000 --output-dir ./final-trail
+node evidence/wildlight-extract.mjs --trail-position 111476736000 --output-dir ./last-trail-chapter
+```
+
+### Wildlight chapter files
+
+Choose one chapter to download 240 links, with a sequence key, motion ID and transition ID for each. The last chapter has no outgoing transition. The [variant index](evidence/wildlight-index.json) records checksums for the larger CSV ZIPs.
+
+| No. | Fells                                                                       | Skerry                                                                       | Erg                                                                       | Taiga                                                                       | Cinderfall                                                                       | Boreal                                                                       |
+| --- | --------------------------------------------------------------------------- | ---------------------------------------------------------------------------- | ------------------------------------------------------------------------- | --------------------------------------------------------------------------- | -------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
+| 01  | [Prelude](evidence/wildlight-sections/fells/01-prelude.csv)                 | [Prelude](evidence/wildlight-sections/skerry/01-prelude.csv)                 | [Prelude](evidence/wildlight-sections/erg/01-prelude.csv)                 | [Prelude](evidence/wildlight-sections/taiga/01-prelude.csv)                 | [Prelude](evidence/wildlight-sections/cinderfall/01-prelude.csv)                 | [Prelude](evidence/wildlight-sections/boreal/01-prelude.csv)                 |
+| 02  | [Collection](evidence/wildlight-sections/fells/02-collection.csv)           | [Collection](evidence/wildlight-sections/skerry/02-collection.csv)           | [Collection](evidence/wildlight-sections/erg/02-collection.csv)           | [Collection](evidence/wildlight-sections/taiga/02-collection.csv)           | [Collection](evidence/wildlight-sections/cinderfall/02-collection.csv)           | [Collection](evidence/wildlight-sections/boreal/02-collection.csv)           |
+| 03  | [Series](evidence/wildlight-sections/fells/03-series.csv)                   | [Series](evidence/wildlight-sections/skerry/03-series.csv)                   | [Series](evidence/wildlight-sections/erg/03-series.csv)                   | [Series](evidence/wildlight-sections/taiga/03-series.csv)                   | [Series](evidence/wildlight-sections/cinderfall/03-series.csv)                   | [Series](evidence/wildlight-sections/boreal/03-series.csv)                   |
+| 04  | [Pass](evidence/wildlight-sections/fells/04-pass.csv)                       | [Sound](evidence/wildlight-sections/skerry/04-sound.csv)                     | [Caravan](evidence/wildlight-sections/erg/04-caravan.csv)                 | [Clearing](evidence/wildlight-sections/taiga/04-clearing.csv)               | [Crater](evidence/wildlight-sections/cinderfall/04-crater.csv)                   | [Oval](evidence/wildlight-sections/boreal/04-oval.csv)                       |
+| 05  | [Arete](evidence/wildlight-sections/fells/05-arete.csv)                     | [Reef](evidence/wildlight-sections/skerry/05-reef.csv)                       | [Windward](evidence/wildlight-sections/erg/05-windward.csv)               | [Canopy](evidence/wildlight-sections/taiga/05-canopy.csv)                   | [Fissure](evidence/wildlight-sections/cinderfall/05-fissure.csv)                 | [Curtain](evidence/wildlight-sections/boreal/05-curtain.csv)                 |
+| 06  | [Snowline](evidence/wildlight-sections/fells/06-snowline.csv)               | [Channel](evidence/wildlight-sections/skerry/06-channel.csv)                 | [Slip face](evidence/wildlight-sections/erg/06-slip-face.csv)             | [Tree line](evidence/wildlight-sections/taiga/06-tree-line.csv)             | [Embers](evidence/wildlight-sections/cinderfall/06-embers.csv)                   | [Pack ice](evidence/wildlight-sections/boreal/06-pack-ice.csv)               |
+| 07  | [Palette](evidence/wildlight-sections/fells/07-palette.csv)                 | [Palette](evidence/wildlight-sections/skerry/07-palette.csv)                 | [Palette](evidence/wildlight-sections/erg/07-palette.csv)                 | [Palette](evidence/wildlight-sections/taiga/07-palette.csv)                 | [Palette](evidence/wildlight-sections/cinderfall/07-palette.csv)                 | [Palette](evidence/wildlight-sections/boreal/07-palette.csv)                 |
+| 08  | [Summit](evidence/wildlight-sections/fells/08-summit.csv)                   | [Summit](evidence/wildlight-sections/skerry/08-summit.csv)                   | [Summit](evidence/wildlight-sections/erg/08-summit.csv)                   | [Summit](evidence/wildlight-sections/taiga/08-summit.csv)                   | [Summit](evidence/wildlight-sections/cinderfall/08-summit.csv)                   | [Summit](evidence/wildlight-sections/boreal/08-summit.csv)                   |
+| 09  | [Sky](evidence/wildlight-sections/fells/09-sky.csv)                         | [Sky](evidence/wildlight-sections/skerry/09-sky.csv)                         | [Sky](evidence/wildlight-sections/erg/09-sky.csv)                         | [Sky](evidence/wildlight-sections/taiga/09-sky.csv)                         | [Sky](evidence/wildlight-sections/cinderfall/09-sky.csv)                         | [Sky](evidence/wildlight-sections/boreal/09-sky.csv)                         |
+| 10  | [Texture](evidence/wildlight-sections/fells/10-texture.csv)                 | [Texture](evidence/wildlight-sections/skerry/10-texture.csv)                 | [Texture](evidence/wildlight-sections/erg/10-texture.csv)                 | [Texture](evidence/wildlight-sections/taiga/10-texture.csv)                 | [Texture](evidence/wildlight-sections/cinderfall/10-texture.csv)                 | [Texture](evidence/wildlight-sections/boreal/10-texture.csv)                 |
+| 11  | [Strata](evidence/wildlight-sections/fells/11-strata.csv)                   | [Strata](evidence/wildlight-sections/skerry/11-strata.csv)                   | [Strata](evidence/wildlight-sections/erg/11-strata.csv)                   | [Strata](evidence/wildlight-sections/taiga/11-strata.csv)                   | [Strata](evidence/wildlight-sections/cinderfall/11-strata.csv)                   | [Strata](evidence/wildlight-sections/boreal/11-strata.csv)                   |
+| 12  | [Azimuth](evidence/wildlight-sections/fells/12-azimuth.csv)                 | [Azimuth](evidence/wildlight-sections/skerry/12-azimuth.csv)                 | [Azimuth](evidence/wildlight-sections/erg/12-azimuth.csv)                 | [Azimuth](evidence/wildlight-sections/taiga/12-azimuth.csv)                 | [Azimuth](evidence/wildlight-sections/cinderfall/12-azimuth.csv)                 | [Azimuth](evidence/wildlight-sections/boreal/12-azimuth.csv)                 |
+| 13  | [Wind](evidence/wildlight-sections/fells/13-wind.csv)                       | [Wind](evidence/wildlight-sections/skerry/13-wind.csv)                       | [Wind](evidence/wildlight-sections/erg/13-wind.csv)                       | [Wind](evidence/wildlight-sections/taiga/13-wind.csv)                       | [Wind](evidence/wildlight-sections/cinderfall/13-wind.csv)                       | [Wind](evidence/wildlight-sections/boreal/13-wind.csv)                       |
+| 14  | [Hour](evidence/wildlight-sections/fells/14-hour.csv)                       | [Hour](evidence/wildlight-sections/skerry/14-hour.csv)                       | [Hour](evidence/wildlight-sections/erg/14-hour.csv)                       | [Hour](evidence/wildlight-sections/taiga/14-hour.csv)                       | [Hour](evidence/wildlight-sections/cinderfall/14-hour.csv)                       | [Hour](evidence/wildlight-sections/boreal/14-hour.csv)                       |
+| 15  | [Lens](evidence/wildlight-sections/fells/15-lens.csv)                       | [Lens](evidence/wildlight-sections/skerry/15-lens.csv)                       | [Lens](evidence/wildlight-sections/erg/15-lens.csv)                       | [Lens](evidence/wildlight-sections/taiga/15-lens.csv)                       | [Lens](evidence/wildlight-sections/cinderfall/15-lens.csv)                       | [Lens](evidence/wildlight-sections/boreal/15-lens.csv)                       |
+| 16  | [Sun](evidence/wildlight-sections/fells/16-sun.csv)                         | [Sun](evidence/wildlight-sections/skerry/16-sun.csv)                         | [Sun](evidence/wildlight-sections/erg/16-sun.csv)                         | [Sun](evidence/wildlight-sections/taiga/16-sun.csv)                         | [Sun](evidence/wildlight-sections/cinderfall/16-sun.csv)                         | [Sun](evidence/wildlight-sections/boreal/16-sun.csv)                         |
+| 17  | [Slope](evidence/wildlight-sections/fells/17-slope.csv)                     | [Slope](evidence/wildlight-sections/skerry/17-slope.csv)                     | [Slope](evidence/wildlight-sections/erg/17-slope.csv)                     | [Slope](evidence/wildlight-sections/taiga/17-slope.csv)                     | [Slope](evidence/wildlight-sections/cinderfall/17-slope.csv)                     | [Slope](evidence/wildlight-sections/boreal/17-slope.csv)                     |
+| 18  | [Depth](evidence/wildlight-sections/fells/18-depth.csv)                     | [Depth](evidence/wildlight-sections/skerry/18-depth.csv)                     | [Depth](evidence/wildlight-sections/erg/18-depth.csv)                     | [Depth](evidence/wildlight-sections/taiga/18-depth.csv)                     | [Depth](evidence/wildlight-sections/cinderfall/18-depth.csv)                     | [Depth](evidence/wildlight-sections/boreal/18-depth.csv)                     |
+| 19  | [Drift](evidence/wildlight-sections/fells/19-drift.csv)                     | [Drift](evidence/wildlight-sections/skerry/19-drift.csv)                     | [Drift](evidence/wildlight-sections/erg/19-drift.csv)                     | [Drift](evidence/wildlight-sections/taiga/19-drift.csv)                     | [Drift](evidence/wildlight-sections/cinderfall/19-drift.csv)                     | [Drift](evidence/wildlight-sections/boreal/19-drift.csv)                     |
+| 20  | [Haze](evidence/wildlight-sections/fells/20-haze.csv)                       | [Haze](evidence/wildlight-sections/skerry/20-haze.csv)                       | [Haze](evidence/wildlight-sections/erg/20-haze.csv)                       | [Haze](evidence/wildlight-sections/taiga/20-haze.csv)                       | [Haze](evidence/wildlight-sections/cinderfall/20-haze.csv)                       | [Haze](evidence/wildlight-sections/boreal/20-haze.csv)                       |
+| 21  | [Clouds](evidence/wildlight-sections/fells/21-clouds.csv)                   | [Clouds](evidence/wildlight-sections/skerry/21-clouds.csv)                   | [Clouds](evidence/wildlight-sections/erg/21-clouds.csv)                   | [Clouds](evidence/wildlight-sections/taiga/21-clouds.csv)                   | [Clouds](evidence/wildlight-sections/cinderfall/21-clouds.csv)                   | [Clouds](evidence/wildlight-sections/boreal/21-clouds.csv)                   |
+| 22  | [Spindrift](evidence/wildlight-sections/fells/22-spindrift.csv)             | [Spindrift](evidence/wildlight-sections/skerry/22-spindrift.csv)             | [Spindrift](evidence/wildlight-sections/erg/22-spindrift.csv)             | [Spindrift](evidence/wildlight-sections/taiga/22-spindrift.csv)             | [Spindrift](evidence/wildlight-sections/cinderfall/22-spindrift.csv)             | [Spindrift](evidence/wildlight-sections/boreal/22-spindrift.csv)             |
+| 23  | [Edge](evidence/wildlight-sections/fells/23-edge.csv)                       | [Edge](evidence/wildlight-sections/skerry/23-edge.csv)                       | [Edge](evidence/wildlight-sections/erg/23-edge.csv)                       | [Edge](evidence/wildlight-sections/taiga/23-edge.csv)                       | [Edge](evidence/wildlight-sections/cinderfall/23-edge.csv)                       | [Edge](evidence/wildlight-sections/boreal/23-edge.csv)                       |
+| 24  | [Glow](evidence/wildlight-sections/fells/24-glow.csv)                       | [Glow](evidence/wildlight-sections/skerry/24-glow.csv)                       | [Glow](evidence/wildlight-sections/erg/24-glow.csv)                       | [Glow](evidence/wildlight-sections/taiga/24-glow.csv)                       | [Glow](evidence/wildlight-sections/cinderfall/24-glow.csv)                       | [Glow](evidence/wildlight-sections/boreal/24-glow.csv)                       |
+| 25  | [Flight](evidence/wildlight-sections/fells/25-flight.csv)                   | [Flight](evidence/wildlight-sections/skerry/25-flight.csv)                   | [Flight](evidence/wildlight-sections/erg/25-flight.csv)                   | [Flight](evidence/wildlight-sections/taiga/25-flight.csv)                   | [Flight](evidence/wildlight-sections/cinderfall/25-flight.csv)                   | [Flight](evidence/wildlight-sections/boreal/25-flight.csv)                   |
+| 26  | [Weather](evidence/wildlight-sections/fells/26-weather.csv)                 | [Weather](evidence/wildlight-sections/skerry/26-weather.csv)                 | [Weather](evidence/wildlight-sections/erg/26-weather.csv)                 | [Weather](evidence/wildlight-sections/taiga/26-weather.csv)                 | [Weather](evidence/wildlight-sections/cinderfall/26-weather.csv)                 | [Weather](evidence/wildlight-sections/boreal/26-weather.csv)                 |
+| 27  | [Beacon](evidence/wildlight-sections/fells/27-beacon.csv)                   | [Beacon](evidence/wildlight-sections/skerry/27-beacon.csv)                   | [Beacon](evidence/wildlight-sections/erg/27-beacon.csv)                   | [Beacon](evidence/wildlight-sections/taiga/27-beacon.csv)                   | [Beacon](evidence/wildlight-sections/cinderfall/27-beacon.csv)                   | [Beacon](evidence/wildlight-sections/boreal/27-beacon.csv)                   |
+| 28  | [Orbit](evidence/wildlight-sections/fells/28-orbit.csv)                     | [Orbit](evidence/wildlight-sections/skerry/28-orbit.csv)                     | [Orbit](evidence/wildlight-sections/erg/28-orbit.csv)                     | [Orbit](evidence/wildlight-sections/taiga/28-orbit.csv)                     | [Orbit](evidence/wildlight-sections/cinderfall/28-orbit.csv)                     | [Orbit](evidence/wildlight-sections/boreal/28-orbit.csv)                     |
+| 29  | [Tempo](evidence/wildlight-sections/fells/29-tempo.csv)                     | [Tempo](evidence/wildlight-sections/skerry/29-tempo.csv)                     | [Tempo](evidence/wildlight-sections/erg/29-tempo.csv)                     | [Tempo](evidence/wildlight-sections/taiga/29-tempo.csv)                     | [Tempo](evidence/wildlight-sections/cinderfall/29-tempo.csv)                     | [Tempo](evidence/wildlight-sections/boreal/29-tempo.csv)                     |
+| 30  | [Scale](evidence/wildlight-sections/fells/30-scale.csv)                     | [Scale](evidence/wildlight-sections/skerry/30-scale.csv)                     | [Scale](evidence/wildlight-sections/erg/30-scale.csv)                     | [Scale](evidence/wildlight-sections/taiga/30-scale.csv)                     | [Scale](evidence/wildlight-sections/cinderfall/30-scale.csv)                     | [Scale](evidence/wildlight-sections/boreal/30-scale.csv)                     |
+| 31  | [Bearing](evidence/wildlight-sections/fells/31-bearing.csv)                 | [Bearing](evidence/wildlight-sections/skerry/31-bearing.csv)                 | [Bearing](evidence/wildlight-sections/erg/31-bearing.csv)                 | [Bearing](evidence/wildlight-sections/taiga/31-bearing.csv)                 | [Bearing](evidence/wildlight-sections/cinderfall/31-bearing.csv)                 | [Bearing](evidence/wildlight-sections/boreal/31-bearing.csv)                 |
+| 32  | [Snapshot](evidence/wildlight-sections/fells/32-snapshot.csv)               | [Snapshot](evidence/wildlight-sections/skerry/32-snapshot.csv)               | [Snapshot](evidence/wildlight-sections/erg/32-snapshot.csv)               | [Snapshot](evidence/wildlight-sections/taiga/32-snapshot.csv)               | [Snapshot](evidence/wildlight-sections/cinderfall/32-snapshot.csv)               | [Snapshot](evidence/wildlight-sections/boreal/32-snapshot.csv)               |
+| 33  | [Opening](evidence/wildlight-sections/fells/33-opening.csv)                 | [Opening](evidence/wildlight-sections/skerry/33-opening.csv)                 | [Opening](evidence/wildlight-sections/erg/33-opening.csv)                 | [Opening](evidence/wildlight-sections/taiga/33-opening.csv)                 | [Opening](evidence/wildlight-sections/cinderfall/33-opening.csv)                 | [Opening](evidence/wildlight-sections/boreal/33-opening.csv)                 |
+| 34  | [Midpoint](evidence/wildlight-sections/fells/34-midpoint.csv)               | [Midpoint](evidence/wildlight-sections/skerry/34-midpoint.csv)               | [Midpoint](evidence/wildlight-sections/erg/34-midpoint.csv)               | [Midpoint](evidence/wildlight-sections/taiga/34-midpoint.csv)               | [Midpoint](evidence/wildlight-sections/cinderfall/34-midpoint.csv)               | [Midpoint](evidence/wildlight-sections/boreal/34-midpoint.csv)               |
+| 35  | [Finale](evidence/wildlight-sections/fells/35-finale.csv)                   | [Finale](evidence/wildlight-sections/skerry/35-finale.csv)                   | [Finale](evidence/wildlight-sections/erg/35-finale.csv)                   | [Finale](evidence/wildlight-sections/taiga/35-finale.csv)                   | [Finale](evidence/wildlight-sections/cinderfall/35-finale.csv)                   | [Finale](evidence/wildlight-sections/boreal/35-finale.csv)                   |
+| 36  | [Triptych](evidence/wildlight-sections/fells/36-triptych.csv)               | [Triptych](evidence/wildlight-sections/skerry/36-triptych.csv)               | [Triptych](evidence/wildlight-sections/erg/36-triptych.csv)               | [Triptych](evidence/wildlight-sections/taiga/36-triptych.csv)               | [Triptych](evidence/wildlight-sections/cinderfall/36-triptych.csv)               | [Triptych](evidence/wildlight-sections/boreal/36-triptych.csv)               |
+| 37  | [Credit](evidence/wildlight-sections/fells/37-credit.csv)                   | [Credit](evidence/wildlight-sections/skerry/37-credit.csv)                   | [Credit](evidence/wildlight-sections/erg/37-credit.csv)                   | [Credit](evidence/wildlight-sections/taiga/37-credit.csv)                   | [Credit](evidence/wildlight-sections/cinderfall/37-credit.csv)                   | [Credit](evidence/wildlight-sections/boreal/37-credit.csv)                   |
+| 38  | [Shot list](evidence/wildlight-sections/fells/38-shot-list.csv)             | [Shot list](evidence/wildlight-sections/skerry/38-shot-list.csv)             | [Shot list](evidence/wildlight-sections/erg/38-shot-list.csv)             | [Shot list](evidence/wildlight-sections/taiga/38-shot-list.csv)             | [Shot list](evidence/wildlight-sections/cinderfall/38-shot-list.csv)             | [Shot list](evidence/wildlight-sections/boreal/38-shot-list.csv)             |
+| 39  | [Motion lab](evidence/wildlight-sections/fells/39-motion-lab.csv)           | [Motion lab](evidence/wildlight-sections/skerry/39-motion-lab.csv)           | [Motion lab](evidence/wildlight-sections/erg/39-motion-lab.csv)           | [Motion lab](evidence/wildlight-sections/taiga/39-motion-lab.csv)           | [Motion lab](evidence/wildlight-sections/cinderfall/39-motion-lab.csv)           | [Motion lab](evidence/wildlight-sections/boreal/39-motion-lab.csv)           |
+| 40  | [Next trail](evidence/wildlight-sections/fells/40-next-trail.csv)           | [Next trail](evidence/wildlight-sections/skerry/40-next-trail.csv)           | [Next trail](evidence/wildlight-sections/erg/40-next-trail.csv)           | [Next trail](evidence/wildlight-sections/taiga/40-next-trail.csv)           | [Next trail](evidence/wildlight-sections/cinderfall/40-next-trail.csv)           | [Next trail](evidence/wildlight-sections/boreal/40-next-trail.csv)           |
+| 41  | [Next collection](evidence/wildlight-sections/fells/41-next-collection.csv) | [Next collection](evidence/wildlight-sections/skerry/41-next-collection.csv) | [Next collection](evidence/wildlight-sections/erg/41-next-collection.csv) | [Next collection](evidence/wildlight-sections/taiga/41-next-collection.csv) | [Next collection](evidence/wildlight-sections/cinderfall/41-next-collection.csv) | [Next collection](evidence/wildlight-sections/boreal/41-next-collection.csv) |
+| 42  | [Directory](evidence/wildlight-sections/fells/42-directory.csv)             | [Directory](evidence/wildlight-sections/skerry/42-directory.csv)             | [Directory](evidence/wildlight-sections/erg/42-directory.csv)             | [Directory](evidence/wildlight-sections/taiga/42-directory.csv)             | [Directory](evidence/wildlight-sections/cinderfall/42-directory.csv)             | [Directory](evidence/wildlight-sections/boreal/42-directory.csv)             |
 
 ### Configuration counts
 
-The following counts come from the available control values and chapter selectors. They overlap and share code, artwork and templates. They measure the number of ways to configure the experiences. The [previous audit](evidence/overdrive-summary.json) and [added settings](evidence/vitrine-counts.json) give the inputs. Multiples are rounded to four places.
+These totals measure combinations of controls and selectors. They share renderers, artwork and text. The [previous audit](evidence/vitrine-summary.json) and [new settings audit](evidence/wildlight-counts.json) provide the inputs. Multiples are rounded to four decimal places.
 
-| Counted item                            |                   Baseline at `f1decb0` |                                      Added |                                      Total |  Multiple |
-| --------------------------------------- | --------------------------------------: | -----------------------------------------: | -----------------------------------------: | --------: |
-| Website configurations                  |   1,165,236,925,809,096,845,639,444,200 |    138,663,194,171,277,312,000,000,000,000 |    139,828,431,097,086,408,845,639,444,200 | 120.0000× |
-| Section addresses across configurations |  44,259,419,366,866,009,028,864,629,936 |  5,546,527,766,851,092,480,000,000,000,000 |  5,590,787,186,217,958,489,028,864,629,936 | 126.3186× |
-| Motion settings                         | 111,862,744,877,673,297,179,983,211,056 | 13,311,666,640,442,621,952,000,000,000,000 | 13,423,529,385,320,295,249,179,983,211,056 | 120.0000× |
-| Transition settings                     |      74,575,163,251,782,198,121,110,440 |      8,874,444,426,961,747,968,000,000,000 |      8,949,019,590,213,530,166,121,110,440 | 120.0000× |
+| Counted item                            |                      Baseline at `b0a83e1` |                                         Added |                                         Total |  Multiple |
+| --------------------------------------- | -----------------------------------------: | --------------------------------------------: | --------------------------------------------: | --------: |
+| Website configurations                  |    139,828,431,097,086,408,845,639,444,200 |    16,639,583,300,553,277,440,000,000,000,000 |    16,779,411,731,650,363,848,845,639,444,200 | 120.0000× |
+| Section addresses across configurations |  5,590,787,186,217,958,489,028,864,629,936 |   698,862,498,623,237,652,480,000,000,000,000 |   704,453,285,809,455,610,969,028,864,629,936 | 126.0025× |
+| Motion settings                         | 13,423,529,385,320,295,249,179,983,211,056 | 1,597,399,996,853,114,634,240,000,000,000,000 | 1,610,823,526,238,434,929,489,179,983,211,056 | 120.0000× |
+| Transition settings                     |      8,949,019,590,213,530,166,121,110,440 |     1,064,933,331,235,409,756,160,000,000,000 |     1,073,882,350,825,623,286,326,121,110,440 | 120.0000× |
+
+The [frame test](evidence/wildlight-samples.json) found 172,800 distinct moving frame pairs at 160 × 100. The [control test](evidence/wildlight-controls.json) compares 3,198 frames, varying one control at a time. [Scroll timing](evidence/wildlight-scroll.json) and [120 sampled transitions](evidence/wildlight-cuts.json) use production Chrome. Small differences can occur on reversal. The slowest sampled lab motion changed by less than one channel unit on average at 2.12 seconds. The [lab comparison](evidence/wildlight-return.json) preserves those results and adds a second interval at 5.12 seconds.
+
+### Reproduce the Wildlight checks
+
+Use Node 26, Chrome, pnpm, Python 3.14+ with zstd and system tar. Generate the player first and run the next three scripts with the development server on port 4494. Build, then use the production preview on port 4480. The shared Playbill checks accept `--wildlight` to select the six series.
+
+```sh
+node evidence/wildlight-player.mjs
+node evidence/wildlight-art.mjs
+node evidence/wildlight-controls.mjs
+node evidence/wildlight-samples.mjs
+NODE_OPTIONS=--max-old-space-size=12288 pnpm exec vp build
+# Start pnpm exec vp preview --host 127.0.0.1 --port 4480 --strictPort in another terminal
+node evidence/wildlight-counts.mjs
+node evidence/wildlight-sections.mjs
+node --max-old-space-size=6144 evidence/wildlight-index.mjs
+node evidence/wildlight-plans.mjs
+node evidence/wildlight-ledger.mjs --verify
+node evidence/wildlight-trails.mjs
+node evidence/wildlight-archives.mjs
+node evidence/wildlight-embeds.mjs
+node evidence/wildlight-finder.mjs
+node evidence/wildlight-reel.mjs
+node evidence/playbill-gallery.mjs --wildlight
+node evidence/playbill-routes.mjs --wildlight
+node evidence/playbill-playback.mjs --wildlight
+node evidence/wildlight.mjs
+node evidence/playbill-return.mjs --wildlight
+node evidence/playbill-cuts.mjs --wildlight
+node evidence/florica-scroll.mjs --wildlight
+node evidence/sections-browser.mjs
+node evidence/sections-isolation.mjs
+node evidence/section-ranges.mjs
+node evidence/sections.mjs --audit
+node evidence/wildlight-journey-sections.mjs
+node evidence/wildlight-books.mjs --verify
+python3 evidence/wildlight-members.py
+node --max-old-space-size=6144 evidence/wildlight-offline.mjs
+node --max-old-space-size=6144 evidence/sections-physical.mjs
+node evidence/wildlight-summary.mjs
+```
 
 ## Vitrine
 
@@ -933,66 +1073,74 @@ Use the [build and preview commands](#verify) with Chrome installed. The browser
 
 [Choose a collection](http://127.0.0.1:4480/sections/), enter an edition number and select a section. Open the section alone or copy its URL or iframe. To mix collections, add sections to a sequence, move them with the arrows, then play, share or save the JSON. The player supports up to 64 entries. Each entry starts with its own defaults. Sequences use local storage when available. A recipient needs access to the same site origin.
 
-| Collection |                       Website editions | Sections per edition |       Individually addressable sections |
-| ---------- | -------------------------------------: | -------------------: | --------------------------------------: |
-| Originals  |                                    200 |                 5–10 |                                   1,936 |
-| Atlas      |                                  4,000 |                   12 |                                  48,000 |
-| Kinoscope  |                                 40,000 |                   12 |                                 480,000 |
-| Relief     |                                180,000 |                   13 |                               2,340,000 |
-| Pleat      |                              2,100,000 |                   16 |                              33,600,000 |
-| Nightline  |                             69,120,000 |                   18 |                           1,244,160,000 |
-| Prism      |                          2,304,000,000 |                   20 |                          46,080,000,000 |
-| Hadal      |                         73,728,000,000 |                   22 |                       1,622,016,000,000 |
-| Sidera     |                      3,981,312,000,000 |                   24 |                      95,551,488,000,000 |
-| Florica    |                    429,981,696,000,000 |                   26 |                  11,179,524,096,000,000 |
-| Calibre    |                  7,739,670,528,000,000 |                   28 |                 216,710,774,784,000,000 |
-| Argile     |                  7,739,670,528,000,000 |                   28 |                 216,710,774,784,000,000 |
-| Lumen      |                  7,739,670,528,000,000 |                   28 |                 216,710,774,784,000,000 |
-| Trame      |                  7,739,670,528,000,000 |                   28 |                 216,710,774,784,000,000 |
-| Strata     |                  7,739,670,528,000,000 |                   28 |                 216,710,774,784,000,000 |
-| Flux       |                  7,739,670,528,000,000 |                   28 |                 216,710,774,784,000,000 |
-| Meridian   |                928,760,463,360,000,000 |                   30 |              27,862,813,900,800,000,000 |
-| Shoal      |                928,760,463,360,000,000 |                   30 |              27,862,813,900,800,000,000 |
-| Alpine     |                928,760,463,360,000,000 |                   30 |              27,862,813,900,800,000,000 |
-| Timber     |                928,760,463,360,000,000 |                   30 |              27,862,813,900,800,000,000 |
-| Metro      |                928,760,463,360,000,000 |                   30 |              27,862,813,900,800,000,000 |
-| Zenith     |                928,760,463,360,000,000 |                   30 |              27,862,813,900,800,000,000 |
-| Loop       |            111,451,255,603,200,000,000 |                   32 |           3,566,440,179,302,400,000,000 |
-| Quire      |            111,451,255,603,200,000,000 |                   32 |           3,566,440,179,302,400,000,000 |
-| Rally      |            111,451,255,603,200,000,000 |                   32 |           3,566,440,179,302,400,000,000 |
-| Forma      |            111,451,255,603,200,000,000 |                   32 |           3,566,440,179,302,400,000,000 |
-| Spoke      |            111,451,255,603,200,000,000 |                   32 |           3,566,440,179,302,400,000,000 |
-| Pivot      |            111,451,255,603,200,000,000 |                   32 |           3,566,440,179,302,400,000,000 |
-| Medusa     |         13,374,150,672,384,000,000,000 |                   34 |         454,721,122,861,056,000,000,000 |
-| Echo       |         13,374,150,672,384,000,000,000 |                   34 |         454,721,122,861,056,000,000,000 |
-| Helix      |         13,374,150,672,384,000,000,000 |                   34 |         454,721,122,861,056,000,000,000 |
-| Veil       |         13,374,150,672,384,000,000,000 |                   34 |         454,721,122,861,056,000,000,000 |
-| Corolla    |         13,374,150,672,384,000,000,000 |                   34 |         454,721,122,861,056,000,000,000 |
-| Orrery     |         13,374,150,672,384,000,000,000 |                   34 |         454,721,122,861,056,000,000,000 |
-| Cove       |      1,604,898,080,686,080,000,000,000 |                   36 |      57,776,330,904,698,880,000,000,000 |
-| Pines      |      1,604,898,080,686,080,000,000,000 |                   36 |      57,776,330,904,698,880,000,000,000 |
-| Depot      |      1,604,898,080,686,080,000,000,000 |                   36 |      57,776,330,904,698,880,000,000,000 |
-| Stack      |      1,604,898,080,686,080,000,000,000 |                   36 |      57,776,330,904,698,880,000,000,000 |
-| Quay       |      1,604,898,080,686,080,000,000,000 |                   36 |      57,776,330,904,698,880,000,000,000 |
-| Rotor      |      1,604,898,080,686,080,000,000,000 |                   36 |      57,776,330,904,698,880,000,000,000 |
-| Apex       |    192,587,769,682,329,600,000,000,000 |                   38 |   7,318,335,247,928,524,800,000,000,000 |
-| Spray      |    192,587,769,682,329,600,000,000,000 |                   38 |   7,318,335,247,928,524,800,000,000,000 |
-| Vector     |    192,587,769,682,329,600,000,000,000 |                   38 |   7,318,335,247,928,524,800,000,000,000 |
-| Bolt       |    192,587,769,682,329,600,000,000,000 |                   38 |   7,318,335,247,928,524,800,000,000,000 |
-| Frost      |    192,587,769,682,329,600,000,000,000 |                   38 |   7,318,335,247,928,524,800,000,000,000 |
-| Burn       |    192,587,769,682,329,600,000,000,000 |                   38 |   7,318,335,247,928,524,800,000,000,000 |
-| Brio       | 23,110,532,361,879,552,000,000,000,000 |                   40 | 924,421,294,475,182,080,000,000,000,000 |
-| Halo       | 23,110,532,361,879,552,000,000,000,000 |                   40 | 924,421,294,475,182,080,000,000,000,000 |
-| Strand     | 23,110,532,361,879,552,000,000,000,000 |                   40 | 924,421,294,475,182,080,000,000,000,000 |
-| Dial       | 23,110,532,361,879,552,000,000,000,000 |                   40 | 924,421,294,475,182,080,000,000,000,000 |
-| Plume      | 23,110,532,361,879,552,000,000,000,000 |                   40 | 924,421,294,475,182,080,000,000,000,000 |
-| Fold       | 23,110,532,361,879,552,000,000,000,000 |                   40 | 924,421,294,475,182,080,000,000,000,000 |
+| Collection |                          Website editions | Sections per edition |           Individually addressable sections |
+| ---------- | ----------------------------------------: | -------------------: | ------------------------------------------: |
+| Originals  |                                       200 |                 5–10 |                                       1,936 |
+| Atlas      |                                     4,000 |                   12 |                                      48,000 |
+| Kinoscope  |                                    40,000 |                   12 |                                     480,000 |
+| Relief     |                                   180,000 |                   13 |                                   2,340,000 |
+| Pleat      |                                 2,100,000 |                   16 |                                  33,600,000 |
+| Nightline  |                                69,120,000 |                   18 |                               1,244,160,000 |
+| Prism      |                             2,304,000,000 |                   20 |                              46,080,000,000 |
+| Hadal      |                            73,728,000,000 |                   22 |                           1,622,016,000,000 |
+| Sidera     |                         3,981,312,000,000 |                   24 |                          95,551,488,000,000 |
+| Florica    |                       429,981,696,000,000 |                   26 |                      11,179,524,096,000,000 |
+| Calibre    |                     7,739,670,528,000,000 |                   28 |                     216,710,774,784,000,000 |
+| Argile     |                     7,739,670,528,000,000 |                   28 |                     216,710,774,784,000,000 |
+| Lumen      |                     7,739,670,528,000,000 |                   28 |                     216,710,774,784,000,000 |
+| Trame      |                     7,739,670,528,000,000 |                   28 |                     216,710,774,784,000,000 |
+| Strata     |                     7,739,670,528,000,000 |                   28 |                     216,710,774,784,000,000 |
+| Flux       |                     7,739,670,528,000,000 |                   28 |                     216,710,774,784,000,000 |
+| Meridian   |                   928,760,463,360,000,000 |                   30 |                  27,862,813,900,800,000,000 |
+| Shoal      |                   928,760,463,360,000,000 |                   30 |                  27,862,813,900,800,000,000 |
+| Alpine     |                   928,760,463,360,000,000 |                   30 |                  27,862,813,900,800,000,000 |
+| Timber     |                   928,760,463,360,000,000 |                   30 |                  27,862,813,900,800,000,000 |
+| Metro      |                   928,760,463,360,000,000 |                   30 |                  27,862,813,900,800,000,000 |
+| Zenith     |                   928,760,463,360,000,000 |                   30 |                  27,862,813,900,800,000,000 |
+| Loop       |               111,451,255,603,200,000,000 |                   32 |               3,566,440,179,302,400,000,000 |
+| Quire      |               111,451,255,603,200,000,000 |                   32 |               3,566,440,179,302,400,000,000 |
+| Rally      |               111,451,255,603,200,000,000 |                   32 |               3,566,440,179,302,400,000,000 |
+| Forma      |               111,451,255,603,200,000,000 |                   32 |               3,566,440,179,302,400,000,000 |
+| Spoke      |               111,451,255,603,200,000,000 |                   32 |               3,566,440,179,302,400,000,000 |
+| Pivot      |               111,451,255,603,200,000,000 |                   32 |               3,566,440,179,302,400,000,000 |
+| Medusa     |            13,374,150,672,384,000,000,000 |                   34 |             454,721,122,861,056,000,000,000 |
+| Echo       |            13,374,150,672,384,000,000,000 |                   34 |             454,721,122,861,056,000,000,000 |
+| Helix      |            13,374,150,672,384,000,000,000 |                   34 |             454,721,122,861,056,000,000,000 |
+| Veil       |            13,374,150,672,384,000,000,000 |                   34 |             454,721,122,861,056,000,000,000 |
+| Corolla    |            13,374,150,672,384,000,000,000 |                   34 |             454,721,122,861,056,000,000,000 |
+| Orrery     |            13,374,150,672,384,000,000,000 |                   34 |             454,721,122,861,056,000,000,000 |
+| Cove       |         1,604,898,080,686,080,000,000,000 |                   36 |          57,776,330,904,698,880,000,000,000 |
+| Pines      |         1,604,898,080,686,080,000,000,000 |                   36 |          57,776,330,904,698,880,000,000,000 |
+| Depot      |         1,604,898,080,686,080,000,000,000 |                   36 |          57,776,330,904,698,880,000,000,000 |
+| Stack      |         1,604,898,080,686,080,000,000,000 |                   36 |          57,776,330,904,698,880,000,000,000 |
+| Quay       |         1,604,898,080,686,080,000,000,000 |                   36 |          57,776,330,904,698,880,000,000,000 |
+| Rotor      |         1,604,898,080,686,080,000,000,000 |                   36 |          57,776,330,904,698,880,000,000,000 |
+| Apex       |       192,587,769,682,329,600,000,000,000 |                   38 |       7,318,335,247,928,524,800,000,000,000 |
+| Spray      |       192,587,769,682,329,600,000,000,000 |                   38 |       7,318,335,247,928,524,800,000,000,000 |
+| Vector     |       192,587,769,682,329,600,000,000,000 |                   38 |       7,318,335,247,928,524,800,000,000,000 |
+| Bolt       |       192,587,769,682,329,600,000,000,000 |                   38 |       7,318,335,247,928,524,800,000,000,000 |
+| Frost      |       192,587,769,682,329,600,000,000,000 |                   38 |       7,318,335,247,928,524,800,000,000,000 |
+| Burn       |       192,587,769,682,329,600,000,000,000 |                   38 |       7,318,335,247,928,524,800,000,000,000 |
+| Brio       |    23,110,532,361,879,552,000,000,000,000 |                   40 |     924,421,294,475,182,080,000,000,000,000 |
+| Halo       |    23,110,532,361,879,552,000,000,000,000 |                   40 |     924,421,294,475,182,080,000,000,000,000 |
+| Strand     |    23,110,532,361,879,552,000,000,000,000 |                   40 |     924,421,294,475,182,080,000,000,000,000 |
+| Dial       |    23,110,532,361,879,552,000,000,000,000 |                   40 |     924,421,294,475,182,080,000,000,000,000 |
+| Plume      |    23,110,532,361,879,552,000,000,000,000 |                   40 |     924,421,294,475,182,080,000,000,000,000 |
+| Fold       |    23,110,532,361,879,552,000,000,000,000 |                   40 |     924,421,294,475,182,080,000,000,000,000 |
+| Fells      | 2,773,263,883,425,546,240,000,000,000,000 |                   42 | 116,477,083,103,872,942,080,000,000,000,000 |
+| Skerry     | 2,773,263,883,425,546,240,000,000,000,000 |                   42 | 116,477,083,103,872,942,080,000,000,000,000 |
+| Erg        | 2,773,263,883,425,546,240,000,000,000,000 |                   42 | 116,477,083,103,872,942,080,000,000,000,000 |
+| Taiga      | 2,773,263,883,425,546,240,000,000,000,000 |                   42 | 116,477,083,103,872,942,080,000,000,000,000 |
+| Cinderfall | 2,773,263,883,425,546,240,000,000,000,000 |                   42 | 116,477,083,103,872,942,080,000,000,000,000 |
+| Boreal     | 2,773,263,883,425,546,240,000,000,000,000 |                   42 | 116,477,083,103,872,942,080,000,000,000,000 |
 
-Each full site and each section has its own link. Append `section=1` through the number of chapters as a query parameter. Examples include [Casa Lume, Sea passage](http://127.0.0.1:4480/?section=3), [Vesper Ice, Light](http://127.0.0.1:4480/relief/000001-vesper-ice-first-light-location-scout/?section=3) and [Pleat, Colour](http://127.0.0.1:4480/pleat/dahlia/?ink=1&print=8&piece=6&section=4). To browse multiple sections together, try [this 52-collection sequence](http://127.0.0.1:4480/sections/?reel=51-23110532361879551999999999999-39,50-23110532361879551999999999999-39,49-23110532361879551999999999999-39,48-23110532361879551999999999999-39,47-23110532361879551999999999999-39,46-23110532361879551999999999999-39,45-192587769682329599999999999-37,44-192587769682329599999999999-37,43-192587769682329599999999999-37,42-192587769682329599999999999-37,41-192587769682329599999999999-37,40-192587769682329599999999999-37,39-1604898080686079999999999-35,38-1604898080686079999999999-35,37-1604898080686079999999999-35,36-1604898080686079999999999-35,35-1604898080686079999999999-35,34-1604898080686079999999999-35,33-13374150672383999999999-33,32-13374150672383999999999-33,31-13374150672383999999999-33,30-13374150672383999999999-33,29-13374150672383999999999-33,28-13374150672383999999999-33,27-111451255603199999999-31,26-111451255603199999999-31,25-111451255603199999999-31,24-111451255603199999999-31,23-111451255603199999999-31,22-111451255603199999999-31,21-928760463359999999-29,20-928760463359999999-29,19-928760463359999999-29,18-928760463359999999-29,17-928760463359999999-29,16-928760463359999999-29,15-7739670527999999-27,14-7739670527999999-27,13-7739670527999999-27,12-7739670527999999-27,11-7739670527999999-27,10-7739670527999999-27,9-429981695999999-25,8-3981311999999-23,7-73727999999-21,6-2303999999-19,5-0-0,0-0-0,1-0-2,2-0-3,3-0-2,4-0-2) and select Play.
+Each full site and each section has its own link. Append `section=1` through the number of chapters as a query parameter. Examples include [Casa Lume, Sea passage](http://127.0.0.1:4480/?section=3), [Vesper Ice, Light](http://127.0.0.1:4480/relief/000001-vesper-ice-first-light-location-scout/?section=3) and [Pleat, Colour](http://127.0.0.1:4480/pleat/dahlia/?ink=1&print=8&piece=6&section=4). To browse multiple sections together, try [this 58-collection sequence](http://127.0.0.1:4480/sections/?reel=57-2773263883425546239999999999999-41,56-2773263883425546239999999999999-41,55-2773263883425546239999999999999-41,54-2773263883425546239999999999999-41,53-2773263883425546239999999999999-41,52-2773263883425546239999999999999-41,51-23110532361879551999999999999-39,50-23110532361879551999999999999-39,49-23110532361879551999999999999-39,48-23110532361879551999999999999-39,47-23110532361879551999999999999-39,46-23110532361879551999999999999-39,45-192587769682329599999999999-37,44-192587769682329599999999999-37,43-192587769682329599999999999-37,42-192587769682329599999999999-37,41-192587769682329599999999999-37,40-192587769682329599999999999-37,39-1604898080686079999999999-35,38-1604898080686079999999999-35,37-1604898080686079999999999-35,36-1604898080686079999999999-35,35-1604898080686079999999999-35,34-1604898080686079999999999-35,33-13374150672383999999999-33,32-13374150672383999999999-33,31-13374150672383999999999-33,30-13374150672383999999999-33,29-13374150672383999999999-33,28-13374150672383999999999-33,27-111451255603199999999-31,26-111451255603199999999-31,25-111451255603199999999-31,24-111451255603199999999-31,23-111451255603199999999-31,22-111451255603199999999-31,21-928760463359999999-29,20-928760463359999999-29,19-928760463359999999-29,18-928760463359999999-29,17-928760463359999999-29,16-928760463359999999-29,15-7739670527999999-27,14-7739670527999999-27,13-7739670527999999-27,12-7739670527999999-27,11-7739670527999999-27,10-7739670527999999-27,9-429981695999999-25,8-3981311999999-23,7-73727999999-21,6-2303999999-19,5-0-0,0-0-0,1-0-2,2-0-3,3-0-2,4-0-2) and select Play.
 
 ![All sixteen Cinder sections](evidence/sections.jpg)
 
 ### Export individual records
+
+Use `--trail` or `--journey` for Wildlight. Use `--trail-section` for a position in saved trail order and `--journey-section` for a position in finder order. These commands export live links or embeds. For portable files, follow the [offline instructions](#extract-one-journey-or-chapter).
 
 Use `--piece` or `--folio` for a Vitrine preset or archived folio. Add `--section` for one chapter. Use `--piece-section` or `--folio-section` for direct access by one-based position. Each piece and each folio has 40 chapters.
 
@@ -1007,6 +1155,12 @@ To select an individual section by position, use `--from-section` with a one-bas
 Use Node 26 at the repository root. These commands stream records from the same catalogs as the browser. The default limit is 100 rows. The CLI uses one-based edition and section numbers. Motion IDs, transition IDs and internal sequence keys are zero-based. The CSV and JSONL contain references. The iframe embeds need a running copy of the site. Set `--origin` to its HTTP or HTTPS origin for use outside localhost.
 
 ```sh
+node evidence/sections.mjs --journey 49766400000000 --section 42
+node evidence/sections.mjs --journey-section 2090188800000000
+node evidence/sections.mjs --trail 2654208000 --section 42
+node evidence/sections.mjs --trail-section 111476736000
+node evidence/sections.mjs --from-section 704453285809455610969028864629936
+node evidence/sections.mjs --physical --from-section 3302896
 node evidence/sections.mjs --piece 414720000000 --section 40
 node evidence/sections.mjs --piece-section 16588800000000
 node evidence/sections.mjs --folio 23328000 --section 40
@@ -1052,7 +1206,7 @@ node evidence/sections.mjs --bank cinema --edition 4 --section 6 --format iframe
 node evidence/sections.mjs --audit
 ```
 
-Use `original`, `atlas`, `cinema`, `relief`, `pleat`, `line`, `prism`, `hadal`, `sidera`, `florica`, `calibre`, `argile`, `lumen`, `trame`, `strata`, `flux`, `meridian`, `shoal`, `alpine`, `timber`, `metro`, `zenith`, `loop`, `quire`, `rally`, `forma`, `spoke`, `pivot`, `medusa`, `echo`, `helix`, `veil`, `corolla`, `orrery`, `cove`, `pines`, `depot`, `stack`, `quay`, `rotor`, `apex`, `spray`, `vector`, `bolt`, `frost`, `burn`, `brio`, `halo`, `strand`, `dial`, `plume` or `fold` as the bank. The [per-label breakdown](evidence/sections.json) counts occurrences by the displayed chapter name within each collection. The same layout can carry different labels.
+Use `original`, `atlas`, `cinema`, `relief`, `pleat`, `line`, `prism`, `hadal`, `sidera`, `florica`, `calibre`, `argile`, `lumen`, `trame`, `strata`, `flux`, `meridian`, `shoal`, `alpine`, `timber`, `metro`, `zenith`, `loop`, `quire`, `rally`, `forma`, `spoke`, `pivot`, `medusa`, `echo`, `helix`, `veil`, `corolla`, `orrery`, `cove`, `pines`, `depot`, `stack`, `quay`, `rotor`, `apex`, `spray`, `vector`, `bolt`, `frost`, `burn`, `brio`, `halo`, `strand`, `dial`, `plume`, `fold`, `fells`, `skerry`, `erg`, `taiga`, `cinderfall` or `boreal` as the bank. The [per-label breakdown](evidence/sections.json) counts occurrences by the displayed chapter name within each collection. The same layout can carry different labels.
 
 ## Pleat
 
@@ -1063,7 +1217,7 @@ Open [Cinder](http://127.0.0.1:4480/pleat/cinder/?ink=0&print=0&piece=0) or [Dah
 - `src/lib/pleat/collection.ts` combines 210 designs, 20 inks, 20 print patterns and 25 objects. Each of the 16 section types occurs 2,100,000 times. The individual section URLs point to those same instances and do not add to the count.
 - `silk.ts` maps a rectangular mesh to 21 surfaces and shades the cloth in WebGL 2. `renderer.ts` supplies the camera and light inputs and a simplified Canvas 2D fallback. Explore the [surface contact sheet](evidence/pleat-art.jpg).
 - `motion.ts` combines 21 forms × 20 prints × 20 deformations × 20 camera moves × 10 light positions × 10 pleat profiles × 8 rhythms. The transition controls combine 24 masks × 24 departures × 24 entrances × 10 letter motions. Use the [lab](http://127.0.0.1:4480/pleat/lab/) to scrub or share settings.
-- `Show.svelte` uses native scroll distance, controlled acceleration and braking, and a direct switch when reduced motion is enabled. `src/lib/sections.ts` maps the 52 catalogs to the same section picker and export format.
+- `Show.svelte` uses native scroll distance, controlled acceleration and braking, and a direct switch when reduced motion is enabled. `src/lib/sections.ts` maps the 58 catalogs to the same section picker and export format.
 
 ### Reproduce the checks
 

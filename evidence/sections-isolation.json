@@ -1,7 +1,19 @@
 {
-  "method": "Export JSONL, CSV and iframe code for each section in 104 editions. Load each individual URL in Chrome with reduced motion, then PageDown and wheel. Check the chosen section stays active, visible, with no horizontal overflow or page movement.",
+  "method": "Export JSONL, CSV and iframe code for each section in 116 editions. Load each individual URL in Chrome with reduced motion, then PageDown and wheel. Check the chosen section stays active, visible, with no horizontal overflow or page movement.",
   "browser": "159.0.8154.113",
   "cases": [
+    ["fells", 1],
+    ["fells", "2773263883425546240000000000000"],
+    ["skerry", 1],
+    ["skerry", "2773263883425546240000000000000"],
+    ["erg", 1],
+    ["erg", "2773263883425546240000000000000"],
+    ["taiga", 1],
+    ["taiga", "2773263883425546240000000000000"],
+    ["cinderfall", 1],
+    ["cinderfall", "2773263883425546240000000000000"],
+    ["boreal", 1],
+    ["boreal", "2773263883425546240000000000000"],
     ["brio", 1],
     ["brio", "23110532361879552000000000000"],
     ["halo", 1],
@@ -112,6 +124,9 @@
       "width": 390,
       "height": 844,
       "counts": {
+        "fells": 84,
+        "erg": 84,
+        "cinderfall": 84,
         "brio": 80,
         "strand": 80,
         "plume": 80,
@@ -140,6 +155,9 @@
         "cinema": 12,
         "atlas": 12,
         "original": 47,
+        "skerry": 84,
+        "taiga": 84,
+        "boreal": 84,
         "halo": 80,
         "dial": 80,
         "fold": 80,
@@ -165,12 +183,15 @@
         "hadal": 44,
         "relief": 13
       },
-      "checked": 3176
+      "checked": 3680
     },
     {
       "width": 768,
       "height": 1024,
       "counts": {
+        "fells": 84,
+        "erg": 84,
+        "cinderfall": 84,
         "brio": 80,
         "strand": 80,
         "plume": 80,
@@ -199,6 +220,9 @@
         "cinema": 12,
         "atlas": 12,
         "original": 47,
+        "skerry": 84,
+        "taiga": 84,
+        "boreal": 84,
         "halo": 80,
         "dial": 80,
         "fold": 80,
@@ -224,12 +248,15 @@
         "hadal": 44,
         "relief": 13
       },
-      "checked": 3176
+      "checked": 3680
     },
     {
       "width": 1440,
       "height": 900,
       "counts": {
+        "fells": 84,
+        "erg": 84,
+        "cinderfall": 84,
         "brio": 80,
         "strand": 80,
         "plume": 80,
@@ -258,6 +285,9 @@
         "cinema": 12,
         "atlas": 12,
         "original": 47,
+        "skerry": 84,
+        "taiga": 84,
+        "boreal": 84,
         "halo": 80,
         "dial": 80,
         "fold": 80,
@@ -283,7 +313,7 @@
         "hadal": 44,
         "relief": 13
       },
-      "checked": 3176
+      "checked": 3680
     }
   ],
   "errors": []

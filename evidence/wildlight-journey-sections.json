@@ -1,0 +1,6 @@
+{
+  "method": "Compare direct one-based journey section positions to the full 42-row export on series, path and numeric boundaries. Reject invalid positions and conflicting filters.",
+  "boundaries": 12,
+  "checked": 72,
+  "last": 2090188800000000
+}

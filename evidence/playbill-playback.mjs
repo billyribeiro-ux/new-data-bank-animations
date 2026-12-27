@@ -1,11 +1,22 @@
 import { chromium } from "playwright-core";
 import fs from "node:fs";
 import assert from "node:assert/strict";
-const gem = process.argv.includes("--vitrine"),
+const wild = process.argv.includes("--wildlight"),
+  gem = wild || process.argv.includes("--vitrine"),
   race = gem || process.argv.includes("--overdrive"),
   town = race || process.argv.includes("--cutaway"),
   night = process.argv.includes("--nocturne"),
-  bank = gem ? "vitrine" : race ? "overdrive" : town ? "cutaway" : night ? "nocturne" : "playbill";
+  bank = wild
+    ? "wildlight"
+    : gem
+      ? "vitrine"
+      : race
+        ? "overdrive"
+        : town
+          ? "cutaway"
+          : night
+            ? "nocturne"
+            : "playbill";
 const base = "http://127.0.0.1:4480/" + bank + "/";
 const browser = await chromium.launch({ channel: "chrome", headless: true });
 const errors = [];
@@ -92,15 +103,17 @@ async function play([width, height, room]) {
 }
 try {
   const views = [];
-  for (const key of gem
-    ? ["brio", "halo", "strand", "dial", "plume", "fold"]
-    : race
-      ? ["apex", "spray", "vector", "bolt", "frost", "burn"]
-      : town
-        ? ["cove", "pines", "depot", "stack", "quay", "rotor"]
-        : night
-          ? ["medusa", "echo", "helix", "veil", "corolla", "orrery"]
-          : ["loop", "quire", "rally", "forma", "spoke", "pivot"])
+  for (const key of wild
+    ? ["fells", "skerry", "erg", "taiga", "cinderfall", "boreal"]
+    : gem
+      ? ["brio", "halo", "strand", "dial", "plume", "fold"]
+      : race
+        ? ["apex", "spray", "vector", "bolt", "frost", "burn"]
+        : town
+          ? ["cove", "pines", "depot", "stack", "quay", "rotor"]
+          : night
+            ? ["medusa", "echo", "helix", "veil", "corolla", "orrery"]
+            : ["loop", "quire", "rally", "forma", "spoke", "pivot"])
     views.push(
       ...(await Promise.all(
         [

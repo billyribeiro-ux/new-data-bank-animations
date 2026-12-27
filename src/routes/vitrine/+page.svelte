@@ -38,7 +38,7 @@
       href="/vitrine/lab/"
     >
       Motion lab
-    </a><a href="/sections/">Sections ↗</a>
+    </a><a href="/wildlight/">Wildlight ↗</a>
   </nav>
   <article>
     <div class="pre"><i></i> ATELIER / {two(r + 1)} — 06</div>

@@ -1,0 +1,111 @@
+{
+  "method": "Measure the original 0.46 to 2.12 second change and return, then measure a longer 0.46 to 5.12 second change and return for slow landscape motion. Retain early differences even below one unit on the 0–255 scale. Require both returns to differ by less than 1% of the corresponding forward change. Require mean forward change above one at 5.12 seconds.",
+  "browser": "159.0.8154.113",
+  "results": [
+    {
+      "id": "9007199254740993",
+      "width": 390,
+      "height": 844,
+      "early": {
+        "changed": 10006,
+        "max": 168,
+        "mean": 0.7751895991332611
+      },
+      "earlyReturn": {
+        "changed": 87,
+        "max": 7,
+        "mean": 0.0014228963524738172
+      },
+      "forward": {
+        "changed": 26120,
+        "max": 179,
+        "mean": 2.0606067172264355
+      },
+      "back": {
+        "changed": 87,
+        "max": 7,
+        "mean": 0.0014228963524738172
+      },
+      "ratio": 0.0006905230098390766
+    },
+    {
+      "id": "9007199254740993",
+      "width": 1440,
+      "height": 900,
+      "early": {
+        "changed": 53578,
+        "max": 226,
+        "mean": 0.7225922330097088
+      },
+      "earlyReturn": {
+        "changed": 0,
+        "max": 0,
+        "mean": 0
+      },
+      "forward": {
+        "changed": 136507,
+        "max": 226,
+        "mean": 2.0020927723840347
+      },
+      "back": {
+        "changed": 0,
+        "max": 0,
+        "mean": 0
+      },
+      "ratio": 0
+    },
+    {
+      "id": "1597399996853114634239999999999999",
+      "width": 390,
+      "height": 844,
+      "early": {
+        "changed": 52488,
+        "max": 236,
+        "mean": 9.57496569158541
+      },
+      "earlyReturn": {
+        "changed": 0,
+        "max": 0,
+        "mean": 0
+      },
+      "forward": {
+        "changed": 58150,
+        "max": 238,
+        "mean": 17.527721198988804
+      },
+      "back": {
+        "changed": 0,
+        "max": 0,
+        "mean": 0
+      },
+      "ratio": 0
+    },
+    {
+      "id": "1597399996853114634239999999999999",
+      "width": 1440,
+      "height": 900,
+      "early": {
+        "changed": 280804,
+        "max": 238,
+        "mean": 9.724715210355987
+      },
+      "earlyReturn": {
+        "changed": 0,
+        "max": 0,
+        "mean": 0
+      },
+      "forward": {
+        "changed": 316618,
+        "max": 238,
+        "mean": 16.04616504854369
+      },
+      "back": {
+        "changed": 0,
+        "max": 0,
+        "mean": 0
+      },
+      "ratio": 0
+    }
+  ],
+  "errors": []
+}

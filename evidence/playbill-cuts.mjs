@@ -7,11 +7,22 @@ const hooks = registerHooks({
     return next(key.startsWith(".") && !key.endsWith(".ts") ? key + ".ts" : key, context);
   },
 });
-const gem = process.argv.includes("--vitrine"),
+const wild = process.argv.includes("--wildlight"),
+  gem = wild || process.argv.includes("--vitrine"),
   race = gem || process.argv.includes("--overdrive"),
   town = race || process.argv.includes("--cutaway"),
   night = process.argv.includes("--nocturne"),
-  bank = gem ? "vitrine" : race ? "overdrive" : town ? "cutaway" : night ? "nocturne" : "playbill",
+  bank = wild
+    ? "wildlight"
+    : gem
+      ? "vitrine"
+      : race
+        ? "overdrive"
+        : town
+          ? "cutaway"
+          : night
+            ? "nocturne"
+            : "playbill",
   examples = 120,
   stride =
     55296n *
@@ -19,7 +30,7 @@ const gem = process.argv.includes("--vitrine"),
     108n *
     120n *
     120n *
-    (gem ? 207360000n : race ? 1728000n : town ? 14400n : night ? 120n : 1n);
+    (wild ? 24883200000n : gem ? 207360000n : race ? 1728000n : town ? 14400n : night ? 120n : 1n);
 const { travel, typeMove, gates, cuts, encode, decode } = await import(
   "../src/lib/" + bank + "/motion.ts"
 );
@@ -82,6 +93,7 @@ const screens = [
   "hatch",
   "pulse",
   "prism",
+  "ray",
 ].slice(0, gates.length - 5);
 function overlay(id, key) {
   return [0.306, 0.704].map((p) => travel(id, p, true)[key]).join("/");
@@ -178,10 +190,11 @@ try {
     for (let j = 0; j < gates.length; j++)
       await p
         .locator("select")
-        .nth((gem ? 26 : race ? 24 : town ? 22 : night ? 20 : 18) + j)
+        .nth((wild ? 28 : gem ? 26 : race ? 24 : town ? 22 : night ? 20 : 18) + j)
         .selectOption({
           index:
-            (i * [1, 7, 11, 7, 1, 1, 9, 5, 5, 7, 7, 11, 13, 17, 19, 23][j] + j) % gates[j].length,
+            (i * [1, 7, 11, 7, 1, 1, 9, 5, 5, 7, 7, 11, 13, 17, 19, 23, 29][j] + j) %
+            gates[j].length,
         });
     const a = await frame(0.306),
       b = await frame(0.704),
@@ -194,6 +207,8 @@ try {
         .evaluate(
           (e) =>
             getComputedStyle(e).backgroundImage !== "none" &&
+            (!location.pathname.startsWith("/wildlight/") ||
+              getComputedStyle(e).backgroundImage.startsWith("linear-gradient")) &&
             (!location.pathname.startsWith("/vitrine/") ||
               getComputedStyle(e).backgroundImage.startsWith("conic-gradient")) &&
             (!location.pathname.startsWith("/overdrive/") ||

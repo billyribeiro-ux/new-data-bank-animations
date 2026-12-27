@@ -1,0 +1,37 @@
+{
+  "browser": "159.0.8154.113",
+  "method": "Compare all 42 chapter files for one site per series with the archived HTML, then open these files in Chrome. Check the frame source, displayed chapter, label, absence of gallery navigation and wrapper height.",
+  "results": [
+    {
+      "bank": "boreal",
+      "edition": "5906916073216700840584745259",
+      "checked": 42
+    },
+    {
+      "bank": "cinderfall",
+      "edition": "7563599375638554728873034850",
+      "checked": 42
+    },
+    {
+      "bank": "erg",
+      "edition": "11425843464920364897885464292",
+      "checked": 42
+    },
+    {
+      "bank": "fells",
+      "edition": "3154985801618589213071092334",
+      "checked": 42
+    },
+    {
+      "bank": "skerry",
+      "edition": "1527190664670779445117753943",
+      "checked": 42
+    },
+    {
+      "bank": "taiga",
+      "edition": "9769160120338805730379333301",
+      "checked": 42
+    }
+  ],
+  "errors": []
+}

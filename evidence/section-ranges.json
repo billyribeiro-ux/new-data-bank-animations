@@ -1,6 +1,6 @@
 {
   "method": "One-based inclusive ranges in collection, edition and section order. Verify direct CLI access at each boundary and across 2^53 and stream all variable-length originals.",
-  "total": "5590787186217958489028864629936",
+  "total": "704453285809455610969028864629936",
   "ranges": [
     {
       "bank": "pleat",
@@ -417,6 +417,54 @@
       "count": "924421294475182080000000000000",
       "firstURL": "http://127.0.0.1:4480/vitrine/fold/jade-tide/?ink=0&profile=0&studio=0&grain=0&detail=0&key=0&spin=0&start=0&lens=0&metal=0&incline=0&shade=0&camera=0&gloss=0&backdrop=0&dust=0&cut=0&polish=0&mount=0&beam=0&score=0&section=1",
       "lastURL": "http://127.0.0.1:4480/vitrine/fold/opal-arc/?ink=19&profile=19&studio=19&grain=19&detail=31&key=53&spin=107&start=17&lens=11&metal=9&incline=11&shade=9&camera=11&gloss=9&backdrop=11&dust=9&cut=11&polish=9&mount=11&beam=9&score=59&section=40"
+    },
+    {
+      "bank": "fells",
+      "first": "5590787186217958489028864629937",
+      "last": "122067870290090900569028864629936",
+      "count": "116477083103872942080000000000000",
+      "firstURL": "http://127.0.0.1:4480/wildlight/fells/amber-reach/?ink=0&peak=0&sky=0&texture=0&strata=0&azimuth=0&wind=0&hour=0&lens=0&sun=0&slope=0&depth=0&drift=0&haze=0&clouds=0&spray=0&edge=0&glow=0&flight=0&weather=0&beacon=0&orbit=0&score=0&section=1",
+      "lastURL": "http://127.0.0.1:4480/wildlight/fells/last-rise/?ink=19&peak=19&sky=19&texture=19&strata=31&azimuth=53&wind=107&hour=17&lens=11&sun=9&slope=11&depth=9&drift=11&haze=9&clouds=11&spray=9&edge=11&glow=9&flight=11&weather=9&beacon=11&orbit=9&score=59&section=42"
+    },
+    {
+      "bank": "skerry",
+      "first": "122067870290090900569028864629937",
+      "last": "238544953393963842649028864629936",
+      "count": "116477083103872942080000000000000",
+      "firstURL": "http://127.0.0.1:4480/wildlight/skerry/twin-light/?ink=0&peak=0&sky=0&texture=0&strata=0&azimuth=0&wind=0&hour=0&lens=0&sun=0&slope=0&depth=0&drift=0&haze=0&clouds=0&spray=0&edge=0&glow=0&flight=0&weather=0&beacon=0&orbit=0&score=0&section=1",
+      "lastURL": "http://127.0.0.1:4480/wildlight/skerry/elder-pass/?ink=19&peak=19&sky=19&texture=19&strata=31&azimuth=53&wind=107&hour=17&lens=11&sun=9&slope=11&depth=9&drift=11&haze=9&clouds=11&spray=9&edge=11&glow=9&flight=11&weather=9&beacon=11&orbit=9&score=59&section=42"
+    },
+    {
+      "bank": "erg",
+      "first": "238544953393963842649028864629937",
+      "last": "355022036497836784729028864629936",
+      "count": "116477083103872942080000000000000",
+      "firstURL": "http://127.0.0.1:4480/wildlight/erg/dark-line/?ink=0&peak=0&sky=0&texture=0&strata=0&azimuth=0&wind=0&hour=0&lens=0&sun=0&slope=0&depth=0&drift=0&haze=0&clouds=0&spray=0&edge=0&glow=0&flight=0&weather=0&beacon=0&orbit=0&score=0&section=1",
+      "lastURL": "http://127.0.0.1:4480/wildlight/erg/lone-bend/?ink=19&peak=19&sky=19&texture=19&strata=31&azimuth=53&wind=107&hour=17&lens=11&sun=9&slope=11&depth=9&drift=11&haze=9&clouds=11&spray=9&edge=11&glow=9&flight=11&weather=9&beacon=11&orbit=9&score=59&section=42"
+    },
+    {
+      "bank": "taiga",
+      "first": "355022036497836784729028864629937",
+      "last": "471499119601709726809028864629936",
+      "count": "116477083103872942080000000000000",
+      "firstURL": "http://127.0.0.1:4480/wildlight/taiga/deep-rise/?ink=0&peak=0&sky=0&texture=0&strata=0&azimuth=0&wind=0&hour=0&lens=0&sun=0&slope=0&depth=0&drift=0&haze=0&clouds=0&spray=0&edge=0&glow=0&flight=0&weather=0&beacon=0&orbit=0&score=0&section=1",
+      "lastURL": "http://127.0.0.1:4480/wildlight/taiga/wolf-lake/?ink=19&peak=19&sky=19&texture=19&strata=31&azimuth=53&wind=107&hour=17&lens=11&sun=9&slope=11&depth=9&drift=11&haze=9&clouds=11&spray=9&edge=11&glow=9&flight=11&weather=9&beacon=11&orbit=9&score=59&section=42"
+    },
+    {
+      "bank": "cinderfall",
+      "first": "471499119601709726809028864629937",
+      "last": "587976202705582668889028864629936",
+      "count": "116477083103872942080000000000000",
+      "firstURL": "http://127.0.0.1:4480/wildlight/cinderfall/echo-pass/?ink=0&peak=0&sky=0&texture=0&strata=0&azimuth=0&wind=0&hour=0&lens=0&sun=0&slope=0&depth=0&drift=0&haze=0&clouds=0&spray=0&edge=0&glow=0&flight=0&weather=0&beacon=0&orbit=0&score=0&section=1",
+      "lastURL": "http://127.0.0.1:4480/wildlight/cinderfall/blue-run/?ink=19&peak=19&sky=19&texture=19&strata=31&azimuth=53&wind=107&hour=17&lens=11&sun=9&slope=11&depth=9&drift=11&haze=9&clouds=11&spray=9&edge=11&glow=9&flight=11&weather=9&beacon=11&orbit=9&score=59&section=42"
+    },
+    {
+      "bank": "boreal",
+      "first": "587976202705582668889028864629937",
+      "last": "704453285809455610969028864629936",
+      "count": "116477083103872942080000000000000",
+      "firstURL": "http://127.0.0.1:4480/wildlight/boreal/still-bend/?ink=0&peak=0&sky=0&texture=0&strata=0&azimuth=0&wind=0&hour=0&lens=0&sun=0&slope=0&depth=0&drift=0&haze=0&clouds=0&spray=0&edge=0&glow=0&flight=0&weather=0&beacon=0&orbit=0&score=0&section=1",
+      "lastURL": "http://127.0.0.1:4480/wildlight/boreal/amber-way/?ink=19&peak=19&sky=19&texture=19&strata=31&azimuth=53&wind=107&hour=17&lens=11&sun=9&slope=11&depth=9&drift=11&haze=9&clouds=11&spray=9&edge=11&glow=9&flight=11&weather=9&beacon=11&orbit=9&score=59&section=42"
     }
   ]
 }

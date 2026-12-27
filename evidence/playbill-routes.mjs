@@ -8,12 +8,33 @@ const hooks = registerHooks({
   },
 });
 const { editions, address } = await import("../src/lib/catalog.ts");
-const gem = process.argv.includes("--vitrine"),
+const wild = process.argv.includes("--wildlight"),
+  gem = wild || process.argv.includes("--vitrine"),
   race = gem || process.argv.includes("--overdrive"),
   town = race || process.argv.includes("--cutaway"),
   night = process.argv.includes("--nocturne"),
-  bank = gem ? "vitrine" : race ? "overdrive" : town ? "cutaway" : night ? "nocturne" : "playbill",
-  title = gem ? "Vitrine" : race ? "Overdrive" : town ? "Cutaway" : night ? "Nocturne" : "Playbill",
+  bank = wild
+    ? "wildlight"
+    : gem
+      ? "vitrine"
+      : race
+        ? "overdrive"
+        : town
+          ? "cutaway"
+          : night
+            ? "nocturne"
+            : "playbill",
+  title = wild
+    ? "Wildlight"
+    : gem
+      ? "Vitrine"
+      : race
+        ? "Overdrive"
+        : town
+          ? "Cutaway"
+          : night
+            ? "Nocturne"
+            : "Playbill",
   root = "/" + bank + "/";
 const { worlds, edition, link, sample } = await import("../src/lib/" + bank + "/catalog.ts");
 hooks.deregister();
@@ -30,25 +51,29 @@ const expected = [
     ? [
         [
           root + "plans/",
-          gem
-            ? "Vitrine — Piece finder"
-            : race
-              ? "Overdrive — Run finder"
-              : "Cutaway — Plan finder",
+          wild
+            ? "Wildlight — Trail finder"
+            : gem
+              ? "Vitrine — Piece finder"
+              : race
+                ? "Overdrive — Run finder"
+                : "Cutaway — Plan finder",
         ],
       ]
     : []),
   [
     root,
-    gem
-      ? "Vitrine — Six collections"
-      : race
-        ? "Overdrive — Six races"
-        : town
-          ? "Cutaway — Six districts"
-          : night
-            ? "Nocturne — Six studies"
-            : "Playbill — Six events",
+    wild
+      ? "Wildlight — Moving landscapes"
+      : gem
+        ? "Vitrine — Six collections"
+        : race
+          ? "Overdrive — Six races"
+          : town
+            ? "Cutaway — Six districts"
+            : night
+              ? "Nocturne — Six studies"
+              : "Playbill — Six events",
   ],
   [root + "lab/", title + " — Motion lab"],
 ];

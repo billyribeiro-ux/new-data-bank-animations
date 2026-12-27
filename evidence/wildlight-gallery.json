@@ -1,0 +1,1016 @@
+{
+  "method": "Read all gallery section CSVs. Follow each link via internal navigation in Chrome at 960 × 600 with reduced motion. Require the expected URL, edition ID, active section, label, one isolated panel, no player navigation or scroll offset and an opaque canvas sample.",
+  "browser": "159.0.8154.113",
+  "checked": 60480,
+  "results": [
+    {
+      "file": "boreal/01-prelude.csv",
+      "count": 240
+    },
+    {
+      "file": "boreal/02-collection.csv",
+      "count": 240
+    },
+    {
+      "file": "boreal/03-series.csv",
+      "count": 240
+    },
+    {
+      "file": "boreal/04-oval.csv",
+      "count": 240
+    },
+    {
+      "file": "boreal/05-curtain.csv",
+      "count": 240
+    },
+    {
+      "file": "boreal/06-pack-ice.csv",
+      "count": 240
+    },
+    {
+      "file": "boreal/07-palette.csv",
+      "count": 240
+    },
+    {
+      "file": "boreal/08-summit.csv",
+      "count": 240
+    },
+    {
+      "file": "boreal/09-sky.csv",
+      "count": 240
+    },
+    {
+      "file": "boreal/10-texture.csv",
+      "count": 240
+    },
+    {
+      "file": "boreal/11-strata.csv",
+      "count": 240
+    },
+    {
+      "file": "boreal/12-azimuth.csv",
+      "count": 240
+    },
+    {
+      "file": "boreal/13-wind.csv",
+      "count": 240
+    },
+    {
+      "file": "boreal/14-hour.csv",
+      "count": 240
+    },
+    {
+      "file": "boreal/15-lens.csv",
+      "count": 240
+    },
+    {
+      "file": "boreal/16-sun.csv",
+      "count": 240
+    },
+    {
+      "file": "boreal/17-slope.csv",
+      "count": 240
+    },
+    {
+      "file": "boreal/18-depth.csv",
+      "count": 240
+    },
+    {
+      "file": "boreal/19-drift.csv",
+      "count": 240
+    },
+    {
+      "file": "boreal/20-haze.csv",
+      "count": 240
+    },
+    {
+      "file": "boreal/21-clouds.csv",
+      "count": 240
+    },
+    {
+      "file": "boreal/22-spindrift.csv",
+      "count": 240
+    },
+    {
+      "file": "boreal/23-edge.csv",
+      "count": 240
+    },
+    {
+      "file": "boreal/24-glow.csv",
+      "count": 240
+    },
+    {
+      "file": "boreal/25-flight.csv",
+      "count": 240
+    },
+    {
+      "file": "boreal/26-weather.csv",
+      "count": 240
+    },
+    {
+      "file": "boreal/27-beacon.csv",
+      "count": 240
+    },
+    {
+      "file": "boreal/28-orbit.csv",
+      "count": 240
+    },
+    {
+      "file": "boreal/29-tempo.csv",
+      "count": 240
+    },
+    {
+      "file": "boreal/30-scale.csv",
+      "count": 240
+    },
+    {
+      "file": "boreal/31-bearing.csv",
+      "count": 240
+    },
+    {
+      "file": "boreal/32-snapshot.csv",
+      "count": 240
+    },
+    {
+      "file": "boreal/33-opening.csv",
+      "count": 240
+    },
+    {
+      "file": "boreal/34-midpoint.csv",
+      "count": 240
+    },
+    {
+      "file": "boreal/35-finale.csv",
+      "count": 240
+    },
+    {
+      "file": "boreal/36-triptych.csv",
+      "count": 240
+    },
+    {
+      "file": "boreal/37-credit.csv",
+      "count": 240
+    },
+    {
+      "file": "boreal/38-shot-list.csv",
+      "count": 240
+    },
+    {
+      "file": "boreal/39-motion-lab.csv",
+      "count": 240
+    },
+    {
+      "file": "boreal/40-next-trail.csv",
+      "count": 240
+    },
+    {
+      "file": "boreal/41-next-collection.csv",
+      "count": 240
+    },
+    {
+      "file": "boreal/42-directory.csv",
+      "count": 240
+    },
+    {
+      "file": "cinderfall/01-prelude.csv",
+      "count": 240
+    },
+    {
+      "file": "cinderfall/02-collection.csv",
+      "count": 240
+    },
+    {
+      "file": "cinderfall/03-series.csv",
+      "count": 240
+    },
+    {
+      "file": "cinderfall/04-crater.csv",
+      "count": 240
+    },
+    {
+      "file": "cinderfall/05-fissure.csv",
+      "count": 240
+    },
+    {
+      "file": "cinderfall/06-embers.csv",
+      "count": 240
+    },
+    {
+      "file": "cinderfall/07-palette.csv",
+      "count": 240
+    },
+    {
+      "file": "cinderfall/08-summit.csv",
+      "count": 240
+    },
+    {
+      "file": "cinderfall/09-sky.csv",
+      "count": 240
+    },
+    {
+      "file": "cinderfall/10-texture.csv",
+      "count": 240
+    },
+    {
+      "file": "cinderfall/11-strata.csv",
+      "count": 240
+    },
+    {
+      "file": "cinderfall/12-azimuth.csv",
+      "count": 240
+    },
+    {
+      "file": "cinderfall/13-wind.csv",
+      "count": 240
+    },
+    {
+      "file": "cinderfall/14-hour.csv",
+      "count": 240
+    },
+    {
+      "file": "cinderfall/15-lens.csv",
+      "count": 240
+    },
+    {
+      "file": "cinderfall/16-sun.csv",
+      "count": 240
+    },
+    {
+      "file": "cinderfall/17-slope.csv",
+      "count": 240
+    },
+    {
+      "file": "cinderfall/18-depth.csv",
+      "count": 240
+    },
+    {
+      "file": "cinderfall/19-drift.csv",
+      "count": 240
+    },
+    {
+      "file": "cinderfall/20-haze.csv",
+      "count": 240
+    },
+    {
+      "file": "cinderfall/21-clouds.csv",
+      "count": 240
+    },
+    {
+      "file": "cinderfall/22-spindrift.csv",
+      "count": 240
+    },
+    {
+      "file": "cinderfall/23-edge.csv",
+      "count": 240
+    },
+    {
+      "file": "cinderfall/24-glow.csv",
+      "count": 240
+    },
+    {
+      "file": "cinderfall/25-flight.csv",
+      "count": 240
+    },
+    {
+      "file": "cinderfall/26-weather.csv",
+      "count": 240
+    },
+    {
+      "file": "cinderfall/27-beacon.csv",
+      "count": 240
+    },
+    {
+      "file": "cinderfall/28-orbit.csv",
+      "count": 240
+    },
+    {
+      "file": "cinderfall/29-tempo.csv",
+      "count": 240
+    },
+    {
+      "file": "cinderfall/30-scale.csv",
+      "count": 240
+    },
+    {
+      "file": "cinderfall/31-bearing.csv",
+      "count": 240
+    },
+    {
+      "file": "cinderfall/32-snapshot.csv",
+      "count": 240
+    },
+    {
+      "file": "cinderfall/33-opening.csv",
+      "count": 240
+    },
+    {
+      "file": "cinderfall/34-midpoint.csv",
+      "count": 240
+    },
+    {
+      "file": "cinderfall/35-finale.csv",
+      "count": 240
+    },
+    {
+      "file": "cinderfall/36-triptych.csv",
+      "count": 240
+    },
+    {
+      "file": "cinderfall/37-credit.csv",
+      "count": 240
+    },
+    {
+      "file": "cinderfall/38-shot-list.csv",
+      "count": 240
+    },
+    {
+      "file": "cinderfall/39-motion-lab.csv",
+      "count": 240
+    },
+    {
+      "file": "cinderfall/40-next-trail.csv",
+      "count": 240
+    },
+    {
+      "file": "cinderfall/41-next-collection.csv",
+      "count": 240
+    },
+    {
+      "file": "cinderfall/42-directory.csv",
+      "count": 240
+    },
+    {
+      "file": "erg/01-prelude.csv",
+      "count": 240
+    },
+    {
+      "file": "erg/02-collection.csv",
+      "count": 240
+    },
+    {
+      "file": "erg/03-series.csv",
+      "count": 240
+    },
+    {
+      "file": "erg/04-caravan.csv",
+      "count": 240
+    },
+    {
+      "file": "erg/05-windward.csv",
+      "count": 240
+    },
+    {
+      "file": "erg/06-slip-face.csv",
+      "count": 240
+    },
+    {
+      "file": "erg/07-palette.csv",
+      "count": 240
+    },
+    {
+      "file": "erg/08-summit.csv",
+      "count": 240
+    },
+    {
+      "file": "erg/09-sky.csv",
+      "count": 240
+    },
+    {
+      "file": "erg/10-texture.csv",
+      "count": 240
+    },
+    {
+      "file": "erg/11-strata.csv",
+      "count": 240
+    },
+    {
+      "file": "erg/12-azimuth.csv",
+      "count": 240
+    },
+    {
+      "file": "erg/13-wind.csv",
+      "count": 240
+    },
+    {
+      "file": "erg/14-hour.csv",
+      "count": 240
+    },
+    {
+      "file": "erg/15-lens.csv",
+      "count": 240
+    },
+    {
+      "file": "erg/16-sun.csv",
+      "count": 240
+    },
+    {
+      "file": "erg/17-slope.csv",
+      "count": 240
+    },
+    {
+      "file": "erg/18-depth.csv",
+      "count": 240
+    },
+    {
+      "file": "erg/19-drift.csv",
+      "count": 240
+    },
+    {
+      "file": "erg/20-haze.csv",
+      "count": 240
+    },
+    {
+      "file": "erg/21-clouds.csv",
+      "count": 240
+    },
+    {
+      "file": "erg/22-spindrift.csv",
+      "count": 240
+    },
+    {
+      "file": "erg/23-edge.csv",
+      "count": 240
+    },
+    {
+      "file": "erg/24-glow.csv",
+      "count": 240
+    },
+    {
+      "file": "erg/25-flight.csv",
+      "count": 240
+    },
+    {
+      "file": "erg/26-weather.csv",
+      "count": 240
+    },
+    {
+      "file": "erg/27-beacon.csv",
+      "count": 240
+    },
+    {
+      "file": "erg/28-orbit.csv",
+      "count": 240
+    },
+    {
+      "file": "erg/29-tempo.csv",
+      "count": 240
+    },
+    {
+      "file": "erg/30-scale.csv",
+      "count": 240
+    },
+    {
+      "file": "erg/31-bearing.csv",
+      "count": 240
+    },
+    {
+      "file": "erg/32-snapshot.csv",
+      "count": 240
+    },
+    {
+      "file": "erg/33-opening.csv",
+      "count": 240
+    },
+    {
+      "file": "erg/34-midpoint.csv",
+      "count": 240
+    },
+    {
+      "file": "erg/35-finale.csv",
+      "count": 240
+    },
+    {
+      "file": "erg/36-triptych.csv",
+      "count": 240
+    },
+    {
+      "file": "erg/37-credit.csv",
+      "count": 240
+    },
+    {
+      "file": "erg/38-shot-list.csv",
+      "count": 240
+    },
+    {
+      "file": "erg/39-motion-lab.csv",
+      "count": 240
+    },
+    {
+      "file": "erg/40-next-trail.csv",
+      "count": 240
+    },
+    {
+      "file": "erg/41-next-collection.csv",
+      "count": 240
+    },
+    {
+      "file": "erg/42-directory.csv",
+      "count": 240
+    },
+    {
+      "file": "fells/01-prelude.csv",
+      "count": 240
+    },
+    {
+      "file": "fells/02-collection.csv",
+      "count": 240
+    },
+    {
+      "file": "fells/03-series.csv",
+      "count": 240
+    },
+    {
+      "file": "fells/04-pass.csv",
+      "count": 240
+    },
+    {
+      "file": "fells/05-arete.csv",
+      "count": 240
+    },
+    {
+      "file": "fells/06-snowline.csv",
+      "count": 240
+    },
+    {
+      "file": "fells/07-palette.csv",
+      "count": 240
+    },
+    {
+      "file": "fells/08-summit.csv",
+      "count": 240
+    },
+    {
+      "file": "fells/09-sky.csv",
+      "count": 240
+    },
+    {
+      "file": "fells/10-texture.csv",
+      "count": 240
+    },
+    {
+      "file": "fells/11-strata.csv",
+      "count": 240
+    },
+    {
+      "file": "fells/12-azimuth.csv",
+      "count": 240
+    },
+    {
+      "file": "fells/13-wind.csv",
+      "count": 240
+    },
+    {
+      "file": "fells/14-hour.csv",
+      "count": 240
+    },
+    {
+      "file": "fells/15-lens.csv",
+      "count": 240
+    },
+    {
+      "file": "fells/16-sun.csv",
+      "count": 240
+    },
+    {
+      "file": "fells/17-slope.csv",
+      "count": 240
+    },
+    {
+      "file": "fells/18-depth.csv",
+      "count": 240
+    },
+    {
+      "file": "fells/19-drift.csv",
+      "count": 240
+    },
+    {
+      "file": "fells/20-haze.csv",
+      "count": 240
+    },
+    {
+      "file": "fells/21-clouds.csv",
+      "count": 240
+    },
+    {
+      "file": "fells/22-spindrift.csv",
+      "count": 240
+    },
+    {
+      "file": "fells/23-edge.csv",
+      "count": 240
+    },
+    {
+      "file": "fells/24-glow.csv",
+      "count": 240
+    },
+    {
+      "file": "fells/25-flight.csv",
+      "count": 240
+    },
+    {
+      "file": "fells/26-weather.csv",
+      "count": 240
+    },
+    {
+      "file": "fells/27-beacon.csv",
+      "count": 240
+    },
+    {
+      "file": "fells/28-orbit.csv",
+      "count": 240
+    },
+    {
+      "file": "fells/29-tempo.csv",
+      "count": 240
+    },
+    {
+      "file": "fells/30-scale.csv",
+      "count": 240
+    },
+    {
+      "file": "fells/31-bearing.csv",
+      "count": 240
+    },
+    {
+      "file": "fells/32-snapshot.csv",
+      "count": 240
+    },
+    {
+      "file": "fells/33-opening.csv",
+      "count": 240
+    },
+    {
+      "file": "fells/34-midpoint.csv",
+      "count": 240
+    },
+    {
+      "file": "fells/35-finale.csv",
+      "count": 240
+    },
+    {
+      "file": "fells/36-triptych.csv",
+      "count": 240
+    },
+    {
+      "file": "fells/37-credit.csv",
+      "count": 240
+    },
+    {
+      "file": "fells/38-shot-list.csv",
+      "count": 240
+    },
+    {
+      "file": "fells/39-motion-lab.csv",
+      "count": 240
+    },
+    {
+      "file": "fells/40-next-trail.csv",
+      "count": 240
+    },
+    {
+      "file": "fells/41-next-collection.csv",
+      "count": 240
+    },
+    {
+      "file": "fells/42-directory.csv",
+      "count": 240
+    },
+    {
+      "file": "skerry/01-prelude.csv",
+      "count": 240
+    },
+    {
+      "file": "skerry/02-collection.csv",
+      "count": 240
+    },
+    {
+      "file": "skerry/03-series.csv",
+      "count": 240
+    },
+    {
+      "file": "skerry/04-sound.csv",
+      "count": 240
+    },
+    {
+      "file": "skerry/05-reef.csv",
+      "count": 240
+    },
+    {
+      "file": "skerry/06-channel.csv",
+      "count": 240
+    },
+    {
+      "file": "skerry/07-palette.csv",
+      "count": 240
+    },
+    {
+      "file": "skerry/08-summit.csv",
+      "count": 240
+    },
+    {
+      "file": "skerry/09-sky.csv",
+      "count": 240
+    },
+    {
+      "file": "skerry/10-texture.csv",
+      "count": 240
+    },
+    {
+      "file": "skerry/11-strata.csv",
+      "count": 240
+    },
+    {
+      "file": "skerry/12-azimuth.csv",
+      "count": 240
+    },
+    {
+      "file": "skerry/13-wind.csv",
+      "count": 240
+    },
+    {
+      "file": "skerry/14-hour.csv",
+      "count": 240
+    },
+    {
+      "file": "skerry/15-lens.csv",
+      "count": 240
+    },
+    {
+      "file": "skerry/16-sun.csv",
+      "count": 240
+    },
+    {
+      "file": "skerry/17-slope.csv",
+      "count": 240
+    },
+    {
+      "file": "skerry/18-depth.csv",
+      "count": 240
+    },
+    {
+      "file": "skerry/19-drift.csv",
+      "count": 240
+    },
+    {
+      "file": "skerry/20-haze.csv",
+      "count": 240
+    },
+    {
+      "file": "skerry/21-clouds.csv",
+      "count": 240
+    },
+    {
+      "file": "skerry/22-spindrift.csv",
+      "count": 240
+    },
+    {
+      "file": "skerry/23-edge.csv",
+      "count": 240
+    },
+    {
+      "file": "skerry/24-glow.csv",
+      "count": 240
+    },
+    {
+      "file": "skerry/25-flight.csv",
+      "count": 240
+    },
+    {
+      "file": "skerry/26-weather.csv",
+      "count": 240
+    },
+    {
+      "file": "skerry/27-beacon.csv",
+      "count": 240
+    },
+    {
+      "file": "skerry/28-orbit.csv",
+      "count": 240
+    },
+    {
+      "file": "skerry/29-tempo.csv",
+      "count": 240
+    },
+    {
+      "file": "skerry/30-scale.csv",
+      "count": 240
+    },
+    {
+      "file": "skerry/31-bearing.csv",
+      "count": 240
+    },
+    {
+      "file": "skerry/32-snapshot.csv",
+      "count": 240
+    },
+    {
+      "file": "skerry/33-opening.csv",
+      "count": 240
+    },
+    {
+      "file": "skerry/34-midpoint.csv",
+      "count": 240
+    },
+    {
+      "file": "skerry/35-finale.csv",
+      "count": 240
+    },
+    {
+      "file": "skerry/36-triptych.csv",
+      "count": 240
+    },
+    {
+      "file": "skerry/37-credit.csv",
+      "count": 240
+    },
+    {
+      "file": "skerry/38-shot-list.csv",
+      "count": 240
+    },
+    {
+      "file": "skerry/39-motion-lab.csv",
+      "count": 240
+    },
+    {
+      "file": "skerry/40-next-trail.csv",
+      "count": 240
+    },
+    {
+      "file": "skerry/41-next-collection.csv",
+      "count": 240
+    },
+    {
+      "file": "skerry/42-directory.csv",
+      "count": 240
+    },
+    {
+      "file": "taiga/01-prelude.csv",
+      "count": 240
+    },
+    {
+      "file": "taiga/02-collection.csv",
+      "count": 240
+    },
+    {
+      "file": "taiga/03-series.csv",
+      "count": 240
+    },
+    {
+      "file": "taiga/04-clearing.csv",
+      "count": 240
+    },
+    {
+      "file": "taiga/05-canopy.csv",
+      "count": 240
+    },
+    {
+      "file": "taiga/06-tree-line.csv",
+      "count": 240
+    },
+    {
+      "file": "taiga/07-palette.csv",
+      "count": 240
+    },
+    {
+      "file": "taiga/08-summit.csv",
+      "count": 240
+    },
+    {
+      "file": "taiga/09-sky.csv",
+      "count": 240
+    },
+    {
+      "file": "taiga/10-texture.csv",
+      "count": 240
+    },
+    {
+      "file": "taiga/11-strata.csv",
+      "count": 240
+    },
+    {
+      "file": "taiga/12-azimuth.csv",
+      "count": 240
+    },
+    {
+      "file": "taiga/13-wind.csv",
+      "count": 240
+    },
+    {
+      "file": "taiga/14-hour.csv",
+      "count": 240
+    },
+    {
+      "file": "taiga/15-lens.csv",
+      "count": 240
+    },
+    {
+      "file": "taiga/16-sun.csv",
+      "count": 240
+    },
+    {
+      "file": "taiga/17-slope.csv",
+      "count": 240
+    },
+    {
+      "file": "taiga/18-depth.csv",
+      "count": 240
+    },
+    {
+      "file": "taiga/19-drift.csv",
+      "count": 240
+    },
+    {
+      "file": "taiga/20-haze.csv",
+      "count": 240
+    },
+    {
+      "file": "taiga/21-clouds.csv",
+      "count": 240
+    },
+    {
+      "file": "taiga/22-spindrift.csv",
+      "count": 240
+    },
+    {
+      "file": "taiga/23-edge.csv",
+      "count": 240
+    },
+    {
+      "file": "taiga/24-glow.csv",
+      "count": 240
+    },
+    {
+      "file": "taiga/25-flight.csv",
+      "count": 240
+    },
+    {
+      "file": "taiga/26-weather.csv",
+      "count": 240
+    },
+    {
+      "file": "taiga/27-beacon.csv",
+      "count": 240
+    },
+    {
+      "file": "taiga/28-orbit.csv",
+      "count": 240
+    },
+    {
+      "file": "taiga/29-tempo.csv",
+      "count": 240
+    },
+    {
+      "file": "taiga/30-scale.csv",
+      "count": 240
+    },
+    {
+      "file": "taiga/31-bearing.csv",
+      "count": 240
+    },
+    {
+      "file": "taiga/32-snapshot.csv",
+      "count": 240
+    },
+    {
+      "file": "taiga/33-opening.csv",
+      "count": 240
+    },
+    {
+      "file": "taiga/34-midpoint.csv",
+      "count": 240
+    },
+    {
+      "file": "taiga/35-finale.csv",
+      "count": 240
+    },
+    {
+      "file": "taiga/36-triptych.csv",
+      "count": 240
+    },
+    {
+      "file": "taiga/37-credit.csv",
+      "count": 240
+    },
+    {
+      "file": "taiga/38-shot-list.csv",
+      "count": 240
+    },
+    {
+      "file": "taiga/39-motion-lab.csv",
+      "count": 240
+    },
+    {
+      "file": "taiga/40-next-trail.csv",
+      "count": 240
+    },
+    {
+      "file": "taiga/41-next-collection.csv",
+      "count": 240
+    },
+    {
+      "file": "taiga/42-directory.csv",
+      "count": 240
+    }
+  ],
+  "errors": []
+}

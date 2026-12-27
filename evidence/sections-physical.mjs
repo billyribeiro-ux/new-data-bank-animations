@@ -68,11 +68,11 @@ for (const [n, row] of boundaries)
 assert.throws(() => run("--from-section", String(count + 1)), /No matching sections/);
 for (const arg of ["--plan", "--edition", "--run"])
   assert.throws(() => run(arg, "1"), /Select --physical/);
-const sample = run("--bank", "fold", "--section", "40", "--format", "csv", "--limit", "241")
+const sample = run("--bank", "boreal", "--section", "42", "--format", "csv", "--limit", "241")
   .trim()
   .split("\n");
 assert.equal(sample.length, 241);
-assert(sample.slice(1).every((x) => x.includes("section=40")));
+assert(sample.slice(1).every((x) => x.includes("section=42")));
 const archive = zipSync(files, { level: 6, mtime: new Date(2000, 0, 1) });
 assert(archive.length < 100000000);
 const unpacked = unzipSync(archive);
@@ -84,7 +84,7 @@ const report = {
   csvFiles: Object.keys(files).length,
   physicalSectionIndex: collections,
   method:
-    "Stream physical section records through the CLI, hash ordered relative URLs by collection and verify decompressed CSVs by chapter position. The Vitrine summary checks the URL hashes against the build inventory. Read the first and last section of every collection by position and match the complete JSON record.",
+    "Stream physical section records through the CLI, hash ordered relative URLs by collection and verify decompressed CSVs by chapter position. The Wildlight summary checks the URL hashes against the build inventory. Read the first and last section of every collection by position and match the complete JSON record.",
   sections: count,
   collections: i,
   boundaries: boundaries.size,

@@ -1,11 +1,22 @@
 import { chromium } from "playwright-core";
 import fs from "node:fs";
 import assert from "node:assert/strict";
-const gem = process.argv.includes("--vitrine"),
+const wild = process.argv.includes("--wildlight"),
+  gem = wild || process.argv.includes("--vitrine"),
   race = gem || process.argv.includes("--overdrive"),
   town = race || process.argv.includes("--cutaway"),
   night = process.argv.includes("--nocturne"),
-  bank = gem ? "vitrine" : race ? "overdrive" : town ? "cutaway" : night ? "nocturne" : "playbill";
+  bank = wild
+    ? "wildlight"
+    : gem
+      ? "vitrine"
+      : race
+        ? "overdrive"
+        : town
+          ? "cutaway"
+          : night
+            ? "nocturne"
+            : "playbill";
 const browser = await chromium.launch({ channel: "chrome" }),
   errors = [],
   results = [];
@@ -48,15 +59,17 @@ try {
 
   for (const id of [
     "9007199254740993",
-    gem
-      ? "13311666640442621951999999999999"
-      : race
-        ? "110930555337021849599999999999"
-        : town
-          ? "924421294475182079999999999"
-          : night
-            ? "7703510787293183999999999"
-            : "64195923227443199999999",
+    wild
+      ? "1597399996853114634239999999999999"
+      : gem
+        ? "13311666640442621951999999999999"
+        : race
+          ? "110930555337021849599999999999"
+          : town
+            ? "924421294475182079999999999"
+            : night
+              ? "7703510787293183999999999"
+              : "64195923227443199999999",
   ])
     for (const [width, height] of [
       [390, 844],
@@ -81,11 +94,26 @@ try {
         );
         return frame();
       }
-      const b = await set("2.12"),
+      const early = wild ? await diff(a, await set("2.12")) : undefined;
+      const earlyReturn = wild ? await diff(a, await set("0.46")) : undefined;
+      if (early && earlyReturn) {
+        assert(early.changed > 0);
+        assert(earlyReturn.mean < early.mean * 0.01);
+      }
+      const b = await set(wild ? "5.12" : "2.12"),
         c = await set("0.46");
       const forward = await diff(a, b),
         back = await diff(a, c);
-      results.push({ id, width, height, forward, back, ratio: back.mean / forward.mean });
+      results.push({
+        id,
+        width,
+        height,
+        early,
+        earlyReturn,
+        forward,
+        back,
+        ratio: back.mean / forward.mean,
+      });
       await p.close();
     }
   console.log(results, errors);
@@ -95,8 +123,9 @@ try {
     "evidence/" + bank + "-return.json",
     JSON.stringify(
       {
-        method:
-          "Production Chrome screenshots of the visible motion lab, with no canvas readback. On each fresh page compare the opening frame at 0.46 seconds to 2.12 seconds and back. Use mean absolute maximum channel difference per pixel. Repeat two motion IDs above the safe Number range at desktop and phone sizes.",
+        method: wild
+          ? "Measure the original 0.46 to 2.12 second change and return, then measure a longer 0.46 to 5.12 second change and return for slow landscape motion. Retain early differences even below one unit on the 0–255 scale. Require both returns to differ by less than 1% of the corresponding forward change. Require mean forward change above one at 5.12 seconds."
+          : "Production Chrome screenshots of the visible motion lab, with no canvas readback. On each fresh page compare the opening frame at 0.46 seconds to 2.12 seconds and back. Use mean absolute maximum channel difference per pixel. Repeat two motion IDs above the safe Number range at desktop and phone sizes.",
         browser: browser.version(),
         results,
         errors,

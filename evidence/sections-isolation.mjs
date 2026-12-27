@@ -12,13 +12,15 @@ await sheet.evaluate(
       const c = document.createElement("canvas");
       c.width = 1440;
       c.height =
-        keys.indexOf(key) >= 30
-          ? 2250
-          : keys.indexOf(key) >= 18
-            ? 2025
-            : keys.indexOf(key) >= 6
-              ? 1800
-              : 1575;
+        keys.indexOf(key) >= 42
+          ? 2475
+          : keys.indexOf(key) >= 30
+            ? 2250
+            : keys.indexOf(key) >= 18
+              ? 2025
+              : keys.indexOf(key) >= 6
+                ? 1800
+                : 1575;
       window.sheets[key] = c;
     }
     window.c = document.createElement("canvas");
@@ -83,8 +85,15 @@ await sheet.evaluate(
     "dial",
     "plume",
     "fold",
+    "fells",
+    "skerry",
+    "erg",
+    "taiga",
+    "cinderfall",
+    "boreal",
   ],
 );
+const wild = ["fells", "skerry", "erg", "taiga", "cinderfall", "boreal"];
 const gem = ["brio", "halo", "strand", "dial", "plume", "fold"];
 const race = ["apex", "spray", "vector", "bolt", "frost", "burn"];
 const town = ["cove", "pines", "depot", "stack", "quay", "rotor"];
@@ -93,6 +102,10 @@ const events = ["loop", "quire", "rally", "forma", "spoke", "pivot"];
 const landscapes = ["meridian", "shoal", "alpine", "timber", "metro", "zenith"];
 const studios = ["calibre", "argile", "lumen", "trame", "strata", "flux"];
 const cases = [
+  ...wild.flatMap((k) => [
+    [k, 1],
+    [k, "2773263883425546240000000000000"],
+  ]),
   ...gem.flatMap((k) => [
     [k, 1],
     [k, "23110532361879552000000000000"],
@@ -186,6 +199,7 @@ async function check(width, height, shard) {
                   main.dataset.afterlight !== undefined ||
                   main.dataset.playbill !== undefined ||
                   main.dataset.nocturne !== undefined ||
+                  main.dataset.wildlight !== undefined ||
                   main.dataset.vitrine !== undefined ||
                   main.dataset.overdrive !== undefined ||
                   main.dataset.cutaway !== undefined) &&
@@ -228,6 +242,7 @@ async function check(width, height, shard) {
         width === 1440 &&
         (bank === "pleat" ||
           ([
+            ...wild,
             ...gem,
             ...race,
             ...town,
@@ -300,9 +315,9 @@ try {
     }),
   );
   assert.deepEqual(errors, []);
-  for (const key of gem)
+  for (const key of wild)
     fs.writeFileSync(
-      "evidence/vitrine-" + key + ".jpg",
+      "evidence/wildlight-" + key + ".jpg",
       Buffer.from(
         await sheet.evaluate(
           (key) => window.sheets[key].toDataURL("image/jpeg", 0.94).split(",")[1],
@@ -316,7 +331,7 @@ try {
     JSON.stringify(
       {
         method:
-          "Export JSONL, CSV and iframe code for each section in 104 editions. Load each individual URL in Chrome with reduced motion, then PageDown and wheel. Check the chosen section stays active, visible, with no horizontal overflow or page movement.",
+          "Export JSONL, CSV and iframe code for each section in 116 editions. Load each individual URL in Chrome with reduced motion, then PageDown and wheel. Check the chosen section stays active, visible, with no horizontal overflow or page movement.",
         browser: b.version(),
         cases,
         views,
