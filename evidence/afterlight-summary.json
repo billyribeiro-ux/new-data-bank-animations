@@ -1,0 +1,140 @@
+{
+  "baseline": "9c2e5831b38a6b0e234d1273d8db241da1ba3690",
+  "method": "Add the Afterlight address audit to the Motif totals. Check every physical edition path is unique and nonempty. Compare configurable pages with prerendered HTML. Count distinct hashes of new pages and covers. Count settings independently of physical files. Samples test browser rendering and interaction. Totals use exact decimal strings.",
+  "physicalPages": 228490,
+  "counts": [
+    {
+      "collection": "Pleat",
+      "pages": 210
+    },
+    {
+      "collection": "Relief",
+      "pages": 180000
+    },
+    {
+      "collection": "Kinoscope",
+      "pages": 40000
+    },
+    {
+      "collection": "Atlas",
+      "pages": 4000
+    },
+    {
+      "collection": "Originals",
+      "pages": 200
+    },
+    {
+      "collection": "Nightline",
+      "pages": 240
+    },
+    {
+      "collection": "Prism",
+      "pages": 240
+    },
+    {
+      "collection": "Hadal",
+      "pages": 240
+    },
+    {
+      "collection": "Sidera",
+      "pages": 240
+    },
+    {
+      "collection": "Florica",
+      "pages": 240
+    },
+    {
+      "collection": "Calibre",
+      "pages": 240
+    },
+    {
+      "collection": "Argile",
+      "pages": 240
+    },
+    {
+      "collection": "Lumen",
+      "pages": 240
+    },
+    {
+      "collection": "Trame",
+      "pages": 240
+    },
+    {
+      "collection": "Strata",
+      "pages": 240
+    },
+    {
+      "collection": "Flux",
+      "pages": 240
+    },
+    {
+      "collection": "Meridian",
+      "pages": 240
+    },
+    {
+      "collection": "Shoal",
+      "pages": 240
+    },
+    {
+      "collection": "Alpine",
+      "pages": 240
+    },
+    {
+      "collection": "Timber",
+      "pages": 240
+    },
+    {
+      "collection": "Metro",
+      "pages": 240
+    },
+    {
+      "collection": "Zenith",
+      "pages": 240
+    }
+  ],
+  "totals": {
+    "editions": {
+      "previous": "46872062279444200",
+      "added": "5572562780160000000",
+      "total": "5619434842439444200",
+      "multiple": 119.8888
+    },
+    "sections": {
+      "previous": "1311541393664629936",
+      "added": "167176883404800000000",
+      "total": "168488424798464629936",
+      "multiple": 128.466
+    },
+    "motionSettings": {
+      "previous": "4499717977423211056",
+      "added": "534966026895360000000",
+      "total": "539465744872783211056",
+      "multiple": 119.8888
+    },
+    "transitionSettings": {
+      "previous": 2999811986070440,
+      "added": "356644017930240000",
+      "total": "359643829916310440",
+      "multiple": 119.8888
+    }
+  },
+  "checks": {
+    "labelsAcrossCollections": 1891,
+    "distinctStudyHTML": 1440,
+    "distinctCoverFiles": 1440,
+    "pageTitleChecks": 1648,
+    "gallerySectionURLs": 43200,
+    "sectionFiles": 180,
+    "distinctOpeningFramePairs": 172800,
+    "normalSpeedSteps": 348,
+    "medianStepMs": [1781, 1781, 1781, 1782, 1781, 1781],
+    "coverPlayback": 4320,
+    "workflowSectionVisits": 10800,
+    "downloads": 144,
+    "isolationVisits": 3048,
+    "transitionSamples": 120,
+    "nonIdenticalReturns": 58,
+    "maxReturnRatio": 0.00650026711376461,
+    "maxLabReturnRatio": 0.0030317888677204316
+  }
+}

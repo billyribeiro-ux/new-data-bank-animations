@@ -1,7 +1,19 @@
 {
-  "method": "Export JSONL, CSV and iframe code for each section in thirty-two editions. Load each individual URL in Chrome with reduced motion, then PageDown and wheel. Check the chosen section stays active, visible, with no horizontal overflow or page movement.",
+  "method": "Export JSONL, CSV and iframe code for each section in forty-four editions. Load each individual URL in Chrome with reduced motion, then PageDown and wheel. Check the chosen section stays active, visible, with no horizontal overflow or page movement.",
   "browser": "159.0.8154.113",
   "cases": [
+    ["meridian", 1],
+    ["meridian", "928760463360000000"],
+    ["shoal", 1],
+    ["shoal", "928760463360000000"],
+    ["alpine", 1],
+    ["alpine", "928760463360000000"],
+    ["timber", 1],
+    ["timber", "928760463360000000"],
+    ["metro", 1],
+    ["metro", "928760463360000000"],
+    ["zenith", 1],
+    ["zenith", "928760463360000000"],
     ["calibre", 1],
     ["calibre", 7739670528000000],
     ["argile", 1],
@@ -40,6 +52,12 @@
       "width": 390,
       "height": 844,
       "counts": {
+        "meridian": 60,
+        "shoal": 60,
+        "alpine": 60,
+        "timber": 60,
+        "metro": 60,
+        "zenith": 60,
         "calibre": 56,
         "argile": 56,
         "lumen": 56,
@@ -57,12 +75,18 @@
         "atlas": 12,
         "original": 47
       },
-      "checked": 656
+      "checked": 1016
     },
     {
       "width": 768,
       "height": 1024,
       "counts": {
+        "meridian": 60,
+        "shoal": 60,
+        "alpine": 60,
+        "timber": 60,
+        "metro": 60,
+        "zenith": 60,
         "calibre": 56,
         "argile": 56,
         "lumen": 56,
@@ -80,12 +104,18 @@
         "atlas": 12,
         "original": 47
       },
-      "checked": 656
+      "checked": 1016
     },
     {
       "width": 1440,
       "height": 900,
       "counts": {
+        "meridian": 60,
+        "shoal": 60,
+        "alpine": 60,
+        "timber": 60,
+        "metro": 60,
+        "zenith": 60,
         "calibre": 56,
         "argile": 56,
         "lumen": 56,
@@ -103,7 +133,7 @@
         "atlas": 12,
         "original": 47
       },
-      "checked": 656
+      "checked": 1016
     }
   ],
   "errors": []
