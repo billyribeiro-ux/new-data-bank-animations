@@ -1,6 +1,6 @@
 {
   "method": "One-based inclusive ranges in collection, edition and section order. Verify direct CLI access at each boundary and across 2^53 and stream all variable-length originals.",
-  "total": "2749893866666948864629936",
+  "total": "349407879294860228864629936",
   "ranges": [
     {
       "bank": "pleat",
@@ -273,6 +273,54 @@
       "count": "454721122861056000000000",
       "firstURL": "http://127.0.0.1:4480/nocturne/orrery/glass-air/?tint=0&incline=0&back=0&dust=0&density=0&light=0&wave=0&start=0&lens=0&surface=0&warp=0&shutter=0&path=0&swarm=0&score=0&section=1",
       "lastURL": "http://127.0.0.1:4480/nocturne/orrery/blue-tide/?tint=19&incline=19&back=19&dust=19&density=31&light=53&wave=107&start=17&lens=11&surface=9&warp=11&shutter=9&path=11&swarm=9&score=59&section=34"
+    },
+    {
+      "bank": "cove",
+      "first": "2749893866666948864629937",
+      "last": "60526224771365828864629936",
+      "count": "57776330904698880000000000",
+      "firstURL": "http://127.0.0.1:4480/cutaway/cove/port-ash/?tint=0&rise=0&paper=0&grain=0&detail=0&sun=0&flow=0&start=0&lens=0&wall=0&align=0&shade=0&camera=0&fabric=0&street=0&weather=0&score=0&section=1",
+      "lastURL": "http://127.0.0.1:4480/cutaway/cove/grand-hill/?tint=19&rise=19&paper=19&grain=19&detail=31&sun=53&flow=107&start=17&lens=11&wall=9&align=11&shade=9&camera=11&fabric=9&street=11&weather=9&score=59&section=36"
+    },
+    {
+      "bank": "pines",
+      "first": "60526224771365828864629937",
+      "last": "118302555676064708864629936",
+      "count": "57776330904698880000000000",
+      "firstURL": "http://127.0.0.1:4480/cutaway/pines/red-stone/?tint=0&rise=0&paper=0&grain=0&detail=0&sun=0&flow=0&start=0&lens=0&wall=0&align=0&shade=0&camera=0&fabric=0&street=0&weather=0&score=0&section=1",
+      "lastURL": "http://127.0.0.1:4480/cutaway/pines/south-bell/?tint=19&rise=19&paper=19&grain=19&detail=31&sun=53&flow=107&start=17&lens=11&wall=9&align=11&shade=9&camera=11&fabric=9&street=11&weather=9&score=59&section=36"
+    },
+    {
+      "bank": "depot",
+      "first": "118302555676064708864629937",
+      "last": "176078886580763588864629936",
+      "count": "57776330904698880000000000",
+      "firstURL": "http://127.0.0.1:4480/cutaway/depot/fort-cross/?tint=0&rise=0&paper=0&grain=0&detail=0&sun=0&flow=0&start=0&lens=0&wall=0&align=0&shade=0&camera=0&fabric=0&street=0&weather=0&score=0&section=1",
+      "lastURL": "http://127.0.0.1:4480/cutaway/depot/lower-end/?tint=19&rise=19&paper=19&grain=19&detail=31&sun=53&flow=107&start=17&lens=11&wall=9&align=11&shade=9&camera=11&fabric=9&street=11&weather=9&score=59&section=36"
+    },
+    {
+      "bank": "stack",
+      "first": "176078886580763588864629937",
+      "last": "233855217485462468864629936",
+      "count": "57776330904698880000000000",
+      "firstURL": "http://127.0.0.1:4480/cutaway/stack/far-hill/?tint=0&rise=0&paper=0&grain=0&detail=0&sun=0&flow=0&start=0&lens=0&wall=0&align=0&shade=0&camera=0&fabric=0&street=0&weather=0&score=0&section=1",
+      "lastURL": "http://127.0.0.1:4480/cutaway/stack/great-glen/?tint=19&rise=19&paper=19&grain=19&detail=31&sun=53&flow=107&start=17&lens=11&wall=9&align=11&shade=9&camera=11&fabric=9&street=11&weather=9&score=59&section=36"
+    },
+    {
+      "bank": "quay",
+      "first": "233855217485462468864629937",
+      "last": "291631548390161348864629936",
+      "count": "57776330904698880000000000",
+      "firstURL": "http://127.0.0.1:4480/cutaway/quay/long-bell/?tint=0&rise=0&paper=0&grain=0&detail=0&sun=0&flow=0&start=0&lens=0&wall=0&align=0&shade=0&camera=0&fabric=0&street=0&weather=0&score=0&section=1",
+      "lastURL": "http://127.0.0.1:4480/cutaway/quay/white-moss/?tint=19&rise=19&paper=19&grain=19&detail=31&sun=53&flow=107&start=17&lens=11&wall=9&align=11&shade=9&camera=11&fabric=9&street=11&weather=9&score=59&section=36"
+    },
+    {
+      "bank": "rotor",
+      "first": "291631548390161348864629937",
+      "last": "349407879294860228864629936",
+      "count": "57776330904698880000000000",
+      "firstURL": "http://127.0.0.1:4480/cutaway/rotor/cape-end/?tint=0&rise=0&paper=0&grain=0&detail=0&sun=0&flow=0&start=0&lens=0&wall=0&align=0&shade=0&camera=0&fabric=0&street=0&weather=0&score=0&section=1",
+      "lastURL": "http://127.0.0.1:4480/cutaway/rotor/port-vale/?tint=19&rise=19&paper=19&grain=19&detail=31&sun=53&flow=107&start=17&lens=11&wall=9&align=11&shade=9&camera=11&fabric=9&street=11&weather=9&score=59&section=36"
     }
   ]
 }

@@ -12,6 +12,7 @@ export async function verify({ collection, previous, baseline, labelsExpected, i
   const { worlds, pages, perWork } = await import("../src/lib/" + collection + "/catalog.ts");
   const { source, sectionFor, banks: allBanks } = await import("../src/lib/sections.ts");
   hooks.deregister();
+  const isTown = collection === "cutaway";
   const read = (n) => JSON.parse(fs.readFileSync("evidence/" + n + ".json", "utf8"));
   const prev = read(previous + "-summary"),
     report = read("sections"),
@@ -69,7 +70,7 @@ export async function verify({ collection, previous, baseline, labelsExpected, i
       const id = BigInt(j) * step,
         book = source(i, id),
         url = book.url.split("?")[0] + "index.html";
-      if (collection === "nocturne") {
+      if (collection === "nocturne" || isTown) {
         const seen = new Set();
         for (let s = 0; s < book.labels.length; s++) {
           const chapter = sectionFor(book, i, id, s);
@@ -92,7 +93,7 @@ export async function verify({ collection, previous, baseline, labelsExpected, i
           url,
         );
     }
-    if (collection === "nocturne") {
+    if (collection === "nocturne" || isTown) {
       assert.equal(BigInt(chapterCount) * step, BigInt(group.sections));
       pathSections.push({
         bank: b.key,
@@ -145,7 +146,7 @@ export async function verify({ collection, previous, baseline, labelsExpected, i
     transitions,
   ])
     assert.deepEqual(item.errors, []);
-  assert.equal(routes.matched, 1648);
+  assert.equal(routes.matched, isTown ? 1649 : 1648);
   assert.equal(routes.legacy.length, 5);
   assert.equal(workflow.proofs.length, 120);
   assert.equal(workflow.views.length, 3);
@@ -233,13 +234,13 @@ export async function verify({ collection, previous, baseline, labelsExpected, i
     maxReturnRatio: transitions.maxReturnRatio,
     maxLabReturnRatio: Math.max(...lab.results.map((s) => s.ratio)),
   };
-  if (collection === "nocturne") {
+  if (collection === "nocturne" || isTown) {
     const controls = read(collection + "-controls"),
       embeds = read(collection + "-embeds");
     assert.equal(controls.result.length, 6);
-    assert.equal(controls.frames, 2670);
+    assert.equal(controls.frames, isTown ? 2802 : 2670);
     for (const group of controls.result) {
-      assert.equal(group.checks.length, 19);
+      assert.equal(group.checks.length, isTown ? 21 : 19);
       for (const a of group.checks) assert.equal(a.images, a.settings);
     }
     assert.deepEqual(embeds.errors, []);
@@ -258,9 +259,45 @@ export async function verify({ collection, previous, baseline, labelsExpected, i
       collections: pathSections,
     };
     assert.equal(checks.physicalSectionIndex.added, gallery.checked);
-    assert.equal(checks.physicalSectionIndex.total, 3078256);
+    assert.equal(checks.physicalSectionIndex.total, isTown ? 3130096 : 3078256);
     checks.controlFrames = controls.frames;
     checks.htmlEmbeds = embeds.results.reduce((n, v) => n + v.checked, 0);
+  }
+  if (isTown) {
+    const physical = read("sections-physical");
+    assert.equal(physical.sha256, digest("evidence/sections-physical.zip"));
+    assert.deepEqual(physical.physicalSectionIndex, pathSections);
+    assert.equal(physical.sections, checks.physicalSectionIndex.total);
+    assert.equal(physical.boundaries, 2 * banks.length);
+    checks.physicalCSVFiles = physical.csvFiles;
+    const plans = read("cutaway-plans"),
+      finder = read("cutaway-finder"),
+      archives = read("cutaway-archives");
+    assert.equal(plans.count, 28800000);
+    assert.equal(plans.sections, plans.count * size);
+    assert.deepEqual(
+      plans.districts.map((x) => x.key),
+      worlds.map((w) => w.key),
+    );
+    assert.equal(archives.total, gallery.checked);
+    assert.deepEqual(
+      archives.results.map((x) => x.key),
+      worlds.map((w) => w.key),
+    );
+    for (const a of archives.results) {
+      assert.equal(a.sha256, digest(a.filename));
+      assert.equal(a.files, 8640);
+    }
+    assert.deepEqual(finder.errors, []);
+    assert.equal(finder.views.length, 3);
+    for (const v of finder.views) {
+      assert.equal(v.downloads, size);
+      assert(v.verified > 0);
+    }
+    checks.numberedPlans = plans.count;
+    checks.numberedPlanSections = plans.sections;
+    checks.archivedHTML = archives.total;
+    checks.finderChecks = finder.views.reduce((s, v) => s + v.verified, 0);
   }
   assert.equal(checks.labelsAcrossCollections, labelsExpected);
   const title = (s) => s[0].toUpperCase() + s.slice(1);

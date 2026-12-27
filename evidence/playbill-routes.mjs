@@ -8,9 +8,10 @@ const hooks = registerHooks({
   },
 });
 const { editions, address } = await import("../src/lib/catalog.ts");
-const night = process.argv.includes("--nocturne"),
-  bank = night ? "nocturne" : "playbill",
-  title = night ? "Nocturne" : "Playbill",
+const town = process.argv.includes("--cutaway"),
+  night = process.argv.includes("--nocturne"),
+  bank = town ? "cutaway" : night ? "nocturne" : "playbill",
+  title = town ? "Cutaway" : night ? "Nocturne" : "Playbill",
   root = "/" + bank + "/";
 const { worlds, edition, link, sample } = await import("../src/lib/" + bank + "/catalog.ts");
 hooks.deregister();
@@ -23,7 +24,11 @@ const expected = [
       edition(r, sample(r, d)).title + " — " + title,
     ]),
   ]),
-  [root, night ? "Nocturne — Six studies" : "Playbill — Six events"],
+  ...(town ? [[root + "plans/", "Cutaway — Plan finder"]] : []),
+  [
+    root,
+    town ? "Cutaway — Six districts" : night ? "Nocturne — Six studies" : "Playbill — Six events",
+  ],
   [root + "lab/", title + " — Motion lab"],
 ];
 const dev = process.argv.includes("--dev");
@@ -33,7 +38,7 @@ try {
   const p = await browser.newPage({ reducedMotion: "reduce" });
   await p.goto(base + root);
   const paths = new Set(expected.map(([path]) => path));
-  assert.equal(paths.size, 1648);
+  assert.equal(paths.size, town ? 1649 : 1648);
   const result = await p.evaluate(async (entries) => {
     const errors = [];
     let matched = 0;
@@ -79,7 +84,7 @@ try {
           browser: browser.version(),
           originals: editions.length,
           studies: 1440,
-          tools: 8,
+          tools: town ? 9 : 8,
           ...result,
           legacy,
         },

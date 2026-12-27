@@ -1,9 +1,10 @@
 import { chromium } from "playwright-core";
 import fs from "node:fs";
 import assert from "node:assert/strict";
-const night = process.argv.includes("--nocturne"),
-  bank = night ? "nocturne" : "playbill",
-  size = night ? 34 : 32,
+const town = process.argv.includes("--cutaway"),
+  night = process.argv.includes("--nocturne"),
+  bank = town ? "cutaway" : night ? "nocturne" : "playbill",
+  size = town ? 36 : night ? 34 : 32,
   dir = "evidence/" + bank + "-sections/";
 const files = fs
   .readdirSync(dir, { recursive: true })
@@ -20,7 +21,9 @@ try {
     });
     const counts = [];
     page.on("pageerror", (e) => errors.push(e.message));
-    await page.goto("http://127.0.0.1:4480/" + bank + (night ? "/medusa/" : "/loop/"));
+    await page.goto(
+      "http://127.0.0.1:4480/" + bank + (town ? "/cove/" : night ? "/medusa/" : "/loop/"),
+    );
     await page.waitForSelector("main[data-ready=true]");
     for (let s = start; s < files.length; s += 12) {
       const file = files[s];

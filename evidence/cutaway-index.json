@@ -1,0 +1,1519 @@
+{
+  "method": "For every page, vary street and weather over the gallery settings. Round-trip each edition and verify every section URL and sequence key. Hash UTF-8 rows of URL, sequence key, motion ID and next cut ID separated by tabs with LF, in catalog, street and weather order. The last cut is empty. These are address checks.",
+  "editions": 172800,
+  "rows": 6220800,
+  "groups": [
+    {
+      "key": "cove",
+      "section": 1,
+      "label": "Arrival",
+      "rows": 28800,
+      "sha256": "5a0542ac1b309f1d3625421eafd0a5ae6023cd8c956f8e7d78a1003436c8f5da"
+    },
+    {
+      "key": "cove",
+      "section": 2,
+      "label": "District",
+      "rows": 28800,
+      "sha256": "86819aba1a6672d4e433d4d501a3f52c28ed35af335ed1da306f8ed6b471f4c2"
+    },
+    {
+      "key": "cove",
+      "section": 3,
+      "label": "Footprint",
+      "rows": 28800,
+      "sha256": "e0490095917f3519a0d3901cee5277fc8542e9b523d130a86fce4d3b14ed0607"
+    },
+    {
+      "key": "cove",
+      "section": 4,
+      "label": "Tide pool",
+      "rows": 28800,
+      "sha256": "bb5660e3c958d27d444b92256a0ed0f2971360457a8d19d1fe84121073d17fa1"
+    },
+    {
+      "key": "cove",
+      "section": 5,
+      "label": "Sun decks",
+      "rows": 28800,
+      "sha256": "876c165cfe757d08fba5b98bf1a3c5902ed8881f00540482dacefbea904cf65b"
+    },
+    {
+      "key": "cove",
+      "section": 6,
+      "label": "Beach huts",
+      "rows": 28800,
+      "sha256": "fc713dd91979adb5e645cc336f0a51acf3324165cee286ae7f59d8ecee92c540"
+    },
+    {
+      "key": "cove",
+      "section": 7,
+      "label": "Accent",
+      "rows": 28800,
+      "sha256": "ec924245dfaa878e734a95c01d68fc0dd379aa1cb88347a6cd69472ac476b79c"
+    },
+    {
+      "key": "cove",
+      "section": 8,
+      "label": "Rise",
+      "rows": 28800,
+      "sha256": "837c6410ce398d3f2f488c64046a5e22e727b5b9d4ea0f799978e094fc77afec"
+    },
+    {
+      "key": "cove",
+      "section": 9,
+      "label": "Paper",
+      "rows": 28800,
+      "sha256": "bff4f282ed012ff3b95326c9c3a16e7eb3fc25adc7a91ab5c7bd1d353f885c77"
+    },
+    {
+      "key": "cove",
+      "section": 10,
+      "label": "Texture",
+      "rows": 28800,
+      "sha256": "9f5143208c7695f5201acc7041165432cc268ab4b69739c6556c73cab1608b66"
+    },
+    {
+      "key": "cove",
+      "section": 11,
+      "label": "Detail",
+      "rows": 28800,
+      "sha256": "9b817061db19bff36392a4d627dd7f37ffce93b47de391924a8fdccf56f77d06"
+    },
+    {
+      "key": "cove",
+      "section": 12,
+      "label": "Sun",
+      "rows": 28800,
+      "sha256": "c4bc4e0ab13051dde1267f6ac1204f0bb5f02fea95cfc156023a4530934abd53"
+    },
+    {
+      "key": "cove",
+      "section": 13,
+      "label": "Current",
+      "rows": 28800,
+      "sha256": "aea4f0b135f6a5ad667348e76225ded63a736a3c687febb7c439bbcdce203a29"
+    },
+    {
+      "key": "cove",
+      "section": 14,
+      "label": "Start",
+      "rows": 28800,
+      "sha256": "6f2b4738f6fbf8fe78284c702392fae416631dff55905917acb11675ac5ff59e"
+    },
+    {
+      "key": "cove",
+      "section": 15,
+      "label": "Lens",
+      "rows": 28800,
+      "sha256": "e131bb5f2817098caabf03113beda342a96f1e18e6caf6dc3b1f2ecbe0568a7e"
+    },
+    {
+      "key": "cove",
+      "section": 16,
+      "label": "Cladding",
+      "rows": 28800,
+      "sha256": "a3821c6378fe5e08ffc3cae044368eda094d57631219ff7445ad92d98dbf2946"
+    },
+    {
+      "key": "cove",
+      "section": 17,
+      "label": "Alignment",
+      "rows": 28800,
+      "sha256": "72e5cf5854afccb4a9502e74b75dd74789dfed09fcab3a886a99d74a82c7b6ad"
+    },
+    {
+      "key": "cove",
+      "section": 18,
+      "label": "Shade",
+      "rows": 28800,
+      "sha256": "f751b5d0e3390556531424056745b9c63e0157ea89cc10d52a839f74714f908f"
+    },
+    {
+      "key": "cove",
+      "section": 19,
+      "label": "Camera",
+      "rows": 28800,
+      "sha256": "88244ddd024d1e3b69b677424d7e3dffcf9d27cd81e638206a74c9d819ff8b97"
+    },
+    {
+      "key": "cove",
+      "section": 20,
+      "label": "Fabric",
+      "rows": 28800,
+      "sha256": "01bc2c3d4832099aea93e0178872b0761233a26757e1a887fa5fd6e058118a4f"
+    },
+    {
+      "key": "cove",
+      "section": 21,
+      "label": "Street",
+      "rows": 28800,
+      "sha256": "d52db9a0c991d2bc1fd42254ec9b7e55b5f0977778ebb018d230822aed2eedd9"
+    },
+    {
+      "key": "cove",
+      "section": 22,
+      "label": "Weather",
+      "rows": 28800,
+      "sha256": "e00447777bb36007e6ee49a6fba89504a9ba801b0025c69f63a10cb45790ccc3"
+    },
+    {
+      "key": "cove",
+      "section": 23,
+      "label": "Tempo",
+      "rows": 28800,
+      "sha256": "7d9fc688ec38bcd5c1d3b2d7c94ccde984653441010d2c3f0e4bfc027294a3c8"
+    },
+    {
+      "key": "cove",
+      "section": 24,
+      "label": "Scale",
+      "rows": 28800,
+      "sha256": "d821f47409e44be66216ff93aa70002251774bc3494bea07bb191eb9edf1d71e"
+    },
+    {
+      "key": "cove",
+      "section": 25,
+      "label": "Bearing",
+      "rows": 28800,
+      "sha256": "ef4491b4ea93e74a3350dafcd50a3dca62b9f27dba04665abdd666d1d5e62485"
+    },
+    {
+      "key": "cove",
+      "section": 26,
+      "label": "Snapshot",
+      "rows": 28800,
+      "sha256": "3aedb2a2208852140a79599d158e86416bfd78f4840c83abb9e69ebcf77eb6cb"
+    },
+    {
+      "key": "cove",
+      "section": 27,
+      "label": "Morning",
+      "rows": 28800,
+      "sha256": "3769209cbd55d82b539b2c585e47980669520d0123adac5a0fe65352b7075551"
+    },
+    {
+      "key": "cove",
+      "section": 28,
+      "label": "Noon",
+      "rows": 28800,
+      "sha256": "019df68de2d19d4d507426f14f4d6accf25791253eb5cfcb676b905ddbb70e7b"
+    },
+    {
+      "key": "cove",
+      "section": 29,
+      "label": "Evening",
+      "rows": 28800,
+      "sha256": "9784c3fa14ac2acdfbf94f4130998fd52ec3dd8049d29319463d9f18ea570f5b"
+    },
+    {
+      "key": "cove",
+      "section": 30,
+      "label": "Board",
+      "rows": 28800,
+      "sha256": "bcd4eefbb27760c7ea09e6d788e344ba65090fae21df7d1f024da169344f166a"
+    },
+    {
+      "key": "cove",
+      "section": 31,
+      "label": "Credit",
+      "rows": 28800,
+      "sha256": "c52ae23f9be73ec5cd8c9d1e2719a27605bd6bdd3a8cbb866ad20af8b53dc505"
+    },
+    {
+      "key": "cove",
+      "section": 32,
+      "label": "Schedule",
+      "rows": 28800,
+      "sha256": "5d328c98a81ea6d668753b190f62eab6f7c083c14de1eecefde59057a31243be"
+    },
+    {
+      "key": "cove",
+      "section": 33,
+      "label": "Motion lab",
+      "rows": 28800,
+      "sha256": "66a7d891f8db8b4c4a85ad8d83e0290161cefd13977908c257d419f09f0ebae0"
+    },
+    {
+      "key": "cove",
+      "section": 34,
+      "label": "Next site",
+      "rows": 28800,
+      "sha256": "daebb7690b407dc08ad41cb58c5950b5e784363faa9c6a47839589cb23b429dc"
+    },
+    {
+      "key": "cove",
+      "section": 35,
+      "label": "Next district",
+      "rows": 28800,
+      "sha256": "bf5f68b2d3c816c7971698d3b1e5365f783ea15ba24e6d66deb601bb7df9f7e9"
+    },
+    {
+      "key": "cove",
+      "section": 36,
+      "label": "Directory",
+      "rows": 28800,
+      "sha256": "da05829fda65dbf7b86d2391c877569f936f777c67365b64b534be8e6f4ffc5e"
+    },
+    {
+      "key": "pines",
+      "section": 1,
+      "label": "Arrival",
+      "rows": 28800,
+      "sha256": "49a2fd7b14bbebda8173769b38752091d1f453e5f94972b3111ae53e7363dc9d"
+    },
+    {
+      "key": "pines",
+      "section": 2,
+      "label": "District",
+      "rows": 28800,
+      "sha256": "d9ba1ad60eefa21654b328f0f19b3f409f7cf614b77a124039b27e09af008b1c"
+    },
+    {
+      "key": "pines",
+      "section": 3,
+      "label": "Footprint",
+      "rows": 28800,
+      "sha256": "7ae135c376f51b9c942c5f58a7b08b63ee880bd47d55967e04764c6f19268ed4"
+    },
+    {
+      "key": "pines",
+      "section": 4,
+      "label": "Trail",
+      "rows": 28800,
+      "sha256": "2cb97676e48dc40deb6987c9041a3461eb8d232c0493ff728cd87d9406a69758"
+    },
+    {
+      "key": "pines",
+      "section": 5,
+      "label": "Canopy",
+      "rows": 28800,
+      "sha256": "dd451a1260204dd07c3d46472c8a2168b193ab639389ffa2c0d006b0b7ef7455"
+    },
+    {
+      "key": "pines",
+      "section": 6,
+      "label": "Cabins",
+      "rows": 28800,
+      "sha256": "98301f54d016c1df593a40af2741e44f1f14c8e3b7e6ae0e6accd5e235059e4a"
+    },
+    {
+      "key": "pines",
+      "section": 7,
+      "label": "Accent",
+      "rows": 28800,
+      "sha256": "a3b5e34734419643c99e22ba446c3aa65aa20d89c17c9acf3a1885433e65c905"
+    },
+    {
+      "key": "pines",
+      "section": 8,
+      "label": "Rise",
+      "rows": 28800,
+      "sha256": "dd9ea2cdb49a0b752bcd48d25df26c4320bf895c523062778abf5b34418ba1ac"
+    },
+    {
+      "key": "pines",
+      "section": 9,
+      "label": "Paper",
+      "rows": 28800,
+      "sha256": "52e6e29e3338f2ec85cf49f360d3efebdfb40628c4c135b032b6007f1daf5c2b"
+    },
+    {
+      "key": "pines",
+      "section": 10,
+      "label": "Texture",
+      "rows": 28800,
+      "sha256": "04130c926515bc6e76f6d103570010274d51b7d8f0b1f1df20e85d366967630a"
+    },
+    {
+      "key": "pines",
+      "section": 11,
+      "label": "Detail",
+      "rows": 28800,
+      "sha256": "557a8118d7bfdce681ef29b58f0ba1f189a2f462a638a40758197f7531f6bbed"
+    },
+    {
+      "key": "pines",
+      "section": 12,
+      "label": "Sun",
+      "rows": 28800,
+      "sha256": "b22f92c9ada311a68695c583bf028e31cccca4bbf84d1ddccbea6e7895aa2b78"
+    },
+    {
+      "key": "pines",
+      "section": 13,
+      "label": "Current",
+      "rows": 28800,
+      "sha256": "ace03cc11f51beeecf835a45dae99a40733051752e776b53ff4c92bc45dc996b"
+    },
+    {
+      "key": "pines",
+      "section": 14,
+      "label": "Start",
+      "rows": 28800,
+      "sha256": "b0064c41c54629a636e75e3043364a73e1573b94ca8fb39c62e3c6eecc97bce7"
+    },
+    {
+      "key": "pines",
+      "section": 15,
+      "label": "Lens",
+      "rows": 28800,
+      "sha256": "a64d78e1b1cd12850e1414b093a2909b718b5d83c7bbd5f0c1e0fd0d8b644867"
+    },
+    {
+      "key": "pines",
+      "section": 16,
+      "label": "Cladding",
+      "rows": 28800,
+      "sha256": "6330fa16e30cb56961d5f3e5d1f077d55a22a1083b4eb9ecc93e1770bbfb4861"
+    },
+    {
+      "key": "pines",
+      "section": 17,
+      "label": "Alignment",
+      "rows": 28800,
+      "sha256": "0f58fdcd5b78d15745846bbe2644f853ef372d576873fbacd517b327ba307e3f"
+    },
+    {
+      "key": "pines",
+      "section": 18,
+      "label": "Shade",
+      "rows": 28800,
+      "sha256": "44ddd3db61e81edee92dd44ab978559fcf1d35509b71efc27b52f61a49924b2f"
+    },
+    {
+      "key": "pines",
+      "section": 19,
+      "label": "Camera",
+      "rows": 28800,
+      "sha256": "d014503538a70c5081231239a98a464f996f2a35908fd7c72210c751ca1aa2de"
+    },
+    {
+      "key": "pines",
+      "section": 20,
+      "label": "Fabric",
+      "rows": 28800,
+      "sha256": "671fa7052c6de994d544ed63a6270ca892dbcbb82f8e43c09f0ef6b5ff4ac135"
+    },
+    {
+      "key": "pines",
+      "section": 21,
+      "label": "Street",
+      "rows": 28800,
+      "sha256": "551322cdf7c7b1cc47093ce4f2259420402b171561df110735a2238cadfb1184"
+    },
+    {
+      "key": "pines",
+      "section": 22,
+      "label": "Weather",
+      "rows": 28800,
+      "sha256": "fe58540d9109f71b3d88a888298470e8936b9d115c3a1b026be1c26044766a75"
+    },
+    {
+      "key": "pines",
+      "section": 23,
+      "label": "Tempo",
+      "rows": 28800,
+      "sha256": "215f4c25d4c8e2f68f42f978e2f24d2a3228f20cc041487b5bb963842acf8379"
+    },
+    {
+      "key": "pines",
+      "section": 24,
+      "label": "Scale",
+      "rows": 28800,
+      "sha256": "df4e9c912eec7e77148db67def56cb566c7f007d4130e94178e5fec233403b75"
+    },
+    {
+      "key": "pines",
+      "section": 25,
+      "label": "Bearing",
+      "rows": 28800,
+      "sha256": "fe33f5a459bf6ab22dd45b260f3827ae7fa7574c364fbacfdac6b6b2a96fc633"
+    },
+    {
+      "key": "pines",
+      "section": 26,
+      "label": "Snapshot",
+      "rows": 28800,
+      "sha256": "f669906b34fff15ffea91cad014f91688763bebfa921f075df205990ecad2e8c"
+    },
+    {
+      "key": "pines",
+      "section": 27,
+      "label": "Morning",
+      "rows": 28800,
+      "sha256": "8e3f54c6262969dde643334065424ad99b784ceb2bdc3963ff462a53726aba2d"
+    },
+    {
+      "key": "pines",
+      "section": 28,
+      "label": "Noon",
+      "rows": 28800,
+      "sha256": "b9509dbc990c039be43e153f088dae7d7f2dca2490e212cbafad8048fc2a38c4"
+    },
+    {
+      "key": "pines",
+      "section": 29,
+      "label": "Evening",
+      "rows": 28800,
+      "sha256": "50128713edd35f2cc421d2339cb42c545044ca13cb0033b3b5ec73082f6feb69"
+    },
+    {
+      "key": "pines",
+      "section": 30,
+      "label": "Board",
+      "rows": 28800,
+      "sha256": "a8c01a87ab931fb355a45de6baacf0aa6322068d4d184f6d660d0d1a81173244"
+    },
+    {
+      "key": "pines",
+      "section": 31,
+      "label": "Credit",
+      "rows": 28800,
+      "sha256": "59b211487916febea62a782d817de6cb3c8fba0aa2bbeffcd86505b3d2be8c2e"
+    },
+    {
+      "key": "pines",
+      "section": 32,
+      "label": "Schedule",
+      "rows": 28800,
+      "sha256": "c815fa9b6585bc5405cef63f53901b6d318365b84ca4975d8e4e85b058a9ec0b"
+    },
+    {
+      "key": "pines",
+      "section": 33,
+      "label": "Motion lab",
+      "rows": 28800,
+      "sha256": "9d33676bc42209fdb1271640d612f60558854b1de9e9a54c8516441ce5f67a20"
+    },
+    {
+      "key": "pines",
+      "section": 34,
+      "label": "Next site",
+      "rows": 28800,
+      "sha256": "d4d7b79b0c2713e25aebee41de7fd0c13b1aba8b140874863a90af064229485f"
+    },
+    {
+      "key": "pines",
+      "section": 35,
+      "label": "Next district",
+      "rows": 28800,
+      "sha256": "83c0a01388811b1138d815f1155a566e095a345cd593a4b8cd4512b61b35780f"
+    },
+    {
+      "key": "pines",
+      "section": 36,
+      "label": "Directory",
+      "rows": 28800,
+      "sha256": "d3bf7ccb42350e79a0a75cb4cdb35796db187dfb01db537d43f9bc5f46a4e9be"
+    },
+    {
+      "key": "depot",
+      "section": 1,
+      "label": "Arrival",
+      "rows": 28800,
+      "sha256": "c7775e69be785173e4bcb405ee1679315538d0fdb61d2ca791af2817804b3f9d"
+    },
+    {
+      "key": "depot",
+      "section": 2,
+      "label": "District",
+      "rows": 28800,
+      "sha256": "8b53ce81eff5cf250c7df27324fd13d65d66bb6f6320cb58e2537b44615f1713"
+    },
+    {
+      "key": "depot",
+      "section": 3,
+      "label": "Footprint",
+      "rows": 28800,
+      "sha256": "5fda2ae9c4e809c735b4205675f15009dc946c9621bbd484e6d1698fb56dded8"
+    },
+    {
+      "key": "depot",
+      "section": 4,
+      "label": "Tracks",
+      "rows": 28800,
+      "sha256": "e13829f6ec44479125986c71d739b8da14ac32b6c8db94f3883ee7bfcf1aa53b"
+    },
+    {
+      "key": "depot",
+      "section": 5,
+      "label": "Platform",
+      "rows": 28800,
+      "sha256": "5615a4b849a07753063d7701d3c9b0a34f6a795f49b0c66e841c7a9d21cb6f7c"
+    },
+    {
+      "key": "depot",
+      "section": 6,
+      "label": "Carriages",
+      "rows": 28800,
+      "sha256": "60824210afc521a6af0233be574a574f7f36b65a4477683ed4df32f39209bce2"
+    },
+    {
+      "key": "depot",
+      "section": 7,
+      "label": "Accent",
+      "rows": 28800,
+      "sha256": "0e72fc6a16d59ffa6438fe43cfd2dc6740311a3fcb14ad76f8983ea3c988e528"
+    },
+    {
+      "key": "depot",
+      "section": 8,
+      "label": "Rise",
+      "rows": 28800,
+      "sha256": "bd0a9af8a67faca4d9b1cdc9a751715e194366341a60d08749796f44ebda8a53"
+    },
+    {
+      "key": "depot",
+      "section": 9,
+      "label": "Paper",
+      "rows": 28800,
+      "sha256": "c37afd35db4decaae49c8748f70353878f35feefc8f2fcb319780414cccd74e0"
+    },
+    {
+      "key": "depot",
+      "section": 10,
+      "label": "Texture",
+      "rows": 28800,
+      "sha256": "7437708777ba2eb8bf229d3769bcd39afa75b3e4fedd0ff468d3778bfd872125"
+    },
+    {
+      "key": "depot",
+      "section": 11,
+      "label": "Detail",
+      "rows": 28800,
+      "sha256": "e78d5d428c0b75b34025293428793835c56fe90a9009c1dff94f2d9c46db3858"
+    },
+    {
+      "key": "depot",
+      "section": 12,
+      "label": "Sun",
+      "rows": 28800,
+      "sha256": "7f6045b8f05de43f87f61f76decbeff1aff13a287abe7196e869896e80e3afec"
+    },
+    {
+      "key": "depot",
+      "section": 13,
+      "label": "Current",
+      "rows": 28800,
+      "sha256": "a07dda81bf16f302bf45b329e387b56395c6c03ce78d09bed17b00c1639a2b99"
+    },
+    {
+      "key": "depot",
+      "section": 14,
+      "label": "Start",
+      "rows": 28800,
+      "sha256": "2740a5261b07ce92ddf8b7a7927af02b36d7426c10f892a3756d1fe9ccde225c"
+    },
+    {
+      "key": "depot",
+      "section": 15,
+      "label": "Lens",
+      "rows": 28800,
+      "sha256": "0df054f4941ba1034889e88316a6bdf7a859dc8ed40e986d085e1316c0c43620"
+    },
+    {
+      "key": "depot",
+      "section": 16,
+      "label": "Cladding",
+      "rows": 28800,
+      "sha256": "bdf702cc5f0b03cc04675764e5e722193c6e0db8df771f035868ec1298efd9aa"
+    },
+    {
+      "key": "depot",
+      "section": 17,
+      "label": "Alignment",
+      "rows": 28800,
+      "sha256": "a5a4236677e6fc6ffa9ac9cf570f6c804efa42614641eedbd35c23f20ddfb455"
+    },
+    {
+      "key": "depot",
+      "section": 18,
+      "label": "Shade",
+      "rows": 28800,
+      "sha256": "84281a285f8c8494cc65c78c266d92254d1c7bf525c97eb241613538066c3d09"
+    },
+    {
+      "key": "depot",
+      "section": 19,
+      "label": "Camera",
+      "rows": 28800,
+      "sha256": "cfe37bb4883737e44690eb5c4068e175db81d7af14a467ad5a49ee1f796b1f8a"
+    },
+    {
+      "key": "depot",
+      "section": 20,
+      "label": "Fabric",
+      "rows": 28800,
+      "sha256": "dedd97347776e283a4515abb2e4ade51a1e95c909080660ec8d6e05a42edf01b"
+    },
+    {
+      "key": "depot",
+      "section": 21,
+      "label": "Street",
+      "rows": 28800,
+      "sha256": "9c50de5c9b1b2dd97f049d39385fecf17a7e116d0764ca7009b28fb3bbf9a03f"
+    },
+    {
+      "key": "depot",
+      "section": 22,
+      "label": "Weather",
+      "rows": 28800,
+      "sha256": "7e4f7c2ab534da7dacb2c615da6b6926757ff08c2b69da0c69d037bc04e9f436"
+    },
+    {
+      "key": "depot",
+      "section": 23,
+      "label": "Tempo",
+      "rows": 28800,
+      "sha256": "5eb877ec938178e0f185a7c2c18ce908fdfc2d0f31a8190b58da448f4917dcda"
+    },
+    {
+      "key": "depot",
+      "section": 24,
+      "label": "Scale",
+      "rows": 28800,
+      "sha256": "62b764654fa35507c0870140004d21486e436a68f6540203b0dc2fbadb53cf76"
+    },
+    {
+      "key": "depot",
+      "section": 25,
+      "label": "Bearing",
+      "rows": 28800,
+      "sha256": "1b95215321a98df2503f71902ed6b7bb2b6dde0a18df3c3aaaeae3caa806c951"
+    },
+    {
+      "key": "depot",
+      "section": 26,
+      "label": "Snapshot",
+      "rows": 28800,
+      "sha256": "0a2d9a3d15f40ae0d1068595fac87dfa89538f8b1c39204807bf28cb5679e818"
+    },
+    {
+      "key": "depot",
+      "section": 27,
+      "label": "Morning",
+      "rows": 28800,
+      "sha256": "22f04f0297d51d5d31028c4f9480158117459d13555ab03c4aa71a415b223aef"
+    },
+    {
+      "key": "depot",
+      "section": 28,
+      "label": "Noon",
+      "rows": 28800,
+      "sha256": "7269d4b7bba5a7a8e6515f47bb0dbdde49bfa89d1b57ae648248dfa6f104c4be"
+    },
+    {
+      "key": "depot",
+      "section": 29,
+      "label": "Evening",
+      "rows": 28800,
+      "sha256": "dde5ba103f1bf6ad7600645bf8965866b349926d2bd4322445ccf09962a6efbc"
+    },
+    {
+      "key": "depot",
+      "section": 30,
+      "label": "Board",
+      "rows": 28800,
+      "sha256": "794c2a1549a9350a34004ed0a0befa9b0be1191de2482cc7b54cd5fc491a98de"
+    },
+    {
+      "key": "depot",
+      "section": 31,
+      "label": "Credit",
+      "rows": 28800,
+      "sha256": "a3030ead3a834655cc87651ed6a102ababa58721a03c55866bd1d27631c1654b"
+    },
+    {
+      "key": "depot",
+      "section": 32,
+      "label": "Schedule",
+      "rows": 28800,
+      "sha256": "983f9e854b4019bef17fc79316a53752f61fb3050e73c066610173b3b0083263"
+    },
+    {
+      "key": "depot",
+      "section": 33,
+      "label": "Motion lab",
+      "rows": 28800,
+      "sha256": "7538e5bcb8851dc8020a41b41572bb29b9d6fed2cdee36e6c4f096936968c24a"
+    },
+    {
+      "key": "depot",
+      "section": 34,
+      "label": "Next site",
+      "rows": 28800,
+      "sha256": "8a2c5b4615c2d12de0048a6fced5400d89e5d263ce814367dfa74489ec23f855"
+    },
+    {
+      "key": "depot",
+      "section": 35,
+      "label": "Next district",
+      "rows": 28800,
+      "sha256": "33a049c034ffddda242acfede2d5cd23669244d2fe01955c959528423546d5f0"
+    },
+    {
+      "key": "depot",
+      "section": 36,
+      "label": "Directory",
+      "rows": 28800,
+      "sha256": "8b5f597fa94b7c93bed2501ae6bf9a08165ad6a3e73b267cdcc75dfdcbcadae3"
+    },
+    {
+      "key": "stack",
+      "section": 1,
+      "label": "Arrival",
+      "rows": 28800,
+      "sha256": "96f76b1c75a1e902a4b9ab2e8a2894e10234dc4986cab780925e25c66c606a3c"
+    },
+    {
+      "key": "stack",
+      "section": 2,
+      "label": "District",
+      "rows": 28800,
+      "sha256": "2e303b5e4669b762e646f4213e785eed70a017fe7920815a603072d17c02f25e"
+    },
+    {
+      "key": "stack",
+      "section": 3,
+      "label": "Footprint",
+      "rows": 28800,
+      "sha256": "475ce68a09c9800bc3c014fad2b02b962f587dcb826c4ae31ff879259e61a186"
+    },
+    {
+      "key": "stack",
+      "section": 4,
+      "label": "Plaza",
+      "rows": 28800,
+      "sha256": "edcde7a5d110b3223fc58b8caad6e10d912ef20a8ac4a04a3696421848142649"
+    },
+    {
+      "key": "stack",
+      "section": 5,
+      "label": "Terraces",
+      "rows": 28800,
+      "sha256": "a64e4240deedca5bdd919a9f673a8cd9b895c94a4ea8efd655dbcf46b53b35b4"
+    },
+    {
+      "key": "stack",
+      "section": 6,
+      "label": "Roofs",
+      "rows": 28800,
+      "sha256": "e2a6acfc3873d2332ab8fa7de23b57c603d06fe85ffb2f9b2a06d496fd91314c"
+    },
+    {
+      "key": "stack",
+      "section": 7,
+      "label": "Accent",
+      "rows": 28800,
+      "sha256": "e7dc3b9b65db0264039681bc49073f08ec3332921bca6198d7487a7fc6586016"
+    },
+    {
+      "key": "stack",
+      "section": 8,
+      "label": "Rise",
+      "rows": 28800,
+      "sha256": "e138a40199060dd992440c668a0a4c0b6e31b126a89e7c977647f2af2d89a9fa"
+    },
+    {
+      "key": "stack",
+      "section": 9,
+      "label": "Paper",
+      "rows": 28800,
+      "sha256": "df130d277904c8ed370a6840877050c3b778e4cd8e3f42ef7a7944eb12c6fdcf"
+    },
+    {
+      "key": "stack",
+      "section": 10,
+      "label": "Texture",
+      "rows": 28800,
+      "sha256": "71420c6f5057818d6b309ee9ee493984e0f318e0d2889e50dcdcee3f9a8593b2"
+    },
+    {
+      "key": "stack",
+      "section": 11,
+      "label": "Detail",
+      "rows": 28800,
+      "sha256": "4deaec266e7dc668e53e8059d604bde2da973f3387094678827ada4c51cb9f9f"
+    },
+    {
+      "key": "stack",
+      "section": 12,
+      "label": "Sun",
+      "rows": 28800,
+      "sha256": "515eeb7e049400c2745c56ba176362ad0ebb0cfb219a5f80b6e0eb3c76e1276b"
+    },
+    {
+      "key": "stack",
+      "section": 13,
+      "label": "Current",
+      "rows": 28800,
+      "sha256": "a18f22f9f3bac2587218b4345c6a2b7dfd2028b58f1e4a0613d1d020ccfe322f"
+    },
+    {
+      "key": "stack",
+      "section": 14,
+      "label": "Start",
+      "rows": 28800,
+      "sha256": "fc24683df2bf4c6016ced5630b154de25028a371a3deb2d13d2cd8ea70446466"
+    },
+    {
+      "key": "stack",
+      "section": 15,
+      "label": "Lens",
+      "rows": 28800,
+      "sha256": "55c55bc66594cef5248907df3e69a1e425a6d7514bd196c8ff249c9ffd60963c"
+    },
+    {
+      "key": "stack",
+      "section": 16,
+      "label": "Cladding",
+      "rows": 28800,
+      "sha256": "58e89a0425ef0942194acf75bc39a962eb30552285240623cbeaca2f7cd1f827"
+    },
+    {
+      "key": "stack",
+      "section": 17,
+      "label": "Alignment",
+      "rows": 28800,
+      "sha256": "a78d01747bf3cec5b74da3d7f808c78ffae371a4b9f66236508cad785a03f4da"
+    },
+    {
+      "key": "stack",
+      "section": 18,
+      "label": "Shade",
+      "rows": 28800,
+      "sha256": "1da010ac9d40a62294034b1f0296430d965322420fe0649cb1af5988196e0926"
+    },
+    {
+      "key": "stack",
+      "section": 19,
+      "label": "Camera",
+      "rows": 28800,
+      "sha256": "5f10dc45fee9a24532376a729fab4d1b5425026503af6edb66104b78d4868fd2"
+    },
+    {
+      "key": "stack",
+      "section": 20,
+      "label": "Fabric",
+      "rows": 28800,
+      "sha256": "6970a502e57058dbd90506967e3783b98372f1524891855652a60f4ff0c6f503"
+    },
+    {
+      "key": "stack",
+      "section": 21,
+      "label": "Street",
+      "rows": 28800,
+      "sha256": "084862e751100a6c796e9228105d9c8b90fd8cb783e09b9d701be1bdf2b14f43"
+    },
+    {
+      "key": "stack",
+      "section": 22,
+      "label": "Weather",
+      "rows": 28800,
+      "sha256": "c3f8778479b55c60caed36d32e0bf67208a8149126fd36417d69a192fcc4ffbb"
+    },
+    {
+      "key": "stack",
+      "section": 23,
+      "label": "Tempo",
+      "rows": 28800,
+      "sha256": "d1dd54d02bf88251a1d14a288041964a39631e35776b3f7a925fbdb56b41e80d"
+    },
+    {
+      "key": "stack",
+      "section": 24,
+      "label": "Scale",
+      "rows": 28800,
+      "sha256": "2b533625112efc0f0bfcb831b0073bfabdfc0a05a44349eb94e6933bd4d9628c"
+    },
+    {
+      "key": "stack",
+      "section": 25,
+      "label": "Bearing",
+      "rows": 28800,
+      "sha256": "9cdcb8eed6ad42b187c9bb91b6688e3314fdb910772d90116ed22e5dbb3b3200"
+    },
+    {
+      "key": "stack",
+      "section": 26,
+      "label": "Snapshot",
+      "rows": 28800,
+      "sha256": "ce7c8afb6f85fa7c15198a02329a613697e7e9b085207f735a73cdd9ad40f2ba"
+    },
+    {
+      "key": "stack",
+      "section": 27,
+      "label": "Morning",
+      "rows": 28800,
+      "sha256": "e45753c265b1d60f863741bf60e85df1ecf712c7205e2e5bb7687dec72281403"
+    },
+    {
+      "key": "stack",
+      "section": 28,
+      "label": "Noon",
+      "rows": 28800,
+      "sha256": "9111e85017cc769f364d8e8a960a6754e3a9eb0617958775b1d0c02c26700a08"
+    },
+    {
+      "key": "stack",
+      "section": 29,
+      "label": "Evening",
+      "rows": 28800,
+      "sha256": "aaca637301636e5647113c5b84fd49254d4529a45a2c774c0f1e1ca7087c8a8d"
+    },
+    {
+      "key": "stack",
+      "section": 30,
+      "label": "Board",
+      "rows": 28800,
+      "sha256": "a5fb35239d2eb3fccc954abb5ddfdee59be10069689a0a5243a91588707b5be4"
+    },
+    {
+      "key": "stack",
+      "section": 31,
+      "label": "Credit",
+      "rows": 28800,
+      "sha256": "1c29f81dbbef6ccf910bf2091b8a6fee8fecc36c5a51018edd9d8fc7073a2b21"
+    },
+    {
+      "key": "stack",
+      "section": 32,
+      "label": "Schedule",
+      "rows": 28800,
+      "sha256": "3a200cf9b72cd5b82dd5bb885e1f6ef9db6a964af4336002d0c7cf47364c9475"
+    },
+    {
+      "key": "stack",
+      "section": 33,
+      "label": "Motion lab",
+      "rows": 28800,
+      "sha256": "5ce1d9e8ed46ac883821985c76e772d53225c039889d9d1d8ad3645c1cc9c8fb"
+    },
+    {
+      "key": "stack",
+      "section": 34,
+      "label": "Next site",
+      "rows": 28800,
+      "sha256": "703130e3e68c66c16df53a1f737f3b34d7e456908e40d4eb3eddd60bcf8c84b3"
+    },
+    {
+      "key": "stack",
+      "section": 35,
+      "label": "Next district",
+      "rows": 28800,
+      "sha256": "6ead6d526809fe1465dbba2540c5e166e7f4d7e3145a3911acfca5ee78cb6431"
+    },
+    {
+      "key": "stack",
+      "section": 36,
+      "label": "Directory",
+      "rows": 28800,
+      "sha256": "8605c2827ce634477ef4dfa3da74fab14f1f49bcece13a7ca4d15b9b605625e9"
+    },
+    {
+      "key": "quay",
+      "section": 1,
+      "label": "Arrival",
+      "rows": 28800,
+      "sha256": "042bf4051e6495bdc32e295aa8b47050911b938e8fcf54de07d685ef113959ac"
+    },
+    {
+      "key": "quay",
+      "section": 2,
+      "label": "District",
+      "rows": 28800,
+      "sha256": "ecdca560997b64f53a0861faf87e0a5a56bf87f25aeacc59341142d78eb7a534"
+    },
+    {
+      "key": "quay",
+      "section": 3,
+      "label": "Footprint",
+      "rows": 28800,
+      "sha256": "337addffef834c4b7abf50ae7afa8881e9c6e25f452e6f30607b666b0a27b135"
+    },
+    {
+      "key": "quay",
+      "section": 4,
+      "label": "Channel",
+      "rows": 28800,
+      "sha256": "bcc2435c0e3318f6cb5160d47d64fca471ea4897197aa65492591301693355bb"
+    },
+    {
+      "key": "quay",
+      "section": 5,
+      "label": "Containers",
+      "rows": 28800,
+      "sha256": "a8d4d1391404bbac2abedb457b790f43c7175c01df26310897a8c0aa16d51aa9"
+    },
+    {
+      "key": "quay",
+      "section": 6,
+      "label": "Gantry",
+      "rows": 28800,
+      "sha256": "8d654ad1c12ab1e5726fa1becbd93c37b781cc3a9dff4d3d82250834173d0b4f"
+    },
+    {
+      "key": "quay",
+      "section": 7,
+      "label": "Accent",
+      "rows": 28800,
+      "sha256": "caf23d58545915002ee2b1915e5324187ae3e2064d5c082d695d94680bc1fa24"
+    },
+    {
+      "key": "quay",
+      "section": 8,
+      "label": "Rise",
+      "rows": 28800,
+      "sha256": "8494c28b46d1a2d6aa11c533b381a36dcca32da30fc684a6729109099bd4009b"
+    },
+    {
+      "key": "quay",
+      "section": 9,
+      "label": "Paper",
+      "rows": 28800,
+      "sha256": "3f08f105b1129d14a51e287045f328de491fa50a4525b0d5cce3c591c35e0456"
+    },
+    {
+      "key": "quay",
+      "section": 10,
+      "label": "Texture",
+      "rows": 28800,
+      "sha256": "d8d84b76d8007e6f0a1b57c7cfdccd0628d51f513f038ea4f4a99341df90fbaa"
+    },
+    {
+      "key": "quay",
+      "section": 11,
+      "label": "Detail",
+      "rows": 28800,
+      "sha256": "8a0dab4b70a0ade6c3c8c8a6f11f118042a5b2e28a34857bbe05abb3d4ce97f4"
+    },
+    {
+      "key": "quay",
+      "section": 12,
+      "label": "Sun",
+      "rows": 28800,
+      "sha256": "46d95b74cb452f6077ee646653c1cf30852425a1d880cb7edc3c5d6f0c40a4fc"
+    },
+    {
+      "key": "quay",
+      "section": 13,
+      "label": "Current",
+      "rows": 28800,
+      "sha256": "54fca09e474033f1038b6738008e0bafc270a9d65cf05fd7ffbe18ecbc8c1ed5"
+    },
+    {
+      "key": "quay",
+      "section": 14,
+      "label": "Start",
+      "rows": 28800,
+      "sha256": "3a204d4762978c0067d00c5298188ac26662596b38021fb3e9e2c169cec55d60"
+    },
+    {
+      "key": "quay",
+      "section": 15,
+      "label": "Lens",
+      "rows": 28800,
+      "sha256": "6cc6f0dd87959f97b7f723e93cea9e9d74a19a5e8e84cbfb6cadb370b5bfaf27"
+    },
+    {
+      "key": "quay",
+      "section": 16,
+      "label": "Cladding",
+      "rows": 28800,
+      "sha256": "3584d273f4b5d782216dd660ec5ab6e8e6837829a4a35ed0f1f90c4807d2257d"
+    },
+    {
+      "key": "quay",
+      "section": 17,
+      "label": "Alignment",
+      "rows": 28800,
+      "sha256": "adf5599795c0adc31b3896cab0e56dd3189aaaa2f4556e591e304329918bfbd1"
+    },
+    {
+      "key": "quay",
+      "section": 18,
+      "label": "Shade",
+      "rows": 28800,
+      "sha256": "e1a36fd9448ff5aa9dead73f8a62846d1327c813ad4079838fd9162ff63d5947"
+    },
+    {
+      "key": "quay",
+      "section": 19,
+      "label": "Camera",
+      "rows": 28800,
+      "sha256": "3babbb774398cf614263f45f9b0ba0efaaef3d376106fd8bae17ad248fe7a986"
+    },
+    {
+      "key": "quay",
+      "section": 20,
+      "label": "Fabric",
+      "rows": 28800,
+      "sha256": "2e3b9fe45b3f315a7fd869b3355f30b086ea571608af3c4bad1822f9ab1ea0ac"
+    },
+    {
+      "key": "quay",
+      "section": 21,
+      "label": "Street",
+      "rows": 28800,
+      "sha256": "85a498102f608dc3655fa8ce37c1e2849e6b14094e186561666f1a64a82470b2"
+    },
+    {
+      "key": "quay",
+      "section": 22,
+      "label": "Weather",
+      "rows": 28800,
+      "sha256": "cf7ed8eab24b372170099d97a64776d2296013ab2323a709f76cbf50cac28527"
+    },
+    {
+      "key": "quay",
+      "section": 23,
+      "label": "Tempo",
+      "rows": 28800,
+      "sha256": "6bc4c7e62a35011429132ba9d83e5075fcfc83b0b17a49d24252b9701973bec7"
+    },
+    {
+      "key": "quay",
+      "section": 24,
+      "label": "Scale",
+      "rows": 28800,
+      "sha256": "b202c807922480e9d09ad142940de2eae943eb638e95ae5ce46941f0f1deda7d"
+    },
+    {
+      "key": "quay",
+      "section": 25,
+      "label": "Bearing",
+      "rows": 28800,
+      "sha256": "a78e5f164ad5025559d86307b1849b4f9231668b45c34a4dba00c6cd3444d49b"
+    },
+    {
+      "key": "quay",
+      "section": 26,
+      "label": "Snapshot",
+      "rows": 28800,
+      "sha256": "0fbdefc4497ab784fa4302dd252cd54afd473b7907fdd2a17163b8e2cf15adde"
+    },
+    {
+      "key": "quay",
+      "section": 27,
+      "label": "Morning",
+      "rows": 28800,
+      "sha256": "4e12406037ea880d503a03bf5fb81738099847b0568347910aaac25b0df44e71"
+    },
+    {
+      "key": "quay",
+      "section": 28,
+      "label": "Noon",
+      "rows": 28800,
+      "sha256": "f8911b547b4f770a8e6995c761b703af04e8b23ae7d31539fefd4750ae7c986b"
+    },
+    {
+      "key": "quay",
+      "section": 29,
+      "label": "Evening",
+      "rows": 28800,
+      "sha256": "9902593a0110952940662c504e63638f845b938f941653ff829ef7d95b9996d0"
+    },
+    {
+      "key": "quay",
+      "section": 30,
+      "label": "Board",
+      "rows": 28800,
+      "sha256": "895405b6c5f0db6dcb87e4935e0f3ba7f7d8f399a8e1c6b2bae73757b59b511b"
+    },
+    {
+      "key": "quay",
+      "section": 31,
+      "label": "Credit",
+      "rows": 28800,
+      "sha256": "3bdf7aa3a9c2ff0d2a95dca5f21fe1b4c4461a18aab2d3e17c977f12b59def06"
+    },
+    {
+      "key": "quay",
+      "section": 32,
+      "label": "Schedule",
+      "rows": 28800,
+      "sha256": "fd455972ded478bc6d1545f5498c7e5f1bb1e53842c82a01de7efa870ba8091b"
+    },
+    {
+      "key": "quay",
+      "section": 33,
+      "label": "Motion lab",
+      "rows": 28800,
+      "sha256": "8eb05f1e96fba90f5c87d71ce13f7d50e056b935f8cd21fcf48fcbda12e3b10f"
+    },
+    {
+      "key": "quay",
+      "section": 34,
+      "label": "Next site",
+      "rows": 28800,
+      "sha256": "61f8a7a90515da278519aba76188522d1f06cf4294256330b2f0ad40e77a667a"
+    },
+    {
+      "key": "quay",
+      "section": 35,
+      "label": "Next district",
+      "rows": 28800,
+      "sha256": "b4655490ff88ec6a227ee2a181695478658b9995dc506fb754367e6c7434e6a7"
+    },
+    {
+      "key": "quay",
+      "section": 36,
+      "label": "Directory",
+      "rows": 28800,
+      "sha256": "3e858209349afda9bd06071fef17e8f478f208f91d1666113831271112f2519a"
+    },
+    {
+      "key": "rotor",
+      "section": 1,
+      "label": "Arrival",
+      "rows": 28800,
+      "sha256": "4d29fbc9e49b1aadba86322beb5cccecacba451a697c6c308db1a910557075d3"
+    },
+    {
+      "key": "rotor",
+      "section": 2,
+      "label": "District",
+      "rows": 28800,
+      "sha256": "9ea66f97433a1aeac049d1c4ca6040a774fa5dee6e50bb5616179b021a48fd54"
+    },
+    {
+      "key": "rotor",
+      "section": 3,
+      "label": "Footprint",
+      "rows": 28800,
+      "sha256": "ea0fd5b6d91cc07b0bb82c15cc886ce79e0eeedc83b02b93b0007180733bc84f"
+    },
+    {
+      "key": "rotor",
+      "section": 4,
+      "label": "Meadow",
+      "rows": 28800,
+      "sha256": "ec2291aefc33a31d41462d0ccd0b81abd082f224e83dcae0f576e7deeada9e5c"
+    },
+    {
+      "key": "rotor",
+      "section": 5,
+      "label": "Masts",
+      "rows": 28800,
+      "sha256": "d4c0e1c5396840e4ae74e90ee67f2bde085567f467f4977b09ea140baf773de5"
+    },
+    {
+      "key": "rotor",
+      "section": 6,
+      "label": "Blades",
+      "rows": 28800,
+      "sha256": "7ba9ab1fe2aa28f7ec61d25e934aa8946e226613e194da8db5d3562aa5b5f05d"
+    },
+    {
+      "key": "rotor",
+      "section": 7,
+      "label": "Accent",
+      "rows": 28800,
+      "sha256": "cc5871d291ba400791b3b26aed0db0c06b890572130bb1a5faf5e6b263c91922"
+    },
+    {
+      "key": "rotor",
+      "section": 8,
+      "label": "Rise",
+      "rows": 28800,
+      "sha256": "44ae8009d9f641448e25d30b4ccd4df8f9c036f607d82515ddb26f6c9e88510e"
+    },
+    {
+      "key": "rotor",
+      "section": 9,
+      "label": "Paper",
+      "rows": 28800,
+      "sha256": "e1b223dd940c8a443564ce249a01caf50a24656062589a30a635d7ecb6023d4e"
+    },
+    {
+      "key": "rotor",
+      "section": 10,
+      "label": "Texture",
+      "rows": 28800,
+      "sha256": "029624d7987d55974bca51ce9b41c91889b5fc155f85df35ca595efccbca37e8"
+    },
+    {
+      "key": "rotor",
+      "section": 11,
+      "label": "Detail",
+      "rows": 28800,
+      "sha256": "299b3d25bff53e72578e2c671b2d48783deec26479d9941b04bd044fc3218fa6"
+    },
+    {
+      "key": "rotor",
+      "section": 12,
+      "label": "Sun",
+      "rows": 28800,
+      "sha256": "02544ce43e29d00953e642be5c53bea85aea5f5bca712af1af5d2e176cf84e25"
+    },
+    {
+      "key": "rotor",
+      "section": 13,
+      "label": "Current",
+      "rows": 28800,
+      "sha256": "197261143a10220467f8dc28bbb26cb33d3d6b5089e9733038b868f2222b9ae9"
+    },
+    {
+      "key": "rotor",
+      "section": 14,
+      "label": "Start",
+      "rows": 28800,
+      "sha256": "a5eed38787ebfbe375809c4996c07dd23e2ade150bc3c75d2a548b2a09deab15"
+    },
+    {
+      "key": "rotor",
+      "section": 15,
+      "label": "Lens",
+      "rows": 28800,
+      "sha256": "d83f5f487fd40f098cba675738f1704d8e2542e1d60d651a9dcb40280b312f02"
+    },
+    {
+      "key": "rotor",
+      "section": 16,
+      "label": "Cladding",
+      "rows": 28800,
+      "sha256": "d9928d42d5fb52b10f01431136c06df137476833f779c657638fce8e4550a745"
+    },
+    {
+      "key": "rotor",
+      "section": 17,
+      "label": "Alignment",
+      "rows": 28800,
+      "sha256": "884c7e97b9c18709dcb4739e9b25ef0b2ad1b7041abfd571642525b8266f13bf"
+    },
+    {
+      "key": "rotor",
+      "section": 18,
+      "label": "Shade",
+      "rows": 28800,
+      "sha256": "49e25e5c9948405506657daab551c11b44cb397a5b98d12339f25be3baf1b724"
+    },
+    {
+      "key": "rotor",
+      "section": 19,
+      "label": "Camera",
+      "rows": 28800,
+      "sha256": "51e0114983c1e122dd5de0e6cf64cd1651faa838a658c2fecf45ca792df2fcef"
+    },
+    {
+      "key": "rotor",
+      "section": 20,
+      "label": "Fabric",
+      "rows": 28800,
+      "sha256": "29579ad7f4ee106c4667f9575dc5f1087b0e7e05657f174846cb0f5836c993b4"
+    },
+    {
+      "key": "rotor",
+      "section": 21,
+      "label": "Street",
+      "rows": 28800,
+      "sha256": "47046d32da836cfd97deba84a95d1233555bb982ac0fd8c1da4e9d305c301d72"
+    },
+    {
+      "key": "rotor",
+      "section": 22,
+      "label": "Weather",
+      "rows": 28800,
+      "sha256": "f19ae7aaa4ac803e676c16ad2f48ef4a486266af79227428ab51aed7e2e0f810"
+    },
+    {
+      "key": "rotor",
+      "section": 23,
+      "label": "Tempo",
+      "rows": 28800,
+      "sha256": "06ba0c508c33a7a6dae6de8a9cbeccd970b08760479d26467c9b55cc4fdf2c6f"
+    },
+    {
+      "key": "rotor",
+      "section": 24,
+      "label": "Scale",
+      "rows": 28800,
+      "sha256": "ab7ce04a8a2f899b531650268453f3d3901572c5a55e68071311b44204bf06ac"
+    },
+    {
+      "key": "rotor",
+      "section": 25,
+      "label": "Bearing",
+      "rows": 28800,
+      "sha256": "a032ec399d7a61916f84b52faaa902526ed8f5759b510dc898c9cae3e072998b"
+    },
+    {
+      "key": "rotor",
+      "section": 26,
+      "label": "Snapshot",
+      "rows": 28800,
+      "sha256": "6c33981386bc81d36a281a2e5962f7bc57ab43268058a3a5fb0f11e2a5578284"
+    },
+    {
+      "key": "rotor",
+      "section": 27,
+      "label": "Morning",
+      "rows": 28800,
+      "sha256": "fb7a589092f517e3136f4db665c48fd0b31c6bf43f82754b4432b4eabd15b652"
+    },
+    {
+      "key": "rotor",
+      "section": 28,
+      "label": "Noon",
+      "rows": 28800,
+      "sha256": "f53abc5c2473a9b7ec34d8c174cebf36cc715d91ff18237184ce3f3d8629951c"
+    },
+    {
+      "key": "rotor",
+      "section": 29,
+      "label": "Evening",
+      "rows": 28800,
+      "sha256": "e1c4687a7881614ff071a40f99dd5990f5f47de6ab005c3e73110629990aac42"
+    },
+    {
+      "key": "rotor",
+      "section": 30,
+      "label": "Board",
+      "rows": 28800,
+      "sha256": "f9bb05c558f82eb5dbb0c324119f7fb7d4d69f8c7f90219c339fee0ceac80b78"
+    },
+    {
+      "key": "rotor",
+      "section": 31,
+      "label": "Credit",
+      "rows": 28800,
+      "sha256": "cf719c23d55b13a9dfa494863049f0e453f5d192eb0a36c085586f3f20328413"
+    },
+    {
+      "key": "rotor",
+      "section": 32,
+      "label": "Schedule",
+      "rows": 28800,
+      "sha256": "d223c3eb5a27404cbaf55e57450da2db26070f4d4c9d3f784a69f3c807b03ee5"
+    },
+    {
+      "key": "rotor",
+      "section": 33,
+      "label": "Motion lab",
+      "rows": 28800,
+      "sha256": "4200a2592bcb4c5c3f0e1db27a36531d9b6005d531c8d88e7c10ce065db27f68"
+    },
+    {
+      "key": "rotor",
+      "section": 34,
+      "label": "Next site",
+      "rows": 28800,
+      "sha256": "9d1fc46eff9e43c0b0e49de4c915c3be25bc518e0b77ada9b77f0070dd60fb6d"
+    },
+    {
+      "key": "rotor",
+      "section": 35,
+      "label": "Next district",
+      "rows": 28800,
+      "sha256": "4998908cb569e40487db3b3fe6fb787b70726fc8d241f82614fc3e0621a19c83"
+    },
+    {
+      "key": "rotor",
+      "section": 36,
+      "label": "Directory",
+      "rows": 28800,
+      "sha256": "1156770df74d7498ae75a379f09cfc64fdb4c75b95af73bc4f8680387328333c"
+    }
+  ]
+}

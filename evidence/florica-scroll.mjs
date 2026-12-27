@@ -10,7 +10,8 @@ const hooks = registerHooks({
 });
 const { source, banks } = await import("../src/lib/sections.ts");
 hooks.deregister();
-const night = process.argv.includes("--nocturne");
+const town = process.argv.includes("--cutaway");
+const night = town || process.argv.includes("--nocturne");
 const playbill = night || process.argv.includes("--playbill");
 const after = playbill || process.argv.includes("--afterlight");
 const motif = process.argv.includes("--motif");
@@ -100,18 +101,22 @@ async function check(bank) {
 try {
   if (after) {
     const report = await Promise.all(
-      (night
-        ? ["medusa", "echo", "helix", "veil", "corolla", "orrery"]
-        : playbill
-          ? ["loop", "quire", "rally", "forma", "spoke", "pivot"]
-          : ["meridian", "shoal", "alpine", "timber", "metro", "zenith"]
+      (town
+        ? ["cove", "pines", "depot", "stack", "quay", "rotor"]
+        : night
+          ? ["medusa", "echo", "helix", "veil", "corolla", "orrery"]
+          : playbill
+            ? ["loop", "quire", "rally", "forma", "spoke", "pivot"]
+            : ["meridian", "shoal", "alpine", "timber", "metro", "zenith"]
       ).map(check),
     );
     if (!dev)
       fs.writeFileSync(
         playbill
           ? night
-            ? "evidence/nocturne-scroll.json"
+            ? town
+              ? "evidence/cutaway-scroll.json"
+              : "evidence/nocturne-scroll.json"
             : "evidence/playbill-scroll.json"
           : "evidence/afterlight-scroll.json",
         JSON.stringify(report, null, 2) + "\n",

@@ -1,0 +1,667 @@
+{
+  "method": "Hold the opening settings of the first study in each room fixed. Change one motion control at a time through its full range in Chrome at 400 × 250, time 1.41. Count distinct SHA-256 hashes within each axis.",
+  "browser": "159.0.8154.113",
+  "frames": 2802,
+  "result": [
+    {
+      "room": "cove",
+      "checks": [
+        {
+          "axis": 1,
+          "settings": 24,
+          "images": 24
+        },
+        {
+          "axis": 2,
+          "settings": 20,
+          "images": 20
+        },
+        {
+          "axis": 3,
+          "settings": 20,
+          "images": 20
+        },
+        {
+          "axis": 4,
+          "settings": 20,
+          "images": 20
+        },
+        {
+          "axis": 5,
+          "settings": 20,
+          "images": 20
+        },
+        {
+          "axis": 6,
+          "settings": 32,
+          "images": 32
+        },
+        {
+          "axis": 7,
+          "settings": 54,
+          "images": 54
+        },
+        {
+          "axis": 8,
+          "settings": 108,
+          "images": 108
+        },
+        {
+          "axis": 9,
+          "settings": 18,
+          "images": 18
+        },
+        {
+          "axis": 10,
+          "settings": 12,
+          "images": 12
+        },
+        {
+          "axis": 11,
+          "settings": 10,
+          "images": 10
+        },
+        {
+          "axis": 12,
+          "settings": 12,
+          "images": 12
+        },
+        {
+          "axis": 13,
+          "settings": 10,
+          "images": 10
+        },
+        {
+          "axis": 14,
+          "settings": 12,
+          "images": 12
+        },
+        {
+          "axis": 15,
+          "settings": 10,
+          "images": 10
+        },
+        {
+          "axis": 16,
+          "settings": 12,
+          "images": 12
+        },
+        {
+          "axis": 17,
+          "settings": 10,
+          "images": 10
+        },
+        {
+          "axis": 18,
+          "settings": 20,
+          "images": 20
+        },
+        {
+          "axis": 19,
+          "settings": 16,
+          "images": 16
+        },
+        {
+          "axis": 20,
+          "settings": 15,
+          "images": 15
+        },
+        {
+          "axis": 21,
+          "settings": 12,
+          "images": 12
+        }
+      ]
+    },
+    {
+      "room": "pines",
+      "checks": [
+        {
+          "axis": 1,
+          "settings": 24,
+          "images": 24
+        },
+        {
+          "axis": 2,
+          "settings": 20,
+          "images": 20
+        },
+        {
+          "axis": 3,
+          "settings": 20,
+          "images": 20
+        },
+        {
+          "axis": 4,
+          "settings": 20,
+          "images": 20
+        },
+        {
+          "axis": 5,
+          "settings": 20,
+          "images": 20
+        },
+        {
+          "axis": 6,
+          "settings": 32,
+          "images": 32
+        },
+        {
+          "axis": 7,
+          "settings": 54,
+          "images": 54
+        },
+        {
+          "axis": 8,
+          "settings": 108,
+          "images": 108
+        },
+        {
+          "axis": 9,
+          "settings": 18,
+          "images": 18
+        },
+        {
+          "axis": 10,
+          "settings": 12,
+          "images": 12
+        },
+        {
+          "axis": 11,
+          "settings": 10,
+          "images": 10
+        },
+        {
+          "axis": 12,
+          "settings": 12,
+          "images": 12
+        },
+        {
+          "axis": 13,
+          "settings": 10,
+          "images": 10
+        },
+        {
+          "axis": 14,
+          "settings": 12,
+          "images": 12
+        },
+        {
+          "axis": 15,
+          "settings": 10,
+          "images": 10
+        },
+        {
+          "axis": 16,
+          "settings": 12,
+          "images": 12
+        },
+        {
+          "axis": 17,
+          "settings": 10,
+          "images": 10
+        },
+        {
+          "axis": 18,
+          "settings": 20,
+          "images": 20
+        },
+        {
+          "axis": 19,
+          "settings": 16,
+          "images": 16
+        },
+        {
+          "axis": 20,
+          "settings": 15,
+          "images": 15
+        },
+        {
+          "axis": 21,
+          "settings": 12,
+          "images": 12
+        }
+      ]
+    },
+    {
+      "room": "depot",
+      "checks": [
+        {
+          "axis": 1,
+          "settings": 24,
+          "images": 24
+        },
+        {
+          "axis": 2,
+          "settings": 20,
+          "images": 20
+        },
+        {
+          "axis": 3,
+          "settings": 20,
+          "images": 20
+        },
+        {
+          "axis": 4,
+          "settings": 20,
+          "images": 20
+        },
+        {
+          "axis": 5,
+          "settings": 20,
+          "images": 20
+        },
+        {
+          "axis": 6,
+          "settings": 32,
+          "images": 32
+        },
+        {
+          "axis": 7,
+          "settings": 54,
+          "images": 54
+        },
+        {
+          "axis": 8,
+          "settings": 108,
+          "images": 108
+        },
+        {
+          "axis": 9,
+          "settings": 18,
+          "images": 18
+        },
+        {
+          "axis": 10,
+          "settings": 12,
+          "images": 12
+        },
+        {
+          "axis": 11,
+          "settings": 10,
+          "images": 10
+        },
+        {
+          "axis": 12,
+          "settings": 12,
+          "images": 12
+        },
+        {
+          "axis": 13,
+          "settings": 10,
+          "images": 10
+        },
+        {
+          "axis": 14,
+          "settings": 12,
+          "images": 12
+        },
+        {
+          "axis": 15,
+          "settings": 10,
+          "images": 10
+        },
+        {
+          "axis": 16,
+          "settings": 12,
+          "images": 12
+        },
+        {
+          "axis": 17,
+          "settings": 10,
+          "images": 10
+        },
+        {
+          "axis": 18,
+          "settings": 20,
+          "images": 20
+        },
+        {
+          "axis": 19,
+          "settings": 16,
+          "images": 16
+        },
+        {
+          "axis": 20,
+          "settings": 15,
+          "images": 15
+        },
+        {
+          "axis": 21,
+          "settings": 12,
+          "images": 12
+        }
+      ]
+    },
+    {
+      "room": "stack",
+      "checks": [
+        {
+          "axis": 1,
+          "settings": 24,
+          "images": 24
+        },
+        {
+          "axis": 2,
+          "settings": 20,
+          "images": 20
+        },
+        {
+          "axis": 3,
+          "settings": 20,
+          "images": 20
+        },
+        {
+          "axis": 4,
+          "settings": 20,
+          "images": 20
+        },
+        {
+          "axis": 5,
+          "settings": 20,
+          "images": 20
+        },
+        {
+          "axis": 6,
+          "settings": 32,
+          "images": 32
+        },
+        {
+          "axis": 7,
+          "settings": 54,
+          "images": 54
+        },
+        {
+          "axis": 8,
+          "settings": 108,
+          "images": 108
+        },
+        {
+          "axis": 9,
+          "settings": 18,
+          "images": 18
+        },
+        {
+          "axis": 10,
+          "settings": 12,
+          "images": 12
+        },
+        {
+          "axis": 11,
+          "settings": 10,
+          "images": 10
+        },
+        {
+          "axis": 12,
+          "settings": 12,
+          "images": 12
+        },
+        {
+          "axis": 13,
+          "settings": 10,
+          "images": 10
+        },
+        {
+          "axis": 14,
+          "settings": 12,
+          "images": 12
+        },
+        {
+          "axis": 15,
+          "settings": 10,
+          "images": 10
+        },
+        {
+          "axis": 16,
+          "settings": 12,
+          "images": 12
+        },
+        {
+          "axis": 17,
+          "settings": 10,
+          "images": 10
+        },
+        {
+          "axis": 18,
+          "settings": 20,
+          "images": 20
+        },
+        {
+          "axis": 19,
+          "settings": 16,
+          "images": 16
+        },
+        {
+          "axis": 20,
+          "settings": 15,
+          "images": 15
+        },
+        {
+          "axis": 21,
+          "settings": 12,
+          "images": 12
+        }
+      ]
+    },
+    {
+      "room": "quay",
+      "checks": [
+        {
+          "axis": 1,
+          "settings": 24,
+          "images": 24
+        },
+        {
+          "axis": 2,
+          "settings": 20,
+          "images": 20
+        },
+        {
+          "axis": 3,
+          "settings": 20,
+          "images": 20
+        },
+        {
+          "axis": 4,
+          "settings": 20,
+          "images": 20
+        },
+        {
+          "axis": 5,
+          "settings": 20,
+          "images": 20
+        },
+        {
+          "axis": 6,
+          "settings": 32,
+          "images": 32
+        },
+        {
+          "axis": 7,
+          "settings": 54,
+          "images": 54
+        },
+        {
+          "axis": 8,
+          "settings": 108,
+          "images": 108
+        },
+        {
+          "axis": 9,
+          "settings": 18,
+          "images": 18
+        },
+        {
+          "axis": 10,
+          "settings": 12,
+          "images": 12
+        },
+        {
+          "axis": 11,
+          "settings": 10,
+          "images": 10
+        },
+        {
+          "axis": 12,
+          "settings": 12,
+          "images": 12
+        },
+        {
+          "axis": 13,
+          "settings": 10,
+          "images": 10
+        },
+        {
+          "axis": 14,
+          "settings": 12,
+          "images": 12
+        },
+        {
+          "axis": 15,
+          "settings": 10,
+          "images": 10
+        },
+        {
+          "axis": 16,
+          "settings": 12,
+          "images": 12
+        },
+        {
+          "axis": 17,
+          "settings": 10,
+          "images": 10
+        },
+        {
+          "axis": 18,
+          "settings": 20,
+          "images": 20
+        },
+        {
+          "axis": 19,
+          "settings": 16,
+          "images": 16
+        },
+        {
+          "axis": 20,
+          "settings": 15,
+          "images": 15
+        },
+        {
+          "axis": 21,
+          "settings": 12,
+          "images": 12
+        }
+      ]
+    },
+    {
+      "room": "rotor",
+      "checks": [
+        {
+          "axis": 1,
+          "settings": 24,
+          "images": 24
+        },
+        {
+          "axis": 2,
+          "settings": 20,
+          "images": 20
+        },
+        {
+          "axis": 3,
+          "settings": 20,
+          "images": 20
+        },
+        {
+          "axis": 4,
+          "settings": 20,
+          "images": 20
+        },
+        {
+          "axis": 5,
+          "settings": 20,
+          "images": 20
+        },
+        {
+          "axis": 6,
+          "settings": 32,
+          "images": 32
+        },
+        {
+          "axis": 7,
+          "settings": 54,
+          "images": 54
+        },
+        {
+          "axis": 8,
+          "settings": 108,
+          "images": 108
+        },
+        {
+          "axis": 9,
+          "settings": 18,
+          "images": 18
+        },
+        {
+          "axis": 10,
+          "settings": 12,
+          "images": 12
+        },
+        {
+          "axis": 11,
+          "settings": 10,
+          "images": 10
+        },
+        {
+          "axis": 12,
+          "settings": 12,
+          "images": 12
+        },
+        {
+          "axis": 13,
+          "settings": 10,
+          "images": 10
+        },
+        {
+          "axis": 14,
+          "settings": 12,
+          "images": 12
+        },
+        {
+          "axis": 15,
+          "settings": 10,
+          "images": 10
+        },
+        {
+          "axis": 16,
+          "settings": 12,
+          "images": 12
+        },
+        {
+          "axis": 17,
+          "settings": 10,
+          "images": 10
+        },
+        {
+          "axis": 18,
+          "settings": 20,
+          "images": 20
+        },
+        {
+          "axis": 19,
+          "settings": 16,
+          "images": 16
+        },
+        {
+          "axis": 20,
+          "settings": 15,
+          "images": 15
+        },
+        {
+          "axis": 21,
+          "settings": 12,
+          "images": 12
+        }
+      ]
+    }
+  ]
+}

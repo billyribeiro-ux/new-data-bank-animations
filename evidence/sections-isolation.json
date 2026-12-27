@@ -1,7 +1,19 @@
 {
-  "method": "Export JSONL, CSV and iframe code for each section in sixty-eight editions. Load each individual URL in Chrome with reduced motion, then PageDown and wheel. Check the chosen section stays active, visible, with no horizontal overflow or page movement.",
+  "method": "Export JSONL, CSV and iframe code for each section in eighty editions. Load each individual URL in Chrome with reduced motion, then PageDown and wheel. Check the chosen section stays active, visible, with no horizontal overflow or page movement.",
   "browser": "159.0.8154.113",
   "cases": [
+    ["cove", 1],
+    ["cove", "1604898080686080000000000"],
+    ["pines", 1],
+    ["pines", "1604898080686080000000000"],
+    ["depot", 1],
+    ["depot", "1604898080686080000000000"],
+    ["stack", 1],
+    ["stack", "1604898080686080000000000"],
+    ["quay", 1],
+    ["quay", "1604898080686080000000000"],
+    ["rotor", 1],
+    ["rotor", "1604898080686080000000000"],
     ["medusa", 1],
     ["medusa", "13374150672384000000000"],
     ["echo", 1],
@@ -76,6 +88,12 @@
       "width": 390,
       "height": 844,
       "counts": {
+        "cove": 72,
+        "pines": 72,
+        "depot": 72,
+        "stack": 72,
+        "quay": 72,
+        "rotor": 72,
         "medusa": 68,
         "echo": 68,
         "helix": 68,
@@ -111,12 +129,18 @@
         "atlas": 12,
         "original": 47
       },
-      "checked": 1808
+      "checked": 2240
     },
     {
       "width": 768,
       "height": 1024,
       "counts": {
+        "cove": 72,
+        "pines": 72,
+        "depot": 72,
+        "stack": 72,
+        "quay": 72,
+        "rotor": 72,
         "medusa": 68,
         "echo": 68,
         "helix": 68,
@@ -152,12 +176,18 @@
         "atlas": 12,
         "original": 47
       },
-      "checked": 1808
+      "checked": 2240
     },
     {
       "width": 1440,
       "height": 900,
       "counts": {
+        "cove": 72,
+        "pines": 72,
+        "depot": 72,
+        "stack": 72,
+        "quay": 72,
+        "rotor": 72,
         "medusa": 68,
         "echo": 68,
         "helix": 68,
@@ -193,7 +223,7 @@
         "atlas": 12,
         "original": 47
       },
-      "checked": 1808
+      "checked": 2240
     }
   ],
   "errors": []

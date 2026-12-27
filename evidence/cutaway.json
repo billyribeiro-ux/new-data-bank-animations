@@ -1,0 +1,521 @@
+{
+  "browser": "159.0.8154.113",
+  "method": "Live Chrome at three simulated sizes. 120 editions per size spanning six districts and all individual query values. Check text bounds and choices, download JSON, text notes and two PNGs (2400 × 1600) for 24 editions per size. Restore highest lab IDs. Reduced motion for the workflow. Separate real-time wheel and simulated touch tests.",
+  "views": [
+    {
+      "width": 768,
+      "height": 1024,
+      "checks": 4320,
+      "downloads": 96,
+      "examples": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "checks": 4320,
+      "downloads": 96,
+      "examples": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "checks": 4320,
+      "downloads": 96,
+      "examples": []
+    }
+  ],
+  "proofs": [
+    {
+      "href": "/cutaway/cove/port-ash/?tint=0&rise=0&paper=0&grain=0&detail=0&sun=0&flow=0&start=0&lens=0&wall=0&align=0&shade=0&camera=0&fabric=0&street=0&weather=0&score=0",
+      "title": "Cove · Port Ash · 1 — Cutaway"
+    },
+    {
+      "href": "/cutaway/pines/red-stone/?tint=1&rise=1&paper=1&grain=1&detail=1&sun=1&flow=1&start=1&lens=1&wall=1&align=1&shade=1&camera=1&fabric=1&street=1&weather=1&score=1",
+      "title": "Pines · Red Stone · 351950464281367663862 — Cutaway"
+    },
+    {
+      "href": "/cutaway/depot/fort-cross/?tint=2&rise=2&paper=2&grain=2&detail=2&sun=2&flow=2&start=2&lens=2&wall=2&align=2&shade=2&camera=2&fabric=2&street=2&weather=2&score=2",
+      "title": "Depot · Fort Cross · 703900928562735327723 — Cutaway"
+    },
+    {
+      "href": "/cutaway/stack/far-hill/?tint=3&rise=3&paper=3&grain=3&detail=3&sun=3&flow=3&start=3&lens=3&wall=3&align=3&shade=3&camera=3&fabric=3&street=3&weather=3&score=3",
+      "title": "Stack · Far Hill · 1055851392844102991584 — Cutaway"
+    },
+    {
+      "href": "/cutaway/quay/long-bell/?tint=4&rise=4&paper=4&grain=4&detail=4&sun=4&flow=4&start=4&lens=4&wall=4&align=4&shade=4&camera=4&fabric=4&street=4&weather=4&score=4",
+      "title": "Quay · Long Bell · 1407801857125470655445 — Cutaway"
+    },
+    {
+      "href": "/cutaway/rotor/cape-end/?tint=5&rise=5&paper=5&grain=5&detail=5&sun=5&flow=5&start=5&lens=5&wall=5&align=5&shade=5&camera=5&fabric=5&street=5&weather=5&score=5",
+      "title": "Rotor · Cape End · 1759752321406838319306 — Cutaway"
+    },
+    {
+      "href": "/cutaway/cove/green-moss/?tint=6&rise=6&paper=6&grain=6&detail=6&sun=6&flow=6&start=6&lens=6&wall=6&align=6&shade=6&camera=6&fabric=6&street=6&weather=6&score=6",
+      "title": "Cove · Green Moss · 744377065103000205983167 — Cutaway"
+    },
+    {
+      "href": "/cutaway/pines/lake-vale/?tint=7&rise=7&paper=7&grain=7&detail=7&sun=7&flow=7&start=7&lens=7&wall=7&align=7&shade=7&camera=7&fabric=7&street=7&weather=7&score=7",
+      "title": "Pines · Lake Vale · 744729015567281573647028 — Cutaway"
+    },
+    {
+      "href": "/cutaway/depot/little-field/?tint=8&rise=8&paper=8&grain=8&detail=8&sun=8&flow=8&start=8&lens=8&wall=8&align=8&shade=8&camera=8&fabric=8&street=8&weather=8&score=8",
+      "title": "Depot · Little Field · 745080966031562941310889 — Cutaway"
+    },
+    {
+      "href": "/cutaway/stack/west-ash/?tint=9&rise=9&paper=9&grain=9&detail=9&sun=9&flow=9&start=9&lens=9&wall=9&align=9&shade=9&camera=9&fabric=9&street=9&weather=9&score=9",
+      "title": "Stack · West Ash · 745432916495844308974750 — Cutaway"
+    },
+    {
+      "href": "/cutaway/quay/east-stone/?tint=10&rise=10&paper=10&grain=10&detail=10&sun=10&flow=10&start=10&lens=10&wall=0&align=10&shade=0&camera=10&fabric=0&street=10&weather=0&score=10",
+      "title": "Quay · East Stone · 745784866960124631126011 — Cutaway"
+    },
+    {
+      "href": "/cutaway/rotor/point-cross/?tint=11&rise=11&paper=11&grain=11&detail=11&sun=11&flow=11&start=11&lens=11&wall=1&align=11&shade=1&camera=11&fabric=1&street=11&weather=1&score=11",
+      "title": "Rotor · Point Cross · 746136817424405998789872 — Cutaway"
+    },
+    {
+      "href": "/cutaway/cove/tall-bell/?tint=12&rise=12&paper=12&grain=12&detail=12&sun=12&flow=12&start=12&lens=0&wall=2&align=0&shade=2&camera=0&fabric=2&street=0&weather=2&score=12",
+      "title": "Cove · Tall Bell · 1488754130205986820302533 — Cutaway"
+    },
+    {
+      "href": "/cutaway/pines/north-end/?tint=13&rise=13&paper=13&grain=13&detail=13&sun=13&flow=13&start=13&lens=1&wall=3&align=1&shade=3&camera=1&fabric=3&street=1&weather=3&score=13",
+      "title": "Pines · North End · 1489106080670268187966394 — Cutaway"
+    },
+    {
+      "href": "/cutaway/depot/upper-glen/?tint=14&rise=14&paper=14&grain=14&detail=14&sun=14&flow=14&start=14&lens=2&wall=4&align=2&shade=4&camera=2&fabric=4&street=2&weather=4&score=14",
+      "title": "Depot · Upper Glen · 1489458031134549555630255 — Cutaway"
+    },
+    {
+      "href": "/cutaway/stack/saint-moss/?tint=15&rise=15&paper=15&grain=15&detail=15&sun=15&flow=15&start=15&lens=3&wall=5&align=3&shade=5&camera=3&fabric=5&street=3&weather=5&score=15",
+      "title": "Stack · Saint Moss · 1489809981598830923294116 — Cutaway"
+    },
+    {
+      "href": "/cutaway/quay/old-vale/?tint=16&rise=16&paper=16&grain=16&detail=16&sun=16&flow=16&start=16&lens=4&wall=6&align=4&shade=6&camera=4&fabric=6&street=4&weather=6&score=16",
+      "title": "Quay · Old Vale · 1490161932063112290957977 — Cutaway"
+    },
+    {
+      "href": "/cutaway/rotor/grand-field/?tint=17&rise=17&paper=17&grain=17&detail=17&sun=17&flow=17&start=17&lens=5&wall=7&align=5&shade=7&camera=5&fabric=7&street=5&weather=7&score=17",
+      "title": "Rotor · Grand Field · 1490513882527393658621838 — Cutaway"
+    },
+    {
+      "href": "/cutaway/cove/lower-ash/?tint=18&rise=18&paper=18&grain=18&detail=18&sun=18&flow=18&start=0&lens=6&wall=8&align=6&shade=8&camera=6&fabric=8&street=6&weather=8&score=18",
+      "title": "Cove · Lower Ash · 608171888614107077485699 — Cutaway"
+    },
+    {
+      "href": "/cutaway/pines/great-stone/?tint=19&rise=19&paper=19&grain=19&detail=19&sun=19&flow=19&start=1&lens=7&wall=9&align=7&shade=9&camera=7&fabric=9&street=7&weather=9&score=19",
+      "title": "Pines · Great Stone · 608523839078388445149560 — Cutaway"
+    },
+    {
+      "href": "/cutaway/depot/white-cross/?tint=0&rise=0&paper=0&grain=0&detail=20&sun=20&flow=20&start=2&lens=8&wall=0&align=8&shade=0&camera=8&fabric=0&street=8&weather=0&score=20",
+      "title": "Depot · White Cross · 601836806866909663300821 — Cutaway"
+    },
+    {
+      "href": "/cutaway/stack/port-hill/?tint=1&rise=1&paper=1&grain=1&detail=21&sun=21&flow=21&start=3&lens=9&wall=1&align=9&shade=1&camera=9&fabric=1&street=9&weather=1&score=21",
+      "title": "Stack · Port Hill · 602188757331191030964682 — Cutaway"
+    },
+    {
+      "href": "/cutaway/quay/red-bell/?tint=2&rise=2&paper=2&grain=2&detail=22&sun=22&flow=22&start=4&lens=10&wall=2&align=10&shade=2&camera=10&fabric=2&street=10&weather=2&score=22",
+      "title": "Quay · Red Bell · 602540707795472398628543 — Cutaway"
+    },
+    {
+      "href": "/cutaway/rotor/fort-end/?tint=3&rise=3&paper=3&grain=3&detail=23&sun=23&flow=23&start=5&lens=11&wall=3&align=11&shade=3&camera=11&fabric=3&street=11&weather=3&score=23",
+      "title": "Rotor · Fort End · 602892658259753766292404 — Cutaway"
+    },
+    {
+      "href": "/cutaway/cove/long-moss/?tint=4&rise=4&paper=4&grain=4&detail=24&sun=24&flow=24&start=6&lens=0&wall=4&align=0&shade=4&camera=0&fabric=4&street=0&weather=4&score=24",
+      "title": "Cove · Long Moss · 1345509971041334587805065 — Cutaway"
+    },
+    {
+      "href": "/cutaway/pines/cape-vale/?tint=5&rise=5&paper=5&grain=5&detail=25&sun=25&flow=25&start=7&lens=1&wall=5&align=1&shade=5&camera=1&fabric=5&street=1&weather=5&score=25",
+      "title": "Pines · Cape Vale · 1345861921505615955468926 — Cutaway"
+    },
+    {
+      "href": "/cutaway/depot/new-field/?tint=6&rise=6&paper=6&grain=6&detail=26&sun=26&flow=26&start=8&lens=2&wall=6&align=2&shade=6&camera=2&fabric=6&street=2&weather=6&score=26",
+      "title": "Depot · New Field · 1346213871969897323132787 — Cutaway"
+    },
+    {
+      "href": "/cutaway/stack/green-ash/?tint=7&rise=7&paper=7&grain=7&detail=27&sun=27&flow=27&start=9&lens=3&wall=7&align=3&shade=7&camera=3&fabric=7&street=3&weather=7&score=27",
+      "title": "Stack · Green Ash · 1346565822434178690796648 — Cutaway"
+    },
+    {
+      "href": "/cutaway/quay/lake-stone/?tint=8&rise=8&paper=8&grain=8&detail=28&sun=28&flow=28&start=10&lens=4&wall=8&align=4&shade=8&camera=4&fabric=8&street=4&weather=8&score=28",
+      "title": "Quay · Lake Stone · 1346917772898460058460509 — Cutaway"
+    },
+    {
+      "href": "/cutaway/rotor/little-cross/?tint=9&rise=9&paper=9&grain=9&detail=29&sun=29&flow=29&start=11&lens=5&wall=9&align=5&shade=9&camera=5&fabric=9&street=5&weather=9&score=29",
+      "title": "Rotor · Little Cross · 1347269723362741426124370 — Cutaway"
+    },
+    {
+      "href": "/cutaway/cove/east-hill/?tint=10&rise=10&paper=10&grain=10&detail=30&sun=30&flow=30&start=12&lens=6&wall=0&align=6&shade=0&camera=6&fabric=0&street=6&weather=0&score=30",
+      "title": "Cove · East Hill · 531798482811597748275631 — Cutaway"
+    },
+    {
+      "href": "/cutaway/pines/point-bell/?tint=11&rise=11&paper=11&grain=11&detail=31&sun=31&flow=31&start=13&lens=7&wall=1&align=7&shade=1&camera=7&fabric=1&street=7&weather=1&score=31",
+      "title": "Pines · Point Bell · 532150433275879115939492 — Cutaway"
+    },
+    {
+      "href": "/cutaway/depot/mount-end/?tint=12&rise=12&paper=12&grain=12&detail=0&sun=32&flow=32&start=14&lens=8&wall=2&align=8&shade=2&camera=8&fabric=2&street=8&weather=2&score=32",
+      "title": "Depot · Mount End · 532502341945939632403353 — Cutaway"
+    },
+    {
+      "href": "/cutaway/stack/tall-glen/?tint=13&rise=13&paper=13&grain=13&detail=1&sun=33&flow=33&start=15&lens=9&wall=3&align=9&shade=3&camera=9&fabric=3&street=9&weather=3&score=33",
+      "title": "Stack · Tall Glen · 532854292410221000067214 — Cutaway"
+    },
+    {
+      "href": "/cutaway/quay/north-moss/?tint=14&rise=14&paper=14&grain=14&detail=2&sun=34&flow=34&start=16&lens=10&wall=4&align=10&shade=4&camera=10&fabric=4&street=10&weather=4&score=34",
+      "title": "Quay · North Moss · 533206242874502367731075 — Cutaway"
+    },
+    {
+      "href": "/cutaway/rotor/upper-vale/?tint=15&rise=15&paper=15&grain=15&detail=3&sun=35&flow=35&start=17&lens=11&wall=5&align=11&shade=5&camera=11&fabric=5&street=11&weather=5&score=35",
+      "title": "Rotor · Upper Vale · 533558193338783735394936 — Cutaway"
+    },
+    {
+      "href": "/cutaway/cove/old-ash/?tint=16&rise=16&paper=16&grain=16&detail=4&sun=36&flow=36&start=0&lens=0&wall=6&align=0&shade=6&camera=0&fabric=6&street=0&weather=6&score=36",
+      "title": "Cove · Old Ash · 1209304752758220608107597 — Cutaway"
+    },
+    {
+      "href": "/cutaway/pines/grand-stone/?tint=17&rise=17&paper=17&grain=17&detail=5&sun=37&flow=37&start=1&lens=1&wall=7&align=1&shade=7&camera=1&fabric=7&street=1&weather=7&score=37",
+      "title": "Pines · Grand Stone · 1209656703222501975771458 — Cutaway"
+    },
+    {
+      "href": "/cutaway/depot/south-cross/?tint=18&rise=18&paper=18&grain=18&detail=6&sun=38&flow=38&start=2&lens=2&wall=8&align=2&shade=8&camera=2&fabric=8&street=2&weather=8&score=38",
+      "title": "Depot · South Cross · 1210008653686783343435319 — Cutaway"
+    },
+    {
+      "href": "/cutaway/stack/lower-hill/?tint=19&rise=19&paper=19&grain=19&detail=7&sun=39&flow=39&start=3&lens=3&wall=9&align=3&shade=9&camera=3&fabric=9&street=3&weather=9&score=39",
+      "title": "Stack · Lower Hill · 1210360604151064711099180 — Cutaway"
+    },
+    {
+      "href": "/cutaway/quay/great-bell/?tint=0&rise=0&paper=0&grain=0&detail=8&sun=40&flow=40&start=4&lens=4&wall=0&align=4&shade=0&camera=4&fabric=0&street=4&weather=0&score=40",
+      "title": "Quay · Great Bell · 1203673571939585929250441 — Cutaway"
+    },
+    {
+      "href": "/cutaway/rotor/white-end/?tint=1&rise=1&paper=1&grain=1&detail=9&sun=41&flow=41&start=5&lens=5&wall=1&align=5&shade=1&camera=5&fabric=1&street=5&weather=1&score=41",
+      "title": "Rotor · White End · 1204025522403867296914302 — Cutaway"
+    },
+    {
+      "href": "/cutaway/cove/red-glen/?tint=2&rise=2&paper=2&grain=2&detail=10&sun=42&flow=42&start=6&lens=6&wall=2&align=6&shade=2&camera=6&fabric=2&street=6&weather=2&score=42",
+      "title": "Cove · Red Glen · 388554281852724664578163 — Cutaway"
+    },
+    {
+      "href": "/cutaway/pines/fort-moss/?tint=3&rise=3&paper=3&grain=3&detail=11&sun=43&flow=43&start=7&lens=7&wall=3&align=7&shade=3&camera=7&fabric=3&street=7&weather=3&score=43",
+      "title": "Pines · Fort Moss · 388906232317006032242024 — Cutaway"
+    },
+    {
+      "href": "/cutaway/depot/far-vale/?tint=4&rise=4&paper=4&grain=4&detail=12&sun=44&flow=44&start=8&lens=8&wall=4&align=8&shade=4&camera=8&fabric=4&street=8&weather=4&score=44",
+      "title": "Depot · Far Vale · 389258182781287399905885 — Cutaway"
+    },
+    {
+      "href": "/cutaway/stack/long-field/?tint=5&rise=5&paper=5&grain=5&detail=13&sun=45&flow=45&start=9&lens=9&wall=5&align=9&shade=5&camera=9&fabric=5&street=9&weather=5&score=45",
+      "title": "Stack · Long Field · 389610133245568767569746 — Cutaway"
+    },
+    {
+      "href": "/cutaway/quay/cape-ash/?tint=6&rise=6&paper=6&grain=6&detail=14&sun=46&flow=46&start=10&lens=10&wall=6&align=10&shade=6&camera=10&fabric=6&street=10&weather=6&score=46",
+      "title": "Quay · Cape Ash · 389962083709850135233607 — Cutaway"
+    },
+    {
+      "href": "/cutaway/rotor/new-stone/?tint=7&rise=7&paper=7&grain=7&detail=15&sun=47&flow=47&start=11&lens=11&wall=7&align=11&shade=7&camera=11&fabric=7&street=11&weather=7&score=47",
+      "title": "Rotor · New Stone · 390314034174131502897468 — Cutaway"
+    },
+    {
+      "href": "/cutaway/cove/lake-hill/?tint=8&rise=8&paper=8&grain=8&detail=16&sun=48&flow=48&start=12&lens=0&wall=8&align=0&shade=8&camera=0&fabric=8&street=0&weather=8&score=48",
+      "title": "Cove · Lake Hill · 1132931346955712324410129 — Cutaway"
+    },
+    {
+      "href": "/cutaway/pines/little-bell/?tint=9&rise=9&paper=9&grain=9&detail=17&sun=49&flow=49&start=13&lens=1&wall=9&align=1&shade=9&camera=1&fabric=9&street=1&weather=9&score=49",
+      "title": "Pines · Little Bell · 1133283297419993692073990 — Cutaway"
+    },
+    {
+      "href": "/cutaway/depot/west-end/?tint=10&rise=10&paper=10&grain=10&detail=18&sun=50&flow=50&start=14&lens=2&wall=0&align=2&shade=0&camera=2&fabric=0&street=2&weather=0&score=50",
+      "title": "Depot · West End · 1133635247884274014225251 — Cutaway"
+    },
+    {
+      "href": "/cutaway/stack/east-glen/?tint=11&rise=11&paper=11&grain=11&detail=19&sun=51&flow=51&start=15&lens=3&wall=1&align=3&shade=1&camera=3&fabric=1&street=3&weather=1&score=51",
+      "title": "Stack · East Glen · 1133987198348555381889112 — Cutaway"
+    },
+    {
+      "href": "/cutaway/quay/point-moss/?tint=12&rise=12&paper=12&grain=12&detail=20&sun=52&flow=52&start=16&lens=4&wall=2&align=4&shade=2&camera=4&fabric=2&street=4&weather=2&score=52",
+      "title": "Quay · Point Moss · 1134339148812836749552973 — Cutaway"
+    },
+    {
+      "href": "/cutaway/rotor/mount-vale/?tint=13&rise=13&paper=13&grain=13&detail=21&sun=53&flow=53&start=17&lens=5&wall=3&align=5&shade=3&camera=5&fabric=3&street=5&weather=3&score=53",
+      "title": "Rotor · Mount Vale · 1134691099277118117216834 — Cutaway"
+    },
+    {
+      "href": "/cutaway/cove/north-field/?tint=14&rise=14&paper=14&grain=14&detail=22&sun=0&flow=54&start=0&lens=6&wall=4&align=6&shade=4&camera=6&fabric=4&street=6&weather=4&score=54",
+      "title": "Cove · North Field · 252349104057762134480695 — Cutaway"
+    },
+    {
+      "href": "/cutaway/pines/upper-ash/?tint=15&rise=15&paper=15&grain=15&detail=23&sun=1&flow=55&start=1&lens=7&wall=5&align=7&shade=5&camera=7&fabric=5&street=7&weather=5&score=55",
+      "title": "Pines · Upper Ash · 252701054522043502144556 — Cutaway"
+    },
+    {
+      "href": "/cutaway/depot/saint-stone/?tint=16&rise=16&paper=16&grain=16&detail=24&sun=2&flow=56&start=2&lens=8&wall=6&align=8&shade=6&camera=8&fabric=6&street=8&weather=6&score=56",
+      "title": "Depot · Saint Stone · 253053004986324869808417 — Cutaway"
+    },
+    {
+      "href": "/cutaway/stack/old-cross/?tint=17&rise=17&paper=17&grain=17&detail=25&sun=3&flow=57&start=3&lens=9&wall=7&align=9&shade=7&camera=9&fabric=7&street=9&weather=7&score=57",
+      "title": "Stack · Old Cross · 253404955450606237472278 — Cutaway"
+    },
+    {
+      "href": "/cutaway/quay/grand-hill/?tint=18&rise=18&paper=18&grain=18&detail=26&sun=4&flow=58&start=4&lens=10&wall=8&align=10&shade=8&camera=10&fabric=8&street=10&weather=8&score=58",
+      "title": "Quay · Grand Hill · 253756905914887605136139 — Cutaway"
+    },
+    {
+      "href": "/cutaway/rotor/south-bell/?tint=19&rise=19&paper=19&grain=19&detail=27&sun=5&flow=59&start=5&lens=11&wall=9&align=11&shade=9&camera=11&fabric=9&street=11&weather=9&score=59",
+      "title": "Rotor · South Bell · 254108856379168972800000 — Cutaway"
+    },
+    {
+      "href": "/cutaway/cove/great-glen/?tint=0&rise=0&paper=0&grain=0&detail=28&sun=6&flow=60&start=6&lens=0&wall=0&align=0&shade=0&camera=0&fabric=0&street=0&weather=0&score=0",
+      "title": "Cove · Great Glen · 989687186484989644800001 — Cutaway"
+    },
+    {
+      "href": "/cutaway/pines/white-moss/?tint=1&rise=1&paper=1&grain=1&detail=29&sun=7&flow=61&start=7&lens=1&wall=1&align=1&shade=1&camera=1&fabric=1&street=1&weather=1&score=1",
+      "title": "Pines · White Moss · 990039136949271012463862 — Cutaway"
+    },
+    {
+      "href": "/cutaway/depot/port-vale/?tint=2&rise=2&paper=2&grain=2&detail=30&sun=8&flow=62&start=8&lens=2&wall=2&align=2&shade=2&camera=2&fabric=2&street=2&weather=2&score=2",
+      "title": "Depot · Port Vale · 990391087413552380127723 — Cutaway"
+    },
+    {
+      "href": "/cutaway/stack/red-field/?tint=3&rise=3&paper=3&grain=3&detail=31&sun=9&flow=63&start=9&lens=3&wall=3&align=3&shade=3&camera=3&fabric=3&street=3&weather=3&score=3",
+      "title": "Stack · Red Field · 990743037877833747791584 — Cutaway"
+    },
+    {
+      "href": "/cutaway/quay/fort-ash/?tint=4&rise=4&paper=4&grain=4&detail=0&sun=10&flow=64&start=10&lens=4&wall=4&align=4&shade=4&camera=4&fabric=4&street=4&weather=4&score=4",
+      "title": "Quay · Fort Ash · 991094946547894264255445 — Cutaway"
+    },
+    {
+      "href": "/cutaway/rotor/far-stone/?tint=5&rise=5&paper=5&grain=5&detail=1&sun=11&flow=65&start=11&lens=5&wall=5&align=5&shade=5&camera=5&fabric=5&street=5&weather=5&score=5",
+      "title": "Rotor · Far Stone · 991446897012175631919306 — Cutaway"
+    },
+    {
+      "href": "/cutaway/cove/cape-cross/?tint=6&rise=6&paper=6&grain=6&detail=2&sun=12&flow=66&start=12&lens=6&wall=6&align=6&shade=6&camera=6&fabric=6&street=6&weather=6&score=6",
+      "title": "Cove · Cape Cross · 109104903099112999583167 — Cutaway"
+    },
+    {
+      "href": "/cutaway/pines/new-hill/?tint=7&rise=7&paper=7&grain=7&detail=3&sun=13&flow=67&start=13&lens=7&wall=7&align=7&shade=7&camera=7&fabric=7&street=7&weather=7&score=7",
+      "title": "Pines · New Hill · 109456853563394367247028 — Cutaway"
+    },
+    {
+      "href": "/cutaway/depot/green-bell/?tint=8&rise=8&paper=8&grain=8&detail=4&sun=14&flow=68&start=14&lens=8&wall=8&align=8&shade=8&camera=8&fabric=8&street=8&weather=8&score=8",
+      "title": "Depot · Green Bell · 109808804027675734910889 — Cutaway"
+    },
+    {
+      "href": "/cutaway/stack/lake-end/?tint=9&rise=9&paper=9&grain=9&detail=5&sun=15&flow=69&start=15&lens=9&wall=9&align=9&shade=9&camera=9&fabric=9&street=9&weather=9&score=9",
+      "title": "Stack · Lake End · 110160754491957102574750 — Cutaway"
+    },
+    {
+      "href": "/cutaway/quay/little-glen/?tint=10&rise=10&paper=10&grain=10&detail=6&sun=16&flow=70&start=16&lens=10&wall=0&align=10&shade=0&camera=10&fabric=0&street=10&weather=0&score=10",
+      "title": "Quay · Little Glen · 110512704956237424726011 — Cutaway"
+    },
+    {
+      "href": "/cutaway/rotor/west-moss/?tint=11&rise=11&paper=11&grain=11&detail=7&sun=17&flow=71&start=17&lens=11&wall=1&align=11&shade=1&camera=11&fabric=1&street=11&weather=1&score=11",
+      "title": "Rotor · West Moss · 110864655420518792389872 — Cutaway"
+    },
+    {
+      "href": "/cutaway/cove/point-field/?tint=12&rise=12&paper=12&grain=12&detail=8&sun=18&flow=72&start=0&lens=0&wall=2&align=0&shade=2&camera=0&fabric=2&street=0&weather=2&score=12",
+      "title": "Cove · Point Field · 853481968201875665102533 — Cutaway"
+    },
+    {
+      "href": "/cutaway/pines/mount-ash/?tint=13&rise=13&paper=13&grain=13&detail=9&sun=19&flow=73&start=1&lens=1&wall=3&align=1&shade=3&camera=1&fabric=3&street=1&weather=3&score=13",
+      "title": "Pines · Mount Ash · 853833918666157032766394 — Cutaway"
+    },
+    {
+      "href": "/cutaway/depot/tall-stone/?tint=14&rise=14&paper=14&grain=14&detail=10&sun=20&flow=74&start=2&lens=2&wall=4&align=2&shade=4&camera=2&fabric=4&street=2&weather=4&score=14",
+      "title": "Depot · Tall Stone · 854185869130438400430255 — Cutaway"
+    },
+    {
+      "href": "/cutaway/stack/north-cross/?tint=15&rise=15&paper=15&grain=15&detail=11&sun=21&flow=75&start=3&lens=3&wall=5&align=3&shade=5&camera=3&fabric=5&street=3&weather=5&score=15",
+      "title": "Stack · North Cross · 854537819594719768094116 — Cutaway"
+    },
+    {
+      "href": "/cutaway/quay/upper-hill/?tint=16&rise=16&paper=16&grain=16&detail=12&sun=22&flow=76&start=4&lens=4&wall=6&align=4&shade=6&camera=4&fabric=6&street=4&weather=6&score=16",
+      "title": "Quay · Upper Hill · 854889770059001135757977 — Cutaway"
+    },
+    {
+      "href": "/cutaway/rotor/saint-bell/?tint=17&rise=17&paper=17&grain=17&detail=13&sun=23&flow=77&start=5&lens=5&wall=7&align=5&shade=7&camera=5&fabric=7&street=5&weather=7&score=17",
+      "title": "Rotor · Saint Bell · 855241720523282503421838 — Cutaway"
+    },
+    {
+      "href": "/cutaway/cove/grand-glen/?tint=18&rise=18&paper=18&grain=18&detail=14&sun=24&flow=78&start=6&lens=6&wall=8&align=6&shade=8&camera=6&fabric=8&street=6&weather=8&score=18",
+      "title": "Cove · Grand Glen · 1597859033304875871085699 — Cutaway"
+    },
+    {
+      "href": "/cutaway/pines/south-moss/?tint=19&rise=19&paper=19&grain=19&detail=15&sun=25&flow=79&start=7&lens=7&wall=9&align=7&shade=9&camera=7&fabric=9&street=7&weather=9&score=19",
+      "title": "Pines · South Moss · 1598210983769157238749560 — Cutaway"
+    },
+    {
+      "href": "/cutaway/depot/lower-vale/?tint=0&rise=0&paper=0&grain=0&detail=16&sun=26&flow=80&start=8&lens=8&wall=0&align=8&shade=0&camera=8&fabric=0&street=8&weather=0&score=20",
+      "title": "Depot · Lower Vale · 1591523951557678456900821 — Cutaway"
+    },
+    {
+      "href": "/cutaway/stack/great-field/?tint=1&rise=1&paper=1&grain=1&detail=17&sun=27&flow=81&start=9&lens=9&wall=1&align=9&shade=1&camera=9&fabric=1&street=9&weather=1&score=21",
+      "title": "Stack · Great Field · 1591875902021959824564682 — Cutaway"
+    },
+    {
+      "href": "/cutaway/quay/white-ash/?tint=2&rise=2&paper=2&grain=2&detail=18&sun=28&flow=82&start=10&lens=10&wall=2&align=10&shade=2&camera=10&fabric=2&street=10&weather=2&score=22",
+      "title": "Quay · White Ash · 1592227852486241192228543 — Cutaway"
+    },
+    {
+      "href": "/cutaway/rotor/port-stone/?tint=3&rise=3&paper=3&grain=3&detail=19&sun=29&flow=83&start=11&lens=11&wall=3&align=11&shade=3&camera=11&fabric=3&street=11&weather=3&score=23",
+      "title": "Rotor · Port Stone · 1592579802950522559892404 — Cutaway"
+    },
+    {
+      "href": "/cutaway/cove/fort-cross/?tint=4&rise=4&paper=4&grain=4&detail=20&sun=30&flow=84&start=12&lens=0&wall=4&align=0&shade=4&camera=0&fabric=4&street=0&weather=4&score=24",
+      "title": "Cove · Fort Cross · 710237809037447381405065 — Cutaway"
+    },
+    {
+      "href": "/cutaway/pines/far-hill/?tint=5&rise=5&paper=5&grain=5&detail=21&sun=31&flow=85&start=13&lens=1&wall=5&align=1&shade=5&camera=1&fabric=5&street=1&weather=5&score=25",
+      "title": "Pines · Far Hill · 710589759501728749068926 — Cutaway"
+    },
+    {
+      "href": "/cutaway/depot/long-bell/?tint=6&rise=6&paper=6&grain=6&detail=22&sun=32&flow=86&start=14&lens=2&wall=6&align=2&shade=6&camera=2&fabric=6&street=2&weather=6&score=26",
+      "title": "Depot · Long Bell · 710941709966010116732787 — Cutaway"
+    },
+    {
+      "href": "/cutaway/stack/cape-end/?tint=7&rise=7&paper=7&grain=7&detail=23&sun=33&flow=87&start=15&lens=3&wall=7&align=3&shade=7&camera=3&fabric=7&street=3&weather=7&score=27",
+      "title": "Stack · Cape End · 711293660430291484396648 — Cutaway"
+    },
+    {
+      "href": "/cutaway/quay/new-glen/?tint=8&rise=8&paper=8&grain=8&detail=24&sun=34&flow=88&start=16&lens=4&wall=8&align=4&shade=8&camera=4&fabric=8&street=4&weather=8&score=28",
+      "title": "Quay · New Glen · 711645610894572852060509 — Cutaway"
+    },
+    {
+      "href": "/cutaway/rotor/green-moss/?tint=9&rise=9&paper=9&grain=9&detail=25&sun=35&flow=89&start=17&lens=5&wall=9&align=5&shade=9&camera=5&fabric=9&street=5&weather=9&score=29",
+      "title": "Rotor · Green Moss · 711997561358854219724370 — Cutaway"
+    },
+    {
+      "href": "/cutaway/cove/little-field/?tint=10&rise=10&paper=10&grain=10&detail=26&sun=36&flow=90&start=0&lens=6&wall=0&align=6&shade=0&camera=6&fabric=0&street=6&weather=0&score=30",
+      "title": "Cove · Little Field · 1454614874140222593075631 — Cutaway"
+    },
+    {
+      "href": "/cutaway/pines/west-ash/?tint=11&rise=11&paper=11&grain=11&detail=27&sun=37&flow=91&start=1&lens=7&wall=1&align=7&shade=1&camera=7&fabric=1&street=7&weather=1&score=31",
+      "title": "Pines · West Ash · 1454966824604503960739492 — Cutaway"
+    },
+    {
+      "href": "/cutaway/depot/east-stone/?tint=12&rise=12&paper=12&grain=12&detail=28&sun=38&flow=92&start=2&lens=8&wall=2&align=8&shade=2&camera=8&fabric=2&street=8&weather=2&score=32",
+      "title": "Depot · East Stone · 1455318775068785328403353 — Cutaway"
+    },
+    {
+      "href": "/cutaway/stack/point-cross/?tint=13&rise=13&paper=13&grain=13&detail=29&sun=39&flow=93&start=3&lens=9&wall=3&align=9&shade=3&camera=9&fabric=3&street=9&weather=3&score=33",
+      "title": "Stack · Point Cross · 1455670725533066696067214 — Cutaway"
+    },
+    {
+      "href": "/cutaway/quay/mount-hill/?tint=14&rise=14&paper=14&grain=14&detail=30&sun=40&flow=94&start=4&lens=10&wall=4&align=10&shade=4&camera=10&fabric=4&street=10&weather=4&score=34",
+      "title": "Quay · Mount Hill · 1456022675997348063731075 — Cutaway"
+    },
+    {
+      "href": "/cutaway/rotor/tall-bell/?tint=15&rise=15&paper=15&grain=15&detail=31&sun=41&flow=95&start=5&lens=11&wall=5&align=11&shade=5&camera=11&fabric=5&street=11&weather=5&score=35",
+      "title": "Rotor · Tall Bell · 1456374626461629431394936 — Cutaway"
+    },
+    {
+      "href": "/cutaway/cove/upper-end/?tint=16&rise=16&paper=16&grain=16&detail=0&sun=42&flow=96&start=6&lens=0&wall=6&align=0&shade=6&camera=0&fabric=6&street=0&weather=6&score=36",
+      "title": "Cove · Upper End · 574032590754333401707597 — Cutaway"
+    },
+    {
+      "href": "/cutaway/pines/saint-glen/?tint=17&rise=17&paper=17&grain=17&detail=1&sun=43&flow=97&start=7&lens=1&wall=7&align=1&shade=7&camera=1&fabric=7&street=1&weather=7&score=37",
+      "title": "Pines · Saint Glen · 574384541218614769371458 — Cutaway"
+    },
+    {
+      "href": "/cutaway/depot/old-moss/?tint=18&rise=18&paper=18&grain=18&detail=2&sun=44&flow=98&start=8&lens=2&wall=8&align=2&shade=8&camera=2&fabric=8&street=2&weather=8&score=38",
+      "title": "Depot · Old Moss · 574736491682896137035319 — Cutaway"
+    },
+    {
+      "href": "/cutaway/stack/grand-vale/?tint=19&rise=19&paper=19&grain=19&detail=3&sun=45&flow=99&start=9&lens=3&wall=9&align=3&shade=9&camera=3&fabric=9&street=3&weather=9&score=39",
+      "title": "Stack · Grand Vale · 575088442147177504699180 — Cutaway"
+    },
+    {
+      "href": "/cutaway/quay/south-field/?tint=0&rise=0&paper=0&grain=0&detail=4&sun=46&flow=100&start=10&lens=4&wall=0&align=4&shade=0&camera=4&fabric=0&street=4&weather=0&score=40",
+      "title": "Quay · South Field · 568401409935698722850441 — Cutaway"
+    },
+    {
+      "href": "/cutaway/rotor/lower-ash/?tint=1&rise=1&paper=1&grain=1&detail=5&sun=47&flow=101&start=11&lens=5&wall=1&align=5&shade=1&camera=5&fabric=1&street=5&weather=1&score=41",
+      "title": "Rotor · Lower Ash · 568753360399980090514302 — Cutaway"
+    },
+    {
+      "href": "/cutaway/cove/white-cross/?tint=2&rise=2&paper=2&grain=2&detail=6&sun=48&flow=102&start=12&lens=6&wall=2&align=6&shade=2&camera=6&fabric=2&street=6&weather=2&score=42",
+      "title": "Cove · White Cross · 1311370673181573458178163 — Cutaway"
+    },
+    {
+      "href": "/cutaway/pines/port-hill/?tint=3&rise=3&paper=3&grain=3&detail=7&sun=49&flow=103&start=13&lens=7&wall=3&align=7&shade=3&camera=7&fabric=3&street=7&weather=3&score=43",
+      "title": "Pines · Port Hill · 1311722623645854825842024 — Cutaway"
+    },
+    {
+      "href": "/cutaway/depot/red-bell/?tint=4&rise=4&paper=4&grain=4&detail=8&sun=50&flow=104&start=14&lens=8&wall=4&align=8&shade=4&camera=8&fabric=4&street=8&weather=4&score=44",
+      "title": "Depot · Red Bell · 1312074574110136193505885 — Cutaway"
+    },
+    {
+      "href": "/cutaway/stack/fort-end/?tint=5&rise=5&paper=5&grain=5&detail=9&sun=51&flow=105&start=15&lens=9&wall=5&align=9&shade=5&camera=9&fabric=5&street=9&weather=5&score=45",
+      "title": "Stack · Fort End · 1312426524574417561169746 — Cutaway"
+    },
+    {
+      "href": "/cutaway/quay/far-glen/?tint=6&rise=6&paper=6&grain=6&detail=10&sun=52&flow=106&start=16&lens=10&wall=6&align=10&shade=6&camera=10&fabric=6&street=10&weather=6&score=46",
+      "title": "Quay · Far Glen · 1312778475038698928833607 — Cutaway"
+    },
+    {
+      "href": "/cutaway/rotor/long-moss/?tint=7&rise=7&paper=7&grain=7&detail=11&sun=53&flow=107&start=17&lens=11&wall=7&align=11&shade=7&camera=11&fabric=7&street=11&weather=7&score=47",
+      "title": "Rotor · Long Moss · 1313130425502980296497468 — Cutaway"
+    },
+    {
+      "href": "/cutaway/cove/new-vale/?tint=8&rise=8&paper=8&grain=8&detail=12&sun=0&flow=0&start=0&lens=0&wall=8&align=0&shade=8&camera=0&fabric=8&street=0&weather=8&score=48",
+      "title": "Cove · New Vale · 430788430259425297210129 — Cutaway"
+    },
+    {
+      "href": "/cutaway/pines/green-field/?tint=9&rise=9&paper=9&grain=9&detail=13&sun=1&flow=1&start=1&lens=1&wall=9&align=1&shade=9&camera=1&fabric=9&street=1&weather=9&score=49",
+      "title": "Pines · Green Field · 431140380723706664873990 — Cutaway"
+    },
+    {
+      "href": "/cutaway/depot/lake-ash/?tint=10&rise=10&paper=10&grain=10&detail=14&sun=2&flow=2&start=2&lens=2&wall=0&align=2&shade=0&camera=2&fabric=0&street=2&weather=0&score=50",
+      "title": "Depot · Lake Ash · 431492331187986987025251 — Cutaway"
+    },
+    {
+      "href": "/cutaway/stack/little-stone/?tint=11&rise=11&paper=11&grain=11&detail=15&sun=3&flow=3&start=3&lens=3&wall=1&align=3&shade=1&camera=3&fabric=1&street=3&weather=1&score=51",
+      "title": "Stack · Little Stone · 431844281652268354689112 — Cutaway"
+    },
+    {
+      "href": "/cutaway/quay/west-cross/?tint=12&rise=12&paper=12&grain=12&detail=16&sun=4&flow=4&start=4&lens=4&wall=2&align=4&shade=2&camera=4&fabric=2&street=4&weather=2&score=52",
+      "title": "Quay · West Cross · 432196232116549722352973 — Cutaway"
+    },
+    {
+      "href": "/cutaway/rotor/east-hill/?tint=13&rise=13&paper=13&grain=13&detail=17&sun=5&flow=5&start=5&lens=5&wall=3&align=5&shade=3&camera=5&fabric=3&street=5&weather=3&score=53",
+      "title": "Rotor · East Hill · 432548182580831090016834 — Cutaway"
+    },
+    {
+      "href": "/cutaway/cove/mount-end/?tint=14&rise=14&paper=14&grain=14&detail=18&sun=6&flow=6&start=6&lens=6&wall=4&align=6&shade=4&camera=6&fabric=4&street=6&weather=4&score=54",
+      "title": "Cove · Mount End · 1175165495362424457680695 — Cutaway"
+    },
+    {
+      "href": "/cutaway/pines/tall-glen/?tint=15&rise=15&paper=15&grain=15&detail=19&sun=7&flow=7&start=7&lens=7&wall=5&align=7&shade=5&camera=7&fabric=5&street=7&weather=5&score=55",
+      "title": "Pines · Tall Glen · 1175517445826705825344556 — Cutaway"
+    },
+    {
+      "href": "/cutaway/depot/north-moss/?tint=16&rise=16&paper=16&grain=16&detail=20&sun=8&flow=8&start=8&lens=8&wall=6&align=8&shade=6&camera=8&fabric=6&street=8&weather=6&score=56",
+      "title": "Depot · North Moss · 1175869396290987193008417 — Cutaway"
+    },
+    {
+      "href": "/cutaway/stack/upper-vale/?tint=17&rise=17&paper=17&grain=17&detail=21&sun=9&flow=9&start=9&lens=9&wall=7&align=9&shade=7&camera=9&fabric=7&street=9&weather=7&score=57",
+      "title": "Stack · Upper Vale · 1176221346755268560672278 — Cutaway"
+    },
+    {
+      "href": "/cutaway/quay/saint-field/?tint=18&rise=18&paper=18&grain=18&detail=22&sun=10&flow=10&start=10&lens=10&wall=8&align=10&shade=8&camera=10&fabric=8&street=10&weather=8&score=58",
+      "title": "Quay · Saint Field · 1176573297219549928336139 — Cutaway"
+    },
+    {
+      "href": "/cutaway/rotor/old-ash/?tint=19&rise=19&paper=19&grain=19&detail=23&sun=11&flow=11&start=11&lens=11&wall=9&align=11&shade=9&camera=11&fabric=9&street=11&weather=9&score=59",
+      "title": "Rotor · Old Ash · 1176925247683831296000000 — Cutaway"
+    }
+  ],
+  "link": "http://127.0.0.1:4480/cutaway/lab/?m=924421294475182079999999999&c=616280862983454719999999&chapter=0&seed=0&time=0.4600&p=0.416",
+  "motion": [
+    {
+      "touch": false,
+      "elapsed": [1914, 1915]
+    },
+    {
+      "touch": true,
+      "elapsed": [2384, 2383]
+    }
+  ],
+  "errors": []
+}

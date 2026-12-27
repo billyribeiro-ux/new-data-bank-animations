@@ -1,0 +1,48 @@
+{
+  "method": "Check every URL in the gallery CSVs against its catalog entry. Build one live HTML file per section, then decompress each ZIP and compare all files with their inputs. Chrome navigation is tested separately.",
+  "total": 51840,
+  "results": [
+    {
+      "key": "cove",
+      "sites": 240,
+      "files": 8640,
+      "filename": "evidence/cutaway-cove.zip",
+      "sha256": "c97a38cc8d8d3201fa59cec657bc6e63c382ce1f152a3b1ff3ea1d71a055181c"
+    },
+    {
+      "key": "pines",
+      "sites": 240,
+      "files": 8640,
+      "filename": "evidence/cutaway-pines.zip",
+      "sha256": "8417fe6cd4481c95be12cd891ad138be34160dbbfab0209e45c94351e298fe39"
+    },
+    {
+      "key": "depot",
+      "sites": 240,
+      "files": 8640,
+      "filename": "evidence/cutaway-depot.zip",
+      "sha256": "fd0f56ba51b9a9af2299174baadd82288d05b718a8e7e198ba065852d0206252"
+    },
+    {
+      "key": "stack",
+      "sites": 240,
+      "files": 8640,
+      "filename": "evidence/cutaway-stack.zip",
+      "sha256": "5d6af73a8e463026e1b2fe691eef68bbbde01052f53e3f536f910417fddb6ed2"
+    },
+    {
+      "key": "quay",
+      "sites": 240,
+      "files": 8640,
+      "filename": "evidence/cutaway-quay.zip",
+      "sha256": "25b521a884af23f1289b77b7d07c2f48f0e82d91db50a2d1d550a469c49c463e"
+    },
+    {
+      "key": "rotor",
+      "sites": 240,
+      "files": 8640,
+      "filename": "evidence/cutaway-rotor.zip",
+      "sha256": "d46ea9d3a82fdce28f8955e0f425f0b687d9980c1553b37d579ed1ffad644c83"
+    }
+  ]
+}

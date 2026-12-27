@@ -332,6 +332,9 @@ importers:
       '@types/topojson-specification':
         specifier: 1.0.5
         version: 1.0.5
+      fflate:
+        specifier: 0.8.4
+        version: 0.8.4
       playwright-core:
         specifier: 1.66.1
         version: 1.66.1

@@ -1,17 +1,117 @@
 # Sakae motion editions
 
-[Nocturne](http://127.0.0.1:4480/nocturne/) · [Light motion lab](http://127.0.0.1:4480/nocturne/lab/) · [Playbill](http://127.0.0.1:4480/playbill/) · [Event motion lab](http://127.0.0.1:4480/playbill/lab/) · [Afterlight](http://127.0.0.1:4480/afterlight/) · [Landscape motion lab](http://127.0.0.1:4480/afterlight/lab/) · [Motif](http://127.0.0.1:4480/motif/) · [Motif motion lab](http://127.0.0.1:4480/motif/lab/) · [Florica](http://127.0.0.1:4480/florica/) · [Botanical motion lab](http://127.0.0.1:4480/florica/lab/) · [Sidera](http://127.0.0.1:4480/sidera/) · [Orbit motion lab](http://127.0.0.1:4480/sidera/lab/) · [Hadal](http://127.0.0.1:4480/hadal/) · [Dive motion lab](http://127.0.0.1:4480/hadal/lab/) · [Prism](http://127.0.0.1:4480/prism/) · [Print motion lab](http://127.0.0.1:4480/prism/lab/) · [Nightline](http://127.0.0.1:4480/line/) · [Rail motion lab](http://127.0.0.1:4480/line/lab/) · [Section library](http://127.0.0.1:4480/sections/) · [Pleat](http://127.0.0.1:4480/pleat/) · [Textile lab](http://127.0.0.1:4480/pleat/lab/) · [Relief](http://127.0.0.1:4480/relief/) · [Landscape lab](http://127.0.0.1:4480/relief/lab/) · [Kinoscope](http://127.0.0.1:4480/cinema/) · [3D motion lab](http://127.0.0.1:4480/cinema/lab/) · [Atlas](http://127.0.0.1:4480/atlas/) · [Composer](http://127.0.0.1:4480/motion/composer/) · [Original sites](http://127.0.0.1:4480/#sites) · [Original motion library](http://127.0.0.1:4480/motion/)
+[Cutaway](http://127.0.0.1:4480/cutaway/) · [Plan finder](http://127.0.0.1:4480/cutaway/plans/) · [Nocturne](http://127.0.0.1:4480/nocturne/) · [Light motion lab](http://127.0.0.1:4480/nocturne/lab/) · [Playbill](http://127.0.0.1:4480/playbill/) · [Event motion lab](http://127.0.0.1:4480/playbill/lab/) · [Afterlight](http://127.0.0.1:4480/afterlight/) · [Landscape motion lab](http://127.0.0.1:4480/afterlight/lab/) · [Motif](http://127.0.0.1:4480/motif/) · [Motif motion lab](http://127.0.0.1:4480/motif/lab/) · [Florica](http://127.0.0.1:4480/florica/) · [Botanical motion lab](http://127.0.0.1:4480/florica/lab/) · [Sidera](http://127.0.0.1:4480/sidera/) · [Orbit motion lab](http://127.0.0.1:4480/sidera/lab/) · [Hadal](http://127.0.0.1:4480/hadal/) · [Dive motion lab](http://127.0.0.1:4480/hadal/lab/) · [Prism](http://127.0.0.1:4480/prism/) · [Print motion lab](http://127.0.0.1:4480/prism/lab/) · [Nightline](http://127.0.0.1:4480/line/) · [Rail motion lab](http://127.0.0.1:4480/line/lab/) · [Section library](http://127.0.0.1:4480/sections/) · [Pleat](http://127.0.0.1:4480/pleat/) · [Textile lab](http://127.0.0.1:4480/pleat/lab/) · [Relief](http://127.0.0.1:4480/relief/) · [Landscape lab](http://127.0.0.1:4480/relief/lab/) · [Kinoscope](http://127.0.0.1:4480/cinema/) · [3D motion lab](http://127.0.0.1:4480/cinema/lab/) · [Atlas](http://127.0.0.1:4480/atlas/) · [Composer](http://127.0.0.1:4480/motion/composer/) · [Original sites](http://127.0.0.1:4480/#sites) · [Original motion library](http://127.0.0.1:4480/motion/)
 
-**231,370 physical edition pages** across 34 collections. Nocturne adds 1,440 pages to the previous 229,930, an increase of 0.63%. The count excludes tools and directory pages. Six new rooms share a 34-chapter sequence and have separate animated forms. The new galleries provide 48,960 default sections. The complete library has 3,078,256 section addresses when counting one edition per physical page, up from 3,029,296. The build inventory lists the per-collection URL digests under `physicalSectionIndex`.
+**232,810 physical edition pages** across 40 collections, up from 231,370 (+0.62%). Tools and directory pages are excluded. Cutaway adds 1,440 pages in six districts with 36 chapters each. At one edition per page there are **3,130,096 section addresses**, up from 3,078,256 (+51,840). The [build inventory](evidence/cutaway-summary.json) lists URL digests by collection under `physicalSectionIndex`.
 
-| Counted item                      |          Baseline at `dbd3ca0` |                             Added |                             Total |  Multiple |
-| --------------------------------- | -----------------------------: | --------------------------------: | --------------------------------: | --------: |
-| Website configurations            |    674,326,968,461,639,444,200 |    80,244,904,034,304,000,000,000 |    80,919,231,002,765,639,444,200 | 120.0000× |
-| Individually addressable sections | 21,567,129,500,612,864,629,936 | 2,728,326,737,166,336,000,000,000 | 2,749,893,866,666,948,864,629,936 | 127.5039× |
-| Motion settings                   | 64,735,388,972,315,983,211,056 | 7,703,510,787,293,184,000,000,000 | 7,768,246,176,265,499,983,211,056 | 120.0000× |
-| Transition settings               |     43,156,925,981,545,110,440 |     5,135,673,858,195,456,000,000 |     5,178,830,784,177,001,110,440 | 120.0000× |
+[Download the full section index](evidence/sections-physical.zip) for all 40 collections. Its 1,133 CSVs separate the 3,130,096 links by collection and chapter number. The [export check](evidence/sections-physical.json) uses one edition per path with all query controls set to zero. The district ZIPs below use the featured gallery settings, so the same path can look different.
 
-The [build inventory](evidence/nocturne-summary.json) compares the latest counts to [Playbill](evidence/playbill-summary.json). The multipliers describe combinations of controls and selectors, rounded to four places. Many combinations use the same page layout and code. The categories overlap. Browser tests cover the gallery defaults and samples of the larger address space.
+The following table measures selectable combinations. Many settings share the same layout, motion code and assets. The categories overlap and the multiples are rounded to four decimal places. Compare the [previous inventory](evidence/nocturne-summary.json) and [new settings audit](evidence/cutaway-counts.json).
+
+| Counted item                            |             Baseline at `0d3a917` |                               Added |                               Total |  Multiple |
+| --------------------------------------- | --------------------------------: | ----------------------------------: | ----------------------------------: | --------: |
+| Website configurations                  |    80,919,231,002,765,639,444,200 |   9,629,388,484,116,480,000,000,000 |   9,710,307,715,119,245,639,444,200 | 120.0000× |
+| Section addresses across configurations | 2,749,893,866,666,948,864,629,936 | 346,657,985,428,193,280,000,000,000 | 349,407,879,294,860,228,864,629,936 | 127.0623× |
+| Motion settings                         | 7,768,246,176,265,499,983,211,056 | 924,421,294,475,182,080,000,000,000 | 932,189,540,651,447,579,983,211,056 | 120.0000× |
+| Transition settings                     |     5,178,830,784,177,001,110,440 |     616,280,862,983,454,720,000,000 |     621,459,693,767,631,721,110,440 | 120.0000× |
+
+## Cutaway
+
+Start with [Port Ash](http://127.0.0.1:4480/cutaway/cove/port-ash/) and scroll through the shoreline, decks and beach huts. Change the cladding, camera, street markings and weather. Set the speed, scale and bearing in chapters 23–25. Save a snapshot, pick morning, noon and evening views, then export a presentation board and a JSON schedule. Use the [motion lab](http://127.0.0.1:4480/cutaway/lab/) to scrub individual cuts. In the [section library](http://127.0.0.1:4480/sections/) you can build a reel across districts and collections.
+
+| District                                      | Subject          | First site                                                    | 24 covers                            | 36 chapters                            | 8,640 HTML files                  |
+| --------------------------------------------- | ---------------- | ------------------------------------------------------------- | ------------------------------------ | -------------------------------------- | --------------------------------- |
+| [Cove](http://127.0.0.1:4480/cutaway/cove/)   | Coastal houses   | [Port Ash](http://127.0.0.1:4480/cutaway/cove/port-ash/)      | [Covers](evidence/cutaway-art-0.jpg) | [Chapters](evidence/cutaway-cove.jpg)  | [ZIP](evidence/cutaway-cove.zip)  |
+| [Pines](http://127.0.0.1:4480/cutaway/pines/) | Forest retreats  | [Red Stone](http://127.0.0.1:4480/cutaway/pines/red-stone/)   | [Covers](evidence/cutaway-art-1.jpg) | [Chapters](evidence/cutaway-pines.jpg) | [ZIP](evidence/cutaway-pines.zip) |
+| [Depot](http://127.0.0.1:4480/cutaway/depot/) | Rail terminals   | [Fort Cross](http://127.0.0.1:4480/cutaway/depot/fort-cross/) | [Covers](evidence/cutaway-art-2.jpg) | [Chapters](evidence/cutaway-depot.jpg) | [ZIP](evidence/cutaway-depot.zip) |
+| [Stack](http://127.0.0.1:4480/cutaway/stack/) | Urban skylines   | [Far Hill](http://127.0.0.1:4480/cutaway/stack/far-hill/)     | [Covers](evidence/cutaway-art-3.jpg) | [Chapters](evidence/cutaway-stack.jpg) | [ZIP](evidence/cutaway-stack.zip) |
+| [Quay](http://127.0.0.1:4480/cutaway/quay/)   | Working harbours | [Long Bell](http://127.0.0.1:4480/cutaway/quay/long-bell/)    | [Covers](evidence/cutaway-art-4.jpg) | [Chapters](evidence/cutaway-quay.jpg)  | [ZIP](evidence/cutaway-quay.zip)  |
+| [Rotor](http://127.0.0.1:4480/cutaway/rotor/) | Wind farms       | [Cape End](http://127.0.0.1:4480/cutaway/rotor/cape-end/)     | [Covers](evidence/cutaway-art-5.jpg) | [Chapters](evidence/cutaway-rotor.jpg) | [ZIP](evidence/cutaway-rotor.zip) |
+
+The [plan finder](http://127.0.0.1:4480/cutaway/plans/?plan=28800000&section=36) opens any of 28,800,000 numbered presets and exports its 36 chapter links. Each of the 1,440 sites has 20,000 presets from 20 colours, 20 heights, ten claddings and five weather options. The [plan audit](evidence/cutaway-plans.json) enumerates every preset, decodes each URL and checks all 36 selectors on the first and last preset per site. The derived 1,036,800,000 section addresses are a subset of the table above.
+
+### Individual Cutaway sections
+
+Unzip a district and open any HTML file in a site folder. **Keep the preview running at http://127.0.0.1:4480/** while using these files. Each embeds one live chapter. Assets stay on the server. The [archive check](evidence/cutaway-archives.json) compares all 51,840 decompressed chapter files to their exports. The [Chrome check](evidence/cutaway-embeds.json) opens a sample of 216.
+
+Each CSV below contains the 240 default editions for that chapter. Import edition, motion and transition IDs as text to preserve all digits.
+
+| No. | Cove                                                                 | Pines                                                                 | Depot                                                                 | Stack                                                                 | Quay                                                                 | Rotor                                                                 |
+| --- | -------------------------------------------------------------------- | --------------------------------------------------------------------- | --------------------------------------------------------------------- | --------------------------------------------------------------------- | -------------------------------------------------------------------- | --------------------------------------------------------------------- |
+| 01  | [Arrival](evidence/cutaway-sections/cove/01-arrival.csv)             | [Arrival](evidence/cutaway-sections/pines/01-arrival.csv)             | [Arrival](evidence/cutaway-sections/depot/01-arrival.csv)             | [Arrival](evidence/cutaway-sections/stack/01-arrival.csv)             | [Arrival](evidence/cutaway-sections/quay/01-arrival.csv)             | [Arrival](evidence/cutaway-sections/rotor/01-arrival.csv)             |
+| 02  | [District](evidence/cutaway-sections/cove/02-district.csv)           | [District](evidence/cutaway-sections/pines/02-district.csv)           | [District](evidence/cutaway-sections/depot/02-district.csv)           | [District](evidence/cutaway-sections/stack/02-district.csv)           | [District](evidence/cutaway-sections/quay/02-district.csv)           | [District](evidence/cutaway-sections/rotor/02-district.csv)           |
+| 03  | [Footprint](evidence/cutaway-sections/cove/03-footprint.csv)         | [Footprint](evidence/cutaway-sections/pines/03-footprint.csv)         | [Footprint](evidence/cutaway-sections/depot/03-footprint.csv)         | [Footprint](evidence/cutaway-sections/stack/03-footprint.csv)         | [Footprint](evidence/cutaway-sections/quay/03-footprint.csv)         | [Footprint](evidence/cutaway-sections/rotor/03-footprint.csv)         |
+| 04  | [Tide pool](evidence/cutaway-sections/cove/04-tide-pool.csv)         | [Trail](evidence/cutaway-sections/pines/04-trail.csv)                 | [Tracks](evidence/cutaway-sections/depot/04-tracks.csv)               | [Plaza](evidence/cutaway-sections/stack/04-plaza.csv)                 | [Channel](evidence/cutaway-sections/quay/04-channel.csv)             | [Meadow](evidence/cutaway-sections/rotor/04-meadow.csv)               |
+| 05  | [Sun decks](evidence/cutaway-sections/cove/05-sun-decks.csv)         | [Canopy](evidence/cutaway-sections/pines/05-canopy.csv)               | [Platform](evidence/cutaway-sections/depot/05-platform.csv)           | [Terraces](evidence/cutaway-sections/stack/05-terraces.csv)           | [Containers](evidence/cutaway-sections/quay/05-containers.csv)       | [Masts](evidence/cutaway-sections/rotor/05-masts.csv)                 |
+| 06  | [Beach huts](evidence/cutaway-sections/cove/06-beach-huts.csv)       | [Cabins](evidence/cutaway-sections/pines/06-cabins.csv)               | [Carriages](evidence/cutaway-sections/depot/06-carriages.csv)         | [Roofs](evidence/cutaway-sections/stack/06-roofs.csv)                 | [Gantry](evidence/cutaway-sections/quay/06-gantry.csv)               | [Blades](evidence/cutaway-sections/rotor/06-blades.csv)               |
+| 07  | [Accent](evidence/cutaway-sections/cove/07-accent.csv)               | [Accent](evidence/cutaway-sections/pines/07-accent.csv)               | [Accent](evidence/cutaway-sections/depot/07-accent.csv)               | [Accent](evidence/cutaway-sections/stack/07-accent.csv)               | [Accent](evidence/cutaway-sections/quay/07-accent.csv)               | [Accent](evidence/cutaway-sections/rotor/07-accent.csv)               |
+| 08  | [Rise](evidence/cutaway-sections/cove/08-rise.csv)                   | [Rise](evidence/cutaway-sections/pines/08-rise.csv)                   | [Rise](evidence/cutaway-sections/depot/08-rise.csv)                   | [Rise](evidence/cutaway-sections/stack/08-rise.csv)                   | [Rise](evidence/cutaway-sections/quay/08-rise.csv)                   | [Rise](evidence/cutaway-sections/rotor/08-rise.csv)                   |
+| 09  | [Paper](evidence/cutaway-sections/cove/09-paper.csv)                 | [Paper](evidence/cutaway-sections/pines/09-paper.csv)                 | [Paper](evidence/cutaway-sections/depot/09-paper.csv)                 | [Paper](evidence/cutaway-sections/stack/09-paper.csv)                 | [Paper](evidence/cutaway-sections/quay/09-paper.csv)                 | [Paper](evidence/cutaway-sections/rotor/09-paper.csv)                 |
+| 10  | [Texture](evidence/cutaway-sections/cove/10-texture.csv)             | [Texture](evidence/cutaway-sections/pines/10-texture.csv)             | [Texture](evidence/cutaway-sections/depot/10-texture.csv)             | [Texture](evidence/cutaway-sections/stack/10-texture.csv)             | [Texture](evidence/cutaway-sections/quay/10-texture.csv)             | [Texture](evidence/cutaway-sections/rotor/10-texture.csv)             |
+| 11  | [Detail](evidence/cutaway-sections/cove/11-detail.csv)               | [Detail](evidence/cutaway-sections/pines/11-detail.csv)               | [Detail](evidence/cutaway-sections/depot/11-detail.csv)               | [Detail](evidence/cutaway-sections/stack/11-detail.csv)               | [Detail](evidence/cutaway-sections/quay/11-detail.csv)               | [Detail](evidence/cutaway-sections/rotor/11-detail.csv)               |
+| 12  | [Sun](evidence/cutaway-sections/cove/12-sun.csv)                     | [Sun](evidence/cutaway-sections/pines/12-sun.csv)                     | [Sun](evidence/cutaway-sections/depot/12-sun.csv)                     | [Sun](evidence/cutaway-sections/stack/12-sun.csv)                     | [Sun](evidence/cutaway-sections/quay/12-sun.csv)                     | [Sun](evidence/cutaway-sections/rotor/12-sun.csv)                     |
+| 13  | [Current](evidence/cutaway-sections/cove/13-current.csv)             | [Current](evidence/cutaway-sections/pines/13-current.csv)             | [Current](evidence/cutaway-sections/depot/13-current.csv)             | [Current](evidence/cutaway-sections/stack/13-current.csv)             | [Current](evidence/cutaway-sections/quay/13-current.csv)             | [Current](evidence/cutaway-sections/rotor/13-current.csv)             |
+| 14  | [Start](evidence/cutaway-sections/cove/14-start.csv)                 | [Start](evidence/cutaway-sections/pines/14-start.csv)                 | [Start](evidence/cutaway-sections/depot/14-start.csv)                 | [Start](evidence/cutaway-sections/stack/14-start.csv)                 | [Start](evidence/cutaway-sections/quay/14-start.csv)                 | [Start](evidence/cutaway-sections/rotor/14-start.csv)                 |
+| 15  | [Lens](evidence/cutaway-sections/cove/15-lens.csv)                   | [Lens](evidence/cutaway-sections/pines/15-lens.csv)                   | [Lens](evidence/cutaway-sections/depot/15-lens.csv)                   | [Lens](evidence/cutaway-sections/stack/15-lens.csv)                   | [Lens](evidence/cutaway-sections/quay/15-lens.csv)                   | [Lens](evidence/cutaway-sections/rotor/15-lens.csv)                   |
+| 16  | [Cladding](evidence/cutaway-sections/cove/16-cladding.csv)           | [Cladding](evidence/cutaway-sections/pines/16-cladding.csv)           | [Cladding](evidence/cutaway-sections/depot/16-cladding.csv)           | [Cladding](evidence/cutaway-sections/stack/16-cladding.csv)           | [Cladding](evidence/cutaway-sections/quay/16-cladding.csv)           | [Cladding](evidence/cutaway-sections/rotor/16-cladding.csv)           |
+| 17  | [Alignment](evidence/cutaway-sections/cove/17-alignment.csv)         | [Alignment](evidence/cutaway-sections/pines/17-alignment.csv)         | [Alignment](evidence/cutaway-sections/depot/17-alignment.csv)         | [Alignment](evidence/cutaway-sections/stack/17-alignment.csv)         | [Alignment](evidence/cutaway-sections/quay/17-alignment.csv)         | [Alignment](evidence/cutaway-sections/rotor/17-alignment.csv)         |
+| 18  | [Shade](evidence/cutaway-sections/cove/18-shade.csv)                 | [Shade](evidence/cutaway-sections/pines/18-shade.csv)                 | [Shade](evidence/cutaway-sections/depot/18-shade.csv)                 | [Shade](evidence/cutaway-sections/stack/18-shade.csv)                 | [Shade](evidence/cutaway-sections/quay/18-shade.csv)                 | [Shade](evidence/cutaway-sections/rotor/18-shade.csv)                 |
+| 19  | [Camera](evidence/cutaway-sections/cove/19-camera.csv)               | [Camera](evidence/cutaway-sections/pines/19-camera.csv)               | [Camera](evidence/cutaway-sections/depot/19-camera.csv)               | [Camera](evidence/cutaway-sections/stack/19-camera.csv)               | [Camera](evidence/cutaway-sections/quay/19-camera.csv)               | [Camera](evidence/cutaway-sections/rotor/19-camera.csv)               |
+| 20  | [Fabric](evidence/cutaway-sections/cove/20-fabric.csv)               | [Fabric](evidence/cutaway-sections/pines/20-fabric.csv)               | [Fabric](evidence/cutaway-sections/depot/20-fabric.csv)               | [Fabric](evidence/cutaway-sections/stack/20-fabric.csv)               | [Fabric](evidence/cutaway-sections/quay/20-fabric.csv)               | [Fabric](evidence/cutaway-sections/rotor/20-fabric.csv)               |
+| 21  | [Street](evidence/cutaway-sections/cove/21-street.csv)               | [Street](evidence/cutaway-sections/pines/21-street.csv)               | [Street](evidence/cutaway-sections/depot/21-street.csv)               | [Street](evidence/cutaway-sections/stack/21-street.csv)               | [Street](evidence/cutaway-sections/quay/21-street.csv)               | [Street](evidence/cutaway-sections/rotor/21-street.csv)               |
+| 22  | [Weather](evidence/cutaway-sections/cove/22-weather.csv)             | [Weather](evidence/cutaway-sections/pines/22-weather.csv)             | [Weather](evidence/cutaway-sections/depot/22-weather.csv)             | [Weather](evidence/cutaway-sections/stack/22-weather.csv)             | [Weather](evidence/cutaway-sections/quay/22-weather.csv)             | [Weather](evidence/cutaway-sections/rotor/22-weather.csv)             |
+| 23  | [Tempo](evidence/cutaway-sections/cove/23-tempo.csv)                 | [Tempo](evidence/cutaway-sections/pines/23-tempo.csv)                 | [Tempo](evidence/cutaway-sections/depot/23-tempo.csv)                 | [Tempo](evidence/cutaway-sections/stack/23-tempo.csv)                 | [Tempo](evidence/cutaway-sections/quay/23-tempo.csv)                 | [Tempo](evidence/cutaway-sections/rotor/23-tempo.csv)                 |
+| 24  | [Scale](evidence/cutaway-sections/cove/24-scale.csv)                 | [Scale](evidence/cutaway-sections/pines/24-scale.csv)                 | [Scale](evidence/cutaway-sections/depot/24-scale.csv)                 | [Scale](evidence/cutaway-sections/stack/24-scale.csv)                 | [Scale](evidence/cutaway-sections/quay/24-scale.csv)                 | [Scale](evidence/cutaway-sections/rotor/24-scale.csv)                 |
+| 25  | [Bearing](evidence/cutaway-sections/cove/25-bearing.csv)             | [Bearing](evidence/cutaway-sections/pines/25-bearing.csv)             | [Bearing](evidence/cutaway-sections/depot/25-bearing.csv)             | [Bearing](evidence/cutaway-sections/stack/25-bearing.csv)             | [Bearing](evidence/cutaway-sections/quay/25-bearing.csv)             | [Bearing](evidence/cutaway-sections/rotor/25-bearing.csv)             |
+| 26  | [Snapshot](evidence/cutaway-sections/cove/26-snapshot.csv)           | [Snapshot](evidence/cutaway-sections/pines/26-snapshot.csv)           | [Snapshot](evidence/cutaway-sections/depot/26-snapshot.csv)           | [Snapshot](evidence/cutaway-sections/stack/26-snapshot.csv)           | [Snapshot](evidence/cutaway-sections/quay/26-snapshot.csv)           | [Snapshot](evidence/cutaway-sections/rotor/26-snapshot.csv)           |
+| 27  | [Morning](evidence/cutaway-sections/cove/27-morning.csv)             | [Morning](evidence/cutaway-sections/pines/27-morning.csv)             | [Morning](evidence/cutaway-sections/depot/27-morning.csv)             | [Morning](evidence/cutaway-sections/stack/27-morning.csv)             | [Morning](evidence/cutaway-sections/quay/27-morning.csv)             | [Morning](evidence/cutaway-sections/rotor/27-morning.csv)             |
+| 28  | [Noon](evidence/cutaway-sections/cove/28-noon.csv)                   | [Noon](evidence/cutaway-sections/pines/28-noon.csv)                   | [Noon](evidence/cutaway-sections/depot/28-noon.csv)                   | [Noon](evidence/cutaway-sections/stack/28-noon.csv)                   | [Noon](evidence/cutaway-sections/quay/28-noon.csv)                   | [Noon](evidence/cutaway-sections/rotor/28-noon.csv)                   |
+| 29  | [Evening](evidence/cutaway-sections/cove/29-evening.csv)             | [Evening](evidence/cutaway-sections/pines/29-evening.csv)             | [Evening](evidence/cutaway-sections/depot/29-evening.csv)             | [Evening](evidence/cutaway-sections/stack/29-evening.csv)             | [Evening](evidence/cutaway-sections/quay/29-evening.csv)             | [Evening](evidence/cutaway-sections/rotor/29-evening.csv)             |
+| 30  | [Board](evidence/cutaway-sections/cove/30-board.csv)                 | [Board](evidence/cutaway-sections/pines/30-board.csv)                 | [Board](evidence/cutaway-sections/depot/30-board.csv)                 | [Board](evidence/cutaway-sections/stack/30-board.csv)                 | [Board](evidence/cutaway-sections/quay/30-board.csv)                 | [Board](evidence/cutaway-sections/rotor/30-board.csv)                 |
+| 31  | [Credit](evidence/cutaway-sections/cove/31-credit.csv)               | [Credit](evidence/cutaway-sections/pines/31-credit.csv)               | [Credit](evidence/cutaway-sections/depot/31-credit.csv)               | [Credit](evidence/cutaway-sections/stack/31-credit.csv)               | [Credit](evidence/cutaway-sections/quay/31-credit.csv)               | [Credit](evidence/cutaway-sections/rotor/31-credit.csv)               |
+| 32  | [Schedule](evidence/cutaway-sections/cove/32-schedule.csv)           | [Schedule](evidence/cutaway-sections/pines/32-schedule.csv)           | [Schedule](evidence/cutaway-sections/depot/32-schedule.csv)           | [Schedule](evidence/cutaway-sections/stack/32-schedule.csv)           | [Schedule](evidence/cutaway-sections/quay/32-schedule.csv)           | [Schedule](evidence/cutaway-sections/rotor/32-schedule.csv)           |
+| 33  | [Motion lab](evidence/cutaway-sections/cove/33-motion-lab.csv)       | [Motion lab](evidence/cutaway-sections/pines/33-motion-lab.csv)       | [Motion lab](evidence/cutaway-sections/depot/33-motion-lab.csv)       | [Motion lab](evidence/cutaway-sections/stack/33-motion-lab.csv)       | [Motion lab](evidence/cutaway-sections/quay/33-motion-lab.csv)       | [Motion lab](evidence/cutaway-sections/rotor/33-motion-lab.csv)       |
+| 34  | [Next site](evidence/cutaway-sections/cove/34-next-site.csv)         | [Next site](evidence/cutaway-sections/pines/34-next-site.csv)         | [Next site](evidence/cutaway-sections/depot/34-next-site.csv)         | [Next site](evidence/cutaway-sections/stack/34-next-site.csv)         | [Next site](evidence/cutaway-sections/quay/34-next-site.csv)         | [Next site](evidence/cutaway-sections/rotor/34-next-site.csv)         |
+| 35  | [Next district](evidence/cutaway-sections/cove/35-next-district.csv) | [Next district](evidence/cutaway-sections/pines/35-next-district.csv) | [Next district](evidence/cutaway-sections/depot/35-next-district.csv) | [Next district](evidence/cutaway-sections/stack/35-next-district.csv) | [Next district](evidence/cutaway-sections/quay/35-next-district.csv) | [Next district](evidence/cutaway-sections/rotor/35-next-district.csv) |
+| 36  | [Directory](evidence/cutaway-sections/cove/36-directory.csv)         | [Directory](evidence/cutaway-sections/pines/36-directory.csv)         | [Directory](evidence/cutaway-sections/depot/36-directory.csv)         | [Directory](evidence/cutaway-sections/stack/36-directory.csv)         | [Directory](evidence/cutaway-sections/quay/36-directory.csv)         | [Directory](evidence/cutaway-sections/rotor/36-directory.csv)         |
+
+### How the totals were checked
+
+- [Settings and selectors](evidence/cutaway-counts.json) lists 17 edition controls, 21 motion controls per district and 14 transition controls. The audit checks 155,520 selectors and 356,224 query combinations in groups. Each motion prefix uses 21,600 of the 57,600 available suffixes for the site chapters. Motion lab counts include independently selectable settings.
+- [Control frames](evidence/cutaway-controls.json) compares 2,802 rendered frames at 400 × 250 within individual controls. The [opening frames](evidence/cutaway-samples.json) cover every site's 12 street and ten weather settings. All 172,800 pairs produced distinct pixel hashes at 160 × 100. Differences can be subtle. The [section index](evidence/cutaway-index.json) verifies 6,220,800 addresses for those editions.
+- Chrome checks the [gallery links](evidence/cutaway-gallery.json), [plan finder](evidence/cutaway-finder.json), [cover playback](evidence/cutaway-playback.json), [page titles](evidence/cutaway-routes.json), [downloads](evidence/cutaway.json), [responsive layouts](evidence/cutaway.jpg), [scroll timing](evidence/cutaway-scroll.json), [section isolation](evidence/sections-isolation.json) and [sequence sharing](evidence/sections-browser.json). The [transition](evidence/cutaway-cuts.json) and [lab](evidence/cutaway-return.json) checks compare the return frame with the start after a forward and reverse move.
+
+### Reproduce the Cutaway checks
+
+Use Node 26, Chrome and pnpm. Run the first three scripts with the development server on port 4494. Build, then use the production preview on port 4480. The shared Playbill checks accept `--cutaway` to select the new rooms.
+
+```sh
+node evidence/cutaway-art.mjs
+node evidence/cutaway-controls.mjs
+node evidence/cutaway-samples.mjs
+NODE_OPTIONS=--max-old-space-size=12288 pnpm exec vp build
+# Start pnpm exec vp preview --host 127.0.0.1 --port 4480 --strictPort in another terminal
+node evidence/cutaway-counts.mjs
+node evidence/cutaway-sections.mjs
+node evidence/cutaway-index.mjs
+node evidence/cutaway-plans.mjs
+node evidence/cutaway-archives.mjs
+node evidence/cutaway-embeds.mjs
+node evidence/cutaway-finder.mjs
+node evidence/playbill-gallery.mjs --cutaway
+node evidence/playbill-routes.mjs --cutaway
+node evidence/playbill-playback.mjs --cutaway
+node evidence/cutaway.mjs
+node evidence/playbill-return.mjs --cutaway
+node evidence/playbill-cuts.mjs --cutaway
+node evidence/florica-scroll.mjs --cutaway
+node evidence/sections-browser.mjs
+node evidence/sections-isolation.mjs
+node evidence/section-ranges.mjs
+node evidence/sections.mjs --audit
+node --max-old-space-size=6144 evidence/sections-physical.mjs
+node evidence/cutaway-summary.mjs
+```
 
 ## Nocturne
 
@@ -610,48 +710,56 @@ Use the [build and preview commands](#verify) with Chrome installed. The browser
 
 [Choose a collection](http://127.0.0.1:4480/sections/), enter an edition number and select a section. Open the section alone or copy its URL or iframe. To mix collections, add sections to a sequence, move them with the arrows, then play, share or save the JSON. The player supports up to 64 entries. Each entry starts with its own defaults. Sequences use local storage when available. A recipient needs access to the same site origin.
 
-| Collection |               Website editions | Sections per edition | Individually addressable sections |
-| ---------- | -----------------------------: | -------------------: | --------------------------------: |
-| Originals  |                            200 |                 5–10 |                             1,936 |
-| Atlas      |                          4,000 |                   12 |                            48,000 |
-| Kinoscope  |                         40,000 |                   12 |                           480,000 |
-| Relief     |                        180,000 |                   13 |                         2,340,000 |
-| Pleat      |                      2,100,000 |                   16 |                        33,600,000 |
-| Nightline  |                     69,120,000 |                   18 |                     1,244,160,000 |
-| Prism      |                  2,304,000,000 |                   20 |                    46,080,000,000 |
-| Hadal      |                 73,728,000,000 |                   22 |                 1,622,016,000,000 |
-| Sidera     |              3,981,312,000,000 |                   24 |                95,551,488,000,000 |
-| Florica    |            429,981,696,000,000 |                   26 |            11,179,524,096,000,000 |
-| Calibre    |          7,739,670,528,000,000 |                   28 |           216,710,774,784,000,000 |
-| Argile     |          7,739,670,528,000,000 |                   28 |           216,710,774,784,000,000 |
-| Lumen      |          7,739,670,528,000,000 |                   28 |           216,710,774,784,000,000 |
-| Trame      |          7,739,670,528,000,000 |                   28 |           216,710,774,784,000,000 |
-| Strata     |          7,739,670,528,000,000 |                   28 |           216,710,774,784,000,000 |
-| Flux       |          7,739,670,528,000,000 |                   28 |           216,710,774,784,000,000 |
-| Meridian   |        928,760,463,360,000,000 |                   30 |        27,862,813,900,800,000,000 |
-| Shoal      |        928,760,463,360,000,000 |                   30 |        27,862,813,900,800,000,000 |
-| Alpine     |        928,760,463,360,000,000 |                   30 |        27,862,813,900,800,000,000 |
-| Timber     |        928,760,463,360,000,000 |                   30 |        27,862,813,900,800,000,000 |
-| Metro      |        928,760,463,360,000,000 |                   30 |        27,862,813,900,800,000,000 |
-| Zenith     |        928,760,463,360,000,000 |                   30 |        27,862,813,900,800,000,000 |
-| Loop       |    111,451,255,603,200,000,000 |                   32 |     3,566,440,179,302,400,000,000 |
-| Quire      |    111,451,255,603,200,000,000 |                   32 |     3,566,440,179,302,400,000,000 |
-| Rally      |    111,451,255,603,200,000,000 |                   32 |     3,566,440,179,302,400,000,000 |
-| Forma      |    111,451,255,603,200,000,000 |                   32 |     3,566,440,179,302,400,000,000 |
-| Spoke      |    111,451,255,603,200,000,000 |                   32 |     3,566,440,179,302,400,000,000 |
-| Pivot      |    111,451,255,603,200,000,000 |                   32 |     3,566,440,179,302,400,000,000 |
-| Medusa     | 13,374,150,672,384,000,000,000 |                   34 |   454,721,122,861,056,000,000,000 |
-| Echo       | 13,374,150,672,384,000,000,000 |                   34 |   454,721,122,861,056,000,000,000 |
-| Helix      | 13,374,150,672,384,000,000,000 |                   34 |   454,721,122,861,056,000,000,000 |
-| Veil       | 13,374,150,672,384,000,000,000 |                   34 |   454,721,122,861,056,000,000,000 |
-| Corolla    | 13,374,150,672,384,000,000,000 |                   34 |   454,721,122,861,056,000,000,000 |
-| Orrery     | 13,374,150,672,384,000,000,000 |                   34 |   454,721,122,861,056,000,000,000 |
+| Collection |                  Website editions | Sections per edition |  Individually addressable sections |
+| ---------- | --------------------------------: | -------------------: | ---------------------------------: |
+| Originals  |                               200 |                 5–10 |                              1,936 |
+| Atlas      |                             4,000 |                   12 |                             48,000 |
+| Kinoscope  |                            40,000 |                   12 |                            480,000 |
+| Relief     |                           180,000 |                   13 |                          2,340,000 |
+| Pleat      |                         2,100,000 |                   16 |                         33,600,000 |
+| Nightline  |                        69,120,000 |                   18 |                      1,244,160,000 |
+| Prism      |                     2,304,000,000 |                   20 |                     46,080,000,000 |
+| Hadal      |                    73,728,000,000 |                   22 |                  1,622,016,000,000 |
+| Sidera     |                 3,981,312,000,000 |                   24 |                 95,551,488,000,000 |
+| Florica    |               429,981,696,000,000 |                   26 |             11,179,524,096,000,000 |
+| Calibre    |             7,739,670,528,000,000 |                   28 |            216,710,774,784,000,000 |
+| Argile     |             7,739,670,528,000,000 |                   28 |            216,710,774,784,000,000 |
+| Lumen      |             7,739,670,528,000,000 |                   28 |            216,710,774,784,000,000 |
+| Trame      |             7,739,670,528,000,000 |                   28 |            216,710,774,784,000,000 |
+| Strata     |             7,739,670,528,000,000 |                   28 |            216,710,774,784,000,000 |
+| Flux       |             7,739,670,528,000,000 |                   28 |            216,710,774,784,000,000 |
+| Meridian   |           928,760,463,360,000,000 |                   30 |         27,862,813,900,800,000,000 |
+| Shoal      |           928,760,463,360,000,000 |                   30 |         27,862,813,900,800,000,000 |
+| Alpine     |           928,760,463,360,000,000 |                   30 |         27,862,813,900,800,000,000 |
+| Timber     |           928,760,463,360,000,000 |                   30 |         27,862,813,900,800,000,000 |
+| Metro      |           928,760,463,360,000,000 |                   30 |         27,862,813,900,800,000,000 |
+| Zenith     |           928,760,463,360,000,000 |                   30 |         27,862,813,900,800,000,000 |
+| Loop       |       111,451,255,603,200,000,000 |                   32 |      3,566,440,179,302,400,000,000 |
+| Quire      |       111,451,255,603,200,000,000 |                   32 |      3,566,440,179,302,400,000,000 |
+| Rally      |       111,451,255,603,200,000,000 |                   32 |      3,566,440,179,302,400,000,000 |
+| Forma      |       111,451,255,603,200,000,000 |                   32 |      3,566,440,179,302,400,000,000 |
+| Spoke      |       111,451,255,603,200,000,000 |                   32 |      3,566,440,179,302,400,000,000 |
+| Pivot      |       111,451,255,603,200,000,000 |                   32 |      3,566,440,179,302,400,000,000 |
+| Medusa     |    13,374,150,672,384,000,000,000 |                   34 |    454,721,122,861,056,000,000,000 |
+| Echo       |    13,374,150,672,384,000,000,000 |                   34 |    454,721,122,861,056,000,000,000 |
+| Helix      |    13,374,150,672,384,000,000,000 |                   34 |    454,721,122,861,056,000,000,000 |
+| Veil       |    13,374,150,672,384,000,000,000 |                   34 |    454,721,122,861,056,000,000,000 |
+| Corolla    |    13,374,150,672,384,000,000,000 |                   34 |    454,721,122,861,056,000,000,000 |
+| Orrery     |    13,374,150,672,384,000,000,000 |                   34 |    454,721,122,861,056,000,000,000 |
+| Cove       | 1,604,898,080,686,080,000,000,000 |                   36 | 57,776,330,904,698,880,000,000,000 |
+| Pines      | 1,604,898,080,686,080,000,000,000 |                   36 | 57,776,330,904,698,880,000,000,000 |
+| Depot      | 1,604,898,080,686,080,000,000,000 |                   36 | 57,776,330,904,698,880,000,000,000 |
+| Stack      | 1,604,898,080,686,080,000,000,000 |                   36 | 57,776,330,904,698,880,000,000,000 |
+| Quay       | 1,604,898,080,686,080,000,000,000 |                   36 | 57,776,330,904,698,880,000,000,000 |
+| Rotor      | 1,604,898,080,686,080,000,000,000 |                   36 | 57,776,330,904,698,880,000,000,000 |
 
-Each full site and each section has its own link. Append `section=1` through the number of chapters as a query parameter. Examples include [Casa Lume, Sea passage](http://127.0.0.1:4480/?section=3), [Vesper Ice, Light](http://127.0.0.1:4480/relief/000001-vesper-ice-first-light-location-scout/?section=3) and [Pleat, Colour](http://127.0.0.1:4480/pleat/dahlia/?ink=1&print=8&piece=6&section=4). To browse multiple sections together, try [this 34-collection sequence](http://127.0.0.1:4480/sections/?reel=33-13374150672383999999999-33,32-13374150672383999999999-33,31-13374150672383999999999-33,30-13374150672383999999999-33,29-13374150672383999999999-33,28-13374150672383999999999-33,27-111451255603199999999-31,26-111451255603199999999-31,25-111451255603199999999-31,24-111451255603199999999-31,23-111451255603199999999-31,22-111451255603199999999-31,21-928760463359999999-29,20-928760463359999999-29,19-928760463359999999-29,18-928760463359999999-29,17-928760463359999999-29,16-928760463359999999-29,15-7739670527999999-27,14-7739670527999999-27,13-7739670527999999-27,12-7739670527999999-27,11-7739670527999999-27,10-7739670527999999-27,9-429981695999999-25,8-3981311999999-23,7-73727999999-21,6-2303999999-19,5-0-0,0-0-0,1-0-2,2-0-3,3-0-2,4-0-2) and select Play.
+Each full site and each section has its own link. Append `section=1` through the number of chapters as a query parameter. Examples include [Casa Lume, Sea passage](http://127.0.0.1:4480/?section=3), [Vesper Ice, Light](http://127.0.0.1:4480/relief/000001-vesper-ice-first-light-location-scout/?section=3) and [Pleat, Colour](http://127.0.0.1:4480/pleat/dahlia/?ink=1&print=8&piece=6&section=4). To browse multiple sections together, try [this 40-collection sequence](http://127.0.0.1:4480/sections/?reel=39-1604898080686079999999999-35,38-1604898080686079999999999-35,37-1604898080686079999999999-35,36-1604898080686079999999999-35,35-1604898080686079999999999-35,34-1604898080686079999999999-35,33-13374150672383999999999-33,32-13374150672383999999999-33,31-13374150672383999999999-33,30-13374150672383999999999-33,29-13374150672383999999999-33,28-13374150672383999999999-33,27-111451255603199999999-31,26-111451255603199999999-31,25-111451255603199999999-31,24-111451255603199999999-31,23-111451255603199999999-31,22-111451255603199999999-31,21-928760463359999999-29,20-928760463359999999-29,19-928760463359999999-29,18-928760463359999999-29,17-928760463359999999-29,16-928760463359999999-29,15-7739670527999999-27,14-7739670527999999-27,13-7739670527999999-27,12-7739670527999999-27,11-7739670527999999-27,10-7739670527999999-27,9-429981695999999-25,8-3981311999999-23,7-73727999999-21,6-2303999999-19,5-0-0,0-0-0,1-0-2,2-0-3,3-0-2,4-0-2) and select Play.
 
 ![All sixteen Cinder sections](evidence/sections.jpg)
 
 ### Export individual records
+
+Use `--physical` to visit one edition per physical page, with all query controls set to zero. In this mode `--from-section` uses the one-based positions in the [full section index](evidence/sections-physical.zip). The section positions in the configuration table and the physical index are different.
 
 Use `--output-dir` with a new folder name to write one HTML file per selected section. Each file contains an iframe and depends on the specified site origin. Standard output lists the corresponding file and section details as JSONL. Use it with a bank and edition, or address a range across banks with `--from-section` and `--limit`.
 
@@ -660,6 +768,13 @@ To select an individual section by position, use `--from-section` with a one-bas
 Use Node 26 at the repository root. These commands stream records from the same catalogs as the browser. The default limit is 100 rows. The CLI uses one-based edition and section numbers. Motion IDs, transition IDs and internal sequence keys are zero-based. The CSV and JSONL contain references. The iframe embeds need a running copy of the site. Set `--origin` to its HTTP or HTTPS origin for use outside localhost.
 
 ```sh
+node evidence/sections.mjs --physical --from-section 3130096
+node evidence/sections.mjs --physical --from-section 3078257 --limit 36 --output-dir ./cove-scenes
+node evidence/sections.mjs --physical --bank rotor --section 36 --format csv --limit 240
+node evidence/sections.mjs --plan 28800000 --output-dir ./rotor-frames
+node evidence/sections.mjs --from-section 349407879294860228864629936
+node evidence/sections.mjs --from-section 2749893866666948864629937 --limit 36 --format csv
+node evidence/sections.mjs --bank rotor --edition 1604898080686080000000000 --section 36
 node evidence/sections.mjs --bank medusa --edition 1 --output-dir ./medusa-frames
 node evidence/sections.mjs --from-section 2749893866666948864629936
 node evidence/sections.mjs --from-section 21567129500612864629937 --limit 34 --format csv
@@ -687,7 +802,7 @@ node evidence/sections.mjs --bank cinema --edition 4 --section 6 --format iframe
 node evidence/sections.mjs --audit
 ```
 
-Use `original`, `atlas`, `cinema`, `relief`, `pleat`, `line`, `prism`, `hadal`, `sidera`, `florica`, `calibre`, `argile`, `lumen`, `trame`, `strata`, `flux`, `meridian`, `shoal`, `alpine`, `timber`, `metro`, `zenith`, `loop`, `quire`, `rally`, `forma`, `spoke`, `pivot`, `medusa`, `echo`, `helix`, `veil`, `corolla` or `orrery` as the bank. The [per-label breakdown](evidence/sections.json) counts occurrences by the displayed chapter name within each collection. The same layout can carry different labels.
+Use `original`, `atlas`, `cinema`, `relief`, `pleat`, `line`, `prism`, `hadal`, `sidera`, `florica`, `calibre`, `argile`, `lumen`, `trame`, `strata`, `flux`, `meridian`, `shoal`, `alpine`, `timber`, `metro`, `zenith`, `loop`, `quire`, `rally`, `forma`, `spoke`, `pivot`, `medusa`, `echo`, `helix`, `veil`, `corolla`, `orrery`, `cove`, `pines`, `depot`, `stack`, `quay` or `rotor` as the bank. The [per-label breakdown](evidence/sections.json) counts occurrences by the displayed chapter name within each collection. The same layout can carry different labels.
 
 ## Pleat
 
@@ -698,7 +813,7 @@ Open [Cinder](http://127.0.0.1:4480/pleat/cinder/?ink=0&print=0&piece=0) or [Dah
 - `src/lib/pleat/collection.ts` combines 210 designs, 20 inks, 20 print patterns and 25 objects. Each of the 16 section types occurs 2,100,000 times. The individual section URLs point to those same instances and do not add to the count.
 - `silk.ts` maps a rectangular mesh to 21 surfaces and shades the cloth in WebGL 2. `renderer.ts` supplies the camera and light inputs and a simplified Canvas 2D fallback. Explore the [surface contact sheet](evidence/pleat-art.jpg).
 - `motion.ts` combines 21 forms × 20 prints × 20 deformations × 20 camera moves × 10 light positions × 10 pleat profiles × 8 rhythms. The transition controls combine 24 masks × 24 departures × 24 entrances × 10 letter motions. Use the [lab](http://127.0.0.1:4480/pleat/lab/) to scrub or share settings.
-- `Show.svelte` uses native scroll distance, controlled acceleration and braking, and a direct switch when reduced motion is enabled. `src/lib/sections.ts` maps the 34 catalogs to the same section picker and export format.
+- `Show.svelte` uses native scroll distance, controlled acceleration and braking, and a direct switch when reduced motion is enabled. `src/lib/sections.ts` maps the 40 catalogs to the same section picker and export format.
 
 ### Reproduce the checks
 

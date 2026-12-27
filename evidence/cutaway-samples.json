@@ -1,0 +1,56 @@
+{
+  "browser": "159.0.8154.113",
+  "method": "For each gallery study, keep its default controls except for all 12 street and 10 weather combinations. Round-trip the query and render two opening frames at times 0.46 and 2.12 with the studio renderer on a 160 × 100 software canvas. Check for stationary pairs. Count distinct SHA-256 values of the concatenated RGBA frames. Each studio digest hashes its ordered lowercase hex hashes in work and move order. Different pixels do not measure perceived similarity.",
+  "distinctPairs": 172800,
+  "results": [
+    {
+      "studio": "Cove",
+      "studies": 240,
+      "compared": 28800,
+      "different": 28800,
+      "stationary": 0,
+      "digest": "a0dfe79a437f0e5b2f1451b2a9c18269b44a4fdb1156cae7acc5bd40e87a3ecc"
+    },
+    {
+      "studio": "Pines",
+      "studies": 240,
+      "compared": 28800,
+      "different": 28800,
+      "stationary": 0,
+      "digest": "5213a1349a25cb739dd9913adefd74f3ab4b4a07e9f75705729776b8c3d3b534"
+    },
+    {
+      "studio": "Depot",
+      "studies": 240,
+      "compared": 28800,
+      "different": 28800,
+      "stationary": 0,
+      "digest": "0d1c4c6303437184b8dcfcce8c12b5363b8f817c789cae0b2080c5a5d3bd0f11"
+    },
+    {
+      "studio": "Stack",
+      "studies": 240,
+      "compared": 28800,
+      "different": 28800,
+      "stationary": 0,
+      "digest": "30dc93d3b65d5aaf5111d8a120f85e59a59b3a56c6e4dd212d27657d7b2f7205"
+    },
+    {
+      "studio": "Quay",
+      "studies": 240,
+      "compared": 28800,
+      "different": 28800,
+      "stationary": 0,
+      "digest": "a7a0fe2cf23cfd81d249d1ea0074f71265208839350a29e2203363ec5bd3aa93"
+    },
+    {
+      "studio": "Rotor",
+      "studies": 240,
+      "compared": 28800,
+      "different": 28800,
+      "stationary": 0,
+      "digest": "b87aa19e7b4d007760d08758bee9eb10ce339d3ffeab4e74faf18674189fbbcf"
+    }
+  ],
+  "errors": []
+}

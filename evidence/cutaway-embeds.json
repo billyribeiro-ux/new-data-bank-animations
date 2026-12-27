@@ -1,0 +1,37 @@
+{
+  "browser": "159.0.8154.113",
+  "method": "Compare all 36 chapter files for one site per district with the archived HTML, then open these files in Chrome. Check the frame source, displayed chapter, label, absence of gallery navigation and wrapper height.",
+  "results": [
+    {
+      "bank": "cove",
+      "edition": "1825801968529276164974",
+      "checked": 36
+    },
+    {
+      "bank": "depot",
+      "edition": "6612177931088174130732",
+      "checked": 36
+    },
+    {
+      "bank": "pines",
+      "edition": "883790893906701067783",
+      "checked": 36
+    },
+    {
+      "bank": "quay",
+      "edition": "4377082972013052505090",
+      "checked": 36
+    },
+    {
+      "bank": "rotor",
+      "edition": "3418354209037442616099",
+      "checked": 36
+    },
+    {
+      "bank": "stack",
+      "edition": "5653449143714586649541",
+      "checked": 36
+    }
+  ],
+  "errors": []
+}

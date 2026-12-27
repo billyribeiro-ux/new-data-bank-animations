@@ -1,0 +1,2588 @@
+[
+  {
+    "bank": "cove",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1738,
+    "median": 1781,
+    "max": 1912,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "District",
+        "elapsed": 1792
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Footprint",
+        "elapsed": 1775
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Tide pool",
+        "elapsed": 1771
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Sun decks",
+        "elapsed": 1769
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Beach huts",
+        "elapsed": 1771
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Accent",
+        "elapsed": 1750
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Rise",
+        "elapsed": 1777
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Paper",
+        "elapsed": 1758
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Texture",
+        "elapsed": 1774
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Detail",
+        "elapsed": 1773
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Sun",
+        "elapsed": 1789
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Current",
+        "elapsed": 1761
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Start",
+        "elapsed": 1762
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1752
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Cladding",
+        "elapsed": 1771
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Alignment",
+        "elapsed": 1798
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Shade",
+        "elapsed": 1748
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "label": "Camera",
+        "elapsed": 1738
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "label": "Fabric",
+        "elapsed": 1765
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "label": "Street",
+        "elapsed": 1765
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "label": "Weather",
+        "elapsed": 1782
+      },
+      {
+        "from": 22,
+        "to": 23,
+        "label": "Tempo",
+        "elapsed": 1782
+      },
+      {
+        "from": 23,
+        "to": 24,
+        "label": "Scale",
+        "elapsed": 1766
+      },
+      {
+        "from": 24,
+        "to": 25,
+        "label": "Bearing",
+        "elapsed": 1774
+      },
+      {
+        "from": 25,
+        "to": 26,
+        "label": "Snapshot",
+        "elapsed": 1758
+      },
+      {
+        "from": 26,
+        "to": 27,
+        "label": "Morning",
+        "elapsed": 1764
+      },
+      {
+        "from": 27,
+        "to": 28,
+        "label": "Noon",
+        "elapsed": 1798
+      },
+      {
+        "from": 28,
+        "to": 29,
+        "label": "Evening",
+        "elapsed": 1828
+      },
+      {
+        "from": 29,
+        "to": 30,
+        "label": "Board",
+        "elapsed": 1742
+      },
+      {
+        "from": 30,
+        "to": 31,
+        "label": "Credit",
+        "elapsed": 1755
+      },
+      {
+        "from": 31,
+        "to": 32,
+        "label": "Schedule",
+        "elapsed": 1752
+      },
+      {
+        "from": 32,
+        "to": 33,
+        "label": "Motion lab",
+        "elapsed": 1815
+      },
+      {
+        "from": 33,
+        "to": 34,
+        "label": "Next site",
+        "elapsed": 1775
+      },
+      {
+        "from": 34,
+        "to": 35,
+        "label": "Next district",
+        "elapsed": 1755
+      },
+      {
+        "from": 35,
+        "to": 36,
+        "label": "Directory",
+        "elapsed": 1767
+      },
+      {
+        "from": 36,
+        "to": 35,
+        "label": "Next district",
+        "elapsed": 1780
+      },
+      {
+        "from": 35,
+        "to": 34,
+        "label": "Next site",
+        "elapsed": 1782
+      },
+      {
+        "from": 34,
+        "to": 33,
+        "label": "Motion lab",
+        "elapsed": 1781
+      },
+      {
+        "from": 33,
+        "to": 32,
+        "label": "Schedule",
+        "elapsed": 1782
+      },
+      {
+        "from": 32,
+        "to": 31,
+        "label": "Credit",
+        "elapsed": 1782
+      },
+      {
+        "from": 31,
+        "to": 30,
+        "label": "Board",
+        "elapsed": 1912
+      },
+      {
+        "from": 30,
+        "to": 29,
+        "label": "Evening",
+        "elapsed": 1764
+      },
+      {
+        "from": 29,
+        "to": 28,
+        "label": "Noon",
+        "elapsed": 1782
+      },
+      {
+        "from": 28,
+        "to": 27,
+        "label": "Morning",
+        "elapsed": 1783
+      },
+      {
+        "from": 27,
+        "to": 26,
+        "label": "Snapshot",
+        "elapsed": 1782
+      },
+      {
+        "from": 26,
+        "to": 25,
+        "label": "Bearing",
+        "elapsed": 1780
+      },
+      {
+        "from": 25,
+        "to": 24,
+        "label": "Scale",
+        "elapsed": 1781
+      },
+      {
+        "from": 24,
+        "to": 23,
+        "label": "Tempo",
+        "elapsed": 1781
+      },
+      {
+        "from": 23,
+        "to": 22,
+        "label": "Weather",
+        "elapsed": 1781
+      },
+      {
+        "from": 22,
+        "to": 21,
+        "label": "Street",
+        "elapsed": 1897
+      },
+      {
+        "from": 21,
+        "to": 20,
+        "label": "Fabric",
+        "elapsed": 1791
+      },
+      {
+        "from": 20,
+        "to": 19,
+        "label": "Camera",
+        "elapsed": 1856
+      },
+      {
+        "from": 19,
+        "to": 18,
+        "label": "Shade",
+        "elapsed": 1782
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Alignment",
+        "elapsed": 1784
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Cladding",
+        "elapsed": 1826
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1831
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Start",
+        "elapsed": 1782
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Current",
+        "elapsed": 1782
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Sun",
+        "elapsed": 1783
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Detail",
+        "elapsed": 1781
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Texture",
+        "elapsed": 1782
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Paper",
+        "elapsed": 1783
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Rise",
+        "elapsed": 1781
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Accent",
+        "elapsed": 1784
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Beach huts",
+        "elapsed": 1779
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Sun decks",
+        "elapsed": 1782
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Tide pool",
+        "elapsed": 1782
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Footprint",
+        "elapsed": 1782
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "District",
+        "elapsed": 1781
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Arrival",
+        "elapsed": 1782
+      }
+    ],
+    "errors": []
+  },
+  {
+    "bank": "pines",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1731,
+    "median": 1781,
+    "max": 1933,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "District",
+        "elapsed": 1772
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Footprint",
+        "elapsed": 1773
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Trail",
+        "elapsed": 1767
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Canopy",
+        "elapsed": 1764
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Cabins",
+        "elapsed": 1773
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Accent",
+        "elapsed": 1751
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Rise",
+        "elapsed": 1747
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Paper",
+        "elapsed": 1763
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Texture",
+        "elapsed": 1781
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Detail",
+        "elapsed": 1794
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Sun",
+        "elapsed": 1783
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Current",
+        "elapsed": 1765
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Start",
+        "elapsed": 1764
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1751
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Cladding",
+        "elapsed": 1740
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Alignment",
+        "elapsed": 1745
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Shade",
+        "elapsed": 1755
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "label": "Camera",
+        "elapsed": 1744
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "label": "Fabric",
+        "elapsed": 1768
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "label": "Street",
+        "elapsed": 1768
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "label": "Weather",
+        "elapsed": 1778
+      },
+      {
+        "from": 22,
+        "to": 23,
+        "label": "Tempo",
+        "elapsed": 1788
+      },
+      {
+        "from": 23,
+        "to": 24,
+        "label": "Scale",
+        "elapsed": 1760
+      },
+      {
+        "from": 24,
+        "to": 25,
+        "label": "Bearing",
+        "elapsed": 1768
+      },
+      {
+        "from": 25,
+        "to": 26,
+        "label": "Snapshot",
+        "elapsed": 1738
+      },
+      {
+        "from": 26,
+        "to": 27,
+        "label": "Morning",
+        "elapsed": 1781
+      },
+      {
+        "from": 27,
+        "to": 28,
+        "label": "Noon",
+        "elapsed": 1755
+      },
+      {
+        "from": 28,
+        "to": 29,
+        "label": "Evening",
+        "elapsed": 1790
+      },
+      {
+        "from": 29,
+        "to": 30,
+        "label": "Board",
+        "elapsed": 1738
+      },
+      {
+        "from": 30,
+        "to": 31,
+        "label": "Credit",
+        "elapsed": 1740
+      },
+      {
+        "from": 31,
+        "to": 32,
+        "label": "Schedule",
+        "elapsed": 1779
+      },
+      {
+        "from": 32,
+        "to": 33,
+        "label": "Motion lab",
+        "elapsed": 1802
+      },
+      {
+        "from": 33,
+        "to": 34,
+        "label": "Next site",
+        "elapsed": 1731
+      },
+      {
+        "from": 34,
+        "to": 35,
+        "label": "Next district",
+        "elapsed": 1772
+      },
+      {
+        "from": 35,
+        "to": 36,
+        "label": "Directory",
+        "elapsed": 1765
+      },
+      {
+        "from": 36,
+        "to": 35,
+        "label": "Next district",
+        "elapsed": 1774
+      },
+      {
+        "from": 35,
+        "to": 34,
+        "label": "Next site",
+        "elapsed": 1781
+      },
+      {
+        "from": 34,
+        "to": 33,
+        "label": "Motion lab",
+        "elapsed": 1781
+      },
+      {
+        "from": 33,
+        "to": 32,
+        "label": "Schedule",
+        "elapsed": 1783
+      },
+      {
+        "from": 32,
+        "to": 31,
+        "label": "Credit",
+        "elapsed": 1782
+      },
+      {
+        "from": 31,
+        "to": 30,
+        "label": "Board",
+        "elapsed": 1890
+      },
+      {
+        "from": 30,
+        "to": 29,
+        "label": "Evening",
+        "elapsed": 1756
+      },
+      {
+        "from": 29,
+        "to": 28,
+        "label": "Noon",
+        "elapsed": 1783
+      },
+      {
+        "from": 28,
+        "to": 27,
+        "label": "Morning",
+        "elapsed": 1783
+      },
+      {
+        "from": 27,
+        "to": 26,
+        "label": "Snapshot",
+        "elapsed": 1782
+      },
+      {
+        "from": 26,
+        "to": 25,
+        "label": "Bearing",
+        "elapsed": 1781
+      },
+      {
+        "from": 25,
+        "to": 24,
+        "label": "Scale",
+        "elapsed": 1781
+      },
+      {
+        "from": 24,
+        "to": 23,
+        "label": "Tempo",
+        "elapsed": 1782
+      },
+      {
+        "from": 23,
+        "to": 22,
+        "label": "Weather",
+        "elapsed": 1781
+      },
+      {
+        "from": 22,
+        "to": 21,
+        "label": "Street",
+        "elapsed": 1933
+      },
+      {
+        "from": 21,
+        "to": 20,
+        "label": "Fabric",
+        "elapsed": 1799
+      },
+      {
+        "from": 20,
+        "to": 19,
+        "label": "Camera",
+        "elapsed": 1838
+      },
+      {
+        "from": 19,
+        "to": 18,
+        "label": "Shade",
+        "elapsed": 1778
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Alignment",
+        "elapsed": 1781
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Cladding",
+        "elapsed": 1832
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1816
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Start",
+        "elapsed": 1782
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Current",
+        "elapsed": 1782
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Sun",
+        "elapsed": 1782
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Detail",
+        "elapsed": 1783
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Texture",
+        "elapsed": 1781
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Paper",
+        "elapsed": 1782
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Rise",
+        "elapsed": 1783
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Accent",
+        "elapsed": 1782
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Cabins",
+        "elapsed": 1782
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Canopy",
+        "elapsed": 1782
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Trail",
+        "elapsed": 1782
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Footprint",
+        "elapsed": 1782
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "District",
+        "elapsed": 1781
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Arrival",
+        "elapsed": 1782
+      }
+    ],
+    "errors": []
+  },
+  {
+    "bank": "depot",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1725,
+    "median": 1780.5,
+    "max": 1967,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "District",
+        "elapsed": 1772
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Footprint",
+        "elapsed": 1774
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Tracks",
+        "elapsed": 1771
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Platform",
+        "elapsed": 1745
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Carriages",
+        "elapsed": 1757
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Accent",
+        "elapsed": 1768
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Rise",
+        "elapsed": 1768
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Paper",
+        "elapsed": 1765
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Texture",
+        "elapsed": 1780
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Detail",
+        "elapsed": 1783
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Sun",
+        "elapsed": 1792
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Current",
+        "elapsed": 1766
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Start",
+        "elapsed": 1786
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1749
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Cladding",
+        "elapsed": 1756
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Alignment",
+        "elapsed": 1732
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Shade",
+        "elapsed": 1751
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "label": "Camera",
+        "elapsed": 1744
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "label": "Fabric",
+        "elapsed": 1768
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "label": "Street",
+        "elapsed": 1779
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "label": "Weather",
+        "elapsed": 1777
+      },
+      {
+        "from": 22,
+        "to": 23,
+        "label": "Tempo",
+        "elapsed": 1789
+      },
+      {
+        "from": 23,
+        "to": 24,
+        "label": "Scale",
+        "elapsed": 1763
+      },
+      {
+        "from": 24,
+        "to": 25,
+        "label": "Bearing",
+        "elapsed": 1754
+      },
+      {
+        "from": 25,
+        "to": 26,
+        "label": "Snapshot",
+        "elapsed": 1749
+      },
+      {
+        "from": 26,
+        "to": 27,
+        "label": "Morning",
+        "elapsed": 1759
+      },
+      {
+        "from": 27,
+        "to": 28,
+        "label": "Noon",
+        "elapsed": 1775
+      },
+      {
+        "from": 28,
+        "to": 29,
+        "label": "Evening",
+        "elapsed": 1795
+      },
+      {
+        "from": 29,
+        "to": 30,
+        "label": "Board",
+        "elapsed": 1725
+      },
+      {
+        "from": 30,
+        "to": 31,
+        "label": "Credit",
+        "elapsed": 1735
+      },
+      {
+        "from": 31,
+        "to": 32,
+        "label": "Schedule",
+        "elapsed": 1775
+      },
+      {
+        "from": 32,
+        "to": 33,
+        "label": "Motion lab",
+        "elapsed": 1800
+      },
+      {
+        "from": 33,
+        "to": 34,
+        "label": "Next site",
+        "elapsed": 1754
+      },
+      {
+        "from": 34,
+        "to": 35,
+        "label": "Next district",
+        "elapsed": 1775
+      },
+      {
+        "from": 35,
+        "to": 36,
+        "label": "Directory",
+        "elapsed": 1747
+      },
+      {
+        "from": 36,
+        "to": 35,
+        "label": "Next district",
+        "elapsed": 1767
+      },
+      {
+        "from": 35,
+        "to": 34,
+        "label": "Next site",
+        "elapsed": 1780
+      },
+      {
+        "from": 34,
+        "to": 33,
+        "label": "Motion lab",
+        "elapsed": 1783
+      },
+      {
+        "from": 33,
+        "to": 32,
+        "label": "Schedule",
+        "elapsed": 1781
+      },
+      {
+        "from": 32,
+        "to": 31,
+        "label": "Credit",
+        "elapsed": 1780
+      },
+      {
+        "from": 31,
+        "to": 30,
+        "label": "Board",
+        "elapsed": 1907
+      },
+      {
+        "from": 30,
+        "to": 29,
+        "label": "Evening",
+        "elapsed": 1756
+      },
+      {
+        "from": 29,
+        "to": 28,
+        "label": "Noon",
+        "elapsed": 1782
+      },
+      {
+        "from": 28,
+        "to": 27,
+        "label": "Morning",
+        "elapsed": 1782
+      },
+      {
+        "from": 27,
+        "to": 26,
+        "label": "Snapshot",
+        "elapsed": 1782
+      },
+      {
+        "from": 26,
+        "to": 25,
+        "label": "Bearing",
+        "elapsed": 1781
+      },
+      {
+        "from": 25,
+        "to": 24,
+        "label": "Scale",
+        "elapsed": 1783
+      },
+      {
+        "from": 24,
+        "to": 23,
+        "label": "Tempo",
+        "elapsed": 1781
+      },
+      {
+        "from": 23,
+        "to": 22,
+        "label": "Weather",
+        "elapsed": 1783
+      },
+      {
+        "from": 22,
+        "to": 21,
+        "label": "Street",
+        "elapsed": 1967
+      },
+      {
+        "from": 21,
+        "to": 20,
+        "label": "Fabric",
+        "elapsed": 1779
+      },
+      {
+        "from": 20,
+        "to": 19,
+        "label": "Camera",
+        "elapsed": 1869
+      },
+      {
+        "from": 19,
+        "to": 18,
+        "label": "Shade",
+        "elapsed": 1777
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Alignment",
+        "elapsed": 1782
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Cladding",
+        "elapsed": 1815
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1831
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Start",
+        "elapsed": 1782
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Current",
+        "elapsed": 1783
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Sun",
+        "elapsed": 1782
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Detail",
+        "elapsed": 1781
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Texture",
+        "elapsed": 1781
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Paper",
+        "elapsed": 1782
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Rise",
+        "elapsed": 1783
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Accent",
+        "elapsed": 1783
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Carriages",
+        "elapsed": 1781
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Platform",
+        "elapsed": 1781
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Tracks",
+        "elapsed": 1783
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Footprint",
+        "elapsed": 1783
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "District",
+        "elapsed": 1781
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Arrival",
+        "elapsed": 1782
+      }
+    ],
+    "errors": []
+  },
+  {
+    "bank": "stack",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1732,
+    "median": 1780,
+    "max": 1949,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "District",
+        "elapsed": 1779
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Footprint",
+        "elapsed": 1775
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Plaza",
+        "elapsed": 1769
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Terraces",
+        "elapsed": 1749
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Roofs",
+        "elapsed": 1777
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Accent",
+        "elapsed": 1770
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Rise",
+        "elapsed": 1763
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Paper",
+        "elapsed": 1765
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Texture",
+        "elapsed": 1778
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Detail",
+        "elapsed": 1778
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Sun",
+        "elapsed": 1781
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Current",
+        "elapsed": 1766
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Start",
+        "elapsed": 1782
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1751
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Cladding",
+        "elapsed": 1758
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Alignment",
+        "elapsed": 1772
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Shade",
+        "elapsed": 1756
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "label": "Camera",
+        "elapsed": 1739
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "label": "Fabric",
+        "elapsed": 1762
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "label": "Street",
+        "elapsed": 1776
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "label": "Weather",
+        "elapsed": 1779
+      },
+      {
+        "from": 22,
+        "to": 23,
+        "label": "Tempo",
+        "elapsed": 1775
+      },
+      {
+        "from": 23,
+        "to": 24,
+        "label": "Scale",
+        "elapsed": 1782
+      },
+      {
+        "from": 24,
+        "to": 25,
+        "label": "Bearing",
+        "elapsed": 1775
+      },
+      {
+        "from": 25,
+        "to": 26,
+        "label": "Snapshot",
+        "elapsed": 1746
+      },
+      {
+        "from": 26,
+        "to": 27,
+        "label": "Morning",
+        "elapsed": 1764
+      },
+      {
+        "from": 27,
+        "to": 28,
+        "label": "Noon",
+        "elapsed": 1766
+      },
+      {
+        "from": 28,
+        "to": 29,
+        "label": "Evening",
+        "elapsed": 1806
+      },
+      {
+        "from": 29,
+        "to": 30,
+        "label": "Board",
+        "elapsed": 1732
+      },
+      {
+        "from": 30,
+        "to": 31,
+        "label": "Credit",
+        "elapsed": 1756
+      },
+      {
+        "from": 31,
+        "to": 32,
+        "label": "Schedule",
+        "elapsed": 1757
+      },
+      {
+        "from": 32,
+        "to": 33,
+        "label": "Motion lab",
+        "elapsed": 1827
+      },
+      {
+        "from": 33,
+        "to": 34,
+        "label": "Next site",
+        "elapsed": 1763
+      },
+      {
+        "from": 34,
+        "to": 35,
+        "label": "Next district",
+        "elapsed": 1758
+      },
+      {
+        "from": 35,
+        "to": 36,
+        "label": "Directory",
+        "elapsed": 1756
+      },
+      {
+        "from": 36,
+        "to": 35,
+        "label": "Next district",
+        "elapsed": 1768
+      },
+      {
+        "from": 35,
+        "to": 34,
+        "label": "Next site",
+        "elapsed": 1781
+      },
+      {
+        "from": 34,
+        "to": 33,
+        "label": "Motion lab",
+        "elapsed": 1782
+      },
+      {
+        "from": 33,
+        "to": 32,
+        "label": "Schedule",
+        "elapsed": 1782
+      },
+      {
+        "from": 32,
+        "to": 31,
+        "label": "Credit",
+        "elapsed": 1783
+      },
+      {
+        "from": 31,
+        "to": 30,
+        "label": "Board",
+        "elapsed": 1902
+      },
+      {
+        "from": 30,
+        "to": 29,
+        "label": "Evening",
+        "elapsed": 1777
+      },
+      {
+        "from": 29,
+        "to": 28,
+        "label": "Noon",
+        "elapsed": 1781
+      },
+      {
+        "from": 28,
+        "to": 27,
+        "label": "Morning",
+        "elapsed": 1783
+      },
+      {
+        "from": 27,
+        "to": 26,
+        "label": "Snapshot",
+        "elapsed": 1782
+      },
+      {
+        "from": 26,
+        "to": 25,
+        "label": "Bearing",
+        "elapsed": 1782
+      },
+      {
+        "from": 25,
+        "to": 24,
+        "label": "Scale",
+        "elapsed": 1778
+      },
+      {
+        "from": 24,
+        "to": 23,
+        "label": "Tempo",
+        "elapsed": 1780
+      },
+      {
+        "from": 23,
+        "to": 22,
+        "label": "Weather",
+        "elapsed": 1782
+      },
+      {
+        "from": 22,
+        "to": 21,
+        "label": "Street",
+        "elapsed": 1949
+      },
+      {
+        "from": 21,
+        "to": 20,
+        "label": "Fabric",
+        "elapsed": 1781
+      },
+      {
+        "from": 20,
+        "to": 19,
+        "label": "Camera",
+        "elapsed": 1816
+      },
+      {
+        "from": 19,
+        "to": 18,
+        "label": "Shade",
+        "elapsed": 1782
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Alignment",
+        "elapsed": 1783
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Cladding",
+        "elapsed": 1810
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1832
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Start",
+        "elapsed": 1781
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Current",
+        "elapsed": 1782
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Sun",
+        "elapsed": 1781
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Detail",
+        "elapsed": 1783
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Texture",
+        "elapsed": 1782
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Paper",
+        "elapsed": 1782
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Rise",
+        "elapsed": 1784
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Accent",
+        "elapsed": 1780
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Roofs",
+        "elapsed": 1782
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Terraces",
+        "elapsed": 1783
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Plaza",
+        "elapsed": 1782
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Footprint",
+        "elapsed": 1784
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "District",
+        "elapsed": 1773
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Arrival",
+        "elapsed": 1803
+      }
+    ],
+    "errors": []
+  },
+  {
+    "bank": "quay",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1729,
+    "median": 1781,
+    "max": 1999,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "District",
+        "elapsed": 1769
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Footprint",
+        "elapsed": 1768
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Channel",
+        "elapsed": 1772
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Containers",
+        "elapsed": 1764
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Gantry",
+        "elapsed": 1754
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Accent",
+        "elapsed": 1773
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Rise",
+        "elapsed": 1764
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Paper",
+        "elapsed": 1767
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Texture",
+        "elapsed": 1760
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Detail",
+        "elapsed": 1791
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Sun",
+        "elapsed": 1782
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Current",
+        "elapsed": 1766
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Start",
+        "elapsed": 1763
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1767
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Cladding",
+        "elapsed": 1742
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Alignment",
+        "elapsed": 1769
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Shade",
+        "elapsed": 1748
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "label": "Camera",
+        "elapsed": 1749
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "label": "Fabric",
+        "elapsed": 1768
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "label": "Street",
+        "elapsed": 1762
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "label": "Weather",
+        "elapsed": 1779
+      },
+      {
+        "from": 22,
+        "to": 23,
+        "label": "Tempo",
+        "elapsed": 1787
+      },
+      {
+        "from": 23,
+        "to": 24,
+        "label": "Scale",
+        "elapsed": 1781
+      },
+      {
+        "from": 24,
+        "to": 25,
+        "label": "Bearing",
+        "elapsed": 1758
+      },
+      {
+        "from": 25,
+        "to": 26,
+        "label": "Snapshot",
+        "elapsed": 1747
+      },
+      {
+        "from": 26,
+        "to": 27,
+        "label": "Morning",
+        "elapsed": 1764
+      },
+      {
+        "from": 27,
+        "to": 28,
+        "label": "Noon",
+        "elapsed": 1771
+      },
+      {
+        "from": 28,
+        "to": 29,
+        "label": "Evening",
+        "elapsed": 1815
+      },
+      {
+        "from": 29,
+        "to": 30,
+        "label": "Board",
+        "elapsed": 1729
+      },
+      {
+        "from": 30,
+        "to": 31,
+        "label": "Credit",
+        "elapsed": 1746
+      },
+      {
+        "from": 31,
+        "to": 32,
+        "label": "Schedule",
+        "elapsed": 1757
+      },
+      {
+        "from": 32,
+        "to": 33,
+        "label": "Motion lab",
+        "elapsed": 1826
+      },
+      {
+        "from": 33,
+        "to": 34,
+        "label": "Next site",
+        "elapsed": 1762
+      },
+      {
+        "from": 34,
+        "to": 35,
+        "label": "Next district",
+        "elapsed": 1758
+      },
+      {
+        "from": 35,
+        "to": 36,
+        "label": "Directory",
+        "elapsed": 1753
+      },
+      {
+        "from": 36,
+        "to": 35,
+        "label": "Next district",
+        "elapsed": 1773
+      },
+      {
+        "from": 35,
+        "to": 34,
+        "label": "Next site",
+        "elapsed": 1783
+      },
+      {
+        "from": 34,
+        "to": 33,
+        "label": "Motion lab",
+        "elapsed": 1782
+      },
+      {
+        "from": 33,
+        "to": 32,
+        "label": "Schedule",
+        "elapsed": 1782
+      },
+      {
+        "from": 32,
+        "to": 31,
+        "label": "Credit",
+        "elapsed": 1782
+      },
+      {
+        "from": 31,
+        "to": 30,
+        "label": "Board",
+        "elapsed": 1903
+      },
+      {
+        "from": 30,
+        "to": 29,
+        "label": "Evening",
+        "elapsed": 1762
+      },
+      {
+        "from": 29,
+        "to": 28,
+        "label": "Noon",
+        "elapsed": 1782
+      },
+      {
+        "from": 28,
+        "to": 27,
+        "label": "Morning",
+        "elapsed": 1781
+      },
+      {
+        "from": 27,
+        "to": 26,
+        "label": "Snapshot",
+        "elapsed": 1781
+      },
+      {
+        "from": 26,
+        "to": 25,
+        "label": "Bearing",
+        "elapsed": 1782
+      },
+      {
+        "from": 25,
+        "to": 24,
+        "label": "Scale",
+        "elapsed": 1781
+      },
+      {
+        "from": 24,
+        "to": 23,
+        "label": "Tempo",
+        "elapsed": 1782
+      },
+      {
+        "from": 23,
+        "to": 22,
+        "label": "Weather",
+        "elapsed": 1782
+      },
+      {
+        "from": 22,
+        "to": 21,
+        "label": "Street",
+        "elapsed": 1999
+      },
+      {
+        "from": 21,
+        "to": 20,
+        "label": "Fabric",
+        "elapsed": 1779
+      },
+      {
+        "from": 20,
+        "to": 19,
+        "label": "Camera",
+        "elapsed": 1815
+      },
+      {
+        "from": 19,
+        "to": 18,
+        "label": "Shade",
+        "elapsed": 1782
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Alignment",
+        "elapsed": 1781
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Cladding",
+        "elapsed": 1813
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1815
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Start",
+        "elapsed": 1782
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Current",
+        "elapsed": 1782
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Sun",
+        "elapsed": 1781
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Detail",
+        "elapsed": 1783
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Texture",
+        "elapsed": 1782
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Paper",
+        "elapsed": 1781
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Rise",
+        "elapsed": 1782
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Accent",
+        "elapsed": 1784
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Gantry",
+        "elapsed": 1779
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Containers",
+        "elapsed": 1782
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Channel",
+        "elapsed": 1783
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Footprint",
+        "elapsed": 1785
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "District",
+        "elapsed": 1775
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Arrival",
+        "elapsed": 1796
+      }
+    ],
+    "errors": []
+  },
+  {
+    "bank": "rotor",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1729,
+    "median": 1781,
+    "max": 1933,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "District",
+        "elapsed": 1800
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Footprint",
+        "elapsed": 1775
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Meadow",
+        "elapsed": 1754
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Masts",
+        "elapsed": 1775
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Blades",
+        "elapsed": 1762
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Accent",
+        "elapsed": 1756
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Rise",
+        "elapsed": 1767
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Paper",
+        "elapsed": 1769
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Texture",
+        "elapsed": 1758
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Detail",
+        "elapsed": 1783
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Sun",
+        "elapsed": 1795
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Current",
+        "elapsed": 1763
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Start",
+        "elapsed": 1767
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1754
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Cladding",
+        "elapsed": 1750
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Alignment",
+        "elapsed": 1754
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Shade",
+        "elapsed": 1757
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "label": "Camera",
+        "elapsed": 1743
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "label": "Fabric",
+        "elapsed": 1762
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "label": "Street",
+        "elapsed": 1774
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "label": "Weather",
+        "elapsed": 1779
+      },
+      {
+        "from": 22,
+        "to": 23,
+        "label": "Tempo",
+        "elapsed": 1792
+      },
+      {
+        "from": 23,
+        "to": 24,
+        "label": "Scale",
+        "elapsed": 1779
+      },
+      {
+        "from": 24,
+        "to": 25,
+        "label": "Bearing",
+        "elapsed": 1772
+      },
+      {
+        "from": 25,
+        "to": 26,
+        "label": "Snapshot",
+        "elapsed": 1749
+      },
+      {
+        "from": 26,
+        "to": 27,
+        "label": "Morning",
+        "elapsed": 1762
+      },
+      {
+        "from": 27,
+        "to": 28,
+        "label": "Noon",
+        "elapsed": 1766
+      },
+      {
+        "from": 28,
+        "to": 29,
+        "label": "Evening",
+        "elapsed": 1884
+      },
+      {
+        "from": 29,
+        "to": 30,
+        "label": "Board",
+        "elapsed": 1742
+      },
+      {
+        "from": 30,
+        "to": 31,
+        "label": "Credit",
+        "elapsed": 1729
+      },
+      {
+        "from": 31,
+        "to": 32,
+        "label": "Schedule",
+        "elapsed": 1760
+      },
+      {
+        "from": 32,
+        "to": 33,
+        "label": "Motion lab",
+        "elapsed": 1820
+      },
+      {
+        "from": 33,
+        "to": 34,
+        "label": "Next site",
+        "elapsed": 1769
+      },
+      {
+        "from": 34,
+        "to": 35,
+        "label": "Next district",
+        "elapsed": 1765
+      },
+      {
+        "from": 35,
+        "to": 36,
+        "label": "Directory",
+        "elapsed": 1751
+      },
+      {
+        "from": 36,
+        "to": 35,
+        "label": "Next district",
+        "elapsed": 1769
+      },
+      {
+        "from": 35,
+        "to": 34,
+        "label": "Next site",
+        "elapsed": 1782
+      },
+      {
+        "from": 34,
+        "to": 33,
+        "label": "Motion lab",
+        "elapsed": 1783
+      },
+      {
+        "from": 33,
+        "to": 32,
+        "label": "Schedule",
+        "elapsed": 1781
+      },
+      {
+        "from": 32,
+        "to": 31,
+        "label": "Credit",
+        "elapsed": 1782
+      },
+      {
+        "from": 31,
+        "to": 30,
+        "label": "Board",
+        "elapsed": 1882
+      },
+      {
+        "from": 30,
+        "to": 29,
+        "label": "Evening",
+        "elapsed": 1784
+      },
+      {
+        "from": 29,
+        "to": 28,
+        "label": "Noon",
+        "elapsed": 1779
+      },
+      {
+        "from": 28,
+        "to": 27,
+        "label": "Morning",
+        "elapsed": 1780
+      },
+      {
+        "from": 27,
+        "to": 26,
+        "label": "Snapshot",
+        "elapsed": 1781
+      },
+      {
+        "from": 26,
+        "to": 25,
+        "label": "Bearing",
+        "elapsed": 1782
+      },
+      {
+        "from": 25,
+        "to": 24,
+        "label": "Scale",
+        "elapsed": 1782
+      },
+      {
+        "from": 24,
+        "to": 23,
+        "label": "Tempo",
+        "elapsed": 1781
+      },
+      {
+        "from": 23,
+        "to": 22,
+        "label": "Weather",
+        "elapsed": 1781
+      },
+      {
+        "from": 22,
+        "to": 21,
+        "label": "Street",
+        "elapsed": 1933
+      },
+      {
+        "from": 21,
+        "to": 20,
+        "label": "Fabric",
+        "elapsed": 1784
+      },
+      {
+        "from": 20,
+        "to": 19,
+        "label": "Camera",
+        "elapsed": 1811
+      },
+      {
+        "from": 19,
+        "to": 18,
+        "label": "Shade",
+        "elapsed": 1783
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Alignment",
+        "elapsed": 1781
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Cladding",
+        "elapsed": 1814
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Lens",
+        "elapsed": 1830
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Start",
+        "elapsed": 1782
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Current",
+        "elapsed": 1782
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Sun",
+        "elapsed": 1782
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Detail",
+        "elapsed": 1781
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Texture",
+        "elapsed": 1781
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Paper",
+        "elapsed": 1781
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Rise",
+        "elapsed": 1781
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Accent",
+        "elapsed": 1782
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Blades",
+        "elapsed": 1782
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Masts",
+        "elapsed": 1781
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Meadow",
+        "elapsed": 1781
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Footprint",
+        "elapsed": 1782
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "District",
+        "elapsed": 1779
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Arrival",
+        "elapsed": 1789
+      }
+    ],
+    "errors": []
+  }
+]

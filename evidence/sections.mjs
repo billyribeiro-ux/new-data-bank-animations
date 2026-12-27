@@ -10,7 +10,7 @@ const hooks = registerHooks({
     return next(name, context);
   },
 });
-const { banks, source, entry } = await import("../src/lib/sections.ts");
+const { banks, source, entry, sectionFor } = await import("../src/lib/sections.ts");
 const { shot, cut } = await import("../src/lib/pleat/motion.ts");
 const line = await import("../src/lib/line/motion.ts");
 const prism = await import("../src/lib/prism/motion.ts");
@@ -27,6 +27,8 @@ const hadal = await import("../src/lib/hadal/motion.ts");
 const { perWork: perDive } = await import("../src/lib/hadal/catalog.ts");
 const after = await import("../src/lib/afterlight/catalog.ts");
 const film = await import("../src/lib/afterlight/motion.ts");
+const town = await import("../src/lib/cutaway/catalog.ts"),
+  mini = await import("../src/lib/cutaway/motion.ts");
 const night = await import("../src/lib/nocturne/catalog.ts"),
   light = await import("../src/lib/nocturne/motion.ts");
 const pb = await import("../src/lib/playbill/catalog.ts");
@@ -36,6 +38,8 @@ const exact = (n) => (n > BigInt(Number.MAX_SAFE_INTEGER) ? String(n) : Number(n
 const { values: o } = parseArgs({
   options: {
     bank: { type: "string" },
+    plan: { type: "string" },
+    physical: { type: "boolean" },
     "output-dir": { type: "string" },
     "from-section": { type: "string" },
     edition: { type: "string" },
@@ -50,15 +54,30 @@ const { values: o } = parseArgs({
 // Jump directly to a one-based position in the whole inventory. Only Originals
 // has variable chapter counts, and that collection has just 200 routes.
 const from = o["from-section"];
+if (o.physical && (o.audit || o.edition !== undefined || o.plan !== undefined))
+  throw Error("Select --physical without --audit, --edition or --plan");
+if (o.plan !== undefined) {
+  if (
+    o.bank !== undefined ||
+    o.edition !== undefined ||
+    from !== undefined ||
+    o.audit ||
+    !/^[1-9]\d{0,7}$/.test(o.plan)
+  )
+    throw Error("Use a Cutaway plan number alone or with --section");
+  const p = town.plan(Number(o.plan));
+  o.bank = town.worlds[p.r].key;
+  o.edition = String(p.id + 1n);
+}
 let skip = 0n;
 if (from !== undefined) {
   if (o.audit || o.bank !== undefined || o.edition !== undefined || o.section !== undefined)
     throw Error("Use --from-section without edition, bank, section or audit filters");
-  if (!/^[1-9]\d{0,24}$/.test(from)) throw Error("Expected a positive whole section number");
+  if (!/^[1-9]\d{0,26}$/.test(from)) throw Error("Expected a positive whole section number");
   skip = BigInt(from) - 1n;
 }
 const limit = Number(o.limit ?? (from === undefined ? 100 : 1));
-if (o.edition !== undefined && !/^[1-9]\d{0,22}$/.test(o.edition))
+if (o.edition !== undefined && !/^[1-9]\d{0,24}$/.test(o.edition))
   throw Error("Use a positive whole edition number");
 for (const value of [o.section, limit])
   if (value !== undefined && (!Number.isSafeInteger(Number(value)) || Number(value) < 1))
@@ -67,12 +86,7 @@ if (o.bank && !banks.some((b) => b.key === o.bank)) throw Error("Unknown collect
 const origin = new URL(o.origin).origin;
 if (!/^https?:/.test(origin)) throw Error("Use an HTTP or HTTPS origin");
 if (!["jsonl", "iframe", "csv"].includes(o.format)) throw Error("Use jsonl, iframe or csv");
-const attr = (s) =>
-  s
-    .replaceAll("&", "&amp;")
-    .replaceAll('"', "&quot;")
-    .replaceAll("<", "&lt;")
-    .replaceAll(">", "&gt;");
+import { sectionHTML, attr } from "./section-html.mjs";
 const csv = (s) => '"' + String(s).replaceAll('"', '""') + '"';
 function row(item) {
   if (o.format === "iframe")
@@ -101,8 +115,8 @@ function row(item) {
 }
 const folder = o["output-dir"];
 if (folder !== undefined) {
-  if (o.audit || o.format !== "jsonl" || (!from && (!o.bank || !o.edition)))
-    throw Error("Use --output-dir with --bank and --edition, or --from-section");
+  if (o.audit || o.format !== "jsonl" || (!from && !o.physical && (!o.bank || !o.edition)))
+    throw Error("Use --output-dir with --bank and --edition, --plan, --physical or --from-section");
   if (!folder || fs.existsSync(folder)) throw Error("Choose a new directory for the section files");
 }
 function saveEmbed(item) {
@@ -113,15 +127,7 @@ function saveEmbed(item) {
       .toLowerCase()
       .replace(/[^a-z0-9]+/g, "-")
       .replace(/-$/, "");
-  const title = attr(item.title + " — " + item.label);
-  const html =
-    '<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>' +
-    title +
-    '</title><style>body{margin:0;background:#050910}iframe{display:block;width:100%;height:100dvh;border:0}</style></head><body><iframe title="' +
-    title +
-    '" src="' +
-    attr(item.url) +
-    '"></iframe></body></html>\n';
+  const html = sectionHTML(item);
   if (!rows) fs.mkdirSync(folder);
   const filename = [item.bank, item.edition, name].join("-") + ".html";
   fs.writeFileSync(folder + "/" + filename, html, { flag: "wx" });
@@ -132,18 +138,6 @@ const results = [];
 const examples = ["Collection,Section label,Instances,Example edition,Section number,Example URL"];
 for (const [i, b] of banks.entries()) {
   if (!o.audit && o.bank && o.bank !== b.key) continue;
-  if (skip >= BigInt(b.sections)) {
-    skip -= BigInt(b.sections);
-    continue;
-  }
-  let start = o.edition && !o.audit ? BigInt(o.edition) - 1n : 0n;
-  if (skip && b.size) {
-    start = skip / BigInt(b.size);
-    skip %= BigInt(b.size);
-  } else if (skip) {
-    while (skip >= BigInt(source(i, start).labels.length))
-      skip -= BigInt(source(i, start++).labels.length);
-  }
   const first = new Map(),
     types = new Map(),
     paths = new Set();
@@ -151,13 +145,14 @@ for (const [i, b] of banks.entries()) {
     editions = 0n;
   // These collections share constant labels across all configurations of a path.
   const studio = rooms.findIndex((room) => room.key === b.key);
-  const newRoom = night.worlds.some((w) => w.key === b.key),
+  const isTown = town.worlds.some((w) => w.key === b.key),
+    newRoom = night.worlds.some((w) => w.key === b.key),
     event = pb.worlds.findIndex((w) => w.key === b.key),
-    catalog = newRoom ? night : event >= 0 ? pb : after,
-    engine = newRoom ? light : event >= 0 ? show : film;
+    catalog = isTown ? town : newRoom ? night : event >= 0 ? pb : after,
+    engine = isTown ? mini : newRoom ? light : event >= 0 ? show : film;
   const world = catalog.worlds.findIndex((w) => w.key === b.key);
   const batch = BigInt(
-    o.audit
+    o.audit || o.physical
       ? world >= 0
         ? catalog.perWork
         : studio >= 0
@@ -172,6 +167,19 @@ for (const [i, b] of banks.entries()) {
             }[b.key] ?? 1)
       : 1,
   );
+  const available = BigInt(b.sections) / batch;
+  if (skip >= available) {
+    skip -= available;
+    continue;
+  }
+  let start = o.edition && !o.audit ? BigInt(o.edition) - 1n : 0n;
+  if (skip && b.size) {
+    start = (skip / BigInt(b.size)) * batch;
+    skip %= BigInt(b.size);
+  } else if (skip) {
+    while (skip >= BigInt(source(i, start).labels.length))
+      skip -= BigInt(source(i, start++).labels.length);
+  }
   if (!o.audit && b.size && Number(o.section) > b.size) continue;
   for (let cursor = start; cursor < b.count; cursor += batch) {
     const id = world < 0 ? Number(cursor) : cursor;
@@ -207,7 +215,7 @@ for (const [i, b] of banks.entries()) {
         continue;
       }
       if (o.section && Number(o.section) !== j + 1) continue;
-      const item = entry(i, id, j);
+      const item = sectionFor(book, i, id, j);
       const data = {
         ...(from === undefined ? {} : { sectionId: String(BigInt(from) + BigInt(rows)) }),
         bank: b.key,
@@ -274,7 +282,7 @@ if (o.audit) {
   const report = {
     source: o.prerendered ? "SvelteKit prerendered pages" : "build",
     method:
-      "Group by displayed label within each collection and inspect each physical edition path. For fixed-label Pleat, Nightline, Prism, Hadal, Sidera, Florica, Motif, Afterlight, Playbill and Nocturne, check the first and last configuration of each path and weight by the number of query configurations. Excludes tools and indexes. Totals beyond safe integers use decimal strings.",
+      "Group by displayed label within each collection and inspect each physical edition path. For fixed-label Pleat, Nightline, Prism, Hadal, Sidera, Florica, Motif, Afterlight, Playbill, Nocturne and Cutaway, check the first and last configuration of each path and weight by the number of query configurations. Excludes tools and indexes. Totals beyond safe integers use decimal strings.",
     staticPages: results.reduce((a, b) => a + b.staticPages, 0),
     editions: String(results.reduce((a, b) => a + BigInt(b.editions), 0n)),
     sections: String(results.reduce((a, b) => a + BigInt(b.sections), 0n)),

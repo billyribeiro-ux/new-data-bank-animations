@@ -1,0 +1,25 @@
+{
+  "browser": "159.0.8154.113",
+  "method": "Test site and district boundaries, download all 36 chapter links for the last plan, open credits, restore a URL selection, and reject zero.",
+  "views": [
+    {
+      "width": 360,
+      "height": 740,
+      "verified": 14,
+      "downloads": 36
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "verified": 14,
+      "downloads": 36
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "verified": 14,
+      "downloads": 36
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,872 @@
+{
+  "method": "Read all gallery section CSVs. Follow each link via internal navigation in Chrome at 960 × 600 with reduced motion. Require the expected URL, edition ID, active section, label, one isolated panel, no player navigation or scroll offset and an opaque canvas sample.",
+  "browser": "159.0.8154.113",
+  "checked": 51840,
+  "results": [
+    {
+      "file": "cove/01-arrival.csv",
+      "count": 240
+    },
+    {
+      "file": "cove/02-district.csv",
+      "count": 240
+    },
+    {
+      "file": "cove/03-footprint.csv",
+      "count": 240
+    },
+    {
+      "file": "cove/04-tide-pool.csv",
+      "count": 240
+    },
+    {
+      "file": "cove/05-sun-decks.csv",
+      "count": 240
+    },
+    {
+      "file": "cove/06-beach-huts.csv",
+      "count": 240
+    },
+    {
+      "file": "cove/07-accent.csv",
+      "count": 240
+    },
+    {
+      "file": "cove/08-rise.csv",
+      "count": 240
+    },
+    {
+      "file": "cove/09-paper.csv",
+      "count": 240
+    },
+    {
+      "file": "cove/10-texture.csv",
+      "count": 240
+    },
+    {
+      "file": "cove/11-detail.csv",
+      "count": 240
+    },
+    {
+      "file": "cove/12-sun.csv",
+      "count": 240
+    },
+    {
+      "file": "cove/13-current.csv",
+      "count": 240
+    },
+    {
+      "file": "cove/14-start.csv",
+      "count": 240
+    },
+    {
+      "file": "cove/15-lens.csv",
+      "count": 240
+    },
+    {
+      "file": "cove/16-cladding.csv",
+      "count": 240
+    },
+    {
+      "file": "cove/17-alignment.csv",
+      "count": 240
+    },
+    {
+      "file": "cove/18-shade.csv",
+      "count": 240
+    },
+    {
+      "file": "cove/19-camera.csv",
+      "count": 240
+    },
+    {
+      "file": "cove/20-fabric.csv",
+      "count": 240
+    },
+    {
+      "file": "cove/21-street.csv",
+      "count": 240
+    },
+    {
+      "file": "cove/22-weather.csv",
+      "count": 240
+    },
+    {
+      "file": "cove/23-tempo.csv",
+      "count": 240
+    },
+    {
+      "file": "cove/24-scale.csv",
+      "count": 240
+    },
+    {
+      "file": "cove/25-bearing.csv",
+      "count": 240
+    },
+    {
+      "file": "cove/26-snapshot.csv",
+      "count": 240
+    },
+    {
+      "file": "cove/27-morning.csv",
+      "count": 240
+    },
+    {
+      "file": "cove/28-noon.csv",
+      "count": 240
+    },
+    {
+      "file": "cove/29-evening.csv",
+      "count": 240
+    },
+    {
+      "file": "cove/30-board.csv",
+      "count": 240
+    },
+    {
+      "file": "cove/31-credit.csv",
+      "count": 240
+    },
+    {
+      "file": "cove/32-schedule.csv",
+      "count": 240
+    },
+    {
+      "file": "cove/33-motion-lab.csv",
+      "count": 240
+    },
+    {
+      "file": "cove/34-next-site.csv",
+      "count": 240
+    },
+    {
+      "file": "cove/35-next-district.csv",
+      "count": 240
+    },
+    {
+      "file": "cove/36-directory.csv",
+      "count": 240
+    },
+    {
+      "file": "depot/01-arrival.csv",
+      "count": 240
+    },
+    {
+      "file": "depot/02-district.csv",
+      "count": 240
+    },
+    {
+      "file": "depot/03-footprint.csv",
+      "count": 240
+    },
+    {
+      "file": "depot/04-tracks.csv",
+      "count": 240
+    },
+    {
+      "file": "depot/05-platform.csv",
+      "count": 240
+    },
+    {
+      "file": "depot/06-carriages.csv",
+      "count": 240
+    },
+    {
+      "file": "depot/07-accent.csv",
+      "count": 240
+    },
+    {
+      "file": "depot/08-rise.csv",
+      "count": 240
+    },
+    {
+      "file": "depot/09-paper.csv",
+      "count": 240
+    },
+    {
+      "file": "depot/10-texture.csv",
+      "count": 240
+    },
+    {
+      "file": "depot/11-detail.csv",
+      "count": 240
+    },
+    {
+      "file": "depot/12-sun.csv",
+      "count": 240
+    },
+    {
+      "file": "depot/13-current.csv",
+      "count": 240
+    },
+    {
+      "file": "depot/14-start.csv",
+      "count": 240
+    },
+    {
+      "file": "depot/15-lens.csv",
+      "count": 240
+    },
+    {
+      "file": "depot/16-cladding.csv",
+      "count": 240
+    },
+    {
+      "file": "depot/17-alignment.csv",
+      "count": 240
+    },
+    {
+      "file": "depot/18-shade.csv",
+      "count": 240
+    },
+    {
+      "file": "depot/19-camera.csv",
+      "count": 240
+    },
+    {
+      "file": "depot/20-fabric.csv",
+      "count": 240
+    },
+    {
+      "file": "depot/21-street.csv",
+      "count": 240
+    },
+    {
+      "file": "depot/22-weather.csv",
+      "count": 240
+    },
+    {
+      "file": "depot/23-tempo.csv",
+      "count": 240
+    },
+    {
+      "file": "depot/24-scale.csv",
+      "count": 240
+    },
+    {
+      "file": "depot/25-bearing.csv",
+      "count": 240
+    },
+    {
+      "file": "depot/26-snapshot.csv",
+      "count": 240
+    },
+    {
+      "file": "depot/27-morning.csv",
+      "count": 240
+    },
+    {
+      "file": "depot/28-noon.csv",
+      "count": 240
+    },
+    {
+      "file": "depot/29-evening.csv",
+      "count": 240
+    },
+    {
+      "file": "depot/30-board.csv",
+      "count": 240
+    },
+    {
+      "file": "depot/31-credit.csv",
+      "count": 240
+    },
+    {
+      "file": "depot/32-schedule.csv",
+      "count": 240
+    },
+    {
+      "file": "depot/33-motion-lab.csv",
+      "count": 240
+    },
+    {
+      "file": "depot/34-next-site.csv",
+      "count": 240
+    },
+    {
+      "file": "depot/35-next-district.csv",
+      "count": 240
+    },
+    {
+      "file": "depot/36-directory.csv",
+      "count": 240
+    },
+    {
+      "file": "pines/01-arrival.csv",
+      "count": 240
+    },
+    {
+      "file": "pines/02-district.csv",
+      "count": 240
+    },
+    {
+      "file": "pines/03-footprint.csv",
+      "count": 240
+    },
+    {
+      "file": "pines/04-trail.csv",
+      "count": 240
+    },
+    {
+      "file": "pines/05-canopy.csv",
+      "count": 240
+    },
+    {
+      "file": "pines/06-cabins.csv",
+      "count": 240
+    },
+    {
+      "file": "pines/07-accent.csv",
+      "count": 240
+    },
+    {
+      "file": "pines/08-rise.csv",
+      "count": 240
+    },
+    {
+      "file": "pines/09-paper.csv",
+      "count": 240
+    },
+    {
+      "file": "pines/10-texture.csv",
+      "count": 240
+    },
+    {
+      "file": "pines/11-detail.csv",
+      "count": 240
+    },
+    {
+      "file": "pines/12-sun.csv",
+      "count": 240
+    },
+    {
+      "file": "pines/13-current.csv",
+      "count": 240
+    },
+    {
+      "file": "pines/14-start.csv",
+      "count": 240
+    },
+    {
+      "file": "pines/15-lens.csv",
+      "count": 240
+    },
+    {
+      "file": "pines/16-cladding.csv",
+      "count": 240
+    },
+    {
+      "file": "pines/17-alignment.csv",
+      "count": 240
+    },
+    {
+      "file": "pines/18-shade.csv",
+      "count": 240
+    },
+    {
+      "file": "pines/19-camera.csv",
+      "count": 240
+    },
+    {
+      "file": "pines/20-fabric.csv",
+      "count": 240
+    },
+    {
+      "file": "pines/21-street.csv",
+      "count": 240
+    },
+    {
+      "file": "pines/22-weather.csv",
+      "count": 240
+    },
+    {
+      "file": "pines/23-tempo.csv",
+      "count": 240
+    },
+    {
+      "file": "pines/24-scale.csv",
+      "count": 240
+    },
+    {
+      "file": "pines/25-bearing.csv",
+      "count": 240
+    },
+    {
+      "file": "pines/26-snapshot.csv",
+      "count": 240
+    },
+    {
+      "file": "pines/27-morning.csv",
+      "count": 240
+    },
+    {
+      "file": "pines/28-noon.csv",
+      "count": 240
+    },
+    {
+      "file": "pines/29-evening.csv",
+      "count": 240
+    },
+    {
+      "file": "pines/30-board.csv",
+      "count": 240
+    },
+    {
+      "file": "pines/31-credit.csv",
+      "count": 240
+    },
+    {
+      "file": "pines/32-schedule.csv",
+      "count": 240
+    },
+    {
+      "file": "pines/33-motion-lab.csv",
+      "count": 240
+    },
+    {
+      "file": "pines/34-next-site.csv",
+      "count": 240
+    },
+    {
+      "file": "pines/35-next-district.csv",
+      "count": 240
+    },
+    {
+      "file": "pines/36-directory.csv",
+      "count": 240
+    },
+    {
+      "file": "quay/01-arrival.csv",
+      "count": 240
+    },
+    {
+      "file": "quay/02-district.csv",
+      "count": 240
+    },
+    {
+      "file": "quay/03-footprint.csv",
+      "count": 240
+    },
+    {
+      "file": "quay/04-channel.csv",
+      "count": 240
+    },
+    {
+      "file": "quay/05-containers.csv",
+      "count": 240
+    },
+    {
+      "file": "quay/06-gantry.csv",
+      "count": 240
+    },
+    {
+      "file": "quay/07-accent.csv",
+      "count": 240
+    },
+    {
+      "file": "quay/08-rise.csv",
+      "count": 240
+    },
+    {
+      "file": "quay/09-paper.csv",
+      "count": 240
+    },
+    {
+      "file": "quay/10-texture.csv",
+      "count": 240
+    },
+    {
+      "file": "quay/11-detail.csv",
+      "count": 240
+    },
+    {
+      "file": "quay/12-sun.csv",
+      "count": 240
+    },
+    {
+      "file": "quay/13-current.csv",
+      "count": 240
+    },
+    {
+      "file": "quay/14-start.csv",
+      "count": 240
+    },
+    {
+      "file": "quay/15-lens.csv",
+      "count": 240
+    },
+    {
+      "file": "quay/16-cladding.csv",
+      "count": 240
+    },
+    {
+      "file": "quay/17-alignment.csv",
+      "count": 240
+    },
+    {
+      "file": "quay/18-shade.csv",
+      "count": 240
+    },
+    {
+      "file": "quay/19-camera.csv",
+      "count": 240
+    },
+    {
+      "file": "quay/20-fabric.csv",
+      "count": 240
+    },
+    {
+      "file": "quay/21-street.csv",
+      "count": 240
+    },
+    {
+      "file": "quay/22-weather.csv",
+      "count": 240
+    },
+    {
+      "file": "quay/23-tempo.csv",
+      "count": 240
+    },
+    {
+      "file": "quay/24-scale.csv",
+      "count": 240
+    },
+    {
+      "file": "quay/25-bearing.csv",
+      "count": 240
+    },
+    {
+      "file": "quay/26-snapshot.csv",
+      "count": 240
+    },
+    {
+      "file": "quay/27-morning.csv",
+      "count": 240
+    },
+    {
+      "file": "quay/28-noon.csv",
+      "count": 240
+    },
+    {
+      "file": "quay/29-evening.csv",
+      "count": 240
+    },
+    {
+      "file": "quay/30-board.csv",
+      "count": 240
+    },
+    {
+      "file": "quay/31-credit.csv",
+      "count": 240
+    },
+    {
+      "file": "quay/32-schedule.csv",
+      "count": 240
+    },
+    {
+      "file": "quay/33-motion-lab.csv",
+      "count": 240
+    },
+    {
+      "file": "quay/34-next-site.csv",
+      "count": 240
+    },
+    {
+      "file": "quay/35-next-district.csv",
+      "count": 240
+    },
+    {
+      "file": "quay/36-directory.csv",
+      "count": 240
+    },
+    {
+      "file": "rotor/01-arrival.csv",
+      "count": 240
+    },
+    {
+      "file": "rotor/02-district.csv",
+      "count": 240
+    },
+    {
+      "file": "rotor/03-footprint.csv",
+      "count": 240
+    },
+    {
+      "file": "rotor/04-meadow.csv",
+      "count": 240
+    },
+    {
+      "file": "rotor/05-masts.csv",
+      "count": 240
+    },
+    {
+      "file": "rotor/06-blades.csv",
+      "count": 240
+    },
+    {
+      "file": "rotor/07-accent.csv",
+      "count": 240
+    },
+    {
+      "file": "rotor/08-rise.csv",
+      "count": 240
+    },
+    {
+      "file": "rotor/09-paper.csv",
+      "count": 240
+    },
+    {
+      "file": "rotor/10-texture.csv",
+      "count": 240
+    },
+    {
+      "file": "rotor/11-detail.csv",
+      "count": 240
+    },
+    {
+      "file": "rotor/12-sun.csv",
+      "count": 240
+    },
+    {
+      "file": "rotor/13-current.csv",
+      "count": 240
+    },
+    {
+      "file": "rotor/14-start.csv",
+      "count": 240
+    },
+    {
+      "file": "rotor/15-lens.csv",
+      "count": 240
+    },
+    {
+      "file": "rotor/16-cladding.csv",
+      "count": 240
+    },
+    {
+      "file": "rotor/17-alignment.csv",
+      "count": 240
+    },
+    {
+      "file": "rotor/18-shade.csv",
+      "count": 240
+    },
+    {
+      "file": "rotor/19-camera.csv",
+      "count": 240
+    },
+    {
+      "file": "rotor/20-fabric.csv",
+      "count": 240
+    },
+    {
+      "file": "rotor/21-street.csv",
+      "count": 240
+    },
+    {
+      "file": "rotor/22-weather.csv",
+      "count": 240
+    },
+    {
+      "file": "rotor/23-tempo.csv",
+      "count": 240
+    },
+    {
+      "file": "rotor/24-scale.csv",
+      "count": 240
+    },
+    {
+      "file": "rotor/25-bearing.csv",
+      "count": 240
+    },
+    {
+      "file": "rotor/26-snapshot.csv",
+      "count": 240
+    },
+    {
+      "file": "rotor/27-morning.csv",
+      "count": 240
+    },
+    {
+      "file": "rotor/28-noon.csv",
+      "count": 240
+    },
+    {
+      "file": "rotor/29-evening.csv",
+      "count": 240
+    },
+    {
+      "file": "rotor/30-board.csv",
+      "count": 240
+    },
+    {
+      "file": "rotor/31-credit.csv",
+      "count": 240
+    },
+    {
+      "file": "rotor/32-schedule.csv",
+      "count": 240
+    },
+    {
+      "file": "rotor/33-motion-lab.csv",
+      "count": 240
+    },
+    {
+      "file": "rotor/34-next-site.csv",
+      "count": 240
+    },
+    {
+      "file": "rotor/35-next-district.csv",
+      "count": 240
+    },
+    {
+      "file": "rotor/36-directory.csv",
+      "count": 240
+    },
+    {
+      "file": "stack/01-arrival.csv",
+      "count": 240
+    },
+    {
+      "file": "stack/02-district.csv",
+      "count": 240
+    },
+    {
+      "file": "stack/03-footprint.csv",
+      "count": 240
+    },
+    {
+      "file": "stack/04-plaza.csv",
+      "count": 240
+    },
+    {
+      "file": "stack/05-terraces.csv",
+      "count": 240
+    },
+    {
+      "file": "stack/06-roofs.csv",
+      "count": 240
+    },
+    {
+      "file": "stack/07-accent.csv",
+      "count": 240
+    },
+    {
+      "file": "stack/08-rise.csv",
+      "count": 240
+    },
+    {
+      "file": "stack/09-paper.csv",
+      "count": 240
+    },
+    {
+      "file": "stack/10-texture.csv",
+      "count": 240
+    },
+    {
+      "file": "stack/11-detail.csv",
+      "count": 240
+    },
+    {
+      "file": "stack/12-sun.csv",
+      "count": 240
+    },
+    {
+      "file": "stack/13-current.csv",
+      "count": 240
+    },
+    {
+      "file": "stack/14-start.csv",
+      "count": 240
+    },
+    {
+      "file": "stack/15-lens.csv",
+      "count": 240
+    },
+    {
+      "file": "stack/16-cladding.csv",
+      "count": 240
+    },
+    {
+      "file": "stack/17-alignment.csv",
+      "count": 240
+    },
+    {
+      "file": "stack/18-shade.csv",
+      "count": 240
+    },
+    {
+      "file": "stack/19-camera.csv",
+      "count": 240
+    },
+    {
+      "file": "stack/20-fabric.csv",
+      "count": 240
+    },
+    {
+      "file": "stack/21-street.csv",
+      "count": 240
+    },
+    {
+      "file": "stack/22-weather.csv",
+      "count": 240
+    },
+    {
+      "file": "stack/23-tempo.csv",
+      "count": 240
+    },
+    {
+      "file": "stack/24-scale.csv",
+      "count": 240
+    },
+    {
+      "file": "stack/25-bearing.csv",
+      "count": 240
+    },
+    {
+      "file": "stack/26-snapshot.csv",
+      "count": 240
+    },
+    {
+      "file": "stack/27-morning.csv",
+      "count": 240
+    },
+    {
+      "file": "stack/28-noon.csv",
+      "count": 240
+    },
+    {
+      "file": "stack/29-evening.csv",
+      "count": 240
+    },
+    {
+      "file": "stack/30-board.csv",
+      "count": 240
+    },
+    {
+      "file": "stack/31-credit.csv",
+      "count": 240
+    },
+    {
+      "file": "stack/32-schedule.csv",
+      "count": 240
+    },
+    {
+      "file": "stack/33-motion-lab.csv",
+      "count": 240
+    },
+    {
+      "file": "stack/34-next-site.csv",
+      "count": 240
+    },
+    {
+      "file": "stack/35-next-district.csv",
+      "count": 240
+    },
+    {
+      "file": "stack/36-directory.csv",
+      "count": 240
+    }
+  ],
+  "errors": []
+}

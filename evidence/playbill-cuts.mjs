@@ -7,10 +7,11 @@ const hooks = registerHooks({
     return next(key.startsWith(".") && !key.endsWith(".ts") ? key + ".ts" : key, context);
   },
 });
-const night = process.argv.includes("--nocturne"),
-  bank = night ? "nocturne" : "playbill",
+const town = process.argv.includes("--cutaway"),
+  night = process.argv.includes("--nocturne"),
+  bank = town ? "cutaway" : night ? "nocturne" : "playbill",
   examples = 120,
-  stride = 55296n * 108n * 108n * 120n * 120n * (night ? 120n : 1n);
+  stride = 55296n * 108n * 108n * 120n * 120n * (town ? 14400n : night ? 120n : 1n);
 const { travel, typeMove, gates, cuts, encode, decode } = await import(
   "../src/lib/" + bank + "/motion.ts"
 );
@@ -61,10 +62,17 @@ for (let i = 0n; i < cuts; i += stride) {
 assert.ok(dictionary.size ** 4 < Number.MAX_SAFE_INTEGER);
 // Each screen layer reads only its own digit. Compare both sampled phases
 // independently, then verify the composition at distributed full IDs.
-const screens = ["pattern", "flare", "streak", "petals", "slats", "band", "rays", "slit"].slice(
-  0,
-  gates.length - 5,
-);
+const screens = [
+  "pattern",
+  "flare",
+  "streak",
+  "petals",
+  "slats",
+  "band",
+  "rays",
+  "slit",
+  "hatch",
+].slice(0, gates.length - 5);
 function overlay(id, key) {
   return [0.306, 0.704].map((p) => travel(id, p, true)[key]).join("/");
 }
@@ -77,7 +85,7 @@ const layers = screens.map((key, j) => {
   assert.equal(new Set(values).size, values.length);
   return values;
 });
-const patternCount = layers.reduce((n, l) => n * l.length, 1);
+const patternCount = layers.reduce((n, l) => n * BigInt(l.length), 1n);
 assert.equal(BigInt(patternCount), stride);
 for (let i = 0; i <= 4096; i++) {
   const id = i === 4096 ? cuts - 1n : (cuts * BigInt(i)) / 4096n + BigInt(i * 9631);
@@ -160,9 +168,9 @@ try {
     for (let j = 0; j < gates.length; j++)
       await p
         .locator("select")
-        .nth((night ? 20 : 18) + j)
+        .nth((town ? 22 : night ? 20 : 18) + j)
         .selectOption({
-          index: (i * [1, 7, 11, 7, 1, 1, 9, 5, 5, 7, 7, 11, 13][j] + j) % gates[j].length,
+          index: (i * [1, 7, 11, 7, 1, 1, 9, 5, 5, 7, 7, 11, 13, 17][j] + j) % gates[j].length,
         });
     const a = await frame(0.306),
       b = await frame(0.704),
@@ -175,6 +183,8 @@ try {
         .evaluate(
           (e) =>
             getComputedStyle(e).backgroundImage !== "none" &&
+            (!location.pathname.startsWith("/cutaway/") ||
+              getComputedStyle(e).backgroundImage.startsWith("repeating-linear-gradient")) &&
             (!location.pathname.startsWith("/nocturne/") ||
               getComputedStyle(e).backgroundImage.startsWith("linear-gradient")) &&
             (!location.pathname.startsWith("/playbill/") ||
@@ -204,7 +214,7 @@ try {
       " cuts covering every individual option. Require identical inline styles on return. Compare decoded PNGs by the largest RGB channel difference at each pixel, then average over the frame. Require the return error below one percent of forward change.",
     browser: browser.version(),
     baseSignatures: signatures.size,
-    screenPatterns: patternCount,
+    screenPatterns: town ? String(patternCount) : Number(patternCount),
     screenAxes: layers.map((l) => l.length),
     distinctCss: String(BigInt(signatures.size) * BigInt(patternCount)),
     nonIdenticalReturns: pixels.filter((x) => x.back.changed > 0).length,

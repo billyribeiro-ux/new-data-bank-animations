@@ -9,6 +9,7 @@ import * as hadal from "./hadal/catalog";
 import * as sidera from "./sidera/catalog";
 import * as florica from "./florica/catalog";
 import * as motif from "./motif/catalog";
+import * as town from "./cutaway/catalog";
 import * as night from "./nocturne/catalog";
 import * as bill from "./playbill/catalog";
 import * as after from "./afterlight/catalog";
@@ -47,7 +48,7 @@ export const banks = [
     size: w.labels.length,
     sections: after.pages * BigInt(w.labels.length),
   })),
-  ...[bill, night].flatMap((lib) =>
+  ...[bill, night, town].flatMap((lib) =>
     lib.worlds.map((w) => ({
       key: w.key,
       name: w.name,
@@ -69,7 +70,11 @@ export function source(
     value >= banks[bank].count
   )
     throw RangeError("Unknown edition");
-  const lib = night.worlds.some((w) => w.key === banks[bank].key) ? night : bill;
+  const lib = town.worlds.some((w) => w.key === banks[bank].key)
+    ? town
+    : night.worlds.some((w) => w.key === banks[bank].key)
+      ? night
+      : bill;
   const event = lib.worlds.findIndex((w) => w.key === banks[bank].key);
   if (event >= 0) {
     const id = BigInt(value);
@@ -147,7 +152,7 @@ export type Entry = ReturnType<typeof entry>;
 export function parse(text: string): Entry[] {
   const result: Entry[] = [];
   for (const key of text.split(",").slice(0, 64)) {
-    if (!/^\d{1,2}-\d{1,23}-\d{1,2}$/.test(key)) continue;
+    if (!/^\d{1,2}-\d{1,25}-\d{1,2}$/.test(key)) continue;
     const [b, raw, chapter] = key.split("-"),
       bank = Number(b),
       s = Number(chapter),

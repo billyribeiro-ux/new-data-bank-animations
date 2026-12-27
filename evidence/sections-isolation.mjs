@@ -58,13 +58,24 @@ await sheet.evaluate(
     "veil",
     "corolla",
     "orrery",
+    "cove",
+    "pines",
+    "depot",
+    "stack",
+    "quay",
+    "rotor",
   ],
 );
+const town = ["cove", "pines", "depot", "stack", "quay", "rotor"];
 const night = ["medusa", "echo", "helix", "veil", "corolla", "orrery"];
 const events = ["loop", "quire", "rally", "forma", "spoke", "pivot"];
 const landscapes = ["meridian", "shoal", "alpine", "timber", "metro", "zenith"];
 const studios = ["calibre", "argile", "lumen", "trame", "strata", "flux"];
 const cases = [
+  ...town.flatMap((k) => [
+    [k, 1],
+    [k, "1604898080686080000000000"],
+  ]),
   ...night.flatMap((k) => [
     [k, 1],
     [k, "13374150672384000000000"],
@@ -145,7 +156,8 @@ async function check(width, height) {
               ? (main.dataset.motif !== undefined ||
                   main.dataset.afterlight !== undefined ||
                   main.dataset.playbill !== undefined ||
-                  main.dataset.nocturne !== undefined) &&
+                  main.dataset.nocturne !== undefined ||
+                  main.dataset.cutaway !== undefined) &&
                 active?.querySelector("canvas")?.width > 300
               : ["florica", "sidera", "hadal", "prism"].includes(bank)
                 ? !!main?.dataset[bank] && active?.querySelector("canvas")?.width > 300
@@ -185,6 +197,7 @@ async function check(width, height) {
         width === 1440 &&
         (bank === "pleat" ||
           ([
+            ...town,
             ...night,
             ...events,
             ...landscapes,
@@ -248,9 +261,9 @@ try {
     ].map(([w, h]) => check(w, h)),
   );
   assert.deepEqual(errors, []);
-  for (const key of night)
+  for (const key of town)
     fs.writeFileSync(
-      "evidence/nocturne-" + key + ".jpg",
+      "evidence/cutaway-" + key + ".jpg",
       Buffer.from(
         await sheet.evaluate(
           (key) => window.sheets[key].toDataURL("image/jpeg", 0.94).split(",")[1],
@@ -264,7 +277,7 @@ try {
     JSON.stringify(
       {
         method:
-          "Export JSONL, CSV and iframe code for each section in sixty-eight editions. Load each individual URL in Chrome with reduced motion, then PageDown and wheel. Check the chosen section stays active, visible, with no horizontal overflow or page movement.",
+          "Export JSONL, CSV and iframe code for each section in eighty editions. Load each individual URL in Chrome with reduced motion, then PageDown and wheel. Check the chosen section stays active, visible, with no horizontal overflow or page movement.",
         browser: b.version(),
         cases,
         views,
