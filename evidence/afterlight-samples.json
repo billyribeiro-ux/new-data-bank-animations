@@ -1,0 +1,56 @@
+{
+  "browser": "159.0.8154.113",
+  "method": "For each gallery study, keep its default controls except for all 12 camera and 10 weather combinations. Round-trip the query and render two opening frames at times 0.46 and 2.12 with the studio renderer on a 160 × 100 software canvas. Check for stationary pairs. Count distinct SHA-256 values of the concatenated RGBA frames. Each studio digest hashes its ordered lowercase hex hashes in work and move order. Different pixels do not measure perceived similarity.",
+  "distinctPairs": 172800,
+  "results": [
+    {
+      "studio": "Meridian",
+      "studies": 240,
+      "compared": 28800,
+      "different": 28800,
+      "stationary": 0,
+      "digest": "7f15aa7e38cea8f4d60f4f0f1cbbf4c1e0d2d6e408d4bdb522a9ad518e97df85"
+    },
+    {
+      "studio": "Shoal",
+      "studies": 240,
+      "compared": 28800,
+      "different": 28800,
+      "stationary": 0,
+      "digest": "17f5c7654841720fade397a72df38fde34c2601bcc6ca50bf90ef6bcd0f840ca"
+    },
+    {
+      "studio": "Alpine",
+      "studies": 240,
+      "compared": 28800,
+      "different": 28800,
+      "stationary": 0,
+      "digest": "1c1144c668c40aeaf8eb9065469eaff303ad1cde746b63eca8130e06b09be5e4"
+    },
+    {
+      "studio": "Timber",
+      "studies": 240,
+      "compared": 28800,
+      "different": 28800,
+      "stationary": 0,
+      "digest": "57700b25f2cd2c3d5daba31cfcce021dce3481729493004e2403f04e45992a0b"
+    },
+    {
+      "studio": "Metro",
+      "studies": 240,
+      "compared": 28800,
+      "different": 28800,
+      "stationary": 0,
+      "digest": "82b1eaa867830d2117b560065582bee3d66f4e5304c518e1aef226d69a685374"
+    },
+    {
+      "studio": "Zenith",
+      "studies": 240,
+      "compared": 28800,
+      "different": 28800,
+      "stationary": 0,
+      "digest": "3e5cdbecfe984bd04e4486719f613e06b5869bb7b57306dc335e53cdec4c7f7d"
+    }
+  ],
+  "errors": []
+}

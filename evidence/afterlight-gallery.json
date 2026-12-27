@@ -1,0 +1,728 @@
+{
+  "method": "Read all gallery section CSVs. Follow each link via internal navigation in Chrome at 960 × 600 with reduced motion. Require the expected URL, edition ID, active section, label, one isolated panel, no player navigation or scroll offset and an opaque canvas sample.",
+  "browser": "159.0.8154.113",
+  "checked": 43200,
+  "results": [
+    {
+      "file": "alpine/01-prologue.csv",
+      "count": 240
+    },
+    {
+      "file": "alpine/02-dispatch.csv",
+      "count": 240
+    },
+    {
+      "file": "alpine/03-bearing.csv",
+      "count": 240
+    },
+    {
+      "file": "alpine/04-ridgeline.csv",
+      "count": 240
+    },
+    {
+      "file": "alpine/05-profile.csv",
+      "count": 240
+    },
+    {
+      "file": "alpine/06-prominence.csv",
+      "count": 240
+    },
+    {
+      "file": "alpine/07-snowfields.csv",
+      "count": 240
+    },
+    {
+      "file": "alpine/08-sky.csv",
+      "count": 240
+    },
+    {
+      "file": "alpine/09-colour.csv",
+      "count": 240
+    },
+    {
+      "file": "alpine/10-sun-angle.csv",
+      "count": 240
+    },
+    {
+      "file": "alpine/11-weather.csv",
+      "count": 240
+    },
+    {
+      "file": "alpine/12-depth.csv",
+      "count": 240
+    },
+    {
+      "file": "alpine/13-camera.csv",
+      "count": 240
+    },
+    {
+      "file": "alpine/14-flight.csv",
+      "count": 240
+    },
+    {
+      "file": "alpine/15-phase.csv",
+      "count": 240
+    },
+    {
+      "file": "alpine/16-focal-length.csv",
+      "count": 240
+    },
+    {
+      "file": "alpine/17-bank.csv",
+      "count": 240
+    },
+    {
+      "file": "alpine/18-velocity.csv",
+      "count": 240
+    },
+    {
+      "file": "alpine/19-atmosphere.csv",
+      "count": 240
+    },
+    {
+      "file": "alpine/20-panorama.csv",
+      "count": 240
+    },
+    {
+      "file": "alpine/21-field-notes.csv",
+      "count": 240
+    },
+    {
+      "file": "alpine/22-observer.csv",
+      "count": 240
+    },
+    {
+      "file": "alpine/23-hide-type.csv",
+      "count": 240
+    },
+    {
+      "file": "alpine/24-still-frame.csv",
+      "count": 240
+    },
+    {
+      "file": "alpine/25-print.csv",
+      "count": 240
+    },
+    {
+      "file": "alpine/26-shot-list.csv",
+      "count": 240
+    },
+    {
+      "file": "alpine/27-director.csv",
+      "count": 240
+    },
+    {
+      "file": "alpine/28-next-location.csv",
+      "count": 240
+    },
+    {
+      "file": "alpine/29-next-journey.csv",
+      "count": 240
+    },
+    {
+      "file": "alpine/30-credits.csv",
+      "count": 240
+    },
+    {
+      "file": "meridian/01-prologue.csv",
+      "count": 240
+    },
+    {
+      "file": "meridian/02-dispatch.csv",
+      "count": 240
+    },
+    {
+      "file": "meridian/03-bearing.csv",
+      "count": 240
+    },
+    {
+      "file": "meridian/04-road.csv",
+      "count": 240
+    },
+    {
+      "file": "meridian/05-profile.csv",
+      "count": 240
+    },
+    {
+      "file": "meridian/06-lane-width.csv",
+      "count": 240
+    },
+    {
+      "file": "meridian/07-speed-lines.csv",
+      "count": 240
+    },
+    {
+      "file": "meridian/08-sky.csv",
+      "count": 240
+    },
+    {
+      "file": "meridian/09-colour.csv",
+      "count": 240
+    },
+    {
+      "file": "meridian/10-sun-angle.csv",
+      "count": 240
+    },
+    {
+      "file": "meridian/11-weather.csv",
+      "count": 240
+    },
+    {
+      "file": "meridian/12-depth.csv",
+      "count": 240
+    },
+    {
+      "file": "meridian/13-camera.csv",
+      "count": 240
+    },
+    {
+      "file": "meridian/14-flight.csv",
+      "count": 240
+    },
+    {
+      "file": "meridian/15-phase.csv",
+      "count": 240
+    },
+    {
+      "file": "meridian/16-focal-length.csv",
+      "count": 240
+    },
+    {
+      "file": "meridian/17-bank.csv",
+      "count": 240
+    },
+    {
+      "file": "meridian/18-velocity.csv",
+      "count": 240
+    },
+    {
+      "file": "meridian/19-atmosphere.csv",
+      "count": 240
+    },
+    {
+      "file": "meridian/20-panorama.csv",
+      "count": 240
+    },
+    {
+      "file": "meridian/21-field-notes.csv",
+      "count": 240
+    },
+    {
+      "file": "meridian/22-observer.csv",
+      "count": 240
+    },
+    {
+      "file": "meridian/23-hide-type.csv",
+      "count": 240
+    },
+    {
+      "file": "meridian/24-still-frame.csv",
+      "count": 240
+    },
+    {
+      "file": "meridian/25-print.csv",
+      "count": 240
+    },
+    {
+      "file": "meridian/26-shot-list.csv",
+      "count": 240
+    },
+    {
+      "file": "meridian/27-director.csv",
+      "count": 240
+    },
+    {
+      "file": "meridian/28-next-location.csv",
+      "count": 240
+    },
+    {
+      "file": "meridian/29-next-journey.csv",
+      "count": 240
+    },
+    {
+      "file": "meridian/30-credits.csv",
+      "count": 240
+    },
+    {
+      "file": "metro/01-prologue.csv",
+      "count": 240
+    },
+    {
+      "file": "metro/02-dispatch.csv",
+      "count": 240
+    },
+    {
+      "file": "metro/03-bearing.csv",
+      "count": 240
+    },
+    {
+      "file": "metro/04-skyline.csv",
+      "count": 240
+    },
+    {
+      "file": "metro/05-profile.csv",
+      "count": 240
+    },
+    {
+      "file": "metro/06-tower-height.csv",
+      "count": 240
+    },
+    {
+      "file": "metro/07-windows.csv",
+      "count": 240
+    },
+    {
+      "file": "metro/08-sky.csv",
+      "count": 240
+    },
+    {
+      "file": "metro/09-colour.csv",
+      "count": 240
+    },
+    {
+      "file": "metro/10-sun-angle.csv",
+      "count": 240
+    },
+    {
+      "file": "metro/11-weather.csv",
+      "count": 240
+    },
+    {
+      "file": "metro/12-depth.csv",
+      "count": 240
+    },
+    {
+      "file": "metro/13-camera.csv",
+      "count": 240
+    },
+    {
+      "file": "metro/14-flight.csv",
+      "count": 240
+    },
+    {
+      "file": "metro/15-phase.csv",
+      "count": 240
+    },
+    {
+      "file": "metro/16-focal-length.csv",
+      "count": 240
+    },
+    {
+      "file": "metro/17-bank.csv",
+      "count": 240
+    },
+    {
+      "file": "metro/18-velocity.csv",
+      "count": 240
+    },
+    {
+      "file": "metro/19-atmosphere.csv",
+      "count": 240
+    },
+    {
+      "file": "metro/20-panorama.csv",
+      "count": 240
+    },
+    {
+      "file": "metro/21-field-notes.csv",
+      "count": 240
+    },
+    {
+      "file": "metro/22-observer.csv",
+      "count": 240
+    },
+    {
+      "file": "metro/23-hide-type.csv",
+      "count": 240
+    },
+    {
+      "file": "metro/24-still-frame.csv",
+      "count": 240
+    },
+    {
+      "file": "metro/25-print.csv",
+      "count": 240
+    },
+    {
+      "file": "metro/26-shot-list.csv",
+      "count": 240
+    },
+    {
+      "file": "metro/27-director.csv",
+      "count": 240
+    },
+    {
+      "file": "metro/28-next-location.csv",
+      "count": 240
+    },
+    {
+      "file": "metro/29-next-journey.csv",
+      "count": 240
+    },
+    {
+      "file": "metro/30-credits.csv",
+      "count": 240
+    },
+    {
+      "file": "shoal/01-prologue.csv",
+      "count": 240
+    },
+    {
+      "file": "shoal/02-dispatch.csv",
+      "count": 240
+    },
+    {
+      "file": "shoal/03-bearing.csv",
+      "count": 240
+    },
+    {
+      "file": "shoal/04-waterline.csv",
+      "count": 240
+    },
+    {
+      "file": "shoal/05-profile.csv",
+      "count": 240
+    },
+    {
+      "file": "shoal/06-swell-height.csv",
+      "count": 240
+    },
+    {
+      "file": "shoal/07-whitecaps.csv",
+      "count": 240
+    },
+    {
+      "file": "shoal/08-sky.csv",
+      "count": 240
+    },
+    {
+      "file": "shoal/09-colour.csv",
+      "count": 240
+    },
+    {
+      "file": "shoal/10-sun-angle.csv",
+      "count": 240
+    },
+    {
+      "file": "shoal/11-weather.csv",
+      "count": 240
+    },
+    {
+      "file": "shoal/12-depth.csv",
+      "count": 240
+    },
+    {
+      "file": "shoal/13-camera.csv",
+      "count": 240
+    },
+    {
+      "file": "shoal/14-flight.csv",
+      "count": 240
+    },
+    {
+      "file": "shoal/15-phase.csv",
+      "count": 240
+    },
+    {
+      "file": "shoal/16-focal-length.csv",
+      "count": 240
+    },
+    {
+      "file": "shoal/17-bank.csv",
+      "count": 240
+    },
+    {
+      "file": "shoal/18-velocity.csv",
+      "count": 240
+    },
+    {
+      "file": "shoal/19-atmosphere.csv",
+      "count": 240
+    },
+    {
+      "file": "shoal/20-panorama.csv",
+      "count": 240
+    },
+    {
+      "file": "shoal/21-field-notes.csv",
+      "count": 240
+    },
+    {
+      "file": "shoal/22-observer.csv",
+      "count": 240
+    },
+    {
+      "file": "shoal/23-hide-type.csv",
+      "count": 240
+    },
+    {
+      "file": "shoal/24-still-frame.csv",
+      "count": 240
+    },
+    {
+      "file": "shoal/25-print.csv",
+      "count": 240
+    },
+    {
+      "file": "shoal/26-shot-list.csv",
+      "count": 240
+    },
+    {
+      "file": "shoal/27-director.csv",
+      "count": 240
+    },
+    {
+      "file": "shoal/28-next-location.csv",
+      "count": 240
+    },
+    {
+      "file": "shoal/29-next-journey.csv",
+      "count": 240
+    },
+    {
+      "file": "shoal/30-credits.csv",
+      "count": 240
+    },
+    {
+      "file": "timber/01-prologue.csv",
+      "count": 240
+    },
+    {
+      "file": "timber/02-dispatch.csv",
+      "count": 240
+    },
+    {
+      "file": "timber/03-bearing.csv",
+      "count": 240
+    },
+    {
+      "file": "timber/04-treeline.csv",
+      "count": 240
+    },
+    {
+      "file": "timber/05-profile.csv",
+      "count": 240
+    },
+    {
+      "file": "timber/06-tree-height.csv",
+      "count": 240
+    },
+    {
+      "file": "timber/07-branches.csv",
+      "count": 240
+    },
+    {
+      "file": "timber/08-sky.csv",
+      "count": 240
+    },
+    {
+      "file": "timber/09-colour.csv",
+      "count": 240
+    },
+    {
+      "file": "timber/10-sun-angle.csv",
+      "count": 240
+    },
+    {
+      "file": "timber/11-weather.csv",
+      "count": 240
+    },
+    {
+      "file": "timber/12-depth.csv",
+      "count": 240
+    },
+    {
+      "file": "timber/13-camera.csv",
+      "count": 240
+    },
+    {
+      "file": "timber/14-flight.csv",
+      "count": 240
+    },
+    {
+      "file": "timber/15-phase.csv",
+      "count": 240
+    },
+    {
+      "file": "timber/16-focal-length.csv",
+      "count": 240
+    },
+    {
+      "file": "timber/17-bank.csv",
+      "count": 240
+    },
+    {
+      "file": "timber/18-velocity.csv",
+      "count": 240
+    },
+    {
+      "file": "timber/19-atmosphere.csv",
+      "count": 240
+    },
+    {
+      "file": "timber/20-panorama.csv",
+      "count": 240
+    },
+    {
+      "file": "timber/21-field-notes.csv",
+      "count": 240
+    },
+    {
+      "file": "timber/22-observer.csv",
+      "count": 240
+    },
+    {
+      "file": "timber/23-hide-type.csv",
+      "count": 240
+    },
+    {
+      "file": "timber/24-still-frame.csv",
+      "count": 240
+    },
+    {
+      "file": "timber/25-print.csv",
+      "count": 240
+    },
+    {
+      "file": "timber/26-shot-list.csv",
+      "count": 240
+    },
+    {
+      "file": "timber/27-director.csv",
+      "count": 240
+    },
+    {
+      "file": "timber/28-next-location.csv",
+      "count": 240
+    },
+    {
+      "file": "timber/29-next-journey.csv",
+      "count": 240
+    },
+    {
+      "file": "timber/30-credits.csv",
+      "count": 240
+    },
+    {
+      "file": "zenith/01-prologue.csv",
+      "count": 240
+    },
+    {
+      "file": "zenith/02-dispatch.csv",
+      "count": 240
+    },
+    {
+      "file": "zenith/03-bearing.csv",
+      "count": 240
+    },
+    {
+      "file": "zenith/04-orbit.csv",
+      "count": 240
+    },
+    {
+      "file": "zenith/05-profile.csv",
+      "count": 240
+    },
+    {
+      "file": "zenith/06-inclination.csv",
+      "count": 240
+    },
+    {
+      "file": "zenith/07-satellites.csv",
+      "count": 240
+    },
+    {
+      "file": "zenith/08-sky.csv",
+      "count": 240
+    },
+    {
+      "file": "zenith/09-colour.csv",
+      "count": 240
+    },
+    {
+      "file": "zenith/10-sun-angle.csv",
+      "count": 240
+    },
+    {
+      "file": "zenith/11-weather.csv",
+      "count": 240
+    },
+    {
+      "file": "zenith/12-depth.csv",
+      "count": 240
+    },
+    {
+      "file": "zenith/13-camera.csv",
+      "count": 240
+    },
+    {
+      "file": "zenith/14-flight.csv",
+      "count": 240
+    },
+    {
+      "file": "zenith/15-phase.csv",
+      "count": 240
+    },
+    {
+      "file": "zenith/16-focal-length.csv",
+      "count": 240
+    },
+    {
+      "file": "zenith/17-bank.csv",
+      "count": 240
+    },
+    {
+      "file": "zenith/18-velocity.csv",
+      "count": 240
+    },
+    {
+      "file": "zenith/19-atmosphere.csv",
+      "count": 240
+    },
+    {
+      "file": "zenith/20-panorama.csv",
+      "count": 240
+    },
+    {
+      "file": "zenith/21-field-notes.csv",
+      "count": 240
+    },
+    {
+      "file": "zenith/22-observer.csv",
+      "count": 240
+    },
+    {
+      "file": "zenith/23-hide-type.csv",
+      "count": 240
+    },
+    {
+      "file": "zenith/24-still-frame.csv",
+      "count": 240
+    },
+    {
+      "file": "zenith/25-print.csv",
+      "count": 240
+    },
+    {
+      "file": "zenith/26-shot-list.csv",
+      "count": 240
+    },
+    {
+      "file": "zenith/27-director.csv",
+      "count": 240
+    },
+    {
+      "file": "zenith/28-next-location.csv",
+      "count": 240
+    },
+    {
+      "file": "zenith/29-next-journey.csv",
+      "count": 240
+    },
+    {
+      "file": "zenith/30-credits.csv",
+      "count": 240
+    }
+  ],
+  "errors": []
+}

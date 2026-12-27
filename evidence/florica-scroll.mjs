@@ -10,6 +10,7 @@ const hooks = registerHooks({
 });
 const { source, banks } = await import("../src/lib/sections.ts");
 hooks.deregister();
+const after = process.argv.includes("--afterlight");
 const motif = process.argv.includes("--motif");
 const shared = process.argv.includes("--shared");
 const browser = await chromium.launch({ channel: "chrome" });
@@ -27,7 +28,7 @@ async function check(bank) {
   page.on("pageerror", (e) => errors.push(e.message));
   await page.goto(
     (dev ? "http://127.0.0.1:4494" : "http://127.0.0.1:4480") +
-      (motif || shared ? book.url : "/florica/lisa/"),
+      (after || motif || shared ? book.url : "/florica/lisa/"),
   );
   await page.waitForFunction(() => document.querySelector("canvas")?.width > 300);
   await page.evaluate(() => document.fonts.ready);
@@ -95,7 +96,13 @@ async function check(bank) {
   return report;
 }
 try {
-  if (motif) {
+  if (after) {
+    const report = await Promise.all(
+      ["meridian", "shoal", "alpine", "timber", "metro", "zenith"].map(check),
+    );
+    if (!dev)
+      fs.writeFileSync("evidence/afterlight-scroll.json", JSON.stringify(report, null, 2) + "\n");
+  } else if (motif) {
     const report = await Promise.all(
       ["calibre", "argile", "lumen", "trame", "strata", "flux"].map(check),
     );

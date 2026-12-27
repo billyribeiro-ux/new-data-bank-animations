@@ -15,9 +15,17 @@ function walk(dir) {
   for (const item of fs.readdirSync("build/" + dir, { withFileTypes: true })) {
     if (
       !dir &&
-      ["pleat", "sections", "line", "prism", "hadal", "sidera", "florica", "motif"].includes(
-        item.name,
-      )
+      [
+        "pleat",
+        "sections",
+        "line",
+        "prism",
+        "hadal",
+        "sidera",
+        "florica",
+        "motif",
+        "afterlight",
+      ].includes(item.name)
     )
       continue;
     if (item.isDirectory()) walk(dir + item.name + "/");

@@ -1,0 +1,71 @@
+{
+  "method": "Production Chrome screenshots of the visible motion lab, with no canvas readback. On each fresh page compare the opening frame at 0.46 seconds to 2.12 seconds and back. Use mean absolute maximum channel difference per pixel. Repeat two motion IDs above the safe Number range at desktop and phone sizes.",
+  "browser": "159.0.8154.113",
+  "results": [
+    {
+      "id": "9007199254740993",
+      "width": 390,
+      "height": 844,
+      "forward": {
+        "changed": 98980,
+        "max": 225,
+        "mean": 13.50800288912965
+      },
+      "back": {
+        "changed": 2446,
+        "max": 19,
+        "mean": 0.0409534127843987
+      },
+      "ratio": 0.0030317888677204316
+    },
+    {
+      "id": "9007199254740993",
+      "width": 1440,
+      "height": 900,
+      "forward": {
+        "changed": 555038,
+        "max": 228,
+        "mean": 10.824715210355986
+      },
+      "back": {
+        "changed": 0,
+        "max": 0,
+        "mean": 0
+      },
+      "ratio": 0
+    },
+    {
+      "id": "534966026895359999999",
+      "width": 390,
+      "height": 844,
+      "forward": {
+        "changed": 111225,
+        "max": 210,
+        "mean": 24.750675334055614
+      },
+      "back": {
+        "changed": 0,
+        "max": 0,
+        "mean": 0
+      },
+      "ratio": 0
+    },
+    {
+      "id": "534966026895359999999",
+      "width": 1440,
+      "height": 900,
+      "forward": {
+        "changed": 699055,
+        "max": 214,
+        "mean": 24.537710895361382
+      },
+      "back": {
+        "changed": 0,
+        "max": 0,
+        "mean": 0
+      },
+      "ratio": 0
+    }
+  ],
+  "errors": []
+}

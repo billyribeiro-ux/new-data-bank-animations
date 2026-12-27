@@ -11,7 +11,7 @@ await sheet.evaluate(
     for (const key of keys) {
       const c = document.createElement("canvas");
       c.width = 1440;
-      c.height = 1575;
+      c.height = keys.indexOf(key) >= 6 ? 1800 : 1575;
       window.sheets[key] = c;
     }
     window.c = document.createElement("canvas");
@@ -33,10 +33,28 @@ await sheet.evaluate(
     train.width = 1344;
     train.height = 1680;
   },
-  ["calibre", "argile", "lumen", "trame", "strata", "flux"],
+  [
+    "calibre",
+    "argile",
+    "lumen",
+    "trame",
+    "strata",
+    "flux",
+    "meridian",
+    "shoal",
+    "alpine",
+    "timber",
+    "metro",
+    "zenith",
+  ],
 );
+const landscapes = ["meridian", "shoal", "alpine", "timber", "metro", "zenith"];
 const studios = ["calibre", "argile", "lumen", "trame", "strata", "flux"];
 const cases = [
+  ...landscapes.flatMap((k) => [
+    [k, 1],
+    [k, "928760463360000000"],
+  ]),
   ...studios.flatMap((key) => [
     [key, 1],
     [key, 7739670528000000],
@@ -102,7 +120,8 @@ async function check(width, height) {
           const n = bank === "original" ? panels.indexOf(active) : Number(active?.dataset.scene);
           return (
             (main?.dataset.room === bank
-              ? main.dataset.motif !== undefined && active?.querySelector("canvas")?.width > 300
+              ? (main.dataset.motif !== undefined || main.dataset.afterlight !== undefined) &&
+                active?.querySelector("canvas")?.width > 300
               : ["florica", "sidera", "hadal", "prism"].includes(bank)
                 ? !!main?.dataset[bank] && active?.querySelector("canvas")?.width > 300
                 : bank === "line"
@@ -140,7 +159,9 @@ async function check(width, height) {
       if (
         width === 1440 &&
         (bank === "pleat" ||
-          ([...studios, "line", "prism", "hadal", "sidera", "florica"].includes(bank) &&
+          ([...landscapes, ...studios, "line", "prism", "hadal", "sidera", "florica"].includes(
+            bank,
+          ) &&
             entry.edition === 1))
       ) {
         const jpeg = (await p.screenshot({ type: "jpeg", quality: 87 })).toString("base64");
@@ -194,9 +215,9 @@ try {
     ].map(([w, h]) => check(w, h)),
   );
   assert.deepEqual(errors, []);
-  for (const key of studios)
+  for (const key of landscapes)
     fs.writeFileSync(
-      "evidence/motif-" + key + ".jpg",
+      "evidence/afterlight-" + key + ".jpg",
       Buffer.from(
         await sheet.evaluate(
           (key) => window.sheets[key].toDataURL("image/jpeg", 0.94).split(",")[1],
@@ -205,38 +226,12 @@ try {
         "base64",
       ),
     );
-  const prints = await sheet.evaluate(
-    () => window.prints.toDataURL("image/jpeg", 0.94).split(",")[1],
-  );
-  fs.writeFileSync("evidence/prism-sections.jpg", Buffer.from(prints, "base64"));
-  const dives = await sheet.evaluate(
-    () => window.dives.toDataURL("image/jpeg", 0.94).split(",")[1],
-  );
-  fs.writeFileSync("evidence/hadal-sections.jpg", Buffer.from(dives, "base64"));
-  fs.writeFileSync(
-    "evidence/sidera-sections.jpg",
-    Buffer.from(
-      await sheet.evaluate(() => window.worlds.toDataURL("image/jpeg", 0.94).split(",")[1]),
-      "base64",
-    ),
-  );
-  fs.writeFileSync(
-    "evidence/florica-sections.jpg",
-    Buffer.from(
-      await sheet.evaluate(() => window.flowers.toDataURL("image/jpeg", 0.94).split(",")[1]),
-      "base64",
-    ),
-  );
-  const grid = await sheet.evaluate(() => train.toDataURL("image/jpeg", 0.95).split(",")[1]);
-  fs.writeFileSync("evidence/line-sections.jpg", Buffer.from(grid, "base64"));
-  const jpeg = await sheet.evaluate(() => c.toDataURL("image/jpeg", 0.94).split(",")[1]);
-  fs.writeFileSync("evidence/sections.jpg", Buffer.from(jpeg, "base64"));
   fs.writeFileSync(
     "evidence/sections-isolation.json",
     JSON.stringify(
       {
         method:
-          "Export JSONL, CSV and iframe code for each section in thirty-two editions. Load each individual URL in Chrome with reduced motion, then PageDown and wheel. Check the chosen section stays active, visible, with no horizontal overflow or page movement.",
+          "Export JSONL, CSV and iframe code for each section in forty-four editions. Load each individual URL in Chrome with reduced motion, then PageDown and wheel. Check the chosen section stays active, visible, with no horizontal overflow or page movement.",
         browser: b.version(),
         cases,
         views,

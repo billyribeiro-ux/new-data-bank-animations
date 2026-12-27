@@ -1,0 +1,2156 @@
+[
+  {
+    "bank": "meridian",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1759,
+    "median": 1781,
+    "max": 1846,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "Dispatch",
+        "elapsed": 1794
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Bearing",
+        "elapsed": 1778
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Road",
+        "elapsed": 1779
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Profile",
+        "elapsed": 1769
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Lane width",
+        "elapsed": 1796
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Speed lines",
+        "elapsed": 1759
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Sky",
+        "elapsed": 1790
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Colour",
+        "elapsed": 1778
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Sun angle",
+        "elapsed": 1767
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Weather",
+        "elapsed": 1760
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Depth",
+        "elapsed": 1782
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Camera",
+        "elapsed": 1781
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Flight",
+        "elapsed": 1779
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Phase",
+        "elapsed": 1780
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Focal length",
+        "elapsed": 1782
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Bank",
+        "elapsed": 1788
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Velocity",
+        "elapsed": 1785
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "label": "Atmosphere",
+        "elapsed": 1779
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "label": "Panorama",
+        "elapsed": 1781
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "label": "Field notes",
+        "elapsed": 1781
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "label": "Observer",
+        "elapsed": 1778
+      },
+      {
+        "from": 22,
+        "to": 23,
+        "label": "Hide type",
+        "elapsed": 1781
+      },
+      {
+        "from": 23,
+        "to": 24,
+        "label": "Still frame",
+        "elapsed": 1782
+      },
+      {
+        "from": 24,
+        "to": 25,
+        "label": "Print",
+        "elapsed": 1783
+      },
+      {
+        "from": 25,
+        "to": 26,
+        "label": "Shot list",
+        "elapsed": 1780
+      },
+      {
+        "from": 26,
+        "to": 27,
+        "label": "Director",
+        "elapsed": 1782
+      },
+      {
+        "from": 27,
+        "to": 28,
+        "label": "Next location",
+        "elapsed": 1786
+      },
+      {
+        "from": 28,
+        "to": 29,
+        "label": "Next journey",
+        "elapsed": 1776
+      },
+      {
+        "from": 29,
+        "to": 30,
+        "label": "Credits",
+        "elapsed": 1781
+      },
+      {
+        "from": 30,
+        "to": 29,
+        "label": "Next journey",
+        "elapsed": 1784
+      },
+      {
+        "from": 29,
+        "to": 28,
+        "label": "Next location",
+        "elapsed": 1779
+      },
+      {
+        "from": 28,
+        "to": 27,
+        "label": "Director",
+        "elapsed": 1779
+      },
+      {
+        "from": 27,
+        "to": 26,
+        "label": "Shot list",
+        "elapsed": 1782
+      },
+      {
+        "from": 26,
+        "to": 25,
+        "label": "Print",
+        "elapsed": 1780
+      },
+      {
+        "from": 25,
+        "to": 24,
+        "label": "Still frame",
+        "elapsed": 1782
+      },
+      {
+        "from": 24,
+        "to": 23,
+        "label": "Hide type",
+        "elapsed": 1785
+      },
+      {
+        "from": 23,
+        "to": 22,
+        "label": "Observer",
+        "elapsed": 1777
+      },
+      {
+        "from": 22,
+        "to": 21,
+        "label": "Field notes",
+        "elapsed": 1782
+      },
+      {
+        "from": 21,
+        "to": 20,
+        "label": "Panorama",
+        "elapsed": 1779
+      },
+      {
+        "from": 20,
+        "to": 19,
+        "label": "Atmosphere",
+        "elapsed": 1779
+      },
+      {
+        "from": 19,
+        "to": 18,
+        "label": "Velocity",
+        "elapsed": 1783
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Bank",
+        "elapsed": 1784
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Focal length",
+        "elapsed": 1778
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Phase",
+        "elapsed": 1784
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Flight",
+        "elapsed": 1782
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Camera",
+        "elapsed": 1779
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Depth",
+        "elapsed": 1782
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Weather",
+        "elapsed": 1781
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Sun angle",
+        "elapsed": 1782
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Colour",
+        "elapsed": 1783
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Sky",
+        "elapsed": 1779
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Speed lines",
+        "elapsed": 1782
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Lane width",
+        "elapsed": 1787
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Profile",
+        "elapsed": 1776
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Road",
+        "elapsed": 1779
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Bearing",
+        "elapsed": 1780
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "Dispatch",
+        "elapsed": 1782
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Prologue",
+        "elapsed": 1846
+      }
+    ],
+    "errors": []
+  },
+  {
+    "bank": "shoal",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1761,
+    "median": 1781,
+    "max": 1800,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "Dispatch",
+        "elapsed": 1800
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Bearing",
+        "elapsed": 1778
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Waterline",
+        "elapsed": 1775
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Profile",
+        "elapsed": 1765
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Swell height",
+        "elapsed": 1761
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Whitecaps",
+        "elapsed": 1771
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Sky",
+        "elapsed": 1785
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Colour",
+        "elapsed": 1779
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Sun angle",
+        "elapsed": 1765
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Weather",
+        "elapsed": 1775
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Depth",
+        "elapsed": 1771
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Camera",
+        "elapsed": 1785
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Flight",
+        "elapsed": 1776
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Phase",
+        "elapsed": 1782
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Focal length",
+        "elapsed": 1783
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Bank",
+        "elapsed": 1779
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Velocity",
+        "elapsed": 1781
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "label": "Atmosphere",
+        "elapsed": 1788
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "label": "Panorama",
+        "elapsed": 1774
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "label": "Field notes",
+        "elapsed": 1794
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "label": "Observer",
+        "elapsed": 1768
+      },
+      {
+        "from": 22,
+        "to": 23,
+        "label": "Hide type",
+        "elapsed": 1782
+      },
+      {
+        "from": 23,
+        "to": 24,
+        "label": "Still frame",
+        "elapsed": 1782
+      },
+      {
+        "from": 24,
+        "to": 25,
+        "label": "Print",
+        "elapsed": 1782
+      },
+      {
+        "from": 25,
+        "to": 26,
+        "label": "Shot list",
+        "elapsed": 1782
+      },
+      {
+        "from": 26,
+        "to": 27,
+        "label": "Director",
+        "elapsed": 1781
+      },
+      {
+        "from": 27,
+        "to": 28,
+        "label": "Next location",
+        "elapsed": 1779
+      },
+      {
+        "from": 28,
+        "to": 29,
+        "label": "Next journey",
+        "elapsed": 1779
+      },
+      {
+        "from": 29,
+        "to": 30,
+        "label": "Credits",
+        "elapsed": 1790
+      },
+      {
+        "from": 30,
+        "to": 29,
+        "label": "Next journey",
+        "elapsed": 1773
+      },
+      {
+        "from": 29,
+        "to": 28,
+        "label": "Next location",
+        "elapsed": 1781
+      },
+      {
+        "from": 28,
+        "to": 27,
+        "label": "Director",
+        "elapsed": 1781
+      },
+      {
+        "from": 27,
+        "to": 26,
+        "label": "Shot list",
+        "elapsed": 1781
+      },
+      {
+        "from": 26,
+        "to": 25,
+        "label": "Print",
+        "elapsed": 1782
+      },
+      {
+        "from": 25,
+        "to": 24,
+        "label": "Still frame",
+        "elapsed": 1781
+      },
+      {
+        "from": 24,
+        "to": 23,
+        "label": "Hide type",
+        "elapsed": 1783
+      },
+      {
+        "from": 23,
+        "to": 22,
+        "label": "Observer",
+        "elapsed": 1780
+      },
+      {
+        "from": 22,
+        "to": 21,
+        "label": "Field notes",
+        "elapsed": 1781
+      },
+      {
+        "from": 21,
+        "to": 20,
+        "label": "Panorama",
+        "elapsed": 1777
+      },
+      {
+        "from": 20,
+        "to": 19,
+        "label": "Atmosphere",
+        "elapsed": 1780
+      },
+      {
+        "from": 19,
+        "to": 18,
+        "label": "Velocity",
+        "elapsed": 1782
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Bank",
+        "elapsed": 1782
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Focal length",
+        "elapsed": 1780
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Phase",
+        "elapsed": 1782
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Flight",
+        "elapsed": 1781
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Camera",
+        "elapsed": 1781
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Depth",
+        "elapsed": 1778
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Weather",
+        "elapsed": 1783
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Sun angle",
+        "elapsed": 1779
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Colour",
+        "elapsed": 1785
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Sky",
+        "elapsed": 1777
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Whitecaps",
+        "elapsed": 1782
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Swell height",
+        "elapsed": 1781
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Profile",
+        "elapsed": 1771
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Waterline",
+        "elapsed": 1782
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Bearing",
+        "elapsed": 1777
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "Dispatch",
+        "elapsed": 1782
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Prologue",
+        "elapsed": 1789
+      }
+    ],
+    "errors": []
+  },
+  {
+    "bank": "alpine",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1763,
+    "median": 1781,
+    "max": 1803,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "Dispatch",
+        "elapsed": 1803
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Bearing",
+        "elapsed": 1774
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Ridgeline",
+        "elapsed": 1778
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Profile",
+        "elapsed": 1764
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Prominence",
+        "elapsed": 1763
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Snowfields",
+        "elapsed": 1770
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Sky",
+        "elapsed": 1787
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Colour",
+        "elapsed": 1778
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Sun angle",
+        "elapsed": 1764
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Weather",
+        "elapsed": 1774
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Depth",
+        "elapsed": 1776
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Camera",
+        "elapsed": 1779
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Flight",
+        "elapsed": 1775
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Phase",
+        "elapsed": 1782
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Focal length",
+        "elapsed": 1784
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Bank",
+        "elapsed": 1778
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Velocity",
+        "elapsed": 1782
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "label": "Atmosphere",
+        "elapsed": 1789
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "label": "Panorama",
+        "elapsed": 1773
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "label": "Field notes",
+        "elapsed": 1795
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "label": "Observer",
+        "elapsed": 1769
+      },
+      {
+        "from": 22,
+        "to": 23,
+        "label": "Hide type",
+        "elapsed": 1781
+      },
+      {
+        "from": 23,
+        "to": 24,
+        "label": "Still frame",
+        "elapsed": 1781
+      },
+      {
+        "from": 24,
+        "to": 25,
+        "label": "Print",
+        "elapsed": 1783
+      },
+      {
+        "from": 25,
+        "to": 26,
+        "label": "Shot list",
+        "elapsed": 1784
+      },
+      {
+        "from": 26,
+        "to": 27,
+        "label": "Director",
+        "elapsed": 1776
+      },
+      {
+        "from": 27,
+        "to": 28,
+        "label": "Next location",
+        "elapsed": 1778
+      },
+      {
+        "from": 28,
+        "to": 29,
+        "label": "Next journey",
+        "elapsed": 1776
+      },
+      {
+        "from": 29,
+        "to": 30,
+        "label": "Credits",
+        "elapsed": 1792
+      },
+      {
+        "from": 30,
+        "to": 29,
+        "label": "Next journey",
+        "elapsed": 1771
+      },
+      {
+        "from": 29,
+        "to": 28,
+        "label": "Next location",
+        "elapsed": 1781
+      },
+      {
+        "from": 28,
+        "to": 27,
+        "label": "Director",
+        "elapsed": 1781
+      },
+      {
+        "from": 27,
+        "to": 26,
+        "label": "Shot list",
+        "elapsed": 1782
+      },
+      {
+        "from": 26,
+        "to": 25,
+        "label": "Print",
+        "elapsed": 1782
+      },
+      {
+        "from": 25,
+        "to": 24,
+        "label": "Still frame",
+        "elapsed": 1780
+      },
+      {
+        "from": 24,
+        "to": 23,
+        "label": "Hide type",
+        "elapsed": 1783
+      },
+      {
+        "from": 23,
+        "to": 22,
+        "label": "Observer",
+        "elapsed": 1780
+      },
+      {
+        "from": 22,
+        "to": 21,
+        "label": "Field notes",
+        "elapsed": 1781
+      },
+      {
+        "from": 21,
+        "to": 20,
+        "label": "Panorama",
+        "elapsed": 1778
+      },
+      {
+        "from": 20,
+        "to": 19,
+        "label": "Atmosphere",
+        "elapsed": 1780
+      },
+      {
+        "from": 19,
+        "to": 18,
+        "label": "Velocity",
+        "elapsed": 1781
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Bank",
+        "elapsed": 1781
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Focal length",
+        "elapsed": 1780
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Phase",
+        "elapsed": 1782
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Flight",
+        "elapsed": 1782
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Camera",
+        "elapsed": 1784
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Depth",
+        "elapsed": 1775
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Weather",
+        "elapsed": 1782
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Sun angle",
+        "elapsed": 1780
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Colour",
+        "elapsed": 1783
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Sky",
+        "elapsed": 1777
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Snowfields",
+        "elapsed": 1784
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Prominence",
+        "elapsed": 1781
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Profile",
+        "elapsed": 1773
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Ridgeline",
+        "elapsed": 1781
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Bearing",
+        "elapsed": 1779
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "Dispatch",
+        "elapsed": 1781
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Prologue",
+        "elapsed": 1788
+      }
+    ],
+    "errors": []
+  },
+  {
+    "bank": "timber",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1757,
+    "median": 1782,
+    "max": 1797,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "Dispatch",
+        "elapsed": 1783
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Bearing",
+        "elapsed": 1776
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Treeline",
+        "elapsed": 1794
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Profile",
+        "elapsed": 1766
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Tree height",
+        "elapsed": 1757
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Branches",
+        "elapsed": 1769
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Sky",
+        "elapsed": 1784
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Colour",
+        "elapsed": 1780
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Sun angle",
+        "elapsed": 1765
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Weather",
+        "elapsed": 1777
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Depth",
+        "elapsed": 1771
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Camera",
+        "elapsed": 1788
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Flight",
+        "elapsed": 1772
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Phase",
+        "elapsed": 1782
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Focal length",
+        "elapsed": 1783
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Bank",
+        "elapsed": 1782
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Velocity",
+        "elapsed": 1782
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "label": "Atmosphere",
+        "elapsed": 1783
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "label": "Panorama",
+        "elapsed": 1781
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "label": "Field notes",
+        "elapsed": 1797
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "label": "Observer",
+        "elapsed": 1764
+      },
+      {
+        "from": 22,
+        "to": 23,
+        "label": "Hide type",
+        "elapsed": 1782
+      },
+      {
+        "from": 23,
+        "to": 24,
+        "label": "Still frame",
+        "elapsed": 1783
+      },
+      {
+        "from": 24,
+        "to": 25,
+        "label": "Print",
+        "elapsed": 1782
+      },
+      {
+        "from": 25,
+        "to": 26,
+        "label": "Shot list",
+        "elapsed": 1785
+      },
+      {
+        "from": 26,
+        "to": 27,
+        "label": "Director",
+        "elapsed": 1779
+      },
+      {
+        "from": 27,
+        "to": 28,
+        "label": "Next location",
+        "elapsed": 1782
+      },
+      {
+        "from": 28,
+        "to": 29,
+        "label": "Next journey",
+        "elapsed": 1781
+      },
+      {
+        "from": 29,
+        "to": 30,
+        "label": "Credits",
+        "elapsed": 1785
+      },
+      {
+        "from": 30,
+        "to": 29,
+        "label": "Next journey",
+        "elapsed": 1779
+      },
+      {
+        "from": 29,
+        "to": 28,
+        "label": "Next location",
+        "elapsed": 1783
+      },
+      {
+        "from": 28,
+        "to": 27,
+        "label": "Director",
+        "elapsed": 1780
+      },
+      {
+        "from": 27,
+        "to": 26,
+        "label": "Shot list",
+        "elapsed": 1782
+      },
+      {
+        "from": 26,
+        "to": 25,
+        "label": "Print",
+        "elapsed": 1783
+      },
+      {
+        "from": 25,
+        "to": 24,
+        "label": "Still frame",
+        "elapsed": 1781
+      },
+      {
+        "from": 24,
+        "to": 23,
+        "label": "Hide type",
+        "elapsed": 1782
+      },
+      {
+        "from": 23,
+        "to": 22,
+        "label": "Observer",
+        "elapsed": 1781
+      },
+      {
+        "from": 22,
+        "to": 21,
+        "label": "Field notes",
+        "elapsed": 1781
+      },
+      {
+        "from": 21,
+        "to": 20,
+        "label": "Panorama",
+        "elapsed": 1782
+      },
+      {
+        "from": 20,
+        "to": 19,
+        "label": "Atmosphere",
+        "elapsed": 1782
+      },
+      {
+        "from": 19,
+        "to": 18,
+        "label": "Velocity",
+        "elapsed": 1783
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Bank",
+        "elapsed": 1782
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Focal length",
+        "elapsed": 1782
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Phase",
+        "elapsed": 1782
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Flight",
+        "elapsed": 1783
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Camera",
+        "elapsed": 1782
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Depth",
+        "elapsed": 1782
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Weather",
+        "elapsed": 1781
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Sun angle",
+        "elapsed": 1781
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Colour",
+        "elapsed": 1782
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Sky",
+        "elapsed": 1781
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Branches",
+        "elapsed": 1783
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Tree height",
+        "elapsed": 1783
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Profile",
+        "elapsed": 1781
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Treeline",
+        "elapsed": 1782
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Bearing",
+        "elapsed": 1782
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "Dispatch",
+        "elapsed": 1782
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Prologue",
+        "elapsed": 1793
+      }
+    ],
+    "errors": []
+  },
+  {
+    "bank": "metro",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1760,
+    "median": 1781,
+    "max": 1794,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "Dispatch",
+        "elapsed": 1772
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Bearing",
+        "elapsed": 1777
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Skyline",
+        "elapsed": 1770
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Profile",
+        "elapsed": 1770
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Tower height",
+        "elapsed": 1760
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Windows",
+        "elapsed": 1774
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Sky",
+        "elapsed": 1788
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Colour",
+        "elapsed": 1777
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Sun angle",
+        "elapsed": 1772
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Weather",
+        "elapsed": 1768
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Depth",
+        "elapsed": 1774
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Camera",
+        "elapsed": 1784
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Flight",
+        "elapsed": 1773
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Phase",
+        "elapsed": 1778
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Focal length",
+        "elapsed": 1782
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Bank",
+        "elapsed": 1778
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Velocity",
+        "elapsed": 1782
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "label": "Atmosphere",
+        "elapsed": 1790
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "label": "Panorama",
+        "elapsed": 1773
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "label": "Field notes",
+        "elapsed": 1794
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "label": "Observer",
+        "elapsed": 1771
+      },
+      {
+        "from": 22,
+        "to": 23,
+        "label": "Hide type",
+        "elapsed": 1779
+      },
+      {
+        "from": 23,
+        "to": 24,
+        "label": "Still frame",
+        "elapsed": 1778
+      },
+      {
+        "from": 24,
+        "to": 25,
+        "label": "Print",
+        "elapsed": 1782
+      },
+      {
+        "from": 25,
+        "to": 26,
+        "label": "Shot list",
+        "elapsed": 1789
+      },
+      {
+        "from": 26,
+        "to": 27,
+        "label": "Director",
+        "elapsed": 1773
+      },
+      {
+        "from": 27,
+        "to": 28,
+        "label": "Next location",
+        "elapsed": 1779
+      },
+      {
+        "from": 28,
+        "to": 29,
+        "label": "Next journey",
+        "elapsed": 1781
+      },
+      {
+        "from": 29,
+        "to": 30,
+        "label": "Credits",
+        "elapsed": 1793
+      },
+      {
+        "from": 30,
+        "to": 29,
+        "label": "Next journey",
+        "elapsed": 1771
+      },
+      {
+        "from": 29,
+        "to": 28,
+        "label": "Next location",
+        "elapsed": 1782
+      },
+      {
+        "from": 28,
+        "to": 27,
+        "label": "Director",
+        "elapsed": 1780
+      },
+      {
+        "from": 27,
+        "to": 26,
+        "label": "Shot list",
+        "elapsed": 1782
+      },
+      {
+        "from": 26,
+        "to": 25,
+        "label": "Print",
+        "elapsed": 1781
+      },
+      {
+        "from": 25,
+        "to": 24,
+        "label": "Still frame",
+        "elapsed": 1787
+      },
+      {
+        "from": 24,
+        "to": 23,
+        "label": "Hide type",
+        "elapsed": 1778
+      },
+      {
+        "from": 23,
+        "to": 22,
+        "label": "Observer",
+        "elapsed": 1780
+      },
+      {
+        "from": 22,
+        "to": 21,
+        "label": "Field notes",
+        "elapsed": 1781
+      },
+      {
+        "from": 21,
+        "to": 20,
+        "label": "Panorama",
+        "elapsed": 1781
+      },
+      {
+        "from": 20,
+        "to": 19,
+        "label": "Atmosphere",
+        "elapsed": 1782
+      },
+      {
+        "from": 19,
+        "to": 18,
+        "label": "Velocity",
+        "elapsed": 1783
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Bank",
+        "elapsed": 1778
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Focal length",
+        "elapsed": 1788
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Phase",
+        "elapsed": 1776
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Flight",
+        "elapsed": 1780
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Camera",
+        "elapsed": 1784
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Depth",
+        "elapsed": 1780
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Weather",
+        "elapsed": 1782
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Sun angle",
+        "elapsed": 1781
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Colour",
+        "elapsed": 1782
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Sky",
+        "elapsed": 1782
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Windows",
+        "elapsed": 1781
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Tower height",
+        "elapsed": 1781
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Profile",
+        "elapsed": 1783
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Skyline",
+        "elapsed": 1780
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Bearing",
+        "elapsed": 1782
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "Dispatch",
+        "elapsed": 1781
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Prologue",
+        "elapsed": 1782
+      }
+    ],
+    "errors": []
+  },
+  {
+    "bank": "zenith",
+    "browser": "159.0.8154.113",
+    "method": "Desktop Chrome at 1280 × 800 with normal motion. Use PageDown and PageUp through all sections. Observe both canvases at every boundary and wait for the matching single active section and chapter selector. Elapsed milliseconds include browser automation overhead.",
+    "min": 1758,
+    "median": 1781,
+    "max": 1847,
+    "steps": [
+      {
+        "from": 1,
+        "to": 2,
+        "label": "Dispatch",
+        "elapsed": 1788
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "label": "Bearing",
+        "elapsed": 1777
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "label": "Orbit",
+        "elapsed": 1780
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "label": "Profile",
+        "elapsed": 1765
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "label": "Inclination",
+        "elapsed": 1792
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "label": "Satellites",
+        "elapsed": 1762
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "label": "Sky",
+        "elapsed": 1790
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "label": "Colour",
+        "elapsed": 1778
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "label": "Sun angle",
+        "elapsed": 1765
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "label": "Weather",
+        "elapsed": 1758
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "label": "Depth",
+        "elapsed": 1786
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "label": "Camera",
+        "elapsed": 1786
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "label": "Flight",
+        "elapsed": 1772
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "label": "Phase",
+        "elapsed": 1780
+      },
+      {
+        "from": 15,
+        "to": 16,
+        "label": "Focal length",
+        "elapsed": 1781
+      },
+      {
+        "from": 16,
+        "to": 17,
+        "label": "Bank",
+        "elapsed": 1788
+      },
+      {
+        "from": 17,
+        "to": 18,
+        "label": "Velocity",
+        "elapsed": 1786
+      },
+      {
+        "from": 18,
+        "to": 19,
+        "label": "Atmosphere",
+        "elapsed": 1780
+      },
+      {
+        "from": 19,
+        "to": 20,
+        "label": "Panorama",
+        "elapsed": 1782
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "label": "Field notes",
+        "elapsed": 1780
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "label": "Observer",
+        "elapsed": 1780
+      },
+      {
+        "from": 22,
+        "to": 23,
+        "label": "Hide type",
+        "elapsed": 1782
+      },
+      {
+        "from": 23,
+        "to": 24,
+        "label": "Still frame",
+        "elapsed": 1782
+      },
+      {
+        "from": 24,
+        "to": 25,
+        "label": "Print",
+        "elapsed": 1782
+      },
+      {
+        "from": 25,
+        "to": 26,
+        "label": "Shot list",
+        "elapsed": 1778
+      },
+      {
+        "from": 26,
+        "to": 27,
+        "label": "Director",
+        "elapsed": 1781
+      },
+      {
+        "from": 27,
+        "to": 28,
+        "label": "Next location",
+        "elapsed": 1788
+      },
+      {
+        "from": 28,
+        "to": 29,
+        "label": "Next journey",
+        "elapsed": 1774
+      },
+      {
+        "from": 29,
+        "to": 30,
+        "label": "Credits",
+        "elapsed": 1782
+      },
+      {
+        "from": 30,
+        "to": 29,
+        "label": "Next journey",
+        "elapsed": 1781
+      },
+      {
+        "from": 29,
+        "to": 28,
+        "label": "Next location",
+        "elapsed": 1777
+      },
+      {
+        "from": 28,
+        "to": 27,
+        "label": "Director",
+        "elapsed": 1782
+      },
+      {
+        "from": 27,
+        "to": 26,
+        "label": "Shot list",
+        "elapsed": 1782
+      },
+      {
+        "from": 26,
+        "to": 25,
+        "label": "Print",
+        "elapsed": 1779
+      },
+      {
+        "from": 25,
+        "to": 24,
+        "label": "Still frame",
+        "elapsed": 1782
+      },
+      {
+        "from": 24,
+        "to": 23,
+        "label": "Hide type",
+        "elapsed": 1782
+      },
+      {
+        "from": 23,
+        "to": 22,
+        "label": "Observer",
+        "elapsed": 1776
+      },
+      {
+        "from": 22,
+        "to": 21,
+        "label": "Field notes",
+        "elapsed": 1782
+      },
+      {
+        "from": 21,
+        "to": 20,
+        "label": "Panorama",
+        "elapsed": 1781
+      },
+      {
+        "from": 20,
+        "to": 19,
+        "label": "Atmosphere",
+        "elapsed": 1778
+      },
+      {
+        "from": 19,
+        "to": 18,
+        "label": "Velocity",
+        "elapsed": 1784
+      },
+      {
+        "from": 18,
+        "to": 17,
+        "label": "Bank",
+        "elapsed": 1782
+      },
+      {
+        "from": 17,
+        "to": 16,
+        "label": "Focal length",
+        "elapsed": 1779
+      },
+      {
+        "from": 16,
+        "to": 15,
+        "label": "Phase",
+        "elapsed": 1782
+      },
+      {
+        "from": 15,
+        "to": 14,
+        "label": "Flight",
+        "elapsed": 1782
+      },
+      {
+        "from": 14,
+        "to": 13,
+        "label": "Camera",
+        "elapsed": 1777
+      },
+      {
+        "from": 13,
+        "to": 12,
+        "label": "Depth",
+        "elapsed": 1781
+      },
+      {
+        "from": 12,
+        "to": 11,
+        "label": "Weather",
+        "elapsed": 1781
+      },
+      {
+        "from": 11,
+        "to": 10,
+        "label": "Sun angle",
+        "elapsed": 1782
+      },
+      {
+        "from": 10,
+        "to": 9,
+        "label": "Colour",
+        "elapsed": 1783
+      },
+      {
+        "from": 9,
+        "to": 8,
+        "label": "Sky",
+        "elapsed": 1778
+      },
+      {
+        "from": 8,
+        "to": 7,
+        "label": "Satellites",
+        "elapsed": 1782
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "label": "Inclination",
+        "elapsed": 1785
+      },
+      {
+        "from": 6,
+        "to": 5,
+        "label": "Profile",
+        "elapsed": 1774
+      },
+      {
+        "from": 5,
+        "to": 4,
+        "label": "Orbit",
+        "elapsed": 1780
+      },
+      {
+        "from": 4,
+        "to": 3,
+        "label": "Bearing",
+        "elapsed": 1779
+      },
+      {
+        "from": 3,
+        "to": 2,
+        "label": "Dispatch",
+        "elapsed": 1782
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "label": "Prologue",
+        "elapsed": 1847
+      }
+    ],
+    "errors": []
+  }
+]

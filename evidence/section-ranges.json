@@ -1,6 +1,6 @@
 {
   "method": "One-based inclusive ranges in collection, edition and section order. Verify direct CLI access at each boundary and across 2^53 and stream all variable-length originals.",
-  "total": "1311541393664629936",
+  "total": "168488424798464629936",
   "ranges": [
     {
       "bank": "pleat",
@@ -129,6 +129,54 @@
       "count": "216710774784000000",
       "firstURL": "http://127.0.0.1:4480/motif/flux/belo/?finish=0&pitch=0&set=0&mist=0&grain=0&light=0&move=0&offset=0&brief=0&section=1",
       "lastURL": "http://127.0.0.1:4480/motif/flux/area/?finish=19&pitch=19&set=19&mist=19&grain=31&light=53&move=107&offset=17&brief=59&section=28"
+    },
+    {
+      "bank": "meridian",
+      "first": "1311541393664629937",
+      "last": "29174355294464629936",
+      "count": "27862813900800000000",
+      "firstURL": "http://127.0.0.1:4480/afterlight/meridian/velais/?ink=0&pitch=0&sky=0&haze=0&detail=0&sun=0&flight=0&phase=0&rig=0&weather=0&story=0&section=1",
+      "lastURL": "http://127.0.0.1:4480/afterlight/meridian/valo/?ink=19&pitch=19&sky=19&haze=19&detail=31&sun=53&flight=107&phase=17&rig=11&weather=9&story=59&section=30"
+    },
+    {
+      "bank": "shoal",
+      "first": "29174355294464629937",
+      "last": "57037169195264629936",
+      "count": "27862813900800000000",
+      "firstURL": "http://127.0.0.1:4480/afterlight/shoal/oroos/?ink=0&pitch=0&sky=0&haze=0&detail=0&sun=0&flight=0&phase=0&rig=0&weather=0&story=0&section=1",
+      "lastURL": "http://127.0.0.1:4480/afterlight/shoal/vena/?ink=19&pitch=19&sky=19&haze=19&detail=31&sun=53&flight=107&phase=17&rig=11&weather=9&story=59&section=30"
+    },
+    {
+      "bank": "alpine",
+      "first": "57037169195264629937",
+      "last": "84899983096064629936",
+      "count": "27862813900800000000",
+      "firstURL": "http://127.0.0.1:4480/afterlight/alpine/noria/?ink=0&pitch=0&sky=0&haze=0&detail=0&sun=0&flight=0&phase=0&rig=0&weather=0&story=0&section=1",
+      "lastURL": "http://127.0.0.1:4480/afterlight/alpine/talum/?ink=19&pitch=19&sky=19&haze=19&detail=31&sun=53&flight=107&phase=17&rig=11&weather=9&story=59&section=30"
+    },
+    {
+      "bank": "timber",
+      "first": "84899983096064629937",
+      "last": "112762796996864629936",
+      "count": "27862813900800000000",
+      "firstURL": "http://127.0.0.1:4480/afterlight/timber/halo/?ink=0&pitch=0&sky=0&haze=0&detail=0&sun=0&flight=0&phase=0&rig=0&weather=0&story=0&section=1",
+      "lastURL": "http://127.0.0.1:4480/afterlight/timber/eridea/?ink=19&pitch=19&sky=19&haze=19&detail=31&sun=53&flight=107&phase=17&rig=11&weather=9&story=59&section=30"
+    },
+    {
+      "bank": "metro",
+      "first": "112762796996864629937",
+      "last": "140625610897664629936",
+      "count": "27862813900800000000",
+      "firstURL": "http://127.0.0.1:4480/afterlight/metro/sila/?ink=0&pitch=0&sky=0&haze=0&detail=0&sun=0&flight=0&phase=0&rig=0&weather=0&story=0&section=1",
+      "lastURL": "http://127.0.0.1:4480/afterlight/metro/dunon/?ink=19&pitch=19&sky=19&haze=19&detail=31&sun=53&flight=107&phase=17&rig=11&weather=9&story=59&section=30"
+    },
+    {
+      "bank": "zenith",
+      "first": "140625610897664629937",
+      "last": "168488424798464629936",
+      "count": "27862813900800000000",
+      "firstURL": "http://127.0.0.1:4480/afterlight/zenith/solum/?ink=0&pitch=0&sky=0&haze=0&detail=0&sun=0&flight=0&phase=0&rig=0&weather=0&story=0&section=1",
+      "lastURL": "http://127.0.0.1:4480/afterlight/zenith/velaen/?ink=19&pitch=19&sky=19&haze=19&detail=31&sun=53&flight=107&phase=17&rig=11&weather=9&story=59&section=30"
     }
   ]
 }

@@ -12,10 +12,10 @@
       Motion lab ↗
     </a>
   </nav>
-  <header>
+  <article>
     <h1>After<i>light</i></h1>
     <p>Six journeys through imagined places.<br />Choose a world and scroll to travel.</p>
-  </header>
+  </article>
   <div>
     {#each worlds as world, i}
       <a href={"/afterlight/" + world.key + "/"}>
@@ -40,7 +40,7 @@
     color: inherit;
   }
   nav,
-  header {
+  article {
     display: flex;
     align-items: center;
     gap: 2.5vw;
@@ -57,7 +57,7 @@
   nav a:first-child {
     margin-right: auto;
   }
-  header {
+  article {
     padding: 3vh 0 4vh;
   }
   h1 {
@@ -120,7 +120,7 @@
       grid-template-columns: 1fr;
       gap: 18px;
     }
-    header {
+    article {
       display: block;
       padding-bottom: 1vh;
     }

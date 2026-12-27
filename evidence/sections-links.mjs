@@ -34,11 +34,7 @@ if (isMainThread) {
   const byPath = new Map(),
     collections = [];
   for (const [b, bank] of banks.entries()) {
-    if (
-      ["calibre", "argile", "lumen", "trame", "strata", "flux"].includes(bank.key) ||
-      b === rail ||
-      ["prism", "hadal", "sidera", "florica"].includes(bank.key)
-    )
+    if (b >= 10 || b === rail || ["prism", "hadal", "sidera", "florica"].includes(bank.key))
       continue;
     const seen = new Uint8Array(bank.count);
     let checked = 0;

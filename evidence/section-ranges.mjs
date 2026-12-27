@@ -27,10 +27,10 @@ for (const [i, b] of banks.entries()) {
   assert.equal(first.sectionId, String(position));
   assert.equal(last.sectionId, String(end));
   assert.equal(new URL(first.url).pathname + new URL(first.url).search, entry(i, 0, 0).url);
-  const final = entry(i, b.count - 1, last.section - 1);
+  const final = entry(i, BigInt(b.count) - 1n, last.section - 1);
   assert.equal(new URL(last.url).pathname + new URL(last.url).search, final.url);
   assert.equal(last.bank, b.key);
-  assert.equal(last.edition, b.count);
+  assert.equal(BigInt(last.edition), BigInt(b.count));
   if (i + 1 === banks.length) assert.equal(next, undefined);
   else {
     assert.equal(next.bank, banks[i + 1].key);
@@ -49,13 +49,13 @@ for (const [i, b] of banks.entries()) {
   position = end + 1n;
 }
 assert.equal(position, total + 1n);
-const tail = run(total - 55n, 56);
-assert.equal(tail.length, 56);
-assert.equal(new Set(tail.map((x) => x.motion)).size, 56);
+const tail = run(total - 59n, 60);
+assert.equal(tail.length, 60);
+assert.equal(new Set(tail.map((x) => x.motion)).size, 60);
 for (const [j, item] of tail.entries()) {
-  assert.equal(item.sectionId, String(total - 55n + BigInt(j)));
-  assert.equal(item.edition, 7739670527999999 + Math.floor(j / 28));
-  assert.equal(item.section, (j % 28) + 1);
+  assert.equal(item.sectionId, String(total - 59n + BigInt(j)));
+  assert.equal(item.edition, String(928760463359999999n + BigInt(Math.floor(j / 30))));
+  assert.equal(item.section, (j % 30) + 1);
 }
 const originals = ranges.find((r) => r.bank === "original");
 const all = run(originals.first, Number(originals.count));

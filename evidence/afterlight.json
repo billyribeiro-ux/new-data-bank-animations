@@ -1,0 +1,521 @@
+{
+  "browser": "159.0.8154.113",
+  "method": "Live Chrome at three simulated sizes. 120 editions per size spanning six worlds and all individual query values. Check text bounds and choices, download JSON and PNG (2400 × 1600) for 24 editions per size. Restore highest lab IDs. Reduced motion for the workflow. Separate real-time wheel and simulated touch tests.",
+  "views": [
+    {
+      "width": 1440,
+      "height": 900,
+      "checks": 3600,
+      "downloads": 48,
+      "examples": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "checks": 3600,
+      "downloads": 48,
+      "examples": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "checks": 3600,
+      "downloads": 48,
+      "examples": []
+    }
+  ],
+  "proofs": [
+    {
+      "href": "/afterlight/meridian/velais/?ink=0&pitch=0&sky=0&haze=0&detail=0&sun=0&flight=0&phase=0&rig=0&weather=0&story=0",
+      "title": "Meridian · Velais · 1 — Afterlight"
+    },
+    {
+      "href": "/afterlight/shoal/oroos/?ink=7&pitch=13&sky=9&haze=3&detail=1&sun=1&flight=1&phase=1&rig=1&weather=1&story=1",
+      "title": "Shoal · Oroos · 1484638882524662 — Afterlight"
+    },
+    {
+      "href": "/afterlight/alpine/noria/?ink=14&pitch=6&sky=18&haze=6&detail=2&sun=2&flight=2&phase=2&rig=2&weather=2&story=2",
+      "title": "Alpine · Noria · 2775786001849323 — Afterlight"
+    },
+    {
+      "href": "/afterlight/timber/halo/?ink=1&pitch=19&sky=7&haze=9&detail=3&sun=3&flight=3&phase=3&rig=3&weather=3&story=3",
+      "title": "Timber · Halo · 380915032213984 — Afterlight"
+    },
+    {
+      "href": "/afterlight/metro/sila/?ink=8&pitch=12&sky=16&haze=12&detail=4&sun=4&flight=4&phase=4&rig=4&weather=4&story=4",
+      "title": "Metro · Sila · 1672062151538645 — Afterlight"
+    },
+    {
+      "href": "/afterlight/zenith/solum/?ink=15&pitch=5&sky=5&haze=15&detail=5&sun=5&flight=5&phase=5&rig=5&weather=5&story=5",
+      "title": "Zenith · Solum · 2953534682703306 — Afterlight"
+    },
+    {
+      "href": "/afterlight/meridian/elson/?ink=2&pitch=18&sky=14&haze=18&detail=6&sun=6&flight=6&phase=6&rig=6&weather=6&story=6",
+      "title": "Meridian · Elson · 430120052605227967 — Afterlight"
+    },
+    {
+      "href": "/afterlight/shoal/selen/?ink=9&pitch=11&sky=3&haze=1&detail=7&sun=7&flight=7&phase=7&rig=7&weather=7&story=7",
+      "title": "Shoal · Selen · 431401041406984628 — Afterlight"
+    },
+    {
+      "href": "/afterlight/alpine/caspas/?ink=16&pitch=4&sky=12&haze=4&detail=8&sun=8&flight=8&phase=8&rig=8&weather=8&story=8",
+      "title": "Alpine · Caspas · 432692188526309289 — Afterlight"
+    },
+    {
+      "href": "/afterlight/timber/ciris/?ink=3&pitch=17&sky=1&haze=7&detail=9&sun=9&flight=9&phase=9&rig=9&weather=9&story=9",
+      "title": "Timber · Ciris · 430297317556673950 — Afterlight"
+    },
+    {
+      "href": "/afterlight/metro/altairos/?ink=10&pitch=10&sky=10&haze=10&detail=10&sun=10&flight=10&phase=10&rig=10&weather=0&story=10",
+      "title": "Metro · Altairos · 431588464675998011 — Afterlight"
+    },
+    {
+      "href": "/afterlight/zenith/andia/?ink=17&pitch=3&sky=19&haze=13&detail=11&sun=11&flight=11&phase=11&rig=11&weather=1&story=11",
+      "title": "Zenith · Andia · 432879611795322672 — Afterlight"
+    },
+    {
+      "href": "/afterlight/meridian/ioa/?ink=4&pitch=16&sky=8&haze=16&detail=12&sun=12&flight=12&phase=12&rig=0&weather=2&story=12",
+      "title": "Meridian · Ioa · 860036455129680133 — Afterlight"
+    },
+    {
+      "href": "/afterlight/shoal/altum/?ink=11&pitch=9&sky=17&haze=19&detail=13&sun=13&flight=13&phase=13&rig=1&weather=3&story=13",
+      "title": "Shoal · Altum · 861327602249004794 — Afterlight"
+    },
+    {
+      "href": "/afterlight/alpine/ariea/?ink=18&pitch=2&sky=6&haze=2&detail=14&sun=14&flight=14&phase=14&rig=2&weather=4&story=14",
+      "title": "Alpine · Ariea · 862608591050761455 — Afterlight"
+    },
+    {
+      "href": "/afterlight/timber/maron/?ink=5&pitch=15&sky=15&haze=5&detail=15&sun=15&flight=15&phase=15&rig=3&weather=5&story=15",
+      "title": "Timber · Maron · 860223394669286116 — Afterlight"
+    },
+    {
+      "href": "/afterlight/metro/pyren/?ink=12&pitch=8&sky=4&haze=8&detail=16&sun=16&flight=16&phase=16&rig=4&weather=6&story=16",
+      "title": "Metro · Pyren · 861504867200450777 — Afterlight"
+    },
+    {
+      "href": "/afterlight/zenith/valas/?ink=19&pitch=1&sky=13&haze=11&detail=17&sun=17&flight=17&phase=17&rig=5&weather=7&story=17",
+      "title": "Zenith · Valas · 862796014319775438 — Afterlight"
+    },
+    {
+      "href": "/afterlight/meridian/talis/?ink=6&pitch=14&sky=2&haze=14&detail=18&sun=18&flight=18&phase=0&rig=6&weather=8&story=18",
+      "title": "Meridian · Talis · 349582888502010499 — Afterlight"
+    },
+    {
+      "href": "/afterlight/shoal/eridos/?ink=13&pitch=7&sky=11&haze=17&detail=19&sun=19&flight=19&phase=1&rig=7&weather=9&story=19",
+      "title": "Shoal · Eridos · 350874035621335160 — Afterlight"
+    },
+    {
+      "href": "/afterlight/alpine/dunia/?ink=0&pitch=0&sky=0&haze=0&detail=20&sun=20&flight=20&phase=2&rig=8&weather=0&story=20",
+      "title": "Alpine · Dunia · 348285189159091221 — Afterlight"
+    },
+    {
+      "href": "/afterlight/timber/velao/?ink=7&pitch=13&sky=9&haze=3&detail=21&sun=21&flight=21&phase=3&rig=9&weather=1&story=21",
+      "title": "Timber · Velao · 349769828041615882 — Afterlight"
+    },
+    {
+      "href": "/afterlight/metro/oroa/?ink=14&pitch=6&sky=18&haze=6&detail=22&sun=22&flight=22&phase=4&rig=10&weather=2&story=22",
+      "title": "Metro · Oroa · 351060975160940543 — Afterlight"
+    },
+    {
+      "href": "/afterlight/zenith/norum/?ink=1&pitch=19&sky=7&haze=9&detail=23&sun=23&flight=23&phase=5&rig=11&weather=3&story=23",
+      "title": "Zenith · Norum · 348666104191305204 — Afterlight"
+    },
+    {
+      "href": "/afterlight/meridian/silon/?ink=8&pitch=12&sky=16&haze=12&detail=24&sun=24&flight=24&phase=6&rig=0&weather=4&story=24",
+      "title": "Meridian · Silon · 779508965614622665 — Afterlight"
+    },
+    {
+      "href": "/afterlight/shoal/solen/?ink=15&pitch=5&sky=5&haze=15&detail=25&sun=25&flight=25&phase=7&rig=1&weather=5&story=25",
+      "title": "Shoal · Solen · 780790438145787326 — Afterlight"
+    },
+    {
+      "href": "/afterlight/alpine/lysas/?ink=2&pitch=18&sky=14&haze=18&detail=26&sun=26&flight=26&phase=8&rig=2&weather=6&story=26",
+      "title": "Alpine · Lysas · 778405241764311987 — Afterlight"
+    },
+    {
+      "href": "/afterlight/timber/elsis/?ink=9&pitch=11&sky=3&haze=1&detail=27&sun=27&flight=27&phase=9&rig=3&weather=7&story=27",
+      "title": "Timber · Elsis · 779686230566068648 — Afterlight"
+    },
+    {
+      "href": "/afterlight/metro/selos/?ink=16&pitch=4&sky=12&haze=4&detail=28&sun=28&flight=28&phase=10&rig=4&weather=8&story=28",
+      "title": "Metro · Selos · 780977377685393309 — Afterlight"
+    },
+    {
+      "href": "/afterlight/zenith/caspia/?ink=3&pitch=17&sky=1&haze=7&detail=29&sun=29&flight=29&phase=11&rig=5&weather=9&story=29",
+      "title": "Zenith · Caspia · 778582506715757970 — Afterlight"
+    },
+    {
+      "href": "/afterlight/meridian/altairo/?ink=10&pitch=10&sky=10&haze=10&detail=30&sun=30&flight=30&phase=12&rig=6&weather=0&story=30",
+      "title": "Meridian · Altairo · 307753751627082031 — Afterlight"
+    },
+    {
+      "href": "/afterlight/shoal/anda/?ink=17&pitch=3&sky=19&haze=13&detail=31&sun=31&flight=31&phase=13&rig=7&weather=1&story=31",
+      "title": "Shoal · Anda · 309044898746406692 — Afterlight"
+    },
+    {
+      "href": "/afterlight/alpine/cielum/?ink=4&pitch=16&sky=8&haze=16&detail=0&sun=32&flight=32&phase=14&rig=8&weather=2&story=32",
+      "title": "Alpine · Cielum · 306650003590300953 — Afterlight"
+    },
+    {
+      "href": "/afterlight/timber/ioea/?ink=11&pitch=9&sky=17&haze=19&detail=1&sun=33&flight=33&phase=15&rig=9&weather=3&story=33",
+      "title": "Timber · Ioea · 307941150709625614 — Afterlight"
+    },
+    {
+      "href": "/afterlight/metro/alton/?ink=18&pitch=2&sky=6&haze=2&detail=2&sun=34&flight=34&phase=16&rig=10&weather=4&story=34",
+      "title": "Metro · Alton · 309222139511382275 — Afterlight"
+    },
+    {
+      "href": "/afterlight/zenith/arien/?ink=5&pitch=15&sky=15&haze=5&detail=3&sun=35&flight=35&phase=17&rig=11&weather=5&story=35",
+      "title": "Zenith · Arien · 306836943129906936 — Afterlight"
+    },
+    {
+      "href": "/afterlight/meridian/pyris/?ink=12&pitch=8&sky=4&haze=8&detail=4&sun=36&flight=36&phase=0&rig=0&weather=6&story=36",
+      "title": "Meridian · Pyris · 698971777324934797 — Afterlight"
+    },
+    {
+      "href": "/afterlight/shoal/valos/?ink=19&pitch=1&sky=13&haze=11&detail=5&sun=37&flight=37&phase=1&rig=1&weather=7&story=37",
+      "title": "Shoal · Valos · 700262924444259458 — Afterlight"
+    },
+    {
+      "href": "/afterlight/alpine/venia/?ink=6&pitch=14&sky=2&haze=14&detail=6&sun=38&flight=38&phase=2&rig=2&weather=8&story=38",
+      "title": "Alpine · Venia · 697868053474624119 — Afterlight"
+    },
+    {
+      "href": "/afterlight/timber/talo/?ink=13&pitch=7&sky=11&haze=17&detail=7&sun=39&flight=39&phase=3&rig=3&weather=9&story=39",
+      "title": "Timber · Talo · 699159200593948780 — Afterlight"
+    },
+    {
+      "href": "/afterlight/metro/erida/?ink=0&pitch=0&sky=0&haze=0&detail=8&sun=40&flight=40&phase=4&rig=4&weather=0&story=40",
+      "title": "Metro · Erida · 696570354131704841 — Afterlight"
+    },
+    {
+      "href": "/afterlight/zenith/dunum/?ink=7&pitch=13&sky=9&haze=3&detail=9&sun=41&flight=41&phase=5&rig=5&weather=1&story=41",
+      "title": "Zenith · Dunum · 698054993014229502 — Afterlight"
+    },
+    {
+      "href": "/afterlight/meridian/oroea/?ink=14&pitch=6&sky=18&haze=6&detail=10&sun=42&flight=42&phase=6&rig=6&weather=2&story=42",
+      "title": "Meridian · Oroea · 227226237925554163 — Afterlight"
+    },
+    {
+      "href": "/afterlight/shoal/noron/?ink=1&pitch=19&sky=7&haze=9&detail=11&sun=43&flight=43&phase=7&rig=7&weather=3&story=43",
+      "title": "Shoal · Noron · 224831366955918824 — Afterlight"
+    },
+    {
+      "href": "/afterlight/alpine/halen/?ink=8&pitch=12&sky=16&haze=12&detail=12&sun=44&flight=44&phase=8&rig=8&weather=4&story=44",
+      "title": "Alpine · Halen · 226122514075243485 — Afterlight"
+    },
+    {
+      "href": "/afterlight/timber/silas/?ink=15&pitch=5&sky=5&haze=15&detail=13&sun=45&flight=45&phase=9&rig=9&weather=5&story=45",
+      "title": "Timber · Silas · 227403986606408146 — Afterlight"
+    },
+    {
+      "href": "/afterlight/metro/solis/?ink=2&pitch=18&sky=14&haze=18&detail=14&sun=46&flight=46&phase=10&rig=10&weather=6&story=46",
+      "title": "Metro · Solis · 225018790224932807 — Afterlight"
+    },
+    {
+      "href": "/afterlight/zenith/lysos/?ink=9&pitch=11&sky=3&haze=1&detail=15&sun=47&flight=47&phase=11&rig=11&weather=7&story=47",
+      "title": "Zenith · Lysos · 226299779026689468 — Afterlight"
+    },
+    {
+      "href": "/afterlight/meridian/selo/?ink=16&pitch=4&sky=12&haze=4&detail=16&sun=48&flight=48&phase=12&rig=0&weather=8&story=48",
+      "title": "Meridian · Selo · 657142640450006929 — Afterlight"
+    },
+    {
+      "href": "/afterlight/shoal/caspa/?ink=3&pitch=17&sky=1&haze=7&detail=17&sun=49&flight=49&phase=13&rig=1&weather=9&story=49",
+      "title": "Shoal · Caspa · 654747769480371590 — Afterlight"
+    },
+    {
+      "href": "/afterlight/alpine/cirum/?ink=10&pitch=10&sky=10&haze=10&detail=18&sun=50&flight=50&phase=14&rig=2&weather=0&story=50",
+      "title": "Alpine · Cirum · 656038916599695651 — Afterlight"
+    },
+    {
+      "href": "/afterlight/timber/altairea/?ink=17&pitch=3&sky=19&haze=13&detail=19&sun=51&flight=51&phase=15&rig=3&weather=1&story=51",
+      "title": "Timber · Altairea · 657330063719020312 — Afterlight"
+    },
+    {
+      "href": "/afterlight/metro/andon/?ink=4&pitch=16&sky=8&haze=16&detail=20&sun=52&flight=52&phase=16&rig=4&weather=2&story=52",
+      "title": "Metro · Andon · 654935192749384973 — Afterlight"
+    },
+    {
+      "href": "/afterlight/zenith/cielen/?ink=11&pitch=9&sky=17&haze=19&detail=21&sun=53&flight=53&phase=17&rig=5&weather=3&story=53",
+      "title": "Zenith · Cielen · 656226339868709634 — Afterlight"
+    },
+    {
+      "href": "/afterlight/meridian/altas/?ink=18&pitch=2&sky=6&haze=2&detail=22&sun=0&flight=54&phase=0&rig=6&weather=4&story=54",
+      "title": "Meridian · Altas · 146689073066509495 — Afterlight"
+    },
+    {
+      "href": "/afterlight/shoal/ariis/?ink=5&pitch=15&sky=15&haze=5&detail=23&sun=1&flight=55&phase=1&rig=7&weather=5&story=55",
+      "title": "Shoal · Ariis · 144303876685034156 — Afterlight"
+    },
+    {
+      "href": "/afterlight/alpine/maros/?ink=12&pitch=8&sky=4&haze=8&detail=24&sun=2&flight=56&phase=2&rig=8&weather=6&story=56",
+      "title": "Alpine · Maros · 145585349216198817 — Afterlight"
+    },
+    {
+      "href": "/afterlight/timber/pyria/?ink=19&pitch=1&sky=13&haze=11&detail=25&sun=3&flight=57&phase=3&rig=9&weather=7&story=57",
+      "title": "Timber · Pyria · 146876496335523478 — Afterlight"
+    },
+    {
+      "href": "/afterlight/metro/valo/?ink=6&pitch=14&sky=2&haze=14&detail=26&sun=4&flight=58&phase=4&rig=10&weather=8&story=58",
+      "title": "Metro · Valo · 144481625365888139 — Afterlight"
+    },
+    {
+      "href": "/afterlight/zenith/vena/?ink=13&pitch=7&sky=11&haze=17&detail=27&sun=5&flight=59&phase=5&rig=11&weather=9&story=59",
+      "title": "Zenith · Vena · 145772772485212800 — Afterlight"
+    },
+    {
+      "href": "/afterlight/meridian/eridea/?ink=0&pitch=0&sky=0&haze=0&detail=28&sun=6&flight=60&phase=6&rig=0&weather=0&story=0",
+      "title": "Meridian · Eridea · 572735640326961601 — Afterlight"
+    },
+    {
+      "href": "/afterlight/shoal/dunon/?ink=7&pitch=13&sky=9&haze=3&detail=29&sun=7&flight=61&phase=7&rig=1&weather=1&story=1",
+      "title": "Shoal · Dunon · 574220279209486262 — Afterlight"
+    },
+    {
+      "href": "/afterlight/alpine/velaen/?ink=14&pitch=6&sky=18&haze=6&detail=30&sun=8&flight=62&phase=8&rig=2&weather=2&story=2",
+      "title": "Alpine · Velaen · 575511426328810923 — Afterlight"
+    },
+    {
+      "href": "/afterlight/timber/oroas/?ink=1&pitch=19&sky=7&haze=9&detail=31&sun=9&flight=63&phase=9&rig=3&weather=3&story=3",
+      "title": "Timber · Oroas · 573116555359175584 — Afterlight"
+    },
+    {
+      "href": "/afterlight/metro/noris/?ink=8&pitch=12&sky=16&haze=12&detail=0&sun=10&flight=64&phase=10&rig=4&weather=4&story=4",
+      "title": "Metro · Noris · 574407678292029845 — Afterlight"
+    },
+    {
+      "href": "/afterlight/zenith/halos/?ink=15&pitch=5&sky=5&haze=15&detail=1&sun=11&flight=65&phase=11&rig=5&weather=5&story=5",
+      "title": "Zenith · Halos · 575689150823194506 — Afterlight"
+    },
+    {
+      "href": "/afterlight/meridian/solia/?ink=2&pitch=18&sky=14&haze=18&detail=2&sun=12&flight=66&phase=12&rig=6&weather=6&story=6",
+      "title": "Meridian · Solia · 62485699593719167 — Afterlight"
+    },
+    {
+      "href": "/afterlight/shoal/lyso/?ink=9&pitch=11&sky=3&haze=1&detail=3&sun=13&flight=67&phase=13&rig=7&weather=7&story=7",
+      "title": "Shoal · Lyso · 63766688395475828 — Afterlight"
+    },
+    {
+      "href": "/afterlight/alpine/elsa/?ink=16&pitch=4&sky=12&haze=4&detail=4&sun=14&flight=68&phase=14&rig=8&weather=8&story=8",
+      "title": "Alpine · Elsa · 65057835514800489 — Afterlight"
+    },
+    {
+      "href": "/afterlight/timber/selum/?ink=3&pitch=17&sky=1&haze=7&detail=5&sun=15&flight=69&phase=15&rig=9&weather=9&story=9",
+      "title": "Timber · Selum · 62662964545165150 — Afterlight"
+    },
+    {
+      "href": "/afterlight/metro/caspea/?ink=10&pitch=10&sky=10&haze=10&detail=6&sun=16&flight=70&phase=16&rig=10&weather=0&story=10",
+      "title": "Metro · Caspea · 63954111664489211 — Afterlight"
+    },
+    {
+      "href": "/afterlight/zenith/ciron/?ink=17&pitch=3&sky=19&haze=13&detail=7&sun=17&flight=71&phase=17&rig=11&weather=1&story=11",
+      "title": "Zenith · Ciron · 65245258783813872 — Afterlight"
+    },
+    {
+      "href": "/afterlight/meridian/andas/?ink=4&pitch=16&sky=8&haze=16&detail=8&sun=18&flight=72&phase=0&rig=0&weather=2&story=12",
+      "title": "Meridian · Andas · 492402102118041733 — Afterlight"
+    },
+    {
+      "href": "/afterlight/shoal/cielis/?ink=11&pitch=9&sky=17&haze=19&detail=9&sun=19&flight=73&phase=1&rig=1&weather=3&story=13",
+      "title": "Shoal · Cielis · 493693249237366394 — Afterlight"
+    },
+    {
+      "href": "/afterlight/alpine/ioos/?ink=18&pitch=2&sky=6&haze=2&detail=10&sun=20&flight=74&phase=2&rig=2&weather=4&story=14",
+      "title": "Alpine · Ioos · 494974238039123055 — Afterlight"
+    },
+    {
+      "href": "/afterlight/timber/altia/?ink=5&pitch=15&sky=15&haze=5&detail=11&sun=21&flight=75&phase=3&rig=3&weather=5&story=15",
+      "title": "Timber · Altia · 492589041657647716 — Afterlight"
+    },
+    {
+      "href": "/afterlight/metro/ario/?ink=12&pitch=8&sky=4&haze=8&detail=12&sun=22&flight=76&phase=4&rig=4&weather=6&story=16",
+      "title": "Metro · Ario · 493870514188812377 — Afterlight"
+    },
+    {
+      "href": "/afterlight/zenith/mara/?ink=19&pitch=1&sky=13&haze=11&detail=13&sun=23&flight=77&phase=5&rig=5&weather=7&story=17",
+      "title": "Zenith · Mara · 495161661308137038 — Afterlight"
+    },
+    {
+      "href": "/afterlight/meridian/valea/?ink=6&pitch=14&sky=2&haze=14&detail=14&sun=24&flight=78&phase=6&rig=6&weather=8&story=18",
+      "title": "Meridian · Valea · 922318504642501699 — Afterlight"
+    },
+    {
+      "href": "/afterlight/shoal/venon/?ink=13&pitch=7&sky=11&haze=17&detail=15&sun=25&flight=79&phase=7&rig=7&weather=9&story=19",
+      "title": "Shoal · Venon · 923609651761826360 — Afterlight"
+    },
+    {
+      "href": "/afterlight/alpine/talen/?ink=0&pitch=0&sky=0&haze=0&detail=16&sun=26&flight=80&phase=8&rig=8&weather=0&story=20",
+      "title": "Alpine · Talen · 921020805299582421 — Afterlight"
+    },
+    {
+      "href": "/afterlight/timber/eridas/?ink=7&pitch=13&sky=9&haze=3&detail=17&sun=27&flight=81&phase=9&rig=9&weather=1&story=21",
+      "title": "Timber · Eridas · 922505444182107082 — Afterlight"
+    },
+    {
+      "href": "/afterlight/metro/dunis/?ink=14&pitch=6&sky=18&haze=6&detail=18&sun=28&flight=82&phase=10&rig=10&weather=2&story=22",
+      "title": "Metro · Dunis · 923796591301431743 — Afterlight"
+    },
+    {
+      "href": "/afterlight/zenith/velaos/?ink=1&pitch=19&sky=7&haze=9&detail=19&sun=29&flight=83&phase=11&rig=11&weather=3&story=23",
+      "title": "Zenith · Velaos · 921401720331796404 — Afterlight"
+    },
+    {
+      "href": "/afterlight/meridian/noria/?ink=8&pitch=12&sky=16&haze=12&detail=20&sun=30&flight=84&phase=12&rig=0&weather=4&story=24",
+      "title": "Meridian · Noria · 411874612603113865 — Afterlight"
+    },
+    {
+      "href": "/afterlight/shoal/halo/?ink=15&pitch=5&sky=5&haze=15&detail=21&sun=31&flight=85&phase=13&rig=1&weather=5&story=25",
+      "title": "Shoal · Halo · 413156085134278526 — Afterlight"
+    },
+    {
+      "href": "/afterlight/alpine/sila/?ink=2&pitch=18&sky=14&haze=18&detail=22&sun=32&flight=86&phase=14&rig=2&weather=6&story=26",
+      "title": "Alpine · Sila · 410770888752803187 — Afterlight"
+    },
+    {
+      "href": "/afterlight/timber/solum/?ink=9&pitch=11&sky=3&haze=1&detail=23&sun=33&flight=87&phase=15&rig=3&weather=7&story=27",
+      "title": "Timber · Solum · 412051877554559848 — Afterlight"
+    },
+    {
+      "href": "/afterlight/metro/lysea/?ink=16&pitch=4&sky=12&haze=4&detail=24&sun=34&flight=88&phase=16&rig=4&weather=8&story=28",
+      "title": "Metro · Lysea · 413343024673884509 — Afterlight"
+    },
+    {
+      "href": "/afterlight/zenith/elson/?ink=3&pitch=17&sky=1&haze=7&detail=25&sun=35&flight=89&phase=17&rig=5&weather=9&story=29",
+      "title": "Zenith · Elson · 410948153704249170 — Afterlight"
+    },
+    {
+      "href": "/afterlight/meridian/caspas/?ink=10&pitch=10&sky=10&haze=10&detail=26&sun=36&flight=90&phase=0&rig=6&weather=0&story=30",
+      "title": "Meridian · Caspas · 841791015127443631 — Afterlight"
+    },
+    {
+      "href": "/afterlight/shoal/ciris/?ink=17&pitch=3&sky=19&haze=13&detail=27&sun=37&flight=91&phase=1&rig=7&weather=1&story=31",
+      "title": "Shoal · Ciris · 843082162246768292 — Afterlight"
+    },
+    {
+      "href": "/afterlight/alpine/altairos/?ink=4&pitch=16&sky=8&haze=16&detail=28&sun=38&flight=92&phase=2&rig=8&weather=2&story=32",
+      "title": "Alpine · Altairos · 840687291277132953 — Afterlight"
+    },
+    {
+      "href": "/afterlight/timber/andia/?ink=11&pitch=9&sky=17&haze=19&detail=29&sun=39&flight=93&phase=3&rig=9&weather=3&story=33",
+      "title": "Timber · Andia · 841978438396457614 — Afterlight"
+    },
+    {
+      "href": "/afterlight/metro/cielo/?ink=18&pitch=2&sky=6&haze=2&detail=30&sun=40&flight=94&phase=4&rig=10&weather=4&story=34",
+      "title": "Metro · Cielo · 843259427198214275 — Afterlight"
+    },
+    {
+      "href": "/afterlight/zenith/ioa/?ink=5&pitch=15&sky=15&haze=5&detail=31&sun=41&flight=95&phase=5&rig=11&weather=5&story=35",
+      "title": "Zenith · Ioa · 840874230816738936 — Afterlight"
+    },
+    {
+      "href": "/afterlight/meridian/arium/?ink=12&pitch=8&sky=4&haze=8&detail=0&sun=42&flight=96&phase=6&rig=0&weather=6&story=36",
+      "title": "Meridian · Arium · 331337424313425997 — Afterlight"
+    },
+    {
+      "href": "/afterlight/shoal/marea/?ink=19&pitch=1&sky=13&haze=11&detail=1&sun=43&flight=97&phase=7&rig=1&weather=7&story=37",
+      "title": "Shoal · Marea · 332628571432750658 — Afterlight"
+    },
+    {
+      "href": "/afterlight/alpine/pyron/?ink=6&pitch=14&sky=2&haze=14&detail=2&sun=44&flight=98&phase=8&rig=2&weather=8&story=38",
+      "title": "Alpine · Pyron · 330233700463115319 — Afterlight"
+    },
+    {
+      "href": "/afterlight/timber/valen/?ink=13&pitch=7&sky=11&haze=17&detail=3&sun=45&flight=99&phase=9&rig=3&weather=9&story=39",
+      "title": "Timber · Valen · 331524847582439980 — Afterlight"
+    },
+    {
+      "href": "/afterlight/metro/venas/?ink=0&pitch=0&sky=0&haze=0&detail=4&sun=46&flight=100&phase=10&rig=4&weather=0&story=40",
+      "title": "Metro · Venas · 328936001120196041 — Afterlight"
+    },
+    {
+      "href": "/afterlight/zenith/talis/?ink=7&pitch=13&sky=9&haze=3&detail=5&sun=47&flight=101&phase=11&rig=5&weather=1&story=41",
+      "title": "Zenith · Talis · 330420640002720702 — Afterlight"
+    },
+    {
+      "href": "/afterlight/meridian/dunia/?ink=14&pitch=6&sky=18&haze=6&detail=6&sun=48&flight=102&phase=12&rig=6&weather=2&story=42",
+      "title": "Meridian · Dunia · 761263501426045363 — Afterlight"
+    },
+    {
+      "href": "/afterlight/shoal/velao/?ink=1&pitch=19&sky=7&haze=9&detail=7&sun=49&flight=103&phase=13&rig=7&weather=3&story=43",
+      "title": "Shoal · Velao · 758868630456410024 — Afterlight"
+    },
+    {
+      "href": "/afterlight/alpine/oroa/?ink=8&pitch=12&sky=16&haze=12&detail=8&sun=50&flight=104&phase=14&rig=8&weather=4&story=44",
+      "title": "Alpine · Oroa · 760159777575734685 — Afterlight"
+    },
+    {
+      "href": "/afterlight/timber/norum/?ink=15&pitch=5&sky=5&haze=15&detail=9&sun=51&flight=105&phase=15&rig=9&weather=5&story=45",
+      "title": "Timber · Norum · 761441250106899346 — Afterlight"
+    },
+    {
+      "href": "/afterlight/metro/halea/?ink=2&pitch=18&sky=14&haze=18&detail=10&sun=52&flight=106&phase=16&rig=10&weather=6&story=46",
+      "title": "Metro · Halea · 759056053725424007 — Afterlight"
+    },
+    {
+      "href": "/afterlight/zenith/silon/?ink=9&pitch=11&sky=3&haze=1&detail=11&sun=53&flight=107&phase=17&rig=11&weather=7&story=47",
+      "title": "Zenith · Silon · 760337042527180668 — Afterlight"
+    },
+    {
+      "href": "/afterlight/meridian/lysen/?ink=16&pitch=4&sky=12&haze=4&detail=12&sun=0&flight=0&phase=0&rig=0&weather=8&story=48",
+      "title": "Meridian · Lysen · 250809934028544529 — Afterlight"
+    },
+    {
+      "href": "/afterlight/shoal/elsas/?ink=3&pitch=17&sky=1&haze=7&detail=13&sun=1&flight=1&phase=1&rig=1&weather=9&story=49",
+      "title": "Shoal · Elsas · 248415063058909190 — Afterlight"
+    },
+    {
+      "href": "/afterlight/alpine/selis/?ink=10&pitch=10&sky=10&haze=10&detail=14&sun=2&flight=2&phase=2&rig=2&weather=0&story=50",
+      "title": "Alpine · Selis · 249706210178233251 — Afterlight"
+    },
+    {
+      "href": "/afterlight/timber/caspos/?ink=17&pitch=3&sky=19&haze=13&detail=15&sun=3&flight=3&phase=3&rig=3&weather=1&story=51",
+      "title": "Timber · Caspos · 250997357297557912 — Afterlight"
+    },
+    {
+      "href": "/afterlight/metro/ciria/?ink=4&pitch=16&sky=8&haze=16&detail=16&sun=4&flight=4&phase=4&rig=4&weather=2&story=52",
+      "title": "Metro · Ciria · 248602486327922573 — Afterlight"
+    },
+    {
+      "href": "/afterlight/zenith/altairo/?ink=11&pitch=9&sky=17&haze=19&detail=17&sun=5&flight=5&phase=5&rig=5&weather=3&story=53",
+      "title": "Zenith · Altairo · 249893633447247234 — Afterlight"
+    },
+    {
+      "href": "/afterlight/meridian/cielum/?ink=18&pitch=2&sky=6&haze=2&detail=18&sun=6&flight=6&phase=6&rig=6&weather=4&story=54",
+      "title": "Meridian · Cielum · 680726336553003895 — Afterlight"
+    },
+    {
+      "href": "/afterlight/shoal/ioea/?ink=5&pitch=15&sky=15&haze=5&detail=19&sun=7&flight=7&phase=7&rig=7&weather=5&story=55",
+      "title": "Shoal · Ioea · 678341140171528556 — Afterlight"
+    },
+    {
+      "href": "/afterlight/alpine/alton/?ink=12&pitch=8&sky=4&haze=8&detail=20&sun=8&flight=8&phase=8&rig=8&weather=6&story=56",
+      "title": "Alpine · Alton · 679622612702693217 — Afterlight"
+    },
+    {
+      "href": "/afterlight/timber/arien/?ink=19&pitch=1&sky=13&haze=11&detail=21&sun=9&flight=9&phase=9&rig=9&weather=7&story=57",
+      "title": "Timber · Arien · 680913759822017878 — Afterlight"
+    },
+    {
+      "href": "/afterlight/metro/maras/?ink=6&pitch=14&sky=2&haze=14&detail=22&sun=10&flight=10&phase=10&rig=10&weather=8&story=58",
+      "title": "Metro · Maras · 678518888852382539 — Afterlight"
+    },
+    {
+      "href": "/afterlight/zenith/pyris/?ink=13&pitch=7&sky=11&haze=17&detail=23&sun=11&flight=11&phase=11&rig=11&weather=9&story=59",
+      "title": "Zenith · Pyris · 679810035971707200 — Afterlight"
+    }
+  ],
+  "link": "http://127.0.0.1:4480/afterlight/lab/?m=534966026895359999999&c=356644017930239999&chapter=0&seed=0&time=0.4600&p=0.416",
+  "motion": [
+    {
+      "touch": false,
+      "elapsed": [1910, 1917]
+    },
+    {
+      "touch": true,
+      "elapsed": [2348, 2350]
+    }
+  ],
+  "errors": []
+}

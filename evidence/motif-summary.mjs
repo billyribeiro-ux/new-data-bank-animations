@@ -8,7 +8,8 @@ const hooks = registerHooks({
     return next(name, context);
   },
 });
-const { banks, source } = await import("../src/lib/sections.ts");
+const { banks: allBanks, source } = await import("../src/lib/sections.ts");
+const banks = allBanks.slice(0, 16);
 
 const { rooms, perWork, pages } = await import("../src/lib/motif/catalog.ts");
 const { perWork: perFlower } = await import("../src/lib/florica/catalog.ts");
@@ -19,7 +20,16 @@ const { cities, perCity } = await import("../src/lib/line/atlas.ts");
 const { designs, perDesign } = await import("../src/lib/pleat/collection.ts");
 hooks.deregister();
 const read = (name) => JSON.parse(fs.readFileSync("evidence/" + name + ".json", "utf8"));
-const catalog = read("sections"),
+const inventory = read("sections"),
+  results = inventory.results.slice(0, 16);
+const sum = (k) => results.reduce((v, x) => v + BigInt(x[k]), 0n);
+const catalog = {
+    source: inventory.source,
+    results,
+    editions: String(sum("editions")),
+    sections: String(sum("sections")),
+    staticPages: Number(sum("staticPages")),
+  },
   added = read("motif-counts"),
   previous = read("florica-summary");
 const totals = {};
@@ -142,7 +152,8 @@ assert.deepEqual(standard.errors, []);
 assert.equal(lab.results.length, 4);
 assert.equal(standard.report.distributed, 4096);
 assert.ok(workflow.views.every((v) => v.examples.length === 0 && v.checks === 120 * 28));
-for (const run of sequences.runs) assert.equal(run.sequence.length, banks.length);
+for (const run of sequences.runs)
+  assert.equal(run.sequence.filter((k) => Number(k.split("-")[0]) < 16).length, banks.length);
 assert.equal(gallery.results.length, 168);
 assert.ok(gallery.results.every((r) => r.count === 240));
 assert.ok(lab.results.every((r) => r.ratio < 0.01));
@@ -162,8 +173,8 @@ for (const { r, key, labels } of rooms) {
   }
 }
 const ranges = read("section-ranges");
-assert.equal(ranges.total, catalog.sections);
-assert.equal(ranges.ranges.length, banks.length);
+assert.equal(ranges.ranges[15].last, catalog.sections);
+assert.equal(ranges.ranges.length, allBanks.length);
 const sampled = read("motif-samples");
 assert.deepEqual(sampled.errors, []);
 assert.equal(sampled.distinctPairs, added.works * 100);
@@ -190,7 +201,10 @@ const checks = {
   coverPlayback: playback.views.reduce((n, v) => n + v.moving, 0),
   workflowSectionVisits: workflow.views.reduce((n, v) => n + v.checks, 0),
   downloads: workflow.views.reduce((n, v) => n + v.downloads, 0),
-  isolationVisits: isolated.views.reduce((n, v) => n + v.checked, 0),
+  isolationVisits: isolated.views.reduce(
+    (n, v) => n + banks.reduce((s, b) => s + v.counts[b.key], 0),
+    0,
+  ),
   transitionSamples: cuts.distinctBrowserPairs,
   nonIdenticalReturns: cuts.nonIdenticalReturns,
   maxReturnRatio: cuts.maxReturnRatio,

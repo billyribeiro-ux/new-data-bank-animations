@@ -1,17 +1,101 @@
 # Sakae motion editions
 
-[Motif](http://127.0.0.1:4480/motif/) · [Motif motion lab](http://127.0.0.1:4480/motif/lab/) · [Florica](http://127.0.0.1:4480/florica/) · [Botanical motion lab](http://127.0.0.1:4480/florica/lab/) · [Sidera](http://127.0.0.1:4480/sidera/) · [Orbit motion lab](http://127.0.0.1:4480/sidera/lab/) · [Hadal](http://127.0.0.1:4480/hadal/) · [Dive motion lab](http://127.0.0.1:4480/hadal/lab/) · [Prism](http://127.0.0.1:4480/prism/) · [Print motion lab](http://127.0.0.1:4480/prism/lab/) · [Nightline](http://127.0.0.1:4480/line/) · [Rail motion lab](http://127.0.0.1:4480/line/lab/) · [Section library](http://127.0.0.1:4480/sections/) · [Pleat](http://127.0.0.1:4480/pleat/) · [Textile lab](http://127.0.0.1:4480/pleat/lab/) · [Relief](http://127.0.0.1:4480/relief/) · [Landscape lab](http://127.0.0.1:4480/relief/lab/) · [Kinoscope](http://127.0.0.1:4480/cinema/) · [3D motion lab](http://127.0.0.1:4480/cinema/lab/) · [Atlas](http://127.0.0.1:4480/atlas/) · [Composer](http://127.0.0.1:4480/motion/composer/) · [Original sites](http://127.0.0.1:4480/#sites) · [Original motion library](http://127.0.0.1:4480/motion/)
+[Afterlight](http://127.0.0.1:4480/afterlight/) · [Landscape motion lab](http://127.0.0.1:4480/afterlight/lab/) · [Motif](http://127.0.0.1:4480/motif/) · [Motif motion lab](http://127.0.0.1:4480/motif/lab/) · [Florica](http://127.0.0.1:4480/florica/) · [Botanical motion lab](http://127.0.0.1:4480/florica/lab/) · [Sidera](http://127.0.0.1:4480/sidera/) · [Orbit motion lab](http://127.0.0.1:4480/sidera/lab/) · [Hadal](http://127.0.0.1:4480/hadal/) · [Dive motion lab](http://127.0.0.1:4480/hadal/lab/) · [Prism](http://127.0.0.1:4480/prism/) · [Print motion lab](http://127.0.0.1:4480/prism/lab/) · [Nightline](http://127.0.0.1:4480/line/) · [Rail motion lab](http://127.0.0.1:4480/line/lab/) · [Section library](http://127.0.0.1:4480/sections/) · [Pleat](http://127.0.0.1:4480/pleat/) · [Textile lab](http://127.0.0.1:4480/pleat/lab/) · [Relief](http://127.0.0.1:4480/relief/) · [Landscape lab](http://127.0.0.1:4480/relief/lab/) · [Kinoscope](http://127.0.0.1:4480/cinema/) · [3D motion lab](http://127.0.0.1:4480/cinema/lab/) · [Atlas](http://127.0.0.1:4480/atlas/) · [Composer](http://127.0.0.1:4480/motion/composer/) · [Original sites](http://127.0.0.1:4480/#sites) · [Original motion library](http://127.0.0.1:4480/motion/)
 
-| Counted item                                |  Baseline at `a0562ee` |                     Added |                     Total | Multiple |
-| ------------------------------------------- | ---------------------: | ------------------------: | ------------------------: | -------: |
-| Website configurations                      |    434,039,111,444,200 |    46,438,023,168,000,000 |    46,872,062,279,444,200 |  107.99× |
-| Section instances including closing screens | 11,276,744,960,629,936 | 1,300,264,648,704,000,000 | 1,311,541,393,664,629,936 |  116.30× |
-| Playable motion settings                    | 41,667,753,295,211,056 | 4,458,050,224,128,000,000 | 4,499,717,977,423,211,056 |  107.99× |
-| Transition settings                         |     27,778,503,318,440 |     2,972,033,482,752,000 |     2,999,811,986,070,440 |  107.99× |
+**228,490 physical edition pages** are in the build, up from 227,050. Afterlight adds 1,440 pages across six animated environments. Each page supports 30 sections, yielding 43,200 individual links for the default gallery editions. Directories and tools are excluded from the physical page count.
 
-The [build inventory](evidence/motif-summary.json) compares [the previous ten collections](evidence/florica-summary.json) with the current sixteen. These totals count combinations of controls and URL parameters. They share layouts, artwork, code and animation techniques. A website includes sections and uses motions and transitions, so the four rows overlap. The address audit checks how those combinations map to IDs. Visual tests sample the wider space.
+| Counted item                                |     Baseline at `9c2e583` |                       Added |                       Total | Multiple |
+| ------------------------------------------- | ------------------------: | --------------------------: | --------------------------: | -------: |
+| Website configurations                      |    46,872,062,279,444,200 |   5,572,562,780,160,000,000 |   5,619,434,842,439,444,200 |  119.89× |
+| Section instances including closing screens | 1,311,541,393,664,629,936 | 167,176,883,404,800,000,000 | 168,488,424,798,464,629,936 |  128.47× |
+| Playable motion settings                    | 4,499,717,977,423,211,056 | 534,966,026,895,360,000,000 | 539,465,744,872,783,211,056 |  119.89× |
+| Transition settings                         |     2,999,811,986,070,440 |     356,644,017,930,240,000 |     359,643,829,916,310,440 |  119.89× |
 
-The build contains **227,050 physical edition pages**, up from 225,610 (+1,440, or 0.64%). This excludes directories and tools. The first 224,200 have individual HTML files. Pleat has 210 pages and 10,000 configurations per page. Nightline, Prism, Hadal, Sidera and Florica have 240 pages each, with 288,000, 9,600,000, 307,200,000, 16,588,800,000 and 1,791,590,400,000 configurations per page respectively. Each of the 1,440 new pages supports 32,248,627,200,000 configurations.
+The [current inventory](evidence/afterlight-summary.json) compares 22 collections against the [previous 16](evidence/motif-summary.json). These counts measure combinations of controls, routes and section selectors. They share templates and rendering code. A website includes sections, motion and transitions, so the four rows overlap. The growth factors describe addressable settings. The physical page count grew by 0.63%.
+
+## Afterlight
+
+Start in [Meridian](http://127.0.0.1:4480/afterlight/meridian/velais/), explore [all journeys](http://127.0.0.1:4480/afterlight/) or edit the [motion and transition controls](http://127.0.0.1:4480/afterlight/lab/). Scroll, swipe or press the arrow keys to move through full-screen scenes. Choose a chapter to jump to it directly. Reduced motion switches scenes without the glide. Sign a postcard, choose an instant in chapter 24, then download a PNG or a JSON shot list.
+
+| Collection                                             | Landscape       | First journey                                             | All sections                                  | Cover samples                              |
+| ------------------------------------------------------ | --------------- | --------------------------------------------------------- | --------------------------------------------- | ------------------------------------------ |
+| [Meridian](http://127.0.0.1:4480/afterlight/meridian/) | The night drive | [Play](http://127.0.0.1:4480/afterlight/meridian/velais/) | [30 scenes](evidence/afterlight-meridian.jpg) | [24 covers](evidence/afterlight-art-0.jpg) |
+| [Shoal](http://127.0.0.1:4480/afterlight/shoal/)       | Open water      | [Play](http://127.0.0.1:4480/afterlight/shoal/oroos/)     | [30 scenes](evidence/afterlight-shoal.jpg)    | [24 covers](evidence/afterlight-art-1.jpg) |
+| [Alpine](http://127.0.0.1:4480/afterlight/alpine/)     | Summit traverse | [Play](http://127.0.0.1:4480/afterlight/alpine/noria/)    | [30 scenes](evidence/afterlight-alpine.jpg)   | [24 covers](evidence/afterlight-art-2.jpg) |
+| [Timber](http://127.0.0.1:4480/afterlight/timber/)     | The wild grove  | [Play](http://127.0.0.1:4480/afterlight/timber/halo/)     | [30 scenes](evidence/afterlight-timber.jpg)   | [24 covers](evidence/afterlight-art-3.jpg) |
+| [Metro](http://127.0.0.1:4480/afterlight/metro/)       | A city awake    | [Play](http://127.0.0.1:4480/afterlight/metro/sila/)      | [30 scenes](evidence/afterlight-metro.jpg)    | [24 covers](evidence/afterlight-art-4.jpg) |
+| [Zenith](http://127.0.0.1:4480/afterlight/zenith/)     | Orbital ballet  | [Play](http://127.0.0.1:4480/afterlight/zenith/solum/)    | [30 scenes](evidence/afterlight-zenith.jpg)   | [24 covers](evidence/afterlight-art-5.jpg) |
+
+![Afterlight on desktop and mobile](evidence/afterlight.jpg)
+
+### Separate section exports
+
+Each CSV contains 240 gallery links, their sequence keys, motion IDs and the outgoing transition where applicable. Keep identifier columns as text when importing into a spreadsheet. Open the [section library](#section-library) for other configurations or to combine chapters across collections.
+
+| No. | Meridian                                                                    | Shoal                                                                    | Alpine                                                                    | Timber                                                                    | Metro                                                                    | Zenith                                                                    |
+| --: | --------------------------------------------------------------------------- | ------------------------------------------------------------------------ | ------------------------------------------------------------------------- | ------------------------------------------------------------------------- | ------------------------------------------------------------------------ | ------------------------------------------------------------------------- |
+|  01 | [Prologue](evidence/afterlight-sections/meridian/01-prologue.csv)           | [Prologue](evidence/afterlight-sections/shoal/01-prologue.csv)           | [Prologue](evidence/afterlight-sections/alpine/01-prologue.csv)           | [Prologue](evidence/afterlight-sections/timber/01-prologue.csv)           | [Prologue](evidence/afterlight-sections/metro/01-prologue.csv)           | [Prologue](evidence/afterlight-sections/zenith/01-prologue.csv)           |
+|  02 | [Dispatch](evidence/afterlight-sections/meridian/02-dispatch.csv)           | [Dispatch](evidence/afterlight-sections/shoal/02-dispatch.csv)           | [Dispatch](evidence/afterlight-sections/alpine/02-dispatch.csv)           | [Dispatch](evidence/afterlight-sections/timber/02-dispatch.csv)           | [Dispatch](evidence/afterlight-sections/metro/02-dispatch.csv)           | [Dispatch](evidence/afterlight-sections/zenith/02-dispatch.csv)           |
+|  03 | [Bearing](evidence/afterlight-sections/meridian/03-bearing.csv)             | [Bearing](evidence/afterlight-sections/shoal/03-bearing.csv)             | [Bearing](evidence/afterlight-sections/alpine/03-bearing.csv)             | [Bearing](evidence/afterlight-sections/timber/03-bearing.csv)             | [Bearing](evidence/afterlight-sections/metro/03-bearing.csv)             | [Bearing](evidence/afterlight-sections/zenith/03-bearing.csv)             |
+|  04 | [Road](evidence/afterlight-sections/meridian/04-road.csv)                   | [Waterline](evidence/afterlight-sections/shoal/04-waterline.csv)         | [Ridgeline](evidence/afterlight-sections/alpine/04-ridgeline.csv)         | [Treeline](evidence/afterlight-sections/timber/04-treeline.csv)           | [Skyline](evidence/afterlight-sections/metro/04-skyline.csv)             | [Orbit](evidence/afterlight-sections/zenith/04-orbit.csv)                 |
+|  05 | [Profile](evidence/afterlight-sections/meridian/05-profile.csv)             | [Profile](evidence/afterlight-sections/shoal/05-profile.csv)             | [Profile](evidence/afterlight-sections/alpine/05-profile.csv)             | [Profile](evidence/afterlight-sections/timber/05-profile.csv)             | [Profile](evidence/afterlight-sections/metro/05-profile.csv)             | [Profile](evidence/afterlight-sections/zenith/05-profile.csv)             |
+|  06 | [Lane width](evidence/afterlight-sections/meridian/06-lane-width.csv)       | [Swell height](evidence/afterlight-sections/shoal/06-swell-height.csv)   | [Prominence](evidence/afterlight-sections/alpine/06-prominence.csv)       | [Tree height](evidence/afterlight-sections/timber/06-tree-height.csv)     | [Tower height](evidence/afterlight-sections/metro/06-tower-height.csv)   | [Inclination](evidence/afterlight-sections/zenith/06-inclination.csv)     |
+|  07 | [Speed lines](evidence/afterlight-sections/meridian/07-speed-lines.csv)     | [Whitecaps](evidence/afterlight-sections/shoal/07-whitecaps.csv)         | [Snowfields](evidence/afterlight-sections/alpine/07-snowfields.csv)       | [Branches](evidence/afterlight-sections/timber/07-branches.csv)           | [Windows](evidence/afterlight-sections/metro/07-windows.csv)             | [Satellites](evidence/afterlight-sections/zenith/07-satellites.csv)       |
+|  08 | [Sky](evidence/afterlight-sections/meridian/08-sky.csv)                     | [Sky](evidence/afterlight-sections/shoal/08-sky.csv)                     | [Sky](evidence/afterlight-sections/alpine/08-sky.csv)                     | [Sky](evidence/afterlight-sections/timber/08-sky.csv)                     | [Sky](evidence/afterlight-sections/metro/08-sky.csv)                     | [Sky](evidence/afterlight-sections/zenith/08-sky.csv)                     |
+|  09 | [Colour](evidence/afterlight-sections/meridian/09-colour.csv)               | [Colour](evidence/afterlight-sections/shoal/09-colour.csv)               | [Colour](evidence/afterlight-sections/alpine/09-colour.csv)               | [Colour](evidence/afterlight-sections/timber/09-colour.csv)               | [Colour](evidence/afterlight-sections/metro/09-colour.csv)               | [Colour](evidence/afterlight-sections/zenith/09-colour.csv)               |
+|  10 | [Sun angle](evidence/afterlight-sections/meridian/10-sun-angle.csv)         | [Sun angle](evidence/afterlight-sections/shoal/10-sun-angle.csv)         | [Sun angle](evidence/afterlight-sections/alpine/10-sun-angle.csv)         | [Sun angle](evidence/afterlight-sections/timber/10-sun-angle.csv)         | [Sun angle](evidence/afterlight-sections/metro/10-sun-angle.csv)         | [Sun angle](evidence/afterlight-sections/zenith/10-sun-angle.csv)         |
+|  11 | [Weather](evidence/afterlight-sections/meridian/11-weather.csv)             | [Weather](evidence/afterlight-sections/shoal/11-weather.csv)             | [Weather](evidence/afterlight-sections/alpine/11-weather.csv)             | [Weather](evidence/afterlight-sections/timber/11-weather.csv)             | [Weather](evidence/afterlight-sections/metro/11-weather.csv)             | [Weather](evidence/afterlight-sections/zenith/11-weather.csv)             |
+|  12 | [Depth](evidence/afterlight-sections/meridian/12-depth.csv)                 | [Depth](evidence/afterlight-sections/shoal/12-depth.csv)                 | [Depth](evidence/afterlight-sections/alpine/12-depth.csv)                 | [Depth](evidence/afterlight-sections/timber/12-depth.csv)                 | [Depth](evidence/afterlight-sections/metro/12-depth.csv)                 | [Depth](evidence/afterlight-sections/zenith/12-depth.csv)                 |
+|  13 | [Camera](evidence/afterlight-sections/meridian/13-camera.csv)               | [Camera](evidence/afterlight-sections/shoal/13-camera.csv)               | [Camera](evidence/afterlight-sections/alpine/13-camera.csv)               | [Camera](evidence/afterlight-sections/timber/13-camera.csv)               | [Camera](evidence/afterlight-sections/metro/13-camera.csv)               | [Camera](evidence/afterlight-sections/zenith/13-camera.csv)               |
+|  14 | [Flight](evidence/afterlight-sections/meridian/14-flight.csv)               | [Flight](evidence/afterlight-sections/shoal/14-flight.csv)               | [Flight](evidence/afterlight-sections/alpine/14-flight.csv)               | [Flight](evidence/afterlight-sections/timber/14-flight.csv)               | [Flight](evidence/afterlight-sections/metro/14-flight.csv)               | [Flight](evidence/afterlight-sections/zenith/14-flight.csv)               |
+|  15 | [Phase](evidence/afterlight-sections/meridian/15-phase.csv)                 | [Phase](evidence/afterlight-sections/shoal/15-phase.csv)                 | [Phase](evidence/afterlight-sections/alpine/15-phase.csv)                 | [Phase](evidence/afterlight-sections/timber/15-phase.csv)                 | [Phase](evidence/afterlight-sections/metro/15-phase.csv)                 | [Phase](evidence/afterlight-sections/zenith/15-phase.csv)                 |
+|  16 | [Focal length](evidence/afterlight-sections/meridian/16-focal-length.csv)   | [Focal length](evidence/afterlight-sections/shoal/16-focal-length.csv)   | [Focal length](evidence/afterlight-sections/alpine/16-focal-length.csv)   | [Focal length](evidence/afterlight-sections/timber/16-focal-length.csv)   | [Focal length](evidence/afterlight-sections/metro/16-focal-length.csv)   | [Focal length](evidence/afterlight-sections/zenith/16-focal-length.csv)   |
+|  17 | [Bank](evidence/afterlight-sections/meridian/17-bank.csv)                   | [Bank](evidence/afterlight-sections/shoal/17-bank.csv)                   | [Bank](evidence/afterlight-sections/alpine/17-bank.csv)                   | [Bank](evidence/afterlight-sections/timber/17-bank.csv)                   | [Bank](evidence/afterlight-sections/metro/17-bank.csv)                   | [Bank](evidence/afterlight-sections/zenith/17-bank.csv)                   |
+|  18 | [Velocity](evidence/afterlight-sections/meridian/18-velocity.csv)           | [Velocity](evidence/afterlight-sections/shoal/18-velocity.csv)           | [Velocity](evidence/afterlight-sections/alpine/18-velocity.csv)           | [Velocity](evidence/afterlight-sections/timber/18-velocity.csv)           | [Velocity](evidence/afterlight-sections/metro/18-velocity.csv)           | [Velocity](evidence/afterlight-sections/zenith/18-velocity.csv)           |
+|  19 | [Atmosphere](evidence/afterlight-sections/meridian/19-atmosphere.csv)       | [Atmosphere](evidence/afterlight-sections/shoal/19-atmosphere.csv)       | [Atmosphere](evidence/afterlight-sections/alpine/19-atmosphere.csv)       | [Atmosphere](evidence/afterlight-sections/timber/19-atmosphere.csv)       | [Atmosphere](evidence/afterlight-sections/metro/19-atmosphere.csv)       | [Atmosphere](evidence/afterlight-sections/zenith/19-atmosphere.csv)       |
+|  20 | [Panorama](evidence/afterlight-sections/meridian/20-panorama.csv)           | [Panorama](evidence/afterlight-sections/shoal/20-panorama.csv)           | [Panorama](evidence/afterlight-sections/alpine/20-panorama.csv)           | [Panorama](evidence/afterlight-sections/timber/20-panorama.csv)           | [Panorama](evidence/afterlight-sections/metro/20-panorama.csv)           | [Panorama](evidence/afterlight-sections/zenith/20-panorama.csv)           |
+|  21 | [Field notes](evidence/afterlight-sections/meridian/21-field-notes.csv)     | [Field notes](evidence/afterlight-sections/shoal/21-field-notes.csv)     | [Field notes](evidence/afterlight-sections/alpine/21-field-notes.csv)     | [Field notes](evidence/afterlight-sections/timber/21-field-notes.csv)     | [Field notes](evidence/afterlight-sections/metro/21-field-notes.csv)     | [Field notes](evidence/afterlight-sections/zenith/21-field-notes.csv)     |
+|  22 | [Observer](evidence/afterlight-sections/meridian/22-observer.csv)           | [Observer](evidence/afterlight-sections/shoal/22-observer.csv)           | [Observer](evidence/afterlight-sections/alpine/22-observer.csv)           | [Observer](evidence/afterlight-sections/timber/22-observer.csv)           | [Observer](evidence/afterlight-sections/metro/22-observer.csv)           | [Observer](evidence/afterlight-sections/zenith/22-observer.csv)           |
+|  23 | [Hide type](evidence/afterlight-sections/meridian/23-hide-type.csv)         | [Hide type](evidence/afterlight-sections/shoal/23-hide-type.csv)         | [Hide type](evidence/afterlight-sections/alpine/23-hide-type.csv)         | [Hide type](evidence/afterlight-sections/timber/23-hide-type.csv)         | [Hide type](evidence/afterlight-sections/metro/23-hide-type.csv)         | [Hide type](evidence/afterlight-sections/zenith/23-hide-type.csv)         |
+|  24 | [Still frame](evidence/afterlight-sections/meridian/24-still-frame.csv)     | [Still frame](evidence/afterlight-sections/shoal/24-still-frame.csv)     | [Still frame](evidence/afterlight-sections/alpine/24-still-frame.csv)     | [Still frame](evidence/afterlight-sections/timber/24-still-frame.csv)     | [Still frame](evidence/afterlight-sections/metro/24-still-frame.csv)     | [Still frame](evidence/afterlight-sections/zenith/24-still-frame.csv)     |
+|  25 | [Print](evidence/afterlight-sections/meridian/25-print.csv)                 | [Print](evidence/afterlight-sections/shoal/25-print.csv)                 | [Print](evidence/afterlight-sections/alpine/25-print.csv)                 | [Print](evidence/afterlight-sections/timber/25-print.csv)                 | [Print](evidence/afterlight-sections/metro/25-print.csv)                 | [Print](evidence/afterlight-sections/zenith/25-print.csv)                 |
+|  26 | [Shot list](evidence/afterlight-sections/meridian/26-shot-list.csv)         | [Shot list](evidence/afterlight-sections/shoal/26-shot-list.csv)         | [Shot list](evidence/afterlight-sections/alpine/26-shot-list.csv)         | [Shot list](evidence/afterlight-sections/timber/26-shot-list.csv)         | [Shot list](evidence/afterlight-sections/metro/26-shot-list.csv)         | [Shot list](evidence/afterlight-sections/zenith/26-shot-list.csv)         |
+|  27 | [Director](evidence/afterlight-sections/meridian/27-director.csv)           | [Director](evidence/afterlight-sections/shoal/27-director.csv)           | [Director](evidence/afterlight-sections/alpine/27-director.csv)           | [Director](evidence/afterlight-sections/timber/27-director.csv)           | [Director](evidence/afterlight-sections/metro/27-director.csv)           | [Director](evidence/afterlight-sections/zenith/27-director.csv)           |
+|  28 | [Next location](evidence/afterlight-sections/meridian/28-next-location.csv) | [Next location](evidence/afterlight-sections/shoal/28-next-location.csv) | [Next location](evidence/afterlight-sections/alpine/28-next-location.csv) | [Next location](evidence/afterlight-sections/timber/28-next-location.csv) | [Next location](evidence/afterlight-sections/metro/28-next-location.csv) | [Next location](evidence/afterlight-sections/zenith/28-next-location.csv) |
+|  29 | [Next journey](evidence/afterlight-sections/meridian/29-next-journey.csv)   | [Next journey](evidence/afterlight-sections/shoal/29-next-journey.csv)   | [Next journey](evidence/afterlight-sections/alpine/29-next-journey.csv)   | [Next journey](evidence/afterlight-sections/timber/29-next-journey.csv)   | [Next journey](evidence/afterlight-sections/metro/29-next-journey.csv)   | [Next journey](evidence/afterlight-sections/zenith/29-next-journey.csv)   |
+|  30 | [Credits](evidence/afterlight-sections/meridian/30-credits.csv)             | [Credits](evidence/afterlight-sections/shoal/30-credits.csv)             | [Credits](evidence/afterlight-sections/alpine/30-credits.csv)             | [Credits](evidence/afterlight-sections/timber/30-credits.csv)             | [Credits](evidence/afterlight-sections/metro/30-credits.csv)             | [Credits](evidence/afterlight-sections/zenith/30-credits.csv)             |
+
+### Counting and checking Afterlight
+
+- The [catalog](src/lib/afterlight/catalog.ts) contains six worlds with 24 groups of ten locations each. Each location combines 20 colours × 20 pitch angles × 20 sky settings × 20 haze levels × 32 detail levels × 54 solar angles × 108 flight paths × 18 phases × 12 camera settings × 10 weather effects × 60 dispatches. This gives 3,869,835,264,000,000 configurations per physical page.
+- The [address audit](evidence/afterlight-counts.json) checks 129,600 section selectors and 476,224 query combinations in independent groups. Each [motion prefix](src/lib/afterlight/motion.ts) has 57,600 possible endings. The 10 location variants × 60 dispatches × 30 chapters use 18,000 distinct endings. The [transition audit](evidence/afterlight-cuts.json) checks five shared controls and six independent layers including a moving band of light.
+- The [renderer](src/lib/afterlight/render.ts) uses layered Canvas drawing, perspective, particles and lighting. [Pixel tests](evidence/afterlight-samples.json) compare two opening frames for every camera and weather pair at each gallery location. Distinct hashes establish pixel differences within the sample. They do not measure perceived similarity or guarantee visual uniqueness throughout the parameter space.
+- [Section links](evidence/afterlight-gallery.json) cover every exported default in Chrome with reduced motion. [Playback](evidence/afterlight-playback.json), [workflow and downloads](evidence/afterlight.json), [scroll timing](evidence/afterlight-scroll.json), [lab screenshots](evidence/afterlight-return.json), [page titles](evidence/afterlight-routes.json), [isolation](evidence/sections-isolation.json) and [sequence sharing](evidence/sections-browser.json) document additional browser checks. Repeated screenshots allow a return error below 1% of the measured forward change.
+
+### Reproduce Afterlight evidence
+
+Use Node 26 and Chrome. Run the first two scripts with the development server on port 4494. Then build and run the rest with a production preview on port 4480.
+
+```sh
+node evidence/afterlight-art.mjs
+node evidence/afterlight-samples.mjs
+NODE_OPTIONS=--max-old-space-size=12288 pnpm exec vp build
+# Start pnpm exec vp preview --host 127.0.0.1 --port 4480 --strictPort in another terminal
+node evidence/afterlight-counts.mjs
+node evidence/afterlight-sections.mjs
+node evidence/afterlight-gallery.mjs
+node evidence/afterlight-routes.mjs
+node evidence/afterlight-playback.mjs
+node evidence/afterlight.mjs
+node evidence/afterlight-return.mjs
+node evidence/afterlight-cuts.mjs
+node evidence/florica-scroll.mjs --afterlight
+node evidence/sections-browser.mjs
+node evidence/sections-isolation.mjs
+node evidence/section-ranges.mjs
+node evidence/sections.mjs --audit
+node evidence/afterlight-summary.mjs
+```
 
 ## Motif
 
@@ -348,26 +432,32 @@ Use the [build and preview commands](#verify) with Chrome installed. The browser
 
 [Choose a collection](http://127.0.0.1:4480/sections/), enter an edition number and select a section. Open the section alone or copy its URL or iframe. To mix collections, add sections to a sequence, move them with the arrows, then play, share or save the JSON. The player supports up to 64 entries. Each entry starts with its own defaults. Sequences use local storage when available. A recipient needs access to the same site origin.
 
-| Collection |      Website editions | Sections per edition | Individually addressable sections |
-| ---------- | --------------------: | -------------------: | --------------------------------: |
-| Originals  |                   200 |                 5–10 |                             1,936 |
-| Atlas      |                 4,000 |                   12 |                            48,000 |
-| Kinoscope  |                40,000 |                   12 |                           480,000 |
-| Relief     |               180,000 |                   13 |                         2,340,000 |
-| Pleat      |             2,100,000 |                   16 |                        33,600,000 |
-| Nightline  |            69,120,000 |                   18 |                     1,244,160,000 |
-| Prism      |         2,304,000,000 |                   20 |                    46,080,000,000 |
-| Hadal      |        73,728,000,000 |                   22 |                 1,622,016,000,000 |
-| Sidera     |     3,981,312,000,000 |                   24 |                95,551,488,000,000 |
-| Florica    |   429,981,696,000,000 |                   26 |            11,179,524,096,000,000 |
-| Calibre    | 7,739,670,528,000,000 |                   28 |           216,710,774,784,000,000 |
-| Argile     | 7,739,670,528,000,000 |                   28 |           216,710,774,784,000,000 |
-| Lumen      | 7,739,670,528,000,000 |                   28 |           216,710,774,784,000,000 |
-| Trame      | 7,739,670,528,000,000 |                   28 |           216,710,774,784,000,000 |
-| Strata     | 7,739,670,528,000,000 |                   28 |           216,710,774,784,000,000 |
-| Flux       | 7,739,670,528,000,000 |                   28 |           216,710,774,784,000,000 |
+| Collection |        Website editions | Sections per edition | Individually addressable sections |
+| ---------- | ----------------------: | -------------------: | --------------------------------: |
+| Originals  |                     200 |                 5–10 |                             1,936 |
+| Atlas      |                   4,000 |                   12 |                            48,000 |
+| Kinoscope  |                  40,000 |                   12 |                           480,000 |
+| Relief     |                 180,000 |                   13 |                         2,340,000 |
+| Pleat      |               2,100,000 |                   16 |                        33,600,000 |
+| Nightline  |              69,120,000 |                   18 |                     1,244,160,000 |
+| Prism      |           2,304,000,000 |                   20 |                    46,080,000,000 |
+| Hadal      |          73,728,000,000 |                   22 |                 1,622,016,000,000 |
+| Sidera     |       3,981,312,000,000 |                   24 |                95,551,488,000,000 |
+| Florica    |     429,981,696,000,000 |                   26 |            11,179,524,096,000,000 |
+| Calibre    |   7,739,670,528,000,000 |                   28 |           216,710,774,784,000,000 |
+| Argile     |   7,739,670,528,000,000 |                   28 |           216,710,774,784,000,000 |
+| Lumen      |   7,739,670,528,000,000 |                   28 |           216,710,774,784,000,000 |
+| Trame      |   7,739,670,528,000,000 |                   28 |           216,710,774,784,000,000 |
+| Strata     |   7,739,670,528,000,000 |                   28 |           216,710,774,784,000,000 |
+| Flux       |   7,739,670,528,000,000 |                   28 |           216,710,774,784,000,000 |
+| Meridian   | 928,760,463,360,000,000 |                   30 |        27,862,813,900,800,000,000 |
+| Shoal      | 928,760,463,360,000,000 |                   30 |        27,862,813,900,800,000,000 |
+| Alpine     | 928,760,463,360,000,000 |                   30 |        27,862,813,900,800,000,000 |
+| Timber     | 928,760,463,360,000,000 |                   30 |        27,862,813,900,800,000,000 |
+| Metro      | 928,760,463,360,000,000 |                   30 |        27,862,813,900,800,000,000 |
+| Zenith     | 928,760,463,360,000,000 |                   30 |        27,862,813,900,800,000,000 |
 
-Each full site and each section has its own link. Append `section=1` through the number of chapters as a query parameter. Examples include [Casa Lume, Sea passage](http://127.0.0.1:4480/?section=3), [Vesper Ice, Light](http://127.0.0.1:4480/relief/000001-vesper-ice-first-light-location-scout/?section=3) and [Pleat, Colour](http://127.0.0.1:4480/pleat/dahlia/?ink=1&print=8&piece=6&section=4). To browse multiple sections together, try [this sixteen-collection sequence](http://127.0.0.1:4480/sections/?reel=15-7739670527999999-27,14-7739670527999999-27,13-7739670527999999-27,12-7739670527999999-27,11-7739670527999999-27,10-7739670527999999-27,9-429981695999999-25,8-3981311999999-23,7-73727999999-21,6-2303999999-19,5-0-0,0-0-0,1-0-2,2-0-3,3-0-2,4-0-2) and select Play.
+Each full site and each section has its own link. Append `section=1` through the number of chapters as a query parameter. Examples include [Casa Lume, Sea passage](http://127.0.0.1:4480/?section=3), [Vesper Ice, Light](http://127.0.0.1:4480/relief/000001-vesper-ice-first-light-location-scout/?section=3) and [Pleat, Colour](http://127.0.0.1:4480/pleat/dahlia/?ink=1&print=8&piece=6&section=4). To browse multiple sections together, try [this 22-collection sequence](http://127.0.0.1:4480/sections/?reel=21-928760463359999999-29,20-928760463359999999-29,19-928760463359999999-29,18-928760463359999999-29,17-928760463359999999-29,16-928760463359999999-29,15-7739670527999999-27,14-7739670527999999-27,13-7739670527999999-27,12-7739670527999999-27,11-7739670527999999-27,10-7739670527999999-27,9-429981695999999-25,8-3981311999999-23,7-73727999999-21,6-2303999999-19,5-0-0,0-0-0,1-0-2,2-0-3,3-0-2,4-0-2) and select Play.
 
 ![All sixteen Cinder sections](evidence/sections.jpg)
 
@@ -378,6 +468,10 @@ To select an individual section by position, use `--from-section` with a one-bas
 Use Node 26 at the repository root. These commands stream records from the same catalogs as the browser. The default limit is 100 rows. The CLI uses one-based edition and section numbers. Motion IDs, transition IDs and internal sequence keys are zero-based. The CSV and JSONL contain references. The iframe embeds need a running copy of the site. Set `--origin` to its HTTP or HTTPS origin for use outside localhost.
 
 ```sh
+node evidence/sections.mjs --from-section 168488424798464629936
+node evidence/sections.mjs --from-section 1311541393664629937 --limit 30 --format csv
+node evidence/sections.mjs --bank zenith --edition 928760463360000000 --section 30
+node evidence/sections.mjs --bank shoal --section 4 --limit 10 --format iframe
 node evidence/sections.mjs --from-section 1311541393664629936
 node evidence/sections.mjs --from-section 11276744960629937 --limit 28 --format csv
 node evidence/sections.mjs --bank flux --edition 7739670528000000 --section 28
@@ -394,7 +488,7 @@ node evidence/sections.mjs --bank cinema --edition 4 --section 6 --format iframe
 node evidence/sections.mjs --audit
 ```
 
-Use `original`, `atlas`, `cinema`, `relief`, `pleat`, `line`, `prism`, `hadal`, `sidera`, `florica`, `calibre`, `argile`, `lumen`, `trame`, `strata` or `flux` as the bank. The [per-label breakdown](evidence/sections.json) counts occurrences by the displayed chapter name within each collection. The same layout can carry different labels.
+Use `original`, `atlas`, `cinema`, `relief`, `pleat`, `line`, `prism`, `hadal`, `sidera`, `florica`, `calibre`, `argile`, `lumen`, `trame`, `strata`, `flux`, `meridian`, `shoal`, `alpine`, `timber`, `metro` or `zenith` as the bank. The [per-label breakdown](evidence/sections.json) counts occurrences by the displayed chapter name within each collection. The same layout can carry different labels.
 
 ## Pleat
 
@@ -405,7 +499,7 @@ Open [Cinder](http://127.0.0.1:4480/pleat/cinder/?ink=0&print=0&piece=0) or [Dah
 - `src/lib/pleat/collection.ts` combines 210 designs, 20 inks, 20 print patterns and 25 objects. Each of the 16 section types occurs 2,100,000 times. The individual section URLs point to those same instances and do not add to the count.
 - `silk.ts` maps a rectangular mesh to 21 surfaces and shades the cloth in WebGL 2. `renderer.ts` supplies the camera and light inputs and a simplified Canvas 2D fallback. Explore the [surface contact sheet](evidence/pleat-art.jpg).
 - `motion.ts` combines 21 forms × 20 prints × 20 deformations × 20 camera moves × 10 light positions × 10 pleat profiles × 8 rhythms. The transition controls combine 24 masks × 24 departures × 24 entrances × 10 letter motions. Use the [lab](http://127.0.0.1:4480/pleat/lab/) to scrub or share settings.
-- `Show.svelte` uses native scroll distance, controlled acceleration and braking, and a direct switch when reduced motion is enabled. `src/lib/sections.ts` maps the sixteen catalogs to the same section picker and export format.
+- `Show.svelte` uses native scroll distance, controlled acceleration and braking, and a direct switch when reduced motion is enabled. `src/lib/sections.ts` maps the 22 catalogs to the same section picker and export format.
 
 ### Reproduce the checks
 

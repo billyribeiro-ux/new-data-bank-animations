@@ -63,6 +63,12 @@ try {
       "trame",
       "strata",
       "flux",
+      "meridian",
+      "shoal",
+      "alpine",
+      "timber",
+      "metro",
+      "zenith",
     ];
     const cases = [
       [2099999, 15],
@@ -76,17 +82,18 @@ try {
       [3981311999999, 23],
       [429981695999999, 25],
       ...Array.from({ length: 6 }, () => [7739670527999999, 27]),
+      ...Array.from({ length: 6 }, () => [928760463359999999n, 29]),
     ];
     for (const [i, [id, j]] of cases.entries()) {
       await p.locator("aside select").first().selectOption(String(i));
       const input = p.getByLabel("Edition number");
-      await input.fill("" + (id + 1));
+      await input.fill("" + (BigInt(id) + 1n));
       await input.press("Tab");
       if (i >= 10) {
         await p.getByText("← Prev", { exact: true }).click();
         assert.equal(await input.inputValue(), String(id));
         await p.getByText("Next →", { exact: true }).click();
-        assert.equal(await input.inputValue(), String(id + 1));
+        assert.equal(await input.inputValue(), String(BigInt(id) + 1n));
       }
       await p.locator("aside select").last().selectOption(String(j));
       console.log(i, id, j);
@@ -102,16 +109,20 @@ try {
       assert.ok((await p.url()).includes("bank=" + banks[i]));
     }
     await p.getByLabel("Move up").last().click();
-    await p.getByLabel("Move down").nth(14).click();
+    await p.getByLabel("Move down").nth(20).click();
     await p.getByText("Share sequence").click();
     await p.getByText("Sequence copied").waitFor();
     const url = await p.evaluate(() => navigator.clipboard.readText());
     await p.goto("about:blank");
     await p.goto(url);
     await p.locator(".row").last().waitFor();
-    assert.equal(await p.locator(".row").count(), 16);
+    assert.equal(await p.locator(".row").count(), 22);
     const [d] = await Promise.all([p.waitForEvent("download"), p.getByText("Save JSON").click()]);
     const items = JSON.parse(fs.readFileSync(await d.path(), "utf8"));
+    assert.deepEqual(
+      items.map((x) => String(x.id)),
+      cases.map((t) => String(t[0])),
+    );
     assert.deepEqual(
       items.map((x) => x.s),
       cases.map((t) => t[1]),
@@ -124,17 +135,17 @@ try {
         await p.waitForTimeout(850);
         await p.mouse.move(width / 2, height / 2);
         await p.mouse.wheel(0, 350);
-      } else if (i < 15) await p.getByRole("button", { name: "↓", exact: true }).click();
+      } else if (i < 21) await p.getByRole("button", { name: "↓", exact: true }).click();
     }
     await p.getByText("Exit", { exact: true }).click();
     await p.getByLabel("Remove", { exact: true }).last().click();
-    assert.equal(await p.locator(".row").count(), 15);
+    assert.equal(await p.locator(".row").count(), 21);
     assert.equal(await p.evaluate(() => document.documentElement.scrollWidth - innerWidth), 0);
     runs.push({
       width,
       height,
-      isolated: 16,
-      embeds: 16,
+      isolated: 22,
+      embeds: 22,
       sequence: items.map((e) => e.key),
       json: true,
     });
