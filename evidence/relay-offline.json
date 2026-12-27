@@ -1,0 +1,140 @@
+{
+  "method": "Chrome in offline mode with reduced motion. Unzip each sample, compare every member, check one canvas with visible colour variation per page and advance each full journey. Also open four single files with inline players.",
+  "tested": [
+    {
+      "name": "evidence/relay-brio.zip",
+      "n": 8,
+      "volume": "vitrine",
+      "folio": 1,
+      "take": 8,
+      "sections": 40,
+      "sha256": "6edf6eefd4a7c3a7b00d44adc46ed9e4a5853f93103aaecf22005ffd91469ae7"
+    },
+    {
+      "name": "evidence/relay-halo.zip",
+      "n": 388800047,
+      "volume": "vitrine",
+      "folio": 3888001,
+      "take": 47,
+      "sections": 40,
+      "sha256": "0aaedb324a9e4ba333273cd3e1d46bd0eb9ed0e40128433b1bfa80dc84af3594"
+    },
+    {
+      "name": "evidence/relay-strand.zip",
+      "n": 777600086,
+      "volume": "vitrine",
+      "folio": 7776001,
+      "take": 86,
+      "sections": 40,
+      "sha256": "9f6457f4fa0a277d5b7d65c1f30e28dd2507006bd49745f043211d111bbe357b"
+    },
+    {
+      "name": "evidence/relay-dial.zip",
+      "n": 1166400025,
+      "volume": "vitrine",
+      "folio": 11664001,
+      "take": 25,
+      "sections": 40,
+      "sha256": "78075938921d2c4cf1ed37a825595f6ad30cef279e779499eab064f2807f1070"
+    },
+    {
+      "name": "evidence/relay-plume.zip",
+      "n": 1555200064,
+      "volume": "vitrine",
+      "folio": 15552001,
+      "take": 64,
+      "sections": 40,
+      "sha256": "e93005c177bce4e78f67506df87e1d74c7ecf80b3c3bbd6958c3ff7db44a84e5"
+    },
+    {
+      "name": "evidence/relay-fold.zip",
+      "n": 1944000003,
+      "volume": "vitrine",
+      "folio": 19440001,
+      "take": 3,
+      "sections": 40,
+      "sha256": "512b0892c7e7b5154daa515bd1fc52407fd3cc888f8fb68c12591fce96ce8df9"
+    },
+    {
+      "name": "evidence/relay-fells.zip",
+      "n": 2332800042,
+      "volume": "wildlight",
+      "folio": 1,
+      "take": 42,
+      "sections": 42,
+      "sha256": "00ffe2bf4f3ffd12fef03158ef5e20d4a560ede35c0e943f81e9d6a5a777e1a0"
+    },
+    {
+      "name": "evidence/relay-skerry.zip",
+      "n": 2342400081,
+      "volume": "wildlight",
+      "folio": 96001,
+      "take": 81,
+      "sections": 42,
+      "sha256": "af486e2728a3b9b14f2330bc286b0c74a4e86eb90b1ae1fb1469c7100ca0e6b7"
+    },
+    {
+      "name": "evidence/relay-erg.zip",
+      "n": 2352000020,
+      "volume": "wildlight",
+      "folio": 192001,
+      "take": 20,
+      "sections": 42,
+      "sha256": "b72cb80cee067e9d9ba47c4f5478bd7a5acff4c9dc5d9d8fc8af502241b03fe6"
+    },
+    {
+      "name": "evidence/relay-taiga.zip",
+      "n": 2361600059,
+      "volume": "wildlight",
+      "folio": 288001,
+      "take": 59,
+      "sections": 42,
+      "sha256": "d93c792a3a489ebff06f7bcd426e9ef1397064e026671f3e5b55c19b292e6e15"
+    },
+    {
+      "name": "evidence/relay-cinderfall.zip",
+      "n": 2371200098,
+      "volume": "wildlight",
+      "folio": 384001,
+      "take": 98,
+      "sections": 42,
+      "sha256": "40f5ea3da724c8eab77108c128514e466e3885dcccbe26f4eb7897c819da8665"
+    },
+    {
+      "name": "evidence/relay-boreal.zip",
+      "n": 2380800037,
+      "volume": "wildlight",
+      "folio": 480001,
+      "take": 37,
+      "sections": 42,
+      "sha256": "2aee803679f4437b95214d104d975b286006b5c304c294d599e54a7ead02ffa0"
+    }
+  ],
+  "standalone": [
+    {
+      "position": 1,
+      "n": 1,
+      "s": 1,
+      "take": 1
+    },
+    {
+      "position": 93312000000,
+      "n": 2332800000,
+      "s": 40,
+      "take": 100
+    },
+    {
+      "position": 93312000001,
+      "n": 2332800001,
+      "s": 1,
+      "take": 1
+    },
+    {
+      "position": 95731200000,
+      "n": 2390400000,
+      "s": 42,
+      "take": 100
+    }
+  ],
+  "errors": []
+}

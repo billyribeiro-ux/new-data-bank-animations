@@ -5,8 +5,20 @@ import { defineConfig } from "vite-plus";
 
 export default defineConfig({
   // The compiled offline player is stored byte-for-byte in the folio archives.
-  fmt: { ignorePatterns: ["static/vitrine/player.js", "static/wildlight/player.js"] },
-  lint: { ignorePatterns: ["static/vitrine/player.js", "static/wildlight/player.js"] },
+  fmt: {
+    ignorePatterns: [
+      "static/vitrine/player.js",
+      "static/wildlight/player.js",
+      "static/relay/player.js",
+    ],
+  },
+  lint: {
+    ignorePatterns: [
+      "static/vitrine/player.js",
+      "static/wildlight/player.js",
+      "static/relay/player.js",
+    ],
+  },
   plugins: [
     {
       name: "wildlight-trails",

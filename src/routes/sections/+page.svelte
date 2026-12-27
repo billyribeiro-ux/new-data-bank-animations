@@ -176,7 +176,7 @@
         ✧ Nocturne
       </a><a href="/playbill/">✳ Playbill</a><a href="/afterlight/">◒ Afterlight</a><small>
         {fmt(total)} section instances
-      </small><a href="/#sites">All sites ↗</a>
+      </small><a href="/relay/">Relay ↗</a><a href="/#sites">All sites ↗</a>
     </div>
     <h1>Section library</h1>
     <div class="layout">
@@ -228,7 +228,12 @@
             {#each book.labels as label, i (i)}<option value={i}>{i + 1} / {label}</option>{/each}
           </select>
         </label>
-        <a href={book.url} data-sveltekit-reload>{book.title} ↗</a>
+        <a
+          href={"/relay/?bank=" + banks[bank].key + "&edition=" + (id + 1n) + "&section=" + (s + 1)}
+          data-sveltekit-reload
+        >
+          Direct in Relay ↗
+        </a><a href={book.url} data-sveltekit-reload>{book.title} ↗</a>
         <button class="primary" onclick={add}>+ Add to sequence</button>
       </aside>
       <div>

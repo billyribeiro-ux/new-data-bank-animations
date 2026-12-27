@@ -1,0 +1,3351 @@
+{
+  "urls": [
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "1",
+      "url": "/relay/?bank=pleat&edition=1&take=1",
+      "original": "/pleat/cinder/?ink=0&print=0&piece=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "210000000",
+      "url": "/relay/?bank=pleat&edition=2100000&take=100",
+      "original": "/pleat/corner/?ink=19&print=19&piece=24"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "210000001",
+      "url": "/relay/?bank=relief&edition=1&take=1",
+      "original": "/relief/000001-vesper-ice-first-light-location-scout/"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "228000000",
+      "url": "/relay/?bank=relief&edition=180000&take=100",
+      "original": "/relief/180000-tranquil-arc-last-light-survey-flight/"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "228000001",
+      "url": "/relay/?bank=cinema&edition=1&take=1",
+      "original": "/cinema/00001-afterlight-witness-premiere/"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "232000000",
+      "url": "/relay/?bank=cinema&edition=40000&take=100",
+      "original": "/cinema/40000-a-good-return-dream-logic-film-club/"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "232000001",
+      "url": "/relay/?bank=atlas&edition=1&take=1",
+      "original": "/atlas/tide-line-print-shop/"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "232400000",
+      "url": "/relay/?bank=atlas&edition=4000&take=100",
+      "original": "/atlas/ribbon-twist-residency/"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "232400001",
+      "url": "/relay/?bank=original&edition=1&take=1",
+      "original": "/"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "232420000",
+      "url": "/relay/?bank=original&edition=200&take=100",
+      "original": "/fast-film/"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "232420001",
+      "url": "/relay/?bank=line&edition=1&take=1",
+      "original": "/line/veyra/?route=0&train=0&sky=0&guide=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "7144420000",
+      "url": "/relay/?bank=line&edition=69120000&take=100",
+      "original": "/line/orion/?route=19&train=19&sky=19&guide=35"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "7144420001",
+      "url": "/relay/?bank=prism&edition=1&take=1",
+      "original": "/prism/corona/?mark=0&field=0&ink=0&format=0&brief=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "237544420000",
+      "url": "/relay/?bank=prism&edition=2304000000&take=100",
+      "original": "/prism/blaze/?mark=19&field=19&ink=19&format=19&brief=59"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "237544420001",
+      "url": "/relay/?bank=hadal&edition=1&take=1",
+      "original": "/hadal/luna/?light=0&form=0&flow=0&school=0&site=0&mission=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "7610344420000",
+      "url": "/relay/?bank=hadal&edition=73728000000&take=100",
+      "original": "/hadal/zeriel/?light=19&form=19&flow=19&school=19&site=31&mission=59"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "7610344420001",
+      "url": "/relay/?bank=sidera&edition=1&take=1",
+      "original": "/sidera/vora/?star=0&axis=0&sector=0&dust=0&rings=0&moon=0&flight=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "405741544420000",
+      "url": "/relay/?bank=sidera&edition=3981312000000&take=100",
+      "original": "/sidera/vexora/?star=19&axis=19&sector=19&dust=19&rings=31&moon=53&flight=59"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "405741544420001",
+      "url": "/relay/?bank=florica&edition=1&take=1",
+      "original": "/florica/lisa/?ink=0&lean=0&garden=0&pollen=0&leaf=0&heart=0&wind=0&job=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "43403911144420000",
+      "url": "/relay/?bank=florica&edition=429981696000000&take=100",
+      "original": "/florica/zinora/?ink=19&lean=19&garden=19&pollen=19&leaf=31&heart=53&wind=107&job=59"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "43403911144420001",
+      "url": "/relay/?bank=calibre&edition=1&take=1",
+      "original": "/motif/calibre/ara/?finish=0&pitch=0&set=0&mist=0&grain=0&light=0&move=0&offset=0&brief=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "817370963944420000",
+      "url": "/relay/?bank=calibre&edition=7739670528000000&take=100",
+      "original": "/motif/calibre/zerora/?finish=19&pitch=19&set=19&mist=19&grain=31&light=53&move=107&offset=17&brief=59"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "817370963944420001",
+      "url": "/relay/?bank=argile&edition=1&take=1",
+      "original": "/motif/argile/finen/?finish=0&pitch=0&set=0&mist=0&grain=0&light=0&move=0&offset=0&brief=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "1591338016744420000",
+      "url": "/relay/?bank=argile&edition=7739670528000000&take=100",
+      "original": "/motif/argile/ela/?finish=19&pitch=19&set=19&mist=19&grain=31&light=53&move=107&offset=17&brief=59"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "1591338016744420001",
+      "url": "/relay/?bank=lumen&edition=1&take=1",
+      "original": "/motif/lumen/koris/?finish=0&pitch=0&set=0&mist=0&grain=0&light=0&move=0&offset=0&brief=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "2365305069544420000",
+      "url": "/relay/?bank=lumen&edition=7739670528000000&take=100",
+      "original": "/motif/lumen/junen/?finish=19&pitch=19&set=19&mist=19&grain=31&light=53&move=107&offset=17&brief=59"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "2365305069544420001",
+      "url": "/relay/?bank=trame&edition=1&take=1",
+      "original": "/motif/trame/parum/?finish=0&pitch=0&set=0&mist=0&grain=0&light=0&move=0&offset=0&brief=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "3139272122344420000",
+      "url": "/relay/?bank=trame&edition=7739670528000000&take=100",
+      "original": "/motif/trame/oris/?finish=19&pitch=19&set=19&mist=19&grain=31&light=53&move=107&offset=17&brief=59"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "3139272122344420001",
+      "url": "/relay/?bank=strata&edition=1&take=1",
+      "original": "/motif/strata/urea/?finish=0&pitch=0&set=0&mist=0&grain=0&light=0&move=0&offset=0&brief=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "3913239175144420000",
+      "url": "/relay/?bank=strata&edition=7739670528000000&take=100",
+      "original": "/motif/strata/torum/?finish=19&pitch=19&set=19&mist=19&grain=31&light=53&move=107&offset=17&brief=59"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "3913239175144420001",
+      "url": "/relay/?bank=flux&edition=1&take=1",
+      "original": "/motif/flux/belo/?finish=0&pitch=0&set=0&mist=0&grain=0&light=0&move=0&offset=0&brief=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "4687206227944420000",
+      "url": "/relay/?bank=flux&edition=7739670528000000&take=100",
+      "original": "/motif/flux/area/?finish=19&pitch=19&set=19&mist=19&grain=31&light=53&move=107&offset=17&brief=59"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "4687206227944420001",
+      "url": "/relay/?bank=meridian&edition=1&take=1",
+      "original": "/afterlight/meridian/velais/?ink=0&pitch=0&sky=0&haze=0&detail=0&sun=0&flight=0&phase=0&rig=0&weather=0&story=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "97563252563944420000",
+      "url": "/relay/?bank=meridian&edition=928760463360000000&take=100",
+      "original": "/afterlight/meridian/valo/?ink=19&pitch=19&sky=19&haze=19&detail=31&sun=53&flight=107&phase=17&rig=11&weather=9&story=59"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "97563252563944420001",
+      "url": "/relay/?bank=shoal&edition=1&take=1",
+      "original": "/afterlight/shoal/oroos/?ink=0&pitch=0&sky=0&haze=0&detail=0&sun=0&flight=0&phase=0&rig=0&weather=0&story=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "190439298899944420000",
+      "url": "/relay/?bank=shoal&edition=928760463360000000&take=100",
+      "original": "/afterlight/shoal/vena/?ink=19&pitch=19&sky=19&haze=19&detail=31&sun=53&flight=107&phase=17&rig=11&weather=9&story=59"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "190439298899944420001",
+      "url": "/relay/?bank=alpine&edition=1&take=1",
+      "original": "/afterlight/alpine/noria/?ink=0&pitch=0&sky=0&haze=0&detail=0&sun=0&flight=0&phase=0&rig=0&weather=0&story=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "283315345235944420000",
+      "url": "/relay/?bank=alpine&edition=928760463360000000&take=100",
+      "original": "/afterlight/alpine/talum/?ink=19&pitch=19&sky=19&haze=19&detail=31&sun=53&flight=107&phase=17&rig=11&weather=9&story=59"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "283315345235944420001",
+      "url": "/relay/?bank=timber&edition=1&take=1",
+      "original": "/afterlight/timber/halo/?ink=0&pitch=0&sky=0&haze=0&detail=0&sun=0&flight=0&phase=0&rig=0&weather=0&story=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "376191391571944420000",
+      "url": "/relay/?bank=timber&edition=928760463360000000&take=100",
+      "original": "/afterlight/timber/eridea/?ink=19&pitch=19&sky=19&haze=19&detail=31&sun=53&flight=107&phase=17&rig=11&weather=9&story=59"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "376191391571944420001",
+      "url": "/relay/?bank=metro&edition=1&take=1",
+      "original": "/afterlight/metro/sila/?ink=0&pitch=0&sky=0&haze=0&detail=0&sun=0&flight=0&phase=0&rig=0&weather=0&story=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "469067437907944420000",
+      "url": "/relay/?bank=metro&edition=928760463360000000&take=100",
+      "original": "/afterlight/metro/dunon/?ink=19&pitch=19&sky=19&haze=19&detail=31&sun=53&flight=107&phase=17&rig=11&weather=9&story=59"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "469067437907944420001",
+      "url": "/relay/?bank=zenith&edition=1&take=1",
+      "original": "/afterlight/zenith/solum/?ink=0&pitch=0&sky=0&haze=0&detail=0&sun=0&flight=0&phase=0&rig=0&weather=0&story=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "561943484243944420000",
+      "url": "/relay/?bank=zenith&edition=928760463360000000&take=100",
+      "original": "/afterlight/zenith/velaen/?ink=19&pitch=19&sky=19&haze=19&detail=31&sun=53&flight=107&phase=17&rig=11&weather=9&story=59"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "561943484243944420001",
+      "url": "/relay/?bank=loop&edition=1&take=1",
+      "original": "/playbill/loop/east-park/?ink=0&slant=0&paper=0&noise=0&lines=0&light=0&drive=0&start=0&camera=0&face=0&pattern=0&letters=0&date=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "11707069044563944420000",
+      "url": "/relay/?bank=loop&edition=111451255603200000000&take=100",
+      "original": "/playbill/loop/star-town/?ink=19&slant=19&paper=19&noise=19&lines=31&light=53&drive=107&start=17&camera=11&face=9&pattern=11&letters=9&date=59"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "11707069044563944420001",
+      "url": "/relay/?bank=quire&edition=1&take=1",
+      "original": "/playbill/quire/inner-line/?ink=0&slant=0&paper=0&noise=0&lines=0&light=0&drive=0&start=0&camera=0&face=0&pattern=0&letters=0&date=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "22852194604883944420000",
+      "url": "/relay/?bank=quire&edition=111451255603200000000&take=100",
+      "original": "/playbill/quire/outer-house/?ink=19&slant=19&paper=19&noise=19&lines=31&light=53&drive=107&start=17&camera=11&face=9&pattern=11&letters=9&date=59"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "22852194604883944420001",
+      "url": "/relay/?bank=rally&edition=1&take=1",
+      "original": "/playbill/rally/city-gate/?ink=0&slant=0&paper=0&noise=0&lines=0&light=0&drive=0&start=0&camera=0&face=0&pattern=0&letters=0&date=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "33997320165203944420000",
+      "url": "/relay/?bank=rally&edition=111451255603200000000&take=100",
+      "original": "/playbill/rally/deep-way/?ink=19&slant=19&paper=19&noise=19&lines=31&light=53&drive=107&start=17&camera=11&face=9&pattern=11&letters=9&date=59"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "33997320165203944420001",
+      "url": "/relay/?bank=forma&edition=1&take=1",
+      "original": "/playbill/forma/blue-town/?ink=0&slant=0&paper=0&noise=0&lines=0&light=0&drive=0&start=0&camera=0&face=0&pattern=0&letters=0&date=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "45142445725523944420000",
+      "url": "/relay/?bank=forma&edition=111451255603200000000&take=100",
+      "original": "/playbill/forma/red-point/?ink=19&slant=19&paper=19&noise=19&lines=31&light=53&drive=107&start=17&camera=11&face=9&pattern=11&letters=9&date=59"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "45142445725523944420001",
+      "url": "/relay/?bank=spoke&edition=1&take=1",
+      "original": "/playbill/spoke/field-house/?ink=0&slant=0&paper=0&noise=0&lines=0&light=0&drive=0&start=0&camera=0&face=0&pattern=0&letters=0&date=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "56287571285843944420000",
+      "url": "/relay/?bank=spoke&edition=111451255603200000000&take=100",
+      "original": "/playbill/spoke/south-hill/?ink=19&slant=19&paper=19&noise=19&lines=31&light=53&drive=107&start=17&camera=11&face=9&pattern=11&letters=9&date=59"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "56287571285843944420001",
+      "url": "/relay/?bank=pivot&edition=1&take=1",
+      "original": "/playbill/pivot/day-way/?ink=0&slant=0&paper=0&noise=0&lines=0&light=0&drive=0&start=0&camera=0&face=0&pattern=0&letters=0&date=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "67432696846163944420000",
+      "url": "/relay/?bank=pivot&edition=111451255603200000000&take=100",
+      "original": "/playbill/pivot/moon-side/?ink=19&slant=19&paper=19&noise=19&lines=31&light=53&drive=107&start=17&camera=11&face=9&pattern=11&letters=9&date=59"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "67432696846163944420001",
+      "url": "/relay/?bank=medusa&edition=1&take=1",
+      "original": "/nocturne/medusa/blue-hour/?tint=0&incline=0&back=0&dust=0&density=0&light=0&wave=0&start=0&lens=0&surface=0&warp=0&shutter=0&path=0&swarm=0&score=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "1404847764084563944420000",
+      "url": "/relay/?bank=medusa&edition=13374150672384000000000&take=100",
+      "original": "/nocturne/medusa/wild-light/?tint=19&incline=19&back=19&dust=19&density=31&light=53&wave=107&start=17&lens=11&surface=9&warp=11&shutter=9&path=11&swarm=9&score=59"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "1404847764084563944420001",
+      "url": "/relay/?bank=echo&edition=1&take=1",
+      "original": "/nocturne/echo/pale-trace/?tint=0&incline=0&back=0&dust=0&density=0&light=0&wave=0&start=0&lens=0&surface=0&warp=0&shutter=0&path=0&swarm=0&score=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "2742262831322963944420000",
+      "url": "/relay/?bank=echo&edition=13374150672384000000000&take=100",
+      "original": "/nocturne/echo/pearl-arc/?tint=19&incline=19&back=19&dust=19&density=31&light=53&wave=107&start=17&lens=11&surface=9&warp=11&shutter=9&path=11&swarm=9&score=59"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "2742262831322963944420001",
+      "url": "/relay/?bank=helix&edition=1&take=1",
+      "original": "/nocturne/helix/dark-rain/?tint=0&incline=0&back=0&dust=0&density=0&light=0&wave=0&start=0&lens=0&surface=0&warp=0&shutter=0&path=0&swarm=0&score=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "4079677898561363944420000",
+      "url": "/relay/?bank=helix&edition=13374150672384000000000&take=100",
+      "original": "/nocturne/helix/low-air/?tint=19&incline=19&back=19&dust=19&density=31&light=53&wave=107&start=17&lens=11&surface=9&warp=11&shutter=9&path=11&swarm=9&score=59"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "4079677898561363944420001",
+      "url": "/relay/?bank=veil&edition=1&take=1",
+      "original": "/nocturne/veil/quiet-light/?tint=0&incline=0&back=0&dust=0&density=0&light=0&wave=0&start=0&lens=0&surface=0&warp=0&shutter=0&path=0&swarm=0&score=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "5417092965799763944420000",
+      "url": "/relay/?bank=veil&edition=13374150672384000000000&take=100",
+      "original": "/nocturne/veil/last-dust/?tint=19&incline=19&back=19&dust=19&density=31&light=53&wave=107&start=17&lens=11&surface=9&warp=11&shutter=9&path=11&swarm=9&score=59"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "5417092965799763944420001",
+      "url": "/relay/?bank=corolla&edition=1&take=1",
+      "original": "/nocturne/corolla/black-arc/?tint=0&incline=0&back=0&dust=0&density=0&light=0&wave=0&start=0&lens=0&surface=0&warp=0&shutter=0&path=0&swarm=0&score=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "6754508033038163944420000",
+      "url": "/relay/?bank=corolla&edition=13374150672384000000000&take=100",
+      "original": "/nocturne/corolla/neon-current/?tint=19&incline=19&back=19&dust=19&density=31&light=53&wave=107&start=17&lens=11&surface=9&warp=11&shutter=9&path=11&swarm=9&score=59"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "6754508033038163944420001",
+      "url": "/relay/?bank=orrery&edition=1&take=1",
+      "original": "/nocturne/orrery/glass-air/?tint=0&incline=0&back=0&dust=0&density=0&light=0&wave=0&start=0&lens=0&surface=0&warp=0&shutter=0&path=0&swarm=0&score=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "8091923100276563944420000",
+      "url": "/relay/?bank=orrery&edition=13374150672384000000000&take=100",
+      "original": "/nocturne/orrery/blue-tide/?tint=19&incline=19&back=19&dust=19&density=31&light=53&wave=107&start=17&lens=11&surface=9&warp=11&shutter=9&path=11&swarm=9&score=59"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "8091923100276563944420001",
+      "url": "/relay/?bank=cove&edition=1&take=1",
+      "original": "/cutaway/cove/port-ash/?tint=0&rise=0&paper=0&grain=0&detail=0&sun=0&flow=0&start=0&lens=0&wall=0&align=0&shade=0&camera=0&fabric=0&street=0&weather=0&score=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "168581731168884563944420000",
+      "url": "/relay/?bank=cove&edition=1604898080686080000000000&take=100",
+      "original": "/cutaway/cove/grand-hill/?tint=19&rise=19&paper=19&grain=19&detail=31&sun=53&flow=107&start=17&lens=11&wall=9&align=11&shade=9&camera=11&fabric=9&street=11&weather=9&score=59"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "168581731168884563944420001",
+      "url": "/relay/?bank=pines&edition=1&take=1",
+      "original": "/cutaway/pines/red-stone/?tint=0&rise=0&paper=0&grain=0&detail=0&sun=0&flow=0&start=0&lens=0&wall=0&align=0&shade=0&camera=0&fabric=0&street=0&weather=0&score=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "329071539237492563944420000",
+      "url": "/relay/?bank=pines&edition=1604898080686080000000000&take=100",
+      "original": "/cutaway/pines/south-bell/?tint=19&rise=19&paper=19&grain=19&detail=31&sun=53&flow=107&start=17&lens=11&wall=9&align=11&shade=9&camera=11&fabric=9&street=11&weather=9&score=59"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "329071539237492563944420001",
+      "url": "/relay/?bank=depot&edition=1&take=1",
+      "original": "/cutaway/depot/fort-cross/?tint=0&rise=0&paper=0&grain=0&detail=0&sun=0&flow=0&start=0&lens=0&wall=0&align=0&shade=0&camera=0&fabric=0&street=0&weather=0&score=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "489561347306100563944420000",
+      "url": "/relay/?bank=depot&edition=1604898080686080000000000&take=100",
+      "original": "/cutaway/depot/lower-end/?tint=19&rise=19&paper=19&grain=19&detail=31&sun=53&flow=107&start=17&lens=11&wall=9&align=11&shade=9&camera=11&fabric=9&street=11&weather=9&score=59"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "489561347306100563944420001",
+      "url": "/relay/?bank=stack&edition=1&take=1",
+      "original": "/cutaway/stack/far-hill/?tint=0&rise=0&paper=0&grain=0&detail=0&sun=0&flow=0&start=0&lens=0&wall=0&align=0&shade=0&camera=0&fabric=0&street=0&weather=0&score=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "650051155374708563944420000",
+      "url": "/relay/?bank=stack&edition=1604898080686080000000000&take=100",
+      "original": "/cutaway/stack/great-glen/?tint=19&rise=19&paper=19&grain=19&detail=31&sun=53&flow=107&start=17&lens=11&wall=9&align=11&shade=9&camera=11&fabric=9&street=11&weather=9&score=59"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "650051155374708563944420001",
+      "url": "/relay/?bank=quay&edition=1&take=1",
+      "original": "/cutaway/quay/long-bell/?tint=0&rise=0&paper=0&grain=0&detail=0&sun=0&flow=0&start=0&lens=0&wall=0&align=0&shade=0&camera=0&fabric=0&street=0&weather=0&score=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "810540963443316563944420000",
+      "url": "/relay/?bank=quay&edition=1604898080686080000000000&take=100",
+      "original": "/cutaway/quay/white-moss/?tint=19&rise=19&paper=19&grain=19&detail=31&sun=53&flow=107&start=17&lens=11&wall=9&align=11&shade=9&camera=11&fabric=9&street=11&weather=9&score=59"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "810540963443316563944420001",
+      "url": "/relay/?bank=rotor&edition=1&take=1",
+      "original": "/cutaway/rotor/cape-end/?tint=0&rise=0&paper=0&grain=0&detail=0&sun=0&flow=0&start=0&lens=0&wall=0&align=0&shade=0&camera=0&fabric=0&street=0&weather=0&score=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "971030771511924563944420000",
+      "url": "/relay/?bank=rotor&edition=1604898080686080000000000&take=100",
+      "original": "/cutaway/rotor/port-vale/?tint=19&rise=19&paper=19&grain=19&detail=31&sun=53&flow=107&start=17&lens=11&wall=9&align=11&shade=9&camera=11&fabric=9&street=11&weather=9&score=59"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "971030771511924563944420001",
+      "url": "/relay/?bank=apex&edition=1&take=1",
+      "original": "/overdrive/apex/zero-rush/?ink=0&width=0&surface=0&grain=0&detail=0&beacon=0&velocity=0&start=0&lens=0&stripe=0&bank=0&shade=0&camera=0&finish=0&gate=0&weather=0&course=0&trail=0&score=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "20229807739744884563944420000",
+      "url": "/relay/?bank=apex&edition=192587769682329600000000000&take=100",
+      "original": "/overdrive/apex/hyper-drive/?ink=19&width=19&surface=19&grain=19&detail=31&beacon=53&velocity=107&start=17&lens=11&stripe=9&bank=11&shade=9&camera=11&finish=9&gate=11&weather=9&course=11&trail=9&score=59"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "20229807739744884563944420001",
+      "url": "/relay/?bank=spray&edition=1&take=1",
+      "original": "/overdrive/spray/ultra-line/?ink=0&width=0&surface=0&grain=0&detail=0&beacon=0&velocity=0&start=0&lens=0&stripe=0&bank=0&shade=0&camera=0&finish=0&gate=0&weather=0&course=0&trail=0&score=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "39488584707977844563944420000",
+      "url": "/relay/?bank=spray&edition=192587769682329600000000000&take=100",
+      "original": "/overdrive/spray/sonic-arc/?ink=19&width=19&surface=19&grain=19&detail=31&beacon=53&velocity=107&start=17&lens=11&stripe=9&bank=11&shade=9&camera=11&finish=9&gate=11&weather=9&course=11&trail=9&score=59"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "39488584707977844563944420001",
+      "url": "/relay/?bank=vector&edition=1&take=1",
+      "original": "/overdrive/vector/blue-run/?ink=0&width=0&surface=0&grain=0&detail=0&beacon=0&velocity=0&start=0&lens=0&stripe=0&bank=0&shade=0&camera=0&finish=0&gate=0&weather=0&course=0&trail=0&score=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "58747361676210804563944420000",
+      "url": "/relay/?bank=vector&edition=192587769682329600000000000&take=100",
+      "original": "/overdrive/vector/high-peak/?ink=19&width=19&surface=19&grain=19&detail=31&beacon=53&velocity=107&start=17&lens=11&stripe=9&bank=11&shade=9&camera=11&finish=9&gate=11&weather=9&course=11&trail=9&score=59"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "58747361676210804563944420001",
+      "url": "/relay/?bank=bolt&edition=1&take=1",
+      "original": "/overdrive/bolt/wild-drive/?ink=0&width=0&surface=0&grain=0&detail=0&beacon=0&velocity=0&start=0&lens=0&stripe=0&bank=0&shade=0&camera=0&finish=0&gate=0&weather=0&course=0&trail=0&score=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "78006138644443764563944420000",
+      "url": "/relay/?bank=bolt&edition=192587769682329600000000000&take=100",
+      "original": "/overdrive/bolt/final-loop/?ink=19&width=19&surface=19&grain=19&detail=31&beacon=53&velocity=107&start=17&lens=11&stripe=9&bank=11&shade=9&camera=11&finish=9&gate=11&weather=9&course=11&trail=9&score=59"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "78006138644443764563944420001",
+      "url": "/relay/?bank=frost&edition=1&take=1",
+      "original": "/overdrive/frost/neon-arc/?ink=0&width=0&surface=0&grain=0&detail=0&beacon=0&velocity=0&start=0&lens=0&stripe=0&bank=0&shade=0&camera=0&finish=0&gate=0&weather=0&course=0&trail=0&score=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "97264915612676724563944420000",
+      "url": "/relay/?bank=frost&edition=192587769682329600000000000&take=100",
+      "original": "/overdrive/frost/gold-shift/?ink=19&width=19&surface=19&grain=19&detail=31&beacon=53&velocity=107&start=17&lens=11&stripe=9&bank=11&shade=9&camera=11&finish=9&gate=11&weather=9&course=11&trail=9&score=59"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "97264915612676724563944420001",
+      "url": "/relay/?bank=burn&edition=1&take=1",
+      "original": "/overdrive/burn/red-peak/?ink=0&width=0&surface=0&grain=0&detail=0&beacon=0&velocity=0&start=0&lens=0&stripe=0&bank=0&shade=0&camera=0&finish=0&gate=0&weather=0&course=0&trail=0&score=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "116523692580909684563944420000",
+      "url": "/relay/?bank=burn&edition=192587769682329600000000000&take=100",
+      "original": "/overdrive/burn/zero-pulse/?ink=19&width=19&surface=19&grain=19&detail=31&beacon=53&velocity=107&start=17&lens=11&stripe=9&bank=11&shade=9&camera=11&finish=9&gate=11&weather=9&course=11&trail=9&score=59"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "116523692580909684563944420001",
+      "url": "/relay/?bank=brio&edition=1&take=1",
+      "original": "/vitrine/brio/opal-mist/?ink=0&profile=0&studio=0&grain=0&detail=0&key=0&spin=0&start=0&lens=0&metal=0&incline=0&shade=0&camera=0&gloss=0&backdrop=0&dust=0&cut=0&polish=0&mount=0&beam=0&score=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "2427576928768864884563944420000",
+      "url": "/relay/?bank=brio&edition=23110532361879552000000000000&take=100",
+      "original": "/vitrine/brio/mauve-veil/?ink=19&profile=19&studio=19&grain=19&detail=31&key=53&spin=107&start=17&lens=11&metal=9&incline=11&shade=9&camera=11&gloss=9&backdrop=11&dust=9&cut=11&polish=9&mount=11&beam=9&score=59"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "2427576928768864884563944420001",
+      "url": "/relay/?bank=halo&edition=1&take=1",
+      "original": "/vitrine/halo/pure-light/?ink=0&profile=0&studio=0&grain=0&detail=0&key=0&spin=0&start=0&lens=0&metal=0&incline=0&shade=0&camera=0&gloss=0&backdrop=0&dust=0&cut=0&polish=0&mount=0&beam=0&score=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "4738630164956820084563944420000",
+      "url": "/relay/?bank=halo&edition=23110532361879552000000000000&take=100",
+      "original": "/vitrine/halo/pink-spire/?ink=19&profile=19&studio=19&grain=19&detail=31&key=53&spin=107&start=17&lens=11&metal=9&incline=11&shade=9&camera=11&gloss=9&backdrop=11&dust=9&cut=11&polish=9&mount=11&beam=9&score=59"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "4738630164956820084563944420001",
+      "url": "/relay/?bank=strand&edition=1&take=1",
+      "original": "/vitrine/strand/dark-bloom/?ink=0&profile=0&studio=0&grain=0&detail=0&key=0&spin=0&start=0&lens=0&metal=0&incline=0&shade=0&camera=0&gloss=0&backdrop=0&dust=0&cut=0&polish=0&mount=0&beam=0&score=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "7049683401144775284563944420000",
+      "url": "/relay/?bank=strand&edition=23110532361879552000000000000&take=100",
+      "original": "/vitrine/strand/rose-tide/?ink=19&profile=19&studio=19&grain=19&detail=31&key=53&spin=107&start=17&lens=11&metal=9&incline=11&shade=9&camera=11&gloss=9&backdrop=11&dust=9&cut=11&polish=9&mount=11&beam=9&score=59"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "7049683401144775284563944420001",
+      "url": "/relay/?bank=dial&edition=1&take=1",
+      "original": "/vitrine/dial/sea-veil/?ink=0&profile=0&studio=0&grain=0&detail=0&key=0&spin=0&start=0&lens=0&metal=0&incline=0&shade=0&camera=0&gloss=0&backdrop=0&dust=0&cut=0&polish=0&mount=0&beam=0&score=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "9360736637332730484563944420000",
+      "url": "/relay/?bank=dial&edition=23110532361879552000000000000&take=100",
+      "original": "/vitrine/dial/amber-facet/?ink=19&profile=19&studio=19&grain=19&detail=31&key=53&spin=107&start=17&lens=11&metal=9&incline=11&shade=9&camera=11&gloss=9&backdrop=11&dust=9&cut=11&polish=9&mount=11&beam=9&score=59"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "9360736637332730484563944420001",
+      "url": "/relay/?bank=plume&edition=1&take=1",
+      "original": "/vitrine/plume/plum-spire/?ink=0&profile=0&studio=0&grain=0&detail=0&key=0&spin=0&start=0&lens=0&metal=0&incline=0&shade=0&camera=0&gloss=0&backdrop=0&dust=0&cut=0&polish=0&mount=0&beam=0&score=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "11671789873520685684563944420000",
+      "url": "/relay/?bank=plume&edition=23110532361879552000000000000&take=100",
+      "original": "/vitrine/plume/pale-glow/?ink=19&profile=19&studio=19&grain=19&detail=31&key=53&spin=107&start=17&lens=11&metal=9&incline=11&shade=9&camera=11&gloss=9&backdrop=11&dust=9&cut=11&polish=9&mount=11&beam=9&score=59"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "11671789873520685684563944420001",
+      "url": "/relay/?bank=fold&edition=1&take=1",
+      "original": "/vitrine/fold/jade-tide/?ink=0&profile=0&studio=0&grain=0&detail=0&key=0&spin=0&start=0&lens=0&metal=0&incline=0&shade=0&camera=0&gloss=0&backdrop=0&dust=0&cut=0&polish=0&mount=0&beam=0&score=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "13982843109708640884563944420000",
+      "url": "/relay/?bank=fold&edition=23110532361879552000000000000&take=100",
+      "original": "/vitrine/fold/opal-arc/?ink=19&profile=19&studio=19&grain=19&detail=31&key=53&spin=107&start=17&lens=11&metal=9&incline=11&shade=9&camera=11&gloss=9&backdrop=11&dust=9&cut=11&polish=9&mount=11&beam=9&score=59"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "13982843109708640884563944420001",
+      "url": "/relay/?bank=fells&edition=1&take=1",
+      "original": "/wildlight/fells/amber-reach/?ink=0&peak=0&sky=0&texture=0&strata=0&azimuth=0&wind=0&hour=0&lens=0&sun=0&slope=0&depth=0&drift=0&haze=0&clouds=0&spray=0&edge=0&glow=0&flight=0&weather=0&beacon=0&orbit=0&score=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "291309231452263264884563944420000",
+      "url": "/relay/?bank=fells&edition=2773263883425546240000000000000&take=100",
+      "original": "/wildlight/fells/last-rise/?ink=19&peak=19&sky=19&texture=19&strata=31&azimuth=53&wind=107&hour=17&lens=11&sun=9&slope=11&depth=9&drift=11&haze=9&clouds=11&spray=9&edge=11&glow=9&flight=11&weather=9&beacon=11&orbit=9&score=59"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "291309231452263264884563944420001",
+      "url": "/relay/?bank=skerry&edition=1&take=1",
+      "original": "/wildlight/skerry/twin-light/?ink=0&peak=0&sky=0&texture=0&strata=0&azimuth=0&wind=0&hour=0&lens=0&sun=0&slope=0&depth=0&drift=0&haze=0&clouds=0&spray=0&edge=0&glow=0&flight=0&weather=0&beacon=0&orbit=0&score=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "568635619794817888884563944420000",
+      "url": "/relay/?bank=skerry&edition=2773263883425546240000000000000&take=100",
+      "original": "/wildlight/skerry/elder-pass/?ink=19&peak=19&sky=19&texture=19&strata=31&azimuth=53&wind=107&hour=17&lens=11&sun=9&slope=11&depth=9&drift=11&haze=9&clouds=11&spray=9&edge=11&glow=9&flight=11&weather=9&beacon=11&orbit=9&score=59"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "568635619794817888884563944420001",
+      "url": "/relay/?bank=erg&edition=1&take=1",
+      "original": "/wildlight/erg/dark-line/?ink=0&peak=0&sky=0&texture=0&strata=0&azimuth=0&wind=0&hour=0&lens=0&sun=0&slope=0&depth=0&drift=0&haze=0&clouds=0&spray=0&edge=0&glow=0&flight=0&weather=0&beacon=0&orbit=0&score=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "845962008137372512884563944420000",
+      "url": "/relay/?bank=erg&edition=2773263883425546240000000000000&take=100",
+      "original": "/wildlight/erg/lone-bend/?ink=19&peak=19&sky=19&texture=19&strata=31&azimuth=53&wind=107&hour=17&lens=11&sun=9&slope=11&depth=9&drift=11&haze=9&clouds=11&spray=9&edge=11&glow=9&flight=11&weather=9&beacon=11&orbit=9&score=59"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "845962008137372512884563944420001",
+      "url": "/relay/?bank=taiga&edition=1&take=1",
+      "original": "/wildlight/taiga/deep-rise/?ink=0&peak=0&sky=0&texture=0&strata=0&azimuth=0&wind=0&hour=0&lens=0&sun=0&slope=0&depth=0&drift=0&haze=0&clouds=0&spray=0&edge=0&glow=0&flight=0&weather=0&beacon=0&orbit=0&score=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "1123288396479927136884563944420000",
+      "url": "/relay/?bank=taiga&edition=2773263883425546240000000000000&take=100",
+      "original": "/wildlight/taiga/wolf-lake/?ink=19&peak=19&sky=19&texture=19&strata=31&azimuth=53&wind=107&hour=17&lens=11&sun=9&slope=11&depth=9&drift=11&haze=9&clouds=11&spray=9&edge=11&glow=9&flight=11&weather=9&beacon=11&orbit=9&score=59"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "1123288396479927136884563944420001",
+      "url": "/relay/?bank=cinderfall&edition=1&take=1",
+      "original": "/wildlight/cinderfall/echo-pass/?ink=0&peak=0&sky=0&texture=0&strata=0&azimuth=0&wind=0&hour=0&lens=0&sun=0&slope=0&depth=0&drift=0&haze=0&clouds=0&spray=0&edge=0&glow=0&flight=0&weather=0&beacon=0&orbit=0&score=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "1400614784822481760884563944420000",
+      "url": "/relay/?bank=cinderfall&edition=2773263883425546240000000000000&take=100",
+      "original": "/wildlight/cinderfall/blue-run/?ink=19&peak=19&sky=19&texture=19&strata=31&azimuth=53&wind=107&hour=17&lens=11&sun=9&slope=11&depth=9&drift=11&haze=9&clouds=11&spray=9&edge=11&glow=9&flight=11&weather=9&beacon=11&orbit=9&score=59"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "1400614784822481760884563944420001",
+      "url": "/relay/?bank=boreal&edition=1&take=1",
+      "original": "/wildlight/boreal/still-bend/?ink=0&peak=0&sky=0&texture=0&strata=0&azimuth=0&wind=0&hour=0&lens=0&sun=0&slope=0&depth=0&drift=0&haze=0&clouds=0&spray=0&edge=0&glow=0&flight=0&weather=0&beacon=0&orbit=0&score=0"
+    },
+    {
+      "physical": false,
+      "chapter": false,
+      "position": "1677941173165036384884563944420000",
+      "url": "/relay/?bank=boreal&edition=2773263883425546240000000000000&take=100",
+      "original": "/wildlight/boreal/amber-way/?ink=19&peak=19&sky=19&texture=19&strata=31&azimuth=53&wind=107&hour=17&lens=11&sun=9&slope=11&depth=9&drift=11&haze=9&clouds=11&spray=9&edge=11&glow=9&flight=11&weather=9&beacon=11&orbit=9&score=59"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "1",
+      "url": "/relay/?bank=pleat&edition=1&section=1&take=1",
+      "original": "/pleat/cinder/?ink=0&print=0&piece=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "3360000000",
+      "url": "/relay/?bank=pleat&edition=2100000&section=16&take=100",
+      "original": "/pleat/corner/?ink=19&print=19&piece=24&section=16"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "3360000001",
+      "url": "/relay/?bank=relief&edition=1&section=1&take=1",
+      "original": "/relief/000001-vesper-ice-first-light-location-scout/?section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "3594000000",
+      "url": "/relay/?bank=relief&edition=180000&section=13&take=100",
+      "original": "/relief/180000-tranquil-arc-last-light-survey-flight/?section=13"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "3594000001",
+      "url": "/relay/?bank=cinema&edition=1&section=1&take=1",
+      "original": "/cinema/00001-afterlight-witness-premiere/?section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "3642000000",
+      "url": "/relay/?bank=cinema&edition=40000&section=12&take=100",
+      "original": "/cinema/40000-a-good-return-dream-logic-film-club/?section=12"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "3642000001",
+      "url": "/relay/?bank=atlas&edition=1&section=1&take=1",
+      "original": "/atlas/tide-line-print-shop/?section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "3646800000",
+      "url": "/relay/?bank=atlas&edition=4000&section=12&take=100",
+      "original": "/atlas/ribbon-twist-residency/?section=12"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "3646800001",
+      "url": "/relay/?bank=original&edition=1&section=1&take=1",
+      "original": "/?section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "3646993600",
+      "url": "/relay/?bank=original&edition=200&section=10&take=100",
+      "original": "/fast-film/?section=10"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "3646993601",
+      "url": "/relay/?bank=line&edition=1&section=1&take=1",
+      "original": "/line/veyra/?route=0&train=0&sky=0&guide=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "128062993600",
+      "url": "/relay/?bank=line&edition=69120000&section=18&take=100",
+      "original": "/line/orion/?route=19&train=19&sky=19&guide=35&section=18"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "128062993601",
+      "url": "/relay/?bank=prism&edition=1&section=1&take=1",
+      "original": "/prism/corona/?mark=0&field=0&ink=0&format=0&brief=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "4736062993600",
+      "url": "/relay/?bank=prism&edition=2304000000&section=20&take=100",
+      "original": "/prism/blaze/?mark=19&field=19&ink=19&format=19&brief=59&section=20"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "4736062993601",
+      "url": "/relay/?bank=hadal&edition=1&section=1&take=1",
+      "original": "/hadal/luna/?light=0&form=0&flow=0&school=0&site=0&mission=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "166937662993600",
+      "url": "/relay/?bank=hadal&edition=73728000000&section=22&take=100",
+      "original": "/hadal/zeriel/?light=19&form=19&flow=19&school=19&site=31&mission=59&section=22"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "166937662993601",
+      "url": "/relay/?bank=sidera&edition=1&section=1&take=1",
+      "original": "/sidera/vora/?star=0&axis=0&sector=0&dust=0&rings=0&moon=0&flight=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "9722086462993600",
+      "url": "/relay/?bank=sidera&edition=3981312000000&section=24&take=100",
+      "original": "/sidera/vexora/?star=19&axis=19&sector=19&dust=19&rings=31&moon=53&flight=59&section=24"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "9722086462993601",
+      "url": "/relay/?bank=florica&edition=1&section=1&take=1",
+      "original": "/florica/lisa/?ink=0&lean=0&garden=0&pollen=0&leaf=0&heart=0&wind=0&job=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "1127674496062993600",
+      "url": "/relay/?bank=florica&edition=429981696000000&section=26&take=100",
+      "original": "/florica/zinora/?ink=19&lean=19&garden=19&pollen=19&leaf=31&heart=53&wind=107&job=59&section=26"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "1127674496062993601",
+      "url": "/relay/?bank=calibre&edition=1&section=1&take=1",
+      "original": "/motif/calibre/ara/?finish=0&pitch=0&set=0&mist=0&grain=0&light=0&move=0&offset=0&brief=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "22798751974462993600",
+      "url": "/relay/?bank=calibre&edition=7739670528000000&section=28&take=100",
+      "original": "/motif/calibre/zerora/?finish=19&pitch=19&set=19&mist=19&grain=31&light=53&move=107&offset=17&brief=59&section=28"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "22798751974462993601",
+      "url": "/relay/?bank=argile&edition=1&section=1&take=1",
+      "original": "/motif/argile/finen/?finish=0&pitch=0&set=0&mist=0&grain=0&light=0&move=0&offset=0&brief=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "44469829452862993600",
+      "url": "/relay/?bank=argile&edition=7739670528000000&section=28&take=100",
+      "original": "/motif/argile/ela/?finish=19&pitch=19&set=19&mist=19&grain=31&light=53&move=107&offset=17&brief=59&section=28"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "44469829452862993601",
+      "url": "/relay/?bank=lumen&edition=1&section=1&take=1",
+      "original": "/motif/lumen/koris/?finish=0&pitch=0&set=0&mist=0&grain=0&light=0&move=0&offset=0&brief=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "66140906931262993600",
+      "url": "/relay/?bank=lumen&edition=7739670528000000&section=28&take=100",
+      "original": "/motif/lumen/junen/?finish=19&pitch=19&set=19&mist=19&grain=31&light=53&move=107&offset=17&brief=59&section=28"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "66140906931262993601",
+      "url": "/relay/?bank=trame&edition=1&section=1&take=1",
+      "original": "/motif/trame/parum/?finish=0&pitch=0&set=0&mist=0&grain=0&light=0&move=0&offset=0&brief=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "87811984409662993600",
+      "url": "/relay/?bank=trame&edition=7739670528000000&section=28&take=100",
+      "original": "/motif/trame/oris/?finish=19&pitch=19&set=19&mist=19&grain=31&light=53&move=107&offset=17&brief=59&section=28"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "87811984409662993601",
+      "url": "/relay/?bank=strata&edition=1&section=1&take=1",
+      "original": "/motif/strata/urea/?finish=0&pitch=0&set=0&mist=0&grain=0&light=0&move=0&offset=0&brief=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "109483061888062993600",
+      "url": "/relay/?bank=strata&edition=7739670528000000&section=28&take=100",
+      "original": "/motif/strata/torum/?finish=19&pitch=19&set=19&mist=19&grain=31&light=53&move=107&offset=17&brief=59&section=28"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "109483061888062993601",
+      "url": "/relay/?bank=flux&edition=1&section=1&take=1",
+      "original": "/motif/flux/belo/?finish=0&pitch=0&set=0&mist=0&grain=0&light=0&move=0&offset=0&brief=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "131154139366462993600",
+      "url": "/relay/?bank=flux&edition=7739670528000000&section=28&take=100",
+      "original": "/motif/flux/area/?finish=19&pitch=19&set=19&mist=19&grain=31&light=53&move=107&offset=17&brief=59&section=28"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "131154139366462993601",
+      "url": "/relay/?bank=meridian&edition=1&section=1&take=1",
+      "original": "/afterlight/meridian/velais/?ink=0&pitch=0&sky=0&haze=0&detail=0&sun=0&flight=0&phase=0&rig=0&weather=0&story=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "2917435529446462993600",
+      "url": "/relay/?bank=meridian&edition=928760463360000000&section=30&take=100",
+      "original": "/afterlight/meridian/valo/?ink=19&pitch=19&sky=19&haze=19&detail=31&sun=53&flight=107&phase=17&rig=11&weather=9&story=59&section=30"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "2917435529446462993601",
+      "url": "/relay/?bank=shoal&edition=1&section=1&take=1",
+      "original": "/afterlight/shoal/oroos/?ink=0&pitch=0&sky=0&haze=0&detail=0&sun=0&flight=0&phase=0&rig=0&weather=0&story=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "5703716919526462993600",
+      "url": "/relay/?bank=shoal&edition=928760463360000000&section=30&take=100",
+      "original": "/afterlight/shoal/vena/?ink=19&pitch=19&sky=19&haze=19&detail=31&sun=53&flight=107&phase=17&rig=11&weather=9&story=59&section=30"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "5703716919526462993601",
+      "url": "/relay/?bank=alpine&edition=1&section=1&take=1",
+      "original": "/afterlight/alpine/noria/?ink=0&pitch=0&sky=0&haze=0&detail=0&sun=0&flight=0&phase=0&rig=0&weather=0&story=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "8489998309606462993600",
+      "url": "/relay/?bank=alpine&edition=928760463360000000&section=30&take=100",
+      "original": "/afterlight/alpine/talum/?ink=19&pitch=19&sky=19&haze=19&detail=31&sun=53&flight=107&phase=17&rig=11&weather=9&story=59&section=30"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "8489998309606462993601",
+      "url": "/relay/?bank=timber&edition=1&section=1&take=1",
+      "original": "/afterlight/timber/halo/?ink=0&pitch=0&sky=0&haze=0&detail=0&sun=0&flight=0&phase=0&rig=0&weather=0&story=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "11276279699686462993600",
+      "url": "/relay/?bank=timber&edition=928760463360000000&section=30&take=100",
+      "original": "/afterlight/timber/eridea/?ink=19&pitch=19&sky=19&haze=19&detail=31&sun=53&flight=107&phase=17&rig=11&weather=9&story=59&section=30"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "11276279699686462993601",
+      "url": "/relay/?bank=metro&edition=1&section=1&take=1",
+      "original": "/afterlight/metro/sila/?ink=0&pitch=0&sky=0&haze=0&detail=0&sun=0&flight=0&phase=0&rig=0&weather=0&story=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "14062561089766462993600",
+      "url": "/relay/?bank=metro&edition=928760463360000000&section=30&take=100",
+      "original": "/afterlight/metro/dunon/?ink=19&pitch=19&sky=19&haze=19&detail=31&sun=53&flight=107&phase=17&rig=11&weather=9&story=59&section=30"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "14062561089766462993601",
+      "url": "/relay/?bank=zenith&edition=1&section=1&take=1",
+      "original": "/afterlight/zenith/solum/?ink=0&pitch=0&sky=0&haze=0&detail=0&sun=0&flight=0&phase=0&rig=0&weather=0&story=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "16848842479846462993600",
+      "url": "/relay/?bank=zenith&edition=928760463360000000&section=30&take=100",
+      "original": "/afterlight/zenith/velaen/?ink=19&pitch=19&sky=19&haze=19&detail=31&sun=53&flight=107&phase=17&rig=11&weather=9&story=59&section=30"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "16848842479846462993601",
+      "url": "/relay/?bank=loop&edition=1&section=1&take=1",
+      "original": "/playbill/loop/east-park/?ink=0&slant=0&paper=0&noise=0&lines=0&light=0&drive=0&start=0&camera=0&face=0&pattern=0&letters=0&date=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "373492860410086462993600",
+      "url": "/relay/?bank=loop&edition=111451255603200000000&section=32&take=100",
+      "original": "/playbill/loop/star-town/?ink=19&slant=19&paper=19&noise=19&lines=31&light=53&drive=107&start=17&camera=11&face=9&pattern=11&letters=9&date=59&section=32"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "373492860410086462993601",
+      "url": "/relay/?bank=quire&edition=1&section=1&take=1",
+      "original": "/playbill/quire/inner-line/?ink=0&slant=0&paper=0&noise=0&lines=0&light=0&drive=0&start=0&camera=0&face=0&pattern=0&letters=0&date=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "730136878340326462993600",
+      "url": "/relay/?bank=quire&edition=111451255603200000000&section=32&take=100",
+      "original": "/playbill/quire/outer-house/?ink=19&slant=19&paper=19&noise=19&lines=31&light=53&drive=107&start=17&camera=11&face=9&pattern=11&letters=9&date=59&section=32"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "730136878340326462993601",
+      "url": "/relay/?bank=rally&edition=1&section=1&take=1",
+      "original": "/playbill/rally/city-gate/?ink=0&slant=0&paper=0&noise=0&lines=0&light=0&drive=0&start=0&camera=0&face=0&pattern=0&letters=0&date=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "1086780896270566462993600",
+      "url": "/relay/?bank=rally&edition=111451255603200000000&section=32&take=100",
+      "original": "/playbill/rally/deep-way/?ink=19&slant=19&paper=19&noise=19&lines=31&light=53&drive=107&start=17&camera=11&face=9&pattern=11&letters=9&date=59&section=32"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "1086780896270566462993601",
+      "url": "/relay/?bank=forma&edition=1&section=1&take=1",
+      "original": "/playbill/forma/blue-town/?ink=0&slant=0&paper=0&noise=0&lines=0&light=0&drive=0&start=0&camera=0&face=0&pattern=0&letters=0&date=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "1443424914200806462993600",
+      "url": "/relay/?bank=forma&edition=111451255603200000000&section=32&take=100",
+      "original": "/playbill/forma/red-point/?ink=19&slant=19&paper=19&noise=19&lines=31&light=53&drive=107&start=17&camera=11&face=9&pattern=11&letters=9&date=59&section=32"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "1443424914200806462993601",
+      "url": "/relay/?bank=spoke&edition=1&section=1&take=1",
+      "original": "/playbill/spoke/field-house/?ink=0&slant=0&paper=0&noise=0&lines=0&light=0&drive=0&start=0&camera=0&face=0&pattern=0&letters=0&date=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "1800068932131046462993600",
+      "url": "/relay/?bank=spoke&edition=111451255603200000000&section=32&take=100",
+      "original": "/playbill/spoke/south-hill/?ink=19&slant=19&paper=19&noise=19&lines=31&light=53&drive=107&start=17&camera=11&face=9&pattern=11&letters=9&date=59&section=32"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "1800068932131046462993601",
+      "url": "/relay/?bank=pivot&edition=1&section=1&take=1",
+      "original": "/playbill/pivot/day-way/?ink=0&slant=0&paper=0&noise=0&lines=0&light=0&drive=0&start=0&camera=0&face=0&pattern=0&letters=0&date=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "2156712950061286462993600",
+      "url": "/relay/?bank=pivot&edition=111451255603200000000&section=32&take=100",
+      "original": "/playbill/pivot/moon-side/?ink=19&slant=19&paper=19&noise=19&lines=31&light=53&drive=107&start=17&camera=11&face=9&pattern=11&letters=9&date=59&section=32"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "2156712950061286462993601",
+      "url": "/relay/?bank=medusa&edition=1&section=1&take=1",
+      "original": "/nocturne/medusa/blue-hour/?tint=0&incline=0&back=0&dust=0&density=0&light=0&wave=0&start=0&lens=0&surface=0&warp=0&shutter=0&path=0&swarm=0&score=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "47628825236166886462993600",
+      "url": "/relay/?bank=medusa&edition=13374150672384000000000&section=34&take=100",
+      "original": "/nocturne/medusa/wild-light/?tint=19&incline=19&back=19&dust=19&density=31&light=53&wave=107&start=17&lens=11&surface=9&warp=11&shutter=9&path=11&swarm=9&score=59&section=34"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "47628825236166886462993601",
+      "url": "/relay/?bank=echo&edition=1&section=1&take=1",
+      "original": "/nocturne/echo/pale-trace/?tint=0&incline=0&back=0&dust=0&density=0&light=0&wave=0&start=0&lens=0&surface=0&warp=0&shutter=0&path=0&swarm=0&score=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "93100937522272486462993600",
+      "url": "/relay/?bank=echo&edition=13374150672384000000000&section=34&take=100",
+      "original": "/nocturne/echo/pearl-arc/?tint=19&incline=19&back=19&dust=19&density=31&light=53&wave=107&start=17&lens=11&surface=9&warp=11&shutter=9&path=11&swarm=9&score=59&section=34"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "93100937522272486462993601",
+      "url": "/relay/?bank=helix&edition=1&section=1&take=1",
+      "original": "/nocturne/helix/dark-rain/?tint=0&incline=0&back=0&dust=0&density=0&light=0&wave=0&start=0&lens=0&surface=0&warp=0&shutter=0&path=0&swarm=0&score=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "138573049808378086462993600",
+      "url": "/relay/?bank=helix&edition=13374150672384000000000&section=34&take=100",
+      "original": "/nocturne/helix/low-air/?tint=19&incline=19&back=19&dust=19&density=31&light=53&wave=107&start=17&lens=11&surface=9&warp=11&shutter=9&path=11&swarm=9&score=59&section=34"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "138573049808378086462993601",
+      "url": "/relay/?bank=veil&edition=1&section=1&take=1",
+      "original": "/nocturne/veil/quiet-light/?tint=0&incline=0&back=0&dust=0&density=0&light=0&wave=0&start=0&lens=0&surface=0&warp=0&shutter=0&path=0&swarm=0&score=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "184045162094483686462993600",
+      "url": "/relay/?bank=veil&edition=13374150672384000000000&section=34&take=100",
+      "original": "/nocturne/veil/last-dust/?tint=19&incline=19&back=19&dust=19&density=31&light=53&wave=107&start=17&lens=11&surface=9&warp=11&shutter=9&path=11&swarm=9&score=59&section=34"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "184045162094483686462993601",
+      "url": "/relay/?bank=corolla&edition=1&section=1&take=1",
+      "original": "/nocturne/corolla/black-arc/?tint=0&incline=0&back=0&dust=0&density=0&light=0&wave=0&start=0&lens=0&surface=0&warp=0&shutter=0&path=0&swarm=0&score=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "229517274380589286462993600",
+      "url": "/relay/?bank=corolla&edition=13374150672384000000000&section=34&take=100",
+      "original": "/nocturne/corolla/neon-current/?tint=19&incline=19&back=19&dust=19&density=31&light=53&wave=107&start=17&lens=11&surface=9&warp=11&shutter=9&path=11&swarm=9&score=59&section=34"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "229517274380589286462993601",
+      "url": "/relay/?bank=orrery&edition=1&section=1&take=1",
+      "original": "/nocturne/orrery/glass-air/?tint=0&incline=0&back=0&dust=0&density=0&light=0&wave=0&start=0&lens=0&surface=0&warp=0&shutter=0&path=0&swarm=0&score=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "274989386666694886462993600",
+      "url": "/relay/?bank=orrery&edition=13374150672384000000000&section=34&take=100",
+      "original": "/nocturne/orrery/blue-tide/?tint=19&incline=19&back=19&dust=19&density=31&light=53&wave=107&start=17&lens=11&surface=9&warp=11&shutter=9&path=11&swarm=9&score=59&section=34"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "274989386666694886462993601",
+      "url": "/relay/?bank=cove&edition=1&section=1&take=1",
+      "original": "/cutaway/cove/port-ash/?tint=0&rise=0&paper=0&grain=0&detail=0&sun=0&flow=0&start=0&lens=0&wall=0&align=0&shade=0&camera=0&fabric=0&street=0&weather=0&score=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "6052622477136582886462993600",
+      "url": "/relay/?bank=cove&edition=1604898080686080000000000&section=36&take=100",
+      "original": "/cutaway/cove/grand-hill/?tint=19&rise=19&paper=19&grain=19&detail=31&sun=53&flow=107&start=17&lens=11&wall=9&align=11&shade=9&camera=11&fabric=9&street=11&weather=9&score=59&section=36"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "6052622477136582886462993601",
+      "url": "/relay/?bank=pines&edition=1&section=1&take=1",
+      "original": "/cutaway/pines/red-stone/?tint=0&rise=0&paper=0&grain=0&detail=0&sun=0&flow=0&start=0&lens=0&wall=0&align=0&shade=0&camera=0&fabric=0&street=0&weather=0&score=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "11830255567606470886462993600",
+      "url": "/relay/?bank=pines&edition=1604898080686080000000000&section=36&take=100",
+      "original": "/cutaway/pines/south-bell/?tint=19&rise=19&paper=19&grain=19&detail=31&sun=53&flow=107&start=17&lens=11&wall=9&align=11&shade=9&camera=11&fabric=9&street=11&weather=9&score=59&section=36"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "11830255567606470886462993601",
+      "url": "/relay/?bank=depot&edition=1&section=1&take=1",
+      "original": "/cutaway/depot/fort-cross/?tint=0&rise=0&paper=0&grain=0&detail=0&sun=0&flow=0&start=0&lens=0&wall=0&align=0&shade=0&camera=0&fabric=0&street=0&weather=0&score=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "17607888658076358886462993600",
+      "url": "/relay/?bank=depot&edition=1604898080686080000000000&section=36&take=100",
+      "original": "/cutaway/depot/lower-end/?tint=19&rise=19&paper=19&grain=19&detail=31&sun=53&flow=107&start=17&lens=11&wall=9&align=11&shade=9&camera=11&fabric=9&street=11&weather=9&score=59&section=36"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "17607888658076358886462993601",
+      "url": "/relay/?bank=stack&edition=1&section=1&take=1",
+      "original": "/cutaway/stack/far-hill/?tint=0&rise=0&paper=0&grain=0&detail=0&sun=0&flow=0&start=0&lens=0&wall=0&align=0&shade=0&camera=0&fabric=0&street=0&weather=0&score=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "23385521748546246886462993600",
+      "url": "/relay/?bank=stack&edition=1604898080686080000000000&section=36&take=100",
+      "original": "/cutaway/stack/great-glen/?tint=19&rise=19&paper=19&grain=19&detail=31&sun=53&flow=107&start=17&lens=11&wall=9&align=11&shade=9&camera=11&fabric=9&street=11&weather=9&score=59&section=36"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "23385521748546246886462993601",
+      "url": "/relay/?bank=quay&edition=1&section=1&take=1",
+      "original": "/cutaway/quay/long-bell/?tint=0&rise=0&paper=0&grain=0&detail=0&sun=0&flow=0&start=0&lens=0&wall=0&align=0&shade=0&camera=0&fabric=0&street=0&weather=0&score=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "29163154839016134886462993600",
+      "url": "/relay/?bank=quay&edition=1604898080686080000000000&section=36&take=100",
+      "original": "/cutaway/quay/white-moss/?tint=19&rise=19&paper=19&grain=19&detail=31&sun=53&flow=107&start=17&lens=11&wall=9&align=11&shade=9&camera=11&fabric=9&street=11&weather=9&score=59&section=36"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "29163154839016134886462993601",
+      "url": "/relay/?bank=rotor&edition=1&section=1&take=1",
+      "original": "/cutaway/rotor/cape-end/?tint=0&rise=0&paper=0&grain=0&detail=0&sun=0&flow=0&start=0&lens=0&wall=0&align=0&shade=0&camera=0&fabric=0&street=0&weather=0&score=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "34940787929486022886462993600",
+      "url": "/relay/?bank=rotor&edition=1604898080686080000000000&section=36&take=100",
+      "original": "/cutaway/rotor/port-vale/?tint=19&rise=19&paper=19&grain=19&detail=31&sun=53&flow=107&start=17&lens=11&wall=9&align=11&shade=9&camera=11&fabric=9&street=11&weather=9&score=59&section=36"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "34940787929486022886462993601",
+      "url": "/relay/?bank=apex&edition=1&section=1&take=1",
+      "original": "/overdrive/apex/zero-rush/?ink=0&width=0&surface=0&grain=0&detail=0&beacon=0&velocity=0&start=0&lens=0&stripe=0&bank=0&shade=0&camera=0&finish=0&gate=0&weather=0&course=0&trail=0&score=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "766774312722338502886462993600",
+      "url": "/relay/?bank=apex&edition=192587769682329600000000000&section=38&take=100",
+      "original": "/overdrive/apex/hyper-drive/?ink=19&width=19&surface=19&grain=19&detail=31&beacon=53&velocity=107&start=17&lens=11&stripe=9&bank=11&shade=9&camera=11&finish=9&gate=11&weather=9&course=11&trail=9&score=59&section=38"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "766774312722338502886462993601",
+      "url": "/relay/?bank=spray&edition=1&section=1&take=1",
+      "original": "/overdrive/spray/ultra-line/?ink=0&width=0&surface=0&grain=0&detail=0&beacon=0&velocity=0&start=0&lens=0&stripe=0&bank=0&shade=0&camera=0&finish=0&gate=0&weather=0&course=0&trail=0&score=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "1498607837515190982886462993600",
+      "url": "/relay/?bank=spray&edition=192587769682329600000000000&section=38&take=100",
+      "original": "/overdrive/spray/sonic-arc/?ink=19&width=19&surface=19&grain=19&detail=31&beacon=53&velocity=107&start=17&lens=11&stripe=9&bank=11&shade=9&camera=11&finish=9&gate=11&weather=9&course=11&trail=9&score=59&section=38"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "1498607837515190982886462993601",
+      "url": "/relay/?bank=vector&edition=1&section=1&take=1",
+      "original": "/overdrive/vector/blue-run/?ink=0&width=0&surface=0&grain=0&detail=0&beacon=0&velocity=0&start=0&lens=0&stripe=0&bank=0&shade=0&camera=0&finish=0&gate=0&weather=0&course=0&trail=0&score=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "2230441362308043462886462993600",
+      "url": "/relay/?bank=vector&edition=192587769682329600000000000&section=38&take=100",
+      "original": "/overdrive/vector/high-peak/?ink=19&width=19&surface=19&grain=19&detail=31&beacon=53&velocity=107&start=17&lens=11&stripe=9&bank=11&shade=9&camera=11&finish=9&gate=11&weather=9&course=11&trail=9&score=59&section=38"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "2230441362308043462886462993601",
+      "url": "/relay/?bank=bolt&edition=1&section=1&take=1",
+      "original": "/overdrive/bolt/wild-drive/?ink=0&width=0&surface=0&grain=0&detail=0&beacon=0&velocity=0&start=0&lens=0&stripe=0&bank=0&shade=0&camera=0&finish=0&gate=0&weather=0&course=0&trail=0&score=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "2962274887100895942886462993600",
+      "url": "/relay/?bank=bolt&edition=192587769682329600000000000&section=38&take=100",
+      "original": "/overdrive/bolt/final-loop/?ink=19&width=19&surface=19&grain=19&detail=31&beacon=53&velocity=107&start=17&lens=11&stripe=9&bank=11&shade=9&camera=11&finish=9&gate=11&weather=9&course=11&trail=9&score=59&section=38"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "2962274887100895942886462993601",
+      "url": "/relay/?bank=frost&edition=1&section=1&take=1",
+      "original": "/overdrive/frost/neon-arc/?ink=0&width=0&surface=0&grain=0&detail=0&beacon=0&velocity=0&start=0&lens=0&stripe=0&bank=0&shade=0&camera=0&finish=0&gate=0&weather=0&course=0&trail=0&score=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "3694108411893748422886462993600",
+      "url": "/relay/?bank=frost&edition=192587769682329600000000000&section=38&take=100",
+      "original": "/overdrive/frost/gold-shift/?ink=19&width=19&surface=19&grain=19&detail=31&beacon=53&velocity=107&start=17&lens=11&stripe=9&bank=11&shade=9&camera=11&finish=9&gate=11&weather=9&course=11&trail=9&score=59&section=38"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "3694108411893748422886462993601",
+      "url": "/relay/?bank=burn&edition=1&section=1&take=1",
+      "original": "/overdrive/burn/red-peak/?ink=0&width=0&surface=0&grain=0&detail=0&beacon=0&velocity=0&start=0&lens=0&stripe=0&bank=0&shade=0&camera=0&finish=0&gate=0&weather=0&course=0&trail=0&score=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "4425941936686600902886462993600",
+      "url": "/relay/?bank=burn&edition=192587769682329600000000000&section=38&take=100",
+      "original": "/overdrive/burn/zero-pulse/?ink=19&width=19&surface=19&grain=19&detail=31&beacon=53&velocity=107&start=17&lens=11&stripe=9&bank=11&shade=9&camera=11&finish=9&gate=11&weather=9&course=11&trail=9&score=59&section=38"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "4425941936686600902886462993601",
+      "url": "/relay/?bank=brio&edition=1&section=1&take=1",
+      "original": "/vitrine/brio/opal-mist/?ink=0&profile=0&studio=0&grain=0&detail=0&key=0&spin=0&start=0&lens=0&metal=0&incline=0&shade=0&camera=0&gloss=0&backdrop=0&dust=0&cut=0&polish=0&mount=0&beam=0&score=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "96868071384204808902886462993600",
+      "url": "/relay/?bank=brio&edition=23110532361879552000000000000&section=40&take=100",
+      "original": "/vitrine/brio/mauve-veil/?ink=19&profile=19&studio=19&grain=19&detail=31&key=53&spin=107&start=17&lens=11&metal=9&incline=11&shade=9&camera=11&gloss=9&backdrop=11&dust=9&cut=11&polish=9&mount=11&beam=9&score=59&section=40"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "96868071384204808902886462993601",
+      "url": "/relay/?bank=halo&edition=1&section=1&take=1",
+      "original": "/vitrine/halo/pure-light/?ink=0&profile=0&studio=0&grain=0&detail=0&key=0&spin=0&start=0&lens=0&metal=0&incline=0&shade=0&camera=0&gloss=0&backdrop=0&dust=0&cut=0&polish=0&mount=0&beam=0&score=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "189310200831723016902886462993600",
+      "url": "/relay/?bank=halo&edition=23110532361879552000000000000&section=40&take=100",
+      "original": "/vitrine/halo/pink-spire/?ink=19&profile=19&studio=19&grain=19&detail=31&key=53&spin=107&start=17&lens=11&metal=9&incline=11&shade=9&camera=11&gloss=9&backdrop=11&dust=9&cut=11&polish=9&mount=11&beam=9&score=59&section=40"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "189310200831723016902886462993601",
+      "url": "/relay/?bank=strand&edition=1&section=1&take=1",
+      "original": "/vitrine/strand/dark-bloom/?ink=0&profile=0&studio=0&grain=0&detail=0&key=0&spin=0&start=0&lens=0&metal=0&incline=0&shade=0&camera=0&gloss=0&backdrop=0&dust=0&cut=0&polish=0&mount=0&beam=0&score=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "281752330279241224902886462993600",
+      "url": "/relay/?bank=strand&edition=23110532361879552000000000000&section=40&take=100",
+      "original": "/vitrine/strand/rose-tide/?ink=19&profile=19&studio=19&grain=19&detail=31&key=53&spin=107&start=17&lens=11&metal=9&incline=11&shade=9&camera=11&gloss=9&backdrop=11&dust=9&cut=11&polish=9&mount=11&beam=9&score=59&section=40"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "281752330279241224902886462993601",
+      "url": "/relay/?bank=dial&edition=1&section=1&take=1",
+      "original": "/vitrine/dial/sea-veil/?ink=0&profile=0&studio=0&grain=0&detail=0&key=0&spin=0&start=0&lens=0&metal=0&incline=0&shade=0&camera=0&gloss=0&backdrop=0&dust=0&cut=0&polish=0&mount=0&beam=0&score=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "374194459726759432902886462993600",
+      "url": "/relay/?bank=dial&edition=23110532361879552000000000000&section=40&take=100",
+      "original": "/vitrine/dial/amber-facet/?ink=19&profile=19&studio=19&grain=19&detail=31&key=53&spin=107&start=17&lens=11&metal=9&incline=11&shade=9&camera=11&gloss=9&backdrop=11&dust=9&cut=11&polish=9&mount=11&beam=9&score=59&section=40"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "374194459726759432902886462993601",
+      "url": "/relay/?bank=plume&edition=1&section=1&take=1",
+      "original": "/vitrine/plume/plum-spire/?ink=0&profile=0&studio=0&grain=0&detail=0&key=0&spin=0&start=0&lens=0&metal=0&incline=0&shade=0&camera=0&gloss=0&backdrop=0&dust=0&cut=0&polish=0&mount=0&beam=0&score=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "466636589174277640902886462993600",
+      "url": "/relay/?bank=plume&edition=23110532361879552000000000000&section=40&take=100",
+      "original": "/vitrine/plume/pale-glow/?ink=19&profile=19&studio=19&grain=19&detail=31&key=53&spin=107&start=17&lens=11&metal=9&incline=11&shade=9&camera=11&gloss=9&backdrop=11&dust=9&cut=11&polish=9&mount=11&beam=9&score=59&section=40"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "466636589174277640902886462993601",
+      "url": "/relay/?bank=fold&edition=1&section=1&take=1",
+      "original": "/vitrine/fold/jade-tide/?ink=0&profile=0&studio=0&grain=0&detail=0&key=0&spin=0&start=0&lens=0&metal=0&incline=0&shade=0&camera=0&gloss=0&backdrop=0&dust=0&cut=0&polish=0&mount=0&beam=0&score=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "559078718621795848902886462993600",
+      "url": "/relay/?bank=fold&edition=23110532361879552000000000000&section=40&take=100",
+      "original": "/vitrine/fold/opal-arc/?ink=19&profile=19&studio=19&grain=19&detail=31&key=53&spin=107&start=17&lens=11&metal=9&incline=11&shade=9&camera=11&gloss=9&backdrop=11&dust=9&cut=11&polish=9&mount=11&beam=9&score=59&section=40"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "559078718621795848902886462993601",
+      "url": "/relay/?bank=fells&edition=1&section=1&take=1",
+      "original": "/wildlight/fells/amber-reach/?ink=0&peak=0&sky=0&texture=0&strata=0&azimuth=0&wind=0&hour=0&lens=0&sun=0&slope=0&depth=0&drift=0&haze=0&clouds=0&spray=0&edge=0&glow=0&flight=0&weather=0&beacon=0&orbit=0&score=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "12206787029009090056902886462993600",
+      "url": "/relay/?bank=fells&edition=2773263883425546240000000000000&section=42&take=100",
+      "original": "/wildlight/fells/last-rise/?ink=19&peak=19&sky=19&texture=19&strata=31&azimuth=53&wind=107&hour=17&lens=11&sun=9&slope=11&depth=9&drift=11&haze=9&clouds=11&spray=9&edge=11&glow=9&flight=11&weather=9&beacon=11&orbit=9&score=59&section=42"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "12206787029009090056902886462993601",
+      "url": "/relay/?bank=skerry&edition=1&section=1&take=1",
+      "original": "/wildlight/skerry/twin-light/?ink=0&peak=0&sky=0&texture=0&strata=0&azimuth=0&wind=0&hour=0&lens=0&sun=0&slope=0&depth=0&drift=0&haze=0&clouds=0&spray=0&edge=0&glow=0&flight=0&weather=0&beacon=0&orbit=0&score=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "23854495339396384264902886462993600",
+      "url": "/relay/?bank=skerry&edition=2773263883425546240000000000000&section=42&take=100",
+      "original": "/wildlight/skerry/elder-pass/?ink=19&peak=19&sky=19&texture=19&strata=31&azimuth=53&wind=107&hour=17&lens=11&sun=9&slope=11&depth=9&drift=11&haze=9&clouds=11&spray=9&edge=11&glow=9&flight=11&weather=9&beacon=11&orbit=9&score=59&section=42"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "23854495339396384264902886462993601",
+      "url": "/relay/?bank=erg&edition=1&section=1&take=1",
+      "original": "/wildlight/erg/dark-line/?ink=0&peak=0&sky=0&texture=0&strata=0&azimuth=0&wind=0&hour=0&lens=0&sun=0&slope=0&depth=0&drift=0&haze=0&clouds=0&spray=0&edge=0&glow=0&flight=0&weather=0&beacon=0&orbit=0&score=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "35502203649783678472902886462993600",
+      "url": "/relay/?bank=erg&edition=2773263883425546240000000000000&section=42&take=100",
+      "original": "/wildlight/erg/lone-bend/?ink=19&peak=19&sky=19&texture=19&strata=31&azimuth=53&wind=107&hour=17&lens=11&sun=9&slope=11&depth=9&drift=11&haze=9&clouds=11&spray=9&edge=11&glow=9&flight=11&weather=9&beacon=11&orbit=9&score=59&section=42"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "35502203649783678472902886462993601",
+      "url": "/relay/?bank=taiga&edition=1&section=1&take=1",
+      "original": "/wildlight/taiga/deep-rise/?ink=0&peak=0&sky=0&texture=0&strata=0&azimuth=0&wind=0&hour=0&lens=0&sun=0&slope=0&depth=0&drift=0&haze=0&clouds=0&spray=0&edge=0&glow=0&flight=0&weather=0&beacon=0&orbit=0&score=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "47149911960170972680902886462993600",
+      "url": "/relay/?bank=taiga&edition=2773263883425546240000000000000&section=42&take=100",
+      "original": "/wildlight/taiga/wolf-lake/?ink=19&peak=19&sky=19&texture=19&strata=31&azimuth=53&wind=107&hour=17&lens=11&sun=9&slope=11&depth=9&drift=11&haze=9&clouds=11&spray=9&edge=11&glow=9&flight=11&weather=9&beacon=11&orbit=9&score=59&section=42"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "47149911960170972680902886462993601",
+      "url": "/relay/?bank=cinderfall&edition=1&section=1&take=1",
+      "original": "/wildlight/cinderfall/echo-pass/?ink=0&peak=0&sky=0&texture=0&strata=0&azimuth=0&wind=0&hour=0&lens=0&sun=0&slope=0&depth=0&drift=0&haze=0&clouds=0&spray=0&edge=0&glow=0&flight=0&weather=0&beacon=0&orbit=0&score=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "58797620270558266888902886462993600",
+      "url": "/relay/?bank=cinderfall&edition=2773263883425546240000000000000&section=42&take=100",
+      "original": "/wildlight/cinderfall/blue-run/?ink=19&peak=19&sky=19&texture=19&strata=31&azimuth=53&wind=107&hour=17&lens=11&sun=9&slope=11&depth=9&drift=11&haze=9&clouds=11&spray=9&edge=11&glow=9&flight=11&weather=9&beacon=11&orbit=9&score=59&section=42"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "58797620270558266888902886462993601",
+      "url": "/relay/?bank=boreal&edition=1&section=1&take=1",
+      "original": "/wildlight/boreal/still-bend/?ink=0&peak=0&sky=0&texture=0&strata=0&azimuth=0&wind=0&hour=0&lens=0&sun=0&slope=0&depth=0&drift=0&haze=0&clouds=0&spray=0&edge=0&glow=0&flight=0&weather=0&beacon=0&orbit=0&score=0&section=1"
+    },
+    {
+      "physical": false,
+      "chapter": true,
+      "position": "70445328580945561096902886462993600",
+      "url": "/relay/?bank=boreal&edition=2773263883425546240000000000000&section=42&take=100",
+      "original": "/wildlight/boreal/amber-way/?ink=19&peak=19&sky=19&texture=19&strata=31&azimuth=53&wind=107&hour=17&lens=11&sun=9&slope=11&depth=9&drift=11&haze=9&clouds=11&spray=9&edge=11&glow=9&flight=11&weather=9&beacon=11&orbit=9&score=59&section=42"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "1",
+      "url": "/relay/?bank=pleat&edition=1&take=1",
+      "original": "/pleat/cinder/?ink=0&print=0&piece=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "21000",
+      "url": "/relay/?bank=pleat&edition=2090001&take=100",
+      "original": "/pleat/corner/?ink=0&print=0&piece=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "21001",
+      "url": "/relay/?bank=relief&edition=1&take=1",
+      "original": "/relief/000001-vesper-ice-first-light-location-scout/"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "18021000",
+      "url": "/relay/?bank=relief&edition=180000&take=100",
+      "original": "/relief/180000-tranquil-arc-last-light-survey-flight/"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "18021001",
+      "url": "/relay/?bank=cinema&edition=1&take=1",
+      "original": "/cinema/00001-afterlight-witness-premiere/"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22021000",
+      "url": "/relay/?bank=cinema&edition=40000&take=100",
+      "original": "/cinema/40000-a-good-return-dream-logic-film-club/"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22021001",
+      "url": "/relay/?bank=atlas&edition=1&take=1",
+      "original": "/atlas/tide-line-print-shop/"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22421000",
+      "url": "/relay/?bank=atlas&edition=4000&take=100",
+      "original": "/atlas/ribbon-twist-residency/"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22421001",
+      "url": "/relay/?bank=original&edition=1&take=1",
+      "original": "/"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22441000",
+      "url": "/relay/?bank=original&edition=200&take=100",
+      "original": "/fast-film/"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22441001",
+      "url": "/relay/?bank=line&edition=1&take=1",
+      "original": "/line/veyra/?route=0&train=0&sky=0&guide=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22465000",
+      "url": "/relay/?bank=line&edition=68832001&take=100",
+      "original": "/line/orion/?route=0&train=0&sky=0&guide=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22465001",
+      "url": "/relay/?bank=prism&edition=1&take=1",
+      "original": "/prism/corona/?mark=0&field=0&ink=0&format=0&brief=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22489000",
+      "url": "/relay/?bank=prism&edition=2294400001&take=100",
+      "original": "/prism/blaze/?mark=0&field=0&ink=0&format=0&brief=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22489001",
+      "url": "/relay/?bank=hadal&edition=1&take=1",
+      "original": "/hadal/luna/?light=0&form=0&flow=0&school=0&site=0&mission=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22513000",
+      "url": "/relay/?bank=hadal&edition=73420800001&take=100",
+      "original": "/hadal/zeriel/?light=0&form=0&flow=0&school=0&site=0&mission=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22513001",
+      "url": "/relay/?bank=sidera&edition=1&take=1",
+      "original": "/sidera/vora/?star=0&axis=0&sector=0&dust=0&rings=0&moon=0&flight=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22537000",
+      "url": "/relay/?bank=sidera&edition=3964723200001&take=100",
+      "original": "/sidera/vexora/?star=0&axis=0&sector=0&dust=0&rings=0&moon=0&flight=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22537001",
+      "url": "/relay/?bank=florica&edition=1&take=1",
+      "original": "/florica/lisa/?ink=0&lean=0&garden=0&pollen=0&leaf=0&heart=0&wind=0&job=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22561000",
+      "url": "/relay/?bank=florica&edition=428190105600001&take=100",
+      "original": "/florica/zinora/?ink=0&lean=0&garden=0&pollen=0&leaf=0&heart=0&wind=0&job=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22561001",
+      "url": "/relay/?bank=calibre&edition=1&take=1",
+      "original": "/motif/calibre/ara/?finish=0&pitch=0&set=0&mist=0&grain=0&light=0&move=0&offset=0&brief=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22585000",
+      "url": "/relay/?bank=calibre&edition=7707421900800001&take=100",
+      "original": "/motif/calibre/zerora/?finish=0&pitch=0&set=0&mist=0&grain=0&light=0&move=0&offset=0&brief=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22585001",
+      "url": "/relay/?bank=argile&edition=1&take=1",
+      "original": "/motif/argile/finen/?finish=0&pitch=0&set=0&mist=0&grain=0&light=0&move=0&offset=0&brief=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22609000",
+      "url": "/relay/?bank=argile&edition=7707421900800001&take=100",
+      "original": "/motif/argile/ela/?finish=0&pitch=0&set=0&mist=0&grain=0&light=0&move=0&offset=0&brief=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22609001",
+      "url": "/relay/?bank=lumen&edition=1&take=1",
+      "original": "/motif/lumen/koris/?finish=0&pitch=0&set=0&mist=0&grain=0&light=0&move=0&offset=0&brief=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22633000",
+      "url": "/relay/?bank=lumen&edition=7707421900800001&take=100",
+      "original": "/motif/lumen/junen/?finish=0&pitch=0&set=0&mist=0&grain=0&light=0&move=0&offset=0&brief=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22633001",
+      "url": "/relay/?bank=trame&edition=1&take=1",
+      "original": "/motif/trame/parum/?finish=0&pitch=0&set=0&mist=0&grain=0&light=0&move=0&offset=0&brief=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22657000",
+      "url": "/relay/?bank=trame&edition=7707421900800001&take=100",
+      "original": "/motif/trame/oris/?finish=0&pitch=0&set=0&mist=0&grain=0&light=0&move=0&offset=0&brief=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22657001",
+      "url": "/relay/?bank=strata&edition=1&take=1",
+      "original": "/motif/strata/urea/?finish=0&pitch=0&set=0&mist=0&grain=0&light=0&move=0&offset=0&brief=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22681000",
+      "url": "/relay/?bank=strata&edition=7707421900800001&take=100",
+      "original": "/motif/strata/torum/?finish=0&pitch=0&set=0&mist=0&grain=0&light=0&move=0&offset=0&brief=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22681001",
+      "url": "/relay/?bank=flux&edition=1&take=1",
+      "original": "/motif/flux/belo/?finish=0&pitch=0&set=0&mist=0&grain=0&light=0&move=0&offset=0&brief=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22705000",
+      "url": "/relay/?bank=flux&edition=7707421900800001&take=100",
+      "original": "/motif/flux/area/?finish=0&pitch=0&set=0&mist=0&grain=0&light=0&move=0&offset=0&brief=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22705001",
+      "url": "/relay/?bank=meridian&edition=1&take=1",
+      "original": "/afterlight/meridian/velais/?ink=0&pitch=0&sky=0&haze=0&detail=0&sun=0&flight=0&phase=0&rig=0&weather=0&story=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22729000",
+      "url": "/relay/?bank=meridian&edition=924890628096000001&take=100",
+      "original": "/afterlight/meridian/valo/?ink=0&pitch=0&sky=0&haze=0&detail=0&sun=0&flight=0&phase=0&rig=0&weather=0&story=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22729001",
+      "url": "/relay/?bank=shoal&edition=1&take=1",
+      "original": "/afterlight/shoal/oroos/?ink=0&pitch=0&sky=0&haze=0&detail=0&sun=0&flight=0&phase=0&rig=0&weather=0&story=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22753000",
+      "url": "/relay/?bank=shoal&edition=924890628096000001&take=100",
+      "original": "/afterlight/shoal/vena/?ink=0&pitch=0&sky=0&haze=0&detail=0&sun=0&flight=0&phase=0&rig=0&weather=0&story=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22753001",
+      "url": "/relay/?bank=alpine&edition=1&take=1",
+      "original": "/afterlight/alpine/noria/?ink=0&pitch=0&sky=0&haze=0&detail=0&sun=0&flight=0&phase=0&rig=0&weather=0&story=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22777000",
+      "url": "/relay/?bank=alpine&edition=924890628096000001&take=100",
+      "original": "/afterlight/alpine/talum/?ink=0&pitch=0&sky=0&haze=0&detail=0&sun=0&flight=0&phase=0&rig=0&weather=0&story=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22777001",
+      "url": "/relay/?bank=timber&edition=1&take=1",
+      "original": "/afterlight/timber/halo/?ink=0&pitch=0&sky=0&haze=0&detail=0&sun=0&flight=0&phase=0&rig=0&weather=0&story=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22801000",
+      "url": "/relay/?bank=timber&edition=924890628096000001&take=100",
+      "original": "/afterlight/timber/eridea/?ink=0&pitch=0&sky=0&haze=0&detail=0&sun=0&flight=0&phase=0&rig=0&weather=0&story=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22801001",
+      "url": "/relay/?bank=metro&edition=1&take=1",
+      "original": "/afterlight/metro/sila/?ink=0&pitch=0&sky=0&haze=0&detail=0&sun=0&flight=0&phase=0&rig=0&weather=0&story=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22825000",
+      "url": "/relay/?bank=metro&edition=924890628096000001&take=100",
+      "original": "/afterlight/metro/dunon/?ink=0&pitch=0&sky=0&haze=0&detail=0&sun=0&flight=0&phase=0&rig=0&weather=0&story=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22825001",
+      "url": "/relay/?bank=zenith&edition=1&take=1",
+      "original": "/afterlight/zenith/solum/?ink=0&pitch=0&sky=0&haze=0&detail=0&sun=0&flight=0&phase=0&rig=0&weather=0&story=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22849000",
+      "url": "/relay/?bank=zenith&edition=924890628096000001&take=100",
+      "original": "/afterlight/zenith/velaen/?ink=0&pitch=0&sky=0&haze=0&detail=0&sun=0&flight=0&phase=0&rig=0&weather=0&story=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22849001",
+      "url": "/relay/?bank=loop&edition=1&take=1",
+      "original": "/playbill/loop/east-park/?ink=0&slant=0&paper=0&noise=0&lines=0&light=0&drive=0&start=0&camera=0&face=0&pattern=0&letters=0&date=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22873000",
+      "url": "/relay/?bank=loop&edition=110986875371520000001&take=100",
+      "original": "/playbill/loop/star-town/?ink=0&slant=0&paper=0&noise=0&lines=0&light=0&drive=0&start=0&camera=0&face=0&pattern=0&letters=0&date=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22873001",
+      "url": "/relay/?bank=quire&edition=1&take=1",
+      "original": "/playbill/quire/inner-line/?ink=0&slant=0&paper=0&noise=0&lines=0&light=0&drive=0&start=0&camera=0&face=0&pattern=0&letters=0&date=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22897000",
+      "url": "/relay/?bank=quire&edition=110986875371520000001&take=100",
+      "original": "/playbill/quire/outer-house/?ink=0&slant=0&paper=0&noise=0&lines=0&light=0&drive=0&start=0&camera=0&face=0&pattern=0&letters=0&date=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22897001",
+      "url": "/relay/?bank=rally&edition=1&take=1",
+      "original": "/playbill/rally/city-gate/?ink=0&slant=0&paper=0&noise=0&lines=0&light=0&drive=0&start=0&camera=0&face=0&pattern=0&letters=0&date=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22921000",
+      "url": "/relay/?bank=rally&edition=110986875371520000001&take=100",
+      "original": "/playbill/rally/deep-way/?ink=0&slant=0&paper=0&noise=0&lines=0&light=0&drive=0&start=0&camera=0&face=0&pattern=0&letters=0&date=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22921001",
+      "url": "/relay/?bank=forma&edition=1&take=1",
+      "original": "/playbill/forma/blue-town/?ink=0&slant=0&paper=0&noise=0&lines=0&light=0&drive=0&start=0&camera=0&face=0&pattern=0&letters=0&date=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22945000",
+      "url": "/relay/?bank=forma&edition=110986875371520000001&take=100",
+      "original": "/playbill/forma/red-point/?ink=0&slant=0&paper=0&noise=0&lines=0&light=0&drive=0&start=0&camera=0&face=0&pattern=0&letters=0&date=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22945001",
+      "url": "/relay/?bank=spoke&edition=1&take=1",
+      "original": "/playbill/spoke/field-house/?ink=0&slant=0&paper=0&noise=0&lines=0&light=0&drive=0&start=0&camera=0&face=0&pattern=0&letters=0&date=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22969000",
+      "url": "/relay/?bank=spoke&edition=110986875371520000001&take=100",
+      "original": "/playbill/spoke/south-hill/?ink=0&slant=0&paper=0&noise=0&lines=0&light=0&drive=0&start=0&camera=0&face=0&pattern=0&letters=0&date=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22969001",
+      "url": "/relay/?bank=pivot&edition=1&take=1",
+      "original": "/playbill/pivot/day-way/?ink=0&slant=0&paper=0&noise=0&lines=0&light=0&drive=0&start=0&camera=0&face=0&pattern=0&letters=0&date=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22993000",
+      "url": "/relay/?bank=pivot&edition=110986875371520000001&take=100",
+      "original": "/playbill/pivot/moon-side/?ink=0&slant=0&paper=0&noise=0&lines=0&light=0&drive=0&start=0&camera=0&face=0&pattern=0&letters=0&date=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "22993001",
+      "url": "/relay/?bank=medusa&edition=1&take=1",
+      "original": "/nocturne/medusa/blue-hour/?tint=0&incline=0&back=0&dust=0&density=0&light=0&wave=0&start=0&lens=0&surface=0&warp=0&shutter=0&path=0&swarm=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23017000",
+      "url": "/relay/?bank=medusa&edition=13318425044582400000001&take=100",
+      "original": "/nocturne/medusa/wild-light/?tint=0&incline=0&back=0&dust=0&density=0&light=0&wave=0&start=0&lens=0&surface=0&warp=0&shutter=0&path=0&swarm=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23017001",
+      "url": "/relay/?bank=echo&edition=1&take=1",
+      "original": "/nocturne/echo/pale-trace/?tint=0&incline=0&back=0&dust=0&density=0&light=0&wave=0&start=0&lens=0&surface=0&warp=0&shutter=0&path=0&swarm=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23041000",
+      "url": "/relay/?bank=echo&edition=13318425044582400000001&take=100",
+      "original": "/nocturne/echo/pearl-arc/?tint=0&incline=0&back=0&dust=0&density=0&light=0&wave=0&start=0&lens=0&surface=0&warp=0&shutter=0&path=0&swarm=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23041001",
+      "url": "/relay/?bank=helix&edition=1&take=1",
+      "original": "/nocturne/helix/dark-rain/?tint=0&incline=0&back=0&dust=0&density=0&light=0&wave=0&start=0&lens=0&surface=0&warp=0&shutter=0&path=0&swarm=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23065000",
+      "url": "/relay/?bank=helix&edition=13318425044582400000001&take=100",
+      "original": "/nocturne/helix/low-air/?tint=0&incline=0&back=0&dust=0&density=0&light=0&wave=0&start=0&lens=0&surface=0&warp=0&shutter=0&path=0&swarm=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23065001",
+      "url": "/relay/?bank=veil&edition=1&take=1",
+      "original": "/nocturne/veil/quiet-light/?tint=0&incline=0&back=0&dust=0&density=0&light=0&wave=0&start=0&lens=0&surface=0&warp=0&shutter=0&path=0&swarm=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23089000",
+      "url": "/relay/?bank=veil&edition=13318425044582400000001&take=100",
+      "original": "/nocturne/veil/last-dust/?tint=0&incline=0&back=0&dust=0&density=0&light=0&wave=0&start=0&lens=0&surface=0&warp=0&shutter=0&path=0&swarm=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23089001",
+      "url": "/relay/?bank=corolla&edition=1&take=1",
+      "original": "/nocturne/corolla/black-arc/?tint=0&incline=0&back=0&dust=0&density=0&light=0&wave=0&start=0&lens=0&surface=0&warp=0&shutter=0&path=0&swarm=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23113000",
+      "url": "/relay/?bank=corolla&edition=13318425044582400000001&take=100",
+      "original": "/nocturne/corolla/neon-current/?tint=0&incline=0&back=0&dust=0&density=0&light=0&wave=0&start=0&lens=0&surface=0&warp=0&shutter=0&path=0&swarm=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23113001",
+      "url": "/relay/?bank=orrery&edition=1&take=1",
+      "original": "/nocturne/orrery/glass-air/?tint=0&incline=0&back=0&dust=0&density=0&light=0&wave=0&start=0&lens=0&surface=0&warp=0&shutter=0&path=0&swarm=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23137000",
+      "url": "/relay/?bank=orrery&edition=13318425044582400000001&take=100",
+      "original": "/nocturne/orrery/blue-tide/?tint=0&incline=0&back=0&dust=0&density=0&light=0&wave=0&start=0&lens=0&surface=0&warp=0&shutter=0&path=0&swarm=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23137001",
+      "url": "/relay/?bank=cove&edition=1&take=1",
+      "original": "/cutaway/cove/port-ash/?tint=0&rise=0&paper=0&grain=0&detail=0&sun=0&flow=0&start=0&lens=0&wall=0&align=0&shade=0&camera=0&fabric=0&street=0&weather=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23161000",
+      "url": "/relay/?bank=cove&edition=1598211005349888000000001&take=100",
+      "original": "/cutaway/cove/grand-hill/?tint=0&rise=0&paper=0&grain=0&detail=0&sun=0&flow=0&start=0&lens=0&wall=0&align=0&shade=0&camera=0&fabric=0&street=0&weather=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23161001",
+      "url": "/relay/?bank=pines&edition=1&take=1",
+      "original": "/cutaway/pines/red-stone/?tint=0&rise=0&paper=0&grain=0&detail=0&sun=0&flow=0&start=0&lens=0&wall=0&align=0&shade=0&camera=0&fabric=0&street=0&weather=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23185000",
+      "url": "/relay/?bank=pines&edition=1598211005349888000000001&take=100",
+      "original": "/cutaway/pines/south-bell/?tint=0&rise=0&paper=0&grain=0&detail=0&sun=0&flow=0&start=0&lens=0&wall=0&align=0&shade=0&camera=0&fabric=0&street=0&weather=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23185001",
+      "url": "/relay/?bank=depot&edition=1&take=1",
+      "original": "/cutaway/depot/fort-cross/?tint=0&rise=0&paper=0&grain=0&detail=0&sun=0&flow=0&start=0&lens=0&wall=0&align=0&shade=0&camera=0&fabric=0&street=0&weather=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23209000",
+      "url": "/relay/?bank=depot&edition=1598211005349888000000001&take=100",
+      "original": "/cutaway/depot/lower-end/?tint=0&rise=0&paper=0&grain=0&detail=0&sun=0&flow=0&start=0&lens=0&wall=0&align=0&shade=0&camera=0&fabric=0&street=0&weather=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23209001",
+      "url": "/relay/?bank=stack&edition=1&take=1",
+      "original": "/cutaway/stack/far-hill/?tint=0&rise=0&paper=0&grain=0&detail=0&sun=0&flow=0&start=0&lens=0&wall=0&align=0&shade=0&camera=0&fabric=0&street=0&weather=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23233000",
+      "url": "/relay/?bank=stack&edition=1598211005349888000000001&take=100",
+      "original": "/cutaway/stack/great-glen/?tint=0&rise=0&paper=0&grain=0&detail=0&sun=0&flow=0&start=0&lens=0&wall=0&align=0&shade=0&camera=0&fabric=0&street=0&weather=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23233001",
+      "url": "/relay/?bank=quay&edition=1&take=1",
+      "original": "/cutaway/quay/long-bell/?tint=0&rise=0&paper=0&grain=0&detail=0&sun=0&flow=0&start=0&lens=0&wall=0&align=0&shade=0&camera=0&fabric=0&street=0&weather=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23257000",
+      "url": "/relay/?bank=quay&edition=1598211005349888000000001&take=100",
+      "original": "/cutaway/quay/white-moss/?tint=0&rise=0&paper=0&grain=0&detail=0&sun=0&flow=0&start=0&lens=0&wall=0&align=0&shade=0&camera=0&fabric=0&street=0&weather=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23257001",
+      "url": "/relay/?bank=rotor&edition=1&take=1",
+      "original": "/cutaway/rotor/cape-end/?tint=0&rise=0&paper=0&grain=0&detail=0&sun=0&flow=0&start=0&lens=0&wall=0&align=0&shade=0&camera=0&fabric=0&street=0&weather=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23281000",
+      "url": "/relay/?bank=rotor&edition=1598211005349888000000001&take=100",
+      "original": "/cutaway/rotor/port-vale/?tint=0&rise=0&paper=0&grain=0&detail=0&sun=0&flow=0&start=0&lens=0&wall=0&align=0&shade=0&camera=0&fabric=0&street=0&weather=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23281001",
+      "url": "/relay/?bank=apex&edition=1&take=1",
+      "original": "/overdrive/apex/zero-rush/?ink=0&width=0&surface=0&grain=0&detail=0&beacon=0&velocity=0&start=0&lens=0&stripe=0&bank=0&shade=0&camera=0&finish=0&gate=0&weather=0&course=0&trail=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23305000",
+      "url": "/relay/?bank=apex&edition=191785320641986560000000001&take=100",
+      "original": "/overdrive/apex/hyper-drive/?ink=0&width=0&surface=0&grain=0&detail=0&beacon=0&velocity=0&start=0&lens=0&stripe=0&bank=0&shade=0&camera=0&finish=0&gate=0&weather=0&course=0&trail=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23305001",
+      "url": "/relay/?bank=spray&edition=1&take=1",
+      "original": "/overdrive/spray/ultra-line/?ink=0&width=0&surface=0&grain=0&detail=0&beacon=0&velocity=0&start=0&lens=0&stripe=0&bank=0&shade=0&camera=0&finish=0&gate=0&weather=0&course=0&trail=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23329000",
+      "url": "/relay/?bank=spray&edition=191785320641986560000000001&take=100",
+      "original": "/overdrive/spray/sonic-arc/?ink=0&width=0&surface=0&grain=0&detail=0&beacon=0&velocity=0&start=0&lens=0&stripe=0&bank=0&shade=0&camera=0&finish=0&gate=0&weather=0&course=0&trail=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23329001",
+      "url": "/relay/?bank=vector&edition=1&take=1",
+      "original": "/overdrive/vector/blue-run/?ink=0&width=0&surface=0&grain=0&detail=0&beacon=0&velocity=0&start=0&lens=0&stripe=0&bank=0&shade=0&camera=0&finish=0&gate=0&weather=0&course=0&trail=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23353000",
+      "url": "/relay/?bank=vector&edition=191785320641986560000000001&take=100",
+      "original": "/overdrive/vector/high-peak/?ink=0&width=0&surface=0&grain=0&detail=0&beacon=0&velocity=0&start=0&lens=0&stripe=0&bank=0&shade=0&camera=0&finish=0&gate=0&weather=0&course=0&trail=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23353001",
+      "url": "/relay/?bank=bolt&edition=1&take=1",
+      "original": "/overdrive/bolt/wild-drive/?ink=0&width=0&surface=0&grain=0&detail=0&beacon=0&velocity=0&start=0&lens=0&stripe=0&bank=0&shade=0&camera=0&finish=0&gate=0&weather=0&course=0&trail=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23377000",
+      "url": "/relay/?bank=bolt&edition=191785320641986560000000001&take=100",
+      "original": "/overdrive/bolt/final-loop/?ink=0&width=0&surface=0&grain=0&detail=0&beacon=0&velocity=0&start=0&lens=0&stripe=0&bank=0&shade=0&camera=0&finish=0&gate=0&weather=0&course=0&trail=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23377001",
+      "url": "/relay/?bank=frost&edition=1&take=1",
+      "original": "/overdrive/frost/neon-arc/?ink=0&width=0&surface=0&grain=0&detail=0&beacon=0&velocity=0&start=0&lens=0&stripe=0&bank=0&shade=0&camera=0&finish=0&gate=0&weather=0&course=0&trail=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23401000",
+      "url": "/relay/?bank=frost&edition=191785320641986560000000001&take=100",
+      "original": "/overdrive/frost/gold-shift/?ink=0&width=0&surface=0&grain=0&detail=0&beacon=0&velocity=0&start=0&lens=0&stripe=0&bank=0&shade=0&camera=0&finish=0&gate=0&weather=0&course=0&trail=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23401001",
+      "url": "/relay/?bank=burn&edition=1&take=1",
+      "original": "/overdrive/burn/red-peak/?ink=0&width=0&surface=0&grain=0&detail=0&beacon=0&velocity=0&start=0&lens=0&stripe=0&bank=0&shade=0&camera=0&finish=0&gate=0&weather=0&course=0&trail=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23425000",
+      "url": "/relay/?bank=burn&edition=191785320641986560000000001&take=100",
+      "original": "/overdrive/burn/zero-pulse/?ink=0&width=0&surface=0&grain=0&detail=0&beacon=0&velocity=0&start=0&lens=0&stripe=0&bank=0&shade=0&camera=0&finish=0&gate=0&weather=0&course=0&trail=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23425001",
+      "url": "/relay/?bank=brio&edition=1&take=1",
+      "original": "/vitrine/brio/opal-mist/?ink=0&profile=0&studio=0&grain=0&detail=0&key=0&spin=0&start=0&lens=0&metal=0&incline=0&shade=0&camera=0&gloss=0&backdrop=0&dust=0&cut=0&polish=0&mount=0&beam=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23449000",
+      "url": "/relay/?bank=brio&edition=23014238477038387200000000001&take=100",
+      "original": "/vitrine/brio/mauve-veil/?ink=0&profile=0&studio=0&grain=0&detail=0&key=0&spin=0&start=0&lens=0&metal=0&incline=0&shade=0&camera=0&gloss=0&backdrop=0&dust=0&cut=0&polish=0&mount=0&beam=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23449001",
+      "url": "/relay/?bank=halo&edition=1&take=1",
+      "original": "/vitrine/halo/pure-light/?ink=0&profile=0&studio=0&grain=0&detail=0&key=0&spin=0&start=0&lens=0&metal=0&incline=0&shade=0&camera=0&gloss=0&backdrop=0&dust=0&cut=0&polish=0&mount=0&beam=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23473000",
+      "url": "/relay/?bank=halo&edition=23014238477038387200000000001&take=100",
+      "original": "/vitrine/halo/pink-spire/?ink=0&profile=0&studio=0&grain=0&detail=0&key=0&spin=0&start=0&lens=0&metal=0&incline=0&shade=0&camera=0&gloss=0&backdrop=0&dust=0&cut=0&polish=0&mount=0&beam=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23473001",
+      "url": "/relay/?bank=strand&edition=1&take=1",
+      "original": "/vitrine/strand/dark-bloom/?ink=0&profile=0&studio=0&grain=0&detail=0&key=0&spin=0&start=0&lens=0&metal=0&incline=0&shade=0&camera=0&gloss=0&backdrop=0&dust=0&cut=0&polish=0&mount=0&beam=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23497000",
+      "url": "/relay/?bank=strand&edition=23014238477038387200000000001&take=100",
+      "original": "/vitrine/strand/rose-tide/?ink=0&profile=0&studio=0&grain=0&detail=0&key=0&spin=0&start=0&lens=0&metal=0&incline=0&shade=0&camera=0&gloss=0&backdrop=0&dust=0&cut=0&polish=0&mount=0&beam=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23497001",
+      "url": "/relay/?bank=dial&edition=1&take=1",
+      "original": "/vitrine/dial/sea-veil/?ink=0&profile=0&studio=0&grain=0&detail=0&key=0&spin=0&start=0&lens=0&metal=0&incline=0&shade=0&camera=0&gloss=0&backdrop=0&dust=0&cut=0&polish=0&mount=0&beam=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23521000",
+      "url": "/relay/?bank=dial&edition=23014238477038387200000000001&take=100",
+      "original": "/vitrine/dial/amber-facet/?ink=0&profile=0&studio=0&grain=0&detail=0&key=0&spin=0&start=0&lens=0&metal=0&incline=0&shade=0&camera=0&gloss=0&backdrop=0&dust=0&cut=0&polish=0&mount=0&beam=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23521001",
+      "url": "/relay/?bank=plume&edition=1&take=1",
+      "original": "/vitrine/plume/plum-spire/?ink=0&profile=0&studio=0&grain=0&detail=0&key=0&spin=0&start=0&lens=0&metal=0&incline=0&shade=0&camera=0&gloss=0&backdrop=0&dust=0&cut=0&polish=0&mount=0&beam=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23545000",
+      "url": "/relay/?bank=plume&edition=23014238477038387200000000001&take=100",
+      "original": "/vitrine/plume/pale-glow/?ink=0&profile=0&studio=0&grain=0&detail=0&key=0&spin=0&start=0&lens=0&metal=0&incline=0&shade=0&camera=0&gloss=0&backdrop=0&dust=0&cut=0&polish=0&mount=0&beam=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23545001",
+      "url": "/relay/?bank=fold&edition=1&take=1",
+      "original": "/vitrine/fold/jade-tide/?ink=0&profile=0&studio=0&grain=0&detail=0&key=0&spin=0&start=0&lens=0&metal=0&incline=0&shade=0&camera=0&gloss=0&backdrop=0&dust=0&cut=0&polish=0&mount=0&beam=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23569000",
+      "url": "/relay/?bank=fold&edition=23014238477038387200000000001&take=100",
+      "original": "/vitrine/fold/opal-arc/?ink=0&profile=0&studio=0&grain=0&detail=0&key=0&spin=0&start=0&lens=0&metal=0&incline=0&shade=0&camera=0&gloss=0&backdrop=0&dust=0&cut=0&polish=0&mount=0&beam=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23569001",
+      "url": "/relay/?bank=fells&edition=1&take=1",
+      "original": "/wildlight/fells/amber-reach/?ink=0&peak=0&sky=0&texture=0&strata=0&azimuth=0&wind=0&hour=0&lens=0&sun=0&slope=0&depth=0&drift=0&haze=0&clouds=0&spray=0&edge=0&glow=0&flight=0&weather=0&beacon=0&orbit=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23593000",
+      "url": "/relay/?bank=fells&edition=2761708617244606464000000000001&take=100",
+      "original": "/wildlight/fells/last-rise/?ink=0&peak=0&sky=0&texture=0&strata=0&azimuth=0&wind=0&hour=0&lens=0&sun=0&slope=0&depth=0&drift=0&haze=0&clouds=0&spray=0&edge=0&glow=0&flight=0&weather=0&beacon=0&orbit=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23593001",
+      "url": "/relay/?bank=skerry&edition=1&take=1",
+      "original": "/wildlight/skerry/twin-light/?ink=0&peak=0&sky=0&texture=0&strata=0&azimuth=0&wind=0&hour=0&lens=0&sun=0&slope=0&depth=0&drift=0&haze=0&clouds=0&spray=0&edge=0&glow=0&flight=0&weather=0&beacon=0&orbit=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23617000",
+      "url": "/relay/?bank=skerry&edition=2761708617244606464000000000001&take=100",
+      "original": "/wildlight/skerry/elder-pass/?ink=0&peak=0&sky=0&texture=0&strata=0&azimuth=0&wind=0&hour=0&lens=0&sun=0&slope=0&depth=0&drift=0&haze=0&clouds=0&spray=0&edge=0&glow=0&flight=0&weather=0&beacon=0&orbit=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23617001",
+      "url": "/relay/?bank=erg&edition=1&take=1",
+      "original": "/wildlight/erg/dark-line/?ink=0&peak=0&sky=0&texture=0&strata=0&azimuth=0&wind=0&hour=0&lens=0&sun=0&slope=0&depth=0&drift=0&haze=0&clouds=0&spray=0&edge=0&glow=0&flight=0&weather=0&beacon=0&orbit=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23641000",
+      "url": "/relay/?bank=erg&edition=2761708617244606464000000000001&take=100",
+      "original": "/wildlight/erg/lone-bend/?ink=0&peak=0&sky=0&texture=0&strata=0&azimuth=0&wind=0&hour=0&lens=0&sun=0&slope=0&depth=0&drift=0&haze=0&clouds=0&spray=0&edge=0&glow=0&flight=0&weather=0&beacon=0&orbit=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23641001",
+      "url": "/relay/?bank=taiga&edition=1&take=1",
+      "original": "/wildlight/taiga/deep-rise/?ink=0&peak=0&sky=0&texture=0&strata=0&azimuth=0&wind=0&hour=0&lens=0&sun=0&slope=0&depth=0&drift=0&haze=0&clouds=0&spray=0&edge=0&glow=0&flight=0&weather=0&beacon=0&orbit=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23665000",
+      "url": "/relay/?bank=taiga&edition=2761708617244606464000000000001&take=100",
+      "original": "/wildlight/taiga/wolf-lake/?ink=0&peak=0&sky=0&texture=0&strata=0&azimuth=0&wind=0&hour=0&lens=0&sun=0&slope=0&depth=0&drift=0&haze=0&clouds=0&spray=0&edge=0&glow=0&flight=0&weather=0&beacon=0&orbit=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23665001",
+      "url": "/relay/?bank=cinderfall&edition=1&take=1",
+      "original": "/wildlight/cinderfall/echo-pass/?ink=0&peak=0&sky=0&texture=0&strata=0&azimuth=0&wind=0&hour=0&lens=0&sun=0&slope=0&depth=0&drift=0&haze=0&clouds=0&spray=0&edge=0&glow=0&flight=0&weather=0&beacon=0&orbit=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23689000",
+      "url": "/relay/?bank=cinderfall&edition=2761708617244606464000000000001&take=100",
+      "original": "/wildlight/cinderfall/blue-run/?ink=0&peak=0&sky=0&texture=0&strata=0&azimuth=0&wind=0&hour=0&lens=0&sun=0&slope=0&depth=0&drift=0&haze=0&clouds=0&spray=0&edge=0&glow=0&flight=0&weather=0&beacon=0&orbit=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23689001",
+      "url": "/relay/?bank=boreal&edition=1&take=1",
+      "original": "/wildlight/boreal/still-bend/?ink=0&peak=0&sky=0&texture=0&strata=0&azimuth=0&wind=0&hour=0&lens=0&sun=0&slope=0&depth=0&drift=0&haze=0&clouds=0&spray=0&edge=0&glow=0&flight=0&weather=0&beacon=0&orbit=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": false,
+      "position": "23713000",
+      "url": "/relay/?bank=boreal&edition=2761708617244606464000000000001&take=100",
+      "original": "/wildlight/boreal/amber-way/?ink=0&peak=0&sky=0&texture=0&strata=0&azimuth=0&wind=0&hour=0&lens=0&sun=0&slope=0&depth=0&drift=0&haze=0&clouds=0&spray=0&edge=0&glow=0&flight=0&weather=0&beacon=0&orbit=0&score=0"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "1",
+      "url": "/relay/?bank=pleat&edition=1&section=1&take=1",
+      "original": "/pleat/cinder/?ink=0&print=0&piece=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "336000",
+      "url": "/relay/?bank=pleat&edition=2090001&section=16&take=100",
+      "original": "/pleat/corner/?ink=0&print=0&piece=0&section=16"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "336001",
+      "url": "/relay/?bank=relief&edition=1&section=1&take=1",
+      "original": "/relief/000001-vesper-ice-first-light-location-scout/?section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "234336000",
+      "url": "/relay/?bank=relief&edition=180000&section=13&take=100",
+      "original": "/relief/180000-tranquil-arc-last-light-survey-flight/?section=13"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "234336001",
+      "url": "/relay/?bank=cinema&edition=1&section=1&take=1",
+      "original": "/cinema/00001-afterlight-witness-premiere/?section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "282336000",
+      "url": "/relay/?bank=cinema&edition=40000&section=12&take=100",
+      "original": "/cinema/40000-a-good-return-dream-logic-film-club/?section=12"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "282336001",
+      "url": "/relay/?bank=atlas&edition=1&section=1&take=1",
+      "original": "/atlas/tide-line-print-shop/?section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "287136000",
+      "url": "/relay/?bank=atlas&edition=4000&section=12&take=100",
+      "original": "/atlas/ribbon-twist-residency/?section=12"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "287136001",
+      "url": "/relay/?bank=original&edition=1&section=1&take=1",
+      "original": "/?section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "287329600",
+      "url": "/relay/?bank=original&edition=200&section=10&take=100",
+      "original": "/fast-film/?section=10"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "287329601",
+      "url": "/relay/?bank=line&edition=1&section=1&take=1",
+      "original": "/line/veyra/?route=0&train=0&sky=0&guide=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "287761600",
+      "url": "/relay/?bank=line&edition=68832001&section=18&take=100",
+      "original": "/line/orion/?route=0&train=0&sky=0&guide=0&section=18"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "287761601",
+      "url": "/relay/?bank=prism&edition=1&section=1&take=1",
+      "original": "/prism/corona/?mark=0&field=0&ink=0&format=0&brief=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "288241600",
+      "url": "/relay/?bank=prism&edition=2294400001&section=20&take=100",
+      "original": "/prism/blaze/?mark=0&field=0&ink=0&format=0&brief=0&section=20"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "288241601",
+      "url": "/relay/?bank=hadal&edition=1&section=1&take=1",
+      "original": "/hadal/luna/?light=0&form=0&flow=0&school=0&site=0&mission=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "288769600",
+      "url": "/relay/?bank=hadal&edition=73420800001&section=22&take=100",
+      "original": "/hadal/zeriel/?light=0&form=0&flow=0&school=0&site=0&mission=0&section=22"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "288769601",
+      "url": "/relay/?bank=sidera&edition=1&section=1&take=1",
+      "original": "/sidera/vora/?star=0&axis=0&sector=0&dust=0&rings=0&moon=0&flight=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "289345600",
+      "url": "/relay/?bank=sidera&edition=3964723200001&section=24&take=100",
+      "original": "/sidera/vexora/?star=0&axis=0&sector=0&dust=0&rings=0&moon=0&flight=0&section=24"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "289345601",
+      "url": "/relay/?bank=florica&edition=1&section=1&take=1",
+      "original": "/florica/lisa/?ink=0&lean=0&garden=0&pollen=0&leaf=0&heart=0&wind=0&job=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "289969600",
+      "url": "/relay/?bank=florica&edition=428190105600001&section=26&take=100",
+      "original": "/florica/zinora/?ink=0&lean=0&garden=0&pollen=0&leaf=0&heart=0&wind=0&job=0&section=26"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "289969601",
+      "url": "/relay/?bank=calibre&edition=1&section=1&take=1",
+      "original": "/motif/calibre/ara/?finish=0&pitch=0&set=0&mist=0&grain=0&light=0&move=0&offset=0&brief=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "290641600",
+      "url": "/relay/?bank=calibre&edition=7707421900800001&section=28&take=100",
+      "original": "/motif/calibre/zerora/?finish=0&pitch=0&set=0&mist=0&grain=0&light=0&move=0&offset=0&brief=0&section=28"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "290641601",
+      "url": "/relay/?bank=argile&edition=1&section=1&take=1",
+      "original": "/motif/argile/finen/?finish=0&pitch=0&set=0&mist=0&grain=0&light=0&move=0&offset=0&brief=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "291313600",
+      "url": "/relay/?bank=argile&edition=7707421900800001&section=28&take=100",
+      "original": "/motif/argile/ela/?finish=0&pitch=0&set=0&mist=0&grain=0&light=0&move=0&offset=0&brief=0&section=28"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "291313601",
+      "url": "/relay/?bank=lumen&edition=1&section=1&take=1",
+      "original": "/motif/lumen/koris/?finish=0&pitch=0&set=0&mist=0&grain=0&light=0&move=0&offset=0&brief=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "291985600",
+      "url": "/relay/?bank=lumen&edition=7707421900800001&section=28&take=100",
+      "original": "/motif/lumen/junen/?finish=0&pitch=0&set=0&mist=0&grain=0&light=0&move=0&offset=0&brief=0&section=28"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "291985601",
+      "url": "/relay/?bank=trame&edition=1&section=1&take=1",
+      "original": "/motif/trame/parum/?finish=0&pitch=0&set=0&mist=0&grain=0&light=0&move=0&offset=0&brief=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "292657600",
+      "url": "/relay/?bank=trame&edition=7707421900800001&section=28&take=100",
+      "original": "/motif/trame/oris/?finish=0&pitch=0&set=0&mist=0&grain=0&light=0&move=0&offset=0&brief=0&section=28"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "292657601",
+      "url": "/relay/?bank=strata&edition=1&section=1&take=1",
+      "original": "/motif/strata/urea/?finish=0&pitch=0&set=0&mist=0&grain=0&light=0&move=0&offset=0&brief=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "293329600",
+      "url": "/relay/?bank=strata&edition=7707421900800001&section=28&take=100",
+      "original": "/motif/strata/torum/?finish=0&pitch=0&set=0&mist=0&grain=0&light=0&move=0&offset=0&brief=0&section=28"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "293329601",
+      "url": "/relay/?bank=flux&edition=1&section=1&take=1",
+      "original": "/motif/flux/belo/?finish=0&pitch=0&set=0&mist=0&grain=0&light=0&move=0&offset=0&brief=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "294001600",
+      "url": "/relay/?bank=flux&edition=7707421900800001&section=28&take=100",
+      "original": "/motif/flux/area/?finish=0&pitch=0&set=0&mist=0&grain=0&light=0&move=0&offset=0&brief=0&section=28"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "294001601",
+      "url": "/relay/?bank=meridian&edition=1&section=1&take=1",
+      "original": "/afterlight/meridian/velais/?ink=0&pitch=0&sky=0&haze=0&detail=0&sun=0&flight=0&phase=0&rig=0&weather=0&story=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "294721600",
+      "url": "/relay/?bank=meridian&edition=924890628096000001&section=30&take=100",
+      "original": "/afterlight/meridian/valo/?ink=0&pitch=0&sky=0&haze=0&detail=0&sun=0&flight=0&phase=0&rig=0&weather=0&story=0&section=30"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "294721601",
+      "url": "/relay/?bank=shoal&edition=1&section=1&take=1",
+      "original": "/afterlight/shoal/oroos/?ink=0&pitch=0&sky=0&haze=0&detail=0&sun=0&flight=0&phase=0&rig=0&weather=0&story=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "295441600",
+      "url": "/relay/?bank=shoal&edition=924890628096000001&section=30&take=100",
+      "original": "/afterlight/shoal/vena/?ink=0&pitch=0&sky=0&haze=0&detail=0&sun=0&flight=0&phase=0&rig=0&weather=0&story=0&section=30"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "295441601",
+      "url": "/relay/?bank=alpine&edition=1&section=1&take=1",
+      "original": "/afterlight/alpine/noria/?ink=0&pitch=0&sky=0&haze=0&detail=0&sun=0&flight=0&phase=0&rig=0&weather=0&story=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "296161600",
+      "url": "/relay/?bank=alpine&edition=924890628096000001&section=30&take=100",
+      "original": "/afterlight/alpine/talum/?ink=0&pitch=0&sky=0&haze=0&detail=0&sun=0&flight=0&phase=0&rig=0&weather=0&story=0&section=30"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "296161601",
+      "url": "/relay/?bank=timber&edition=1&section=1&take=1",
+      "original": "/afterlight/timber/halo/?ink=0&pitch=0&sky=0&haze=0&detail=0&sun=0&flight=0&phase=0&rig=0&weather=0&story=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "296881600",
+      "url": "/relay/?bank=timber&edition=924890628096000001&section=30&take=100",
+      "original": "/afterlight/timber/eridea/?ink=0&pitch=0&sky=0&haze=0&detail=0&sun=0&flight=0&phase=0&rig=0&weather=0&story=0&section=30"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "296881601",
+      "url": "/relay/?bank=metro&edition=1&section=1&take=1",
+      "original": "/afterlight/metro/sila/?ink=0&pitch=0&sky=0&haze=0&detail=0&sun=0&flight=0&phase=0&rig=0&weather=0&story=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "297601600",
+      "url": "/relay/?bank=metro&edition=924890628096000001&section=30&take=100",
+      "original": "/afterlight/metro/dunon/?ink=0&pitch=0&sky=0&haze=0&detail=0&sun=0&flight=0&phase=0&rig=0&weather=0&story=0&section=30"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "297601601",
+      "url": "/relay/?bank=zenith&edition=1&section=1&take=1",
+      "original": "/afterlight/zenith/solum/?ink=0&pitch=0&sky=0&haze=0&detail=0&sun=0&flight=0&phase=0&rig=0&weather=0&story=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "298321600",
+      "url": "/relay/?bank=zenith&edition=924890628096000001&section=30&take=100",
+      "original": "/afterlight/zenith/velaen/?ink=0&pitch=0&sky=0&haze=0&detail=0&sun=0&flight=0&phase=0&rig=0&weather=0&story=0&section=30"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "298321601",
+      "url": "/relay/?bank=loop&edition=1&section=1&take=1",
+      "original": "/playbill/loop/east-park/?ink=0&slant=0&paper=0&noise=0&lines=0&light=0&drive=0&start=0&camera=0&face=0&pattern=0&letters=0&date=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "299089600",
+      "url": "/relay/?bank=loop&edition=110986875371520000001&section=32&take=100",
+      "original": "/playbill/loop/star-town/?ink=0&slant=0&paper=0&noise=0&lines=0&light=0&drive=0&start=0&camera=0&face=0&pattern=0&letters=0&date=0&section=32"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "299089601",
+      "url": "/relay/?bank=quire&edition=1&section=1&take=1",
+      "original": "/playbill/quire/inner-line/?ink=0&slant=0&paper=0&noise=0&lines=0&light=0&drive=0&start=0&camera=0&face=0&pattern=0&letters=0&date=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "299857600",
+      "url": "/relay/?bank=quire&edition=110986875371520000001&section=32&take=100",
+      "original": "/playbill/quire/outer-house/?ink=0&slant=0&paper=0&noise=0&lines=0&light=0&drive=0&start=0&camera=0&face=0&pattern=0&letters=0&date=0&section=32"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "299857601",
+      "url": "/relay/?bank=rally&edition=1&section=1&take=1",
+      "original": "/playbill/rally/city-gate/?ink=0&slant=0&paper=0&noise=0&lines=0&light=0&drive=0&start=0&camera=0&face=0&pattern=0&letters=0&date=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "300625600",
+      "url": "/relay/?bank=rally&edition=110986875371520000001&section=32&take=100",
+      "original": "/playbill/rally/deep-way/?ink=0&slant=0&paper=0&noise=0&lines=0&light=0&drive=0&start=0&camera=0&face=0&pattern=0&letters=0&date=0&section=32"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "300625601",
+      "url": "/relay/?bank=forma&edition=1&section=1&take=1",
+      "original": "/playbill/forma/blue-town/?ink=0&slant=0&paper=0&noise=0&lines=0&light=0&drive=0&start=0&camera=0&face=0&pattern=0&letters=0&date=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "301393600",
+      "url": "/relay/?bank=forma&edition=110986875371520000001&section=32&take=100",
+      "original": "/playbill/forma/red-point/?ink=0&slant=0&paper=0&noise=0&lines=0&light=0&drive=0&start=0&camera=0&face=0&pattern=0&letters=0&date=0&section=32"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "301393601",
+      "url": "/relay/?bank=spoke&edition=1&section=1&take=1",
+      "original": "/playbill/spoke/field-house/?ink=0&slant=0&paper=0&noise=0&lines=0&light=0&drive=0&start=0&camera=0&face=0&pattern=0&letters=0&date=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "302161600",
+      "url": "/relay/?bank=spoke&edition=110986875371520000001&section=32&take=100",
+      "original": "/playbill/spoke/south-hill/?ink=0&slant=0&paper=0&noise=0&lines=0&light=0&drive=0&start=0&camera=0&face=0&pattern=0&letters=0&date=0&section=32"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "302161601",
+      "url": "/relay/?bank=pivot&edition=1&section=1&take=1",
+      "original": "/playbill/pivot/day-way/?ink=0&slant=0&paper=0&noise=0&lines=0&light=0&drive=0&start=0&camera=0&face=0&pattern=0&letters=0&date=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "302929600",
+      "url": "/relay/?bank=pivot&edition=110986875371520000001&section=32&take=100",
+      "original": "/playbill/pivot/moon-side/?ink=0&slant=0&paper=0&noise=0&lines=0&light=0&drive=0&start=0&camera=0&face=0&pattern=0&letters=0&date=0&section=32"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "302929601",
+      "url": "/relay/?bank=medusa&edition=1&section=1&take=1",
+      "original": "/nocturne/medusa/blue-hour/?tint=0&incline=0&back=0&dust=0&density=0&light=0&wave=0&start=0&lens=0&surface=0&warp=0&shutter=0&path=0&swarm=0&score=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "303745600",
+      "url": "/relay/?bank=medusa&edition=13318425044582400000001&section=34&take=100",
+      "original": "/nocturne/medusa/wild-light/?tint=0&incline=0&back=0&dust=0&density=0&light=0&wave=0&start=0&lens=0&surface=0&warp=0&shutter=0&path=0&swarm=0&score=0&section=34"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "303745601",
+      "url": "/relay/?bank=echo&edition=1&section=1&take=1",
+      "original": "/nocturne/echo/pale-trace/?tint=0&incline=0&back=0&dust=0&density=0&light=0&wave=0&start=0&lens=0&surface=0&warp=0&shutter=0&path=0&swarm=0&score=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "304561600",
+      "url": "/relay/?bank=echo&edition=13318425044582400000001&section=34&take=100",
+      "original": "/nocturne/echo/pearl-arc/?tint=0&incline=0&back=0&dust=0&density=0&light=0&wave=0&start=0&lens=0&surface=0&warp=0&shutter=0&path=0&swarm=0&score=0&section=34"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "304561601",
+      "url": "/relay/?bank=helix&edition=1&section=1&take=1",
+      "original": "/nocturne/helix/dark-rain/?tint=0&incline=0&back=0&dust=0&density=0&light=0&wave=0&start=0&lens=0&surface=0&warp=0&shutter=0&path=0&swarm=0&score=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "305377600",
+      "url": "/relay/?bank=helix&edition=13318425044582400000001&section=34&take=100",
+      "original": "/nocturne/helix/low-air/?tint=0&incline=0&back=0&dust=0&density=0&light=0&wave=0&start=0&lens=0&surface=0&warp=0&shutter=0&path=0&swarm=0&score=0&section=34"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "305377601",
+      "url": "/relay/?bank=veil&edition=1&section=1&take=1",
+      "original": "/nocturne/veil/quiet-light/?tint=0&incline=0&back=0&dust=0&density=0&light=0&wave=0&start=0&lens=0&surface=0&warp=0&shutter=0&path=0&swarm=0&score=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "306193600",
+      "url": "/relay/?bank=veil&edition=13318425044582400000001&section=34&take=100",
+      "original": "/nocturne/veil/last-dust/?tint=0&incline=0&back=0&dust=0&density=0&light=0&wave=0&start=0&lens=0&surface=0&warp=0&shutter=0&path=0&swarm=0&score=0&section=34"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "306193601",
+      "url": "/relay/?bank=corolla&edition=1&section=1&take=1",
+      "original": "/nocturne/corolla/black-arc/?tint=0&incline=0&back=0&dust=0&density=0&light=0&wave=0&start=0&lens=0&surface=0&warp=0&shutter=0&path=0&swarm=0&score=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "307009600",
+      "url": "/relay/?bank=corolla&edition=13318425044582400000001&section=34&take=100",
+      "original": "/nocturne/corolla/neon-current/?tint=0&incline=0&back=0&dust=0&density=0&light=0&wave=0&start=0&lens=0&surface=0&warp=0&shutter=0&path=0&swarm=0&score=0&section=34"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "307009601",
+      "url": "/relay/?bank=orrery&edition=1&section=1&take=1",
+      "original": "/nocturne/orrery/glass-air/?tint=0&incline=0&back=0&dust=0&density=0&light=0&wave=0&start=0&lens=0&surface=0&warp=0&shutter=0&path=0&swarm=0&score=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "307825600",
+      "url": "/relay/?bank=orrery&edition=13318425044582400000001&section=34&take=100",
+      "original": "/nocturne/orrery/blue-tide/?tint=0&incline=0&back=0&dust=0&density=0&light=0&wave=0&start=0&lens=0&surface=0&warp=0&shutter=0&path=0&swarm=0&score=0&section=34"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "307825601",
+      "url": "/relay/?bank=cove&edition=1&section=1&take=1",
+      "original": "/cutaway/cove/port-ash/?tint=0&rise=0&paper=0&grain=0&detail=0&sun=0&flow=0&start=0&lens=0&wall=0&align=0&shade=0&camera=0&fabric=0&street=0&weather=0&score=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "308689600",
+      "url": "/relay/?bank=cove&edition=1598211005349888000000001&section=36&take=100",
+      "original": "/cutaway/cove/grand-hill/?tint=0&rise=0&paper=0&grain=0&detail=0&sun=0&flow=0&start=0&lens=0&wall=0&align=0&shade=0&camera=0&fabric=0&street=0&weather=0&score=0&section=36"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "308689601",
+      "url": "/relay/?bank=pines&edition=1&section=1&take=1",
+      "original": "/cutaway/pines/red-stone/?tint=0&rise=0&paper=0&grain=0&detail=0&sun=0&flow=0&start=0&lens=0&wall=0&align=0&shade=0&camera=0&fabric=0&street=0&weather=0&score=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "309553600",
+      "url": "/relay/?bank=pines&edition=1598211005349888000000001&section=36&take=100",
+      "original": "/cutaway/pines/south-bell/?tint=0&rise=0&paper=0&grain=0&detail=0&sun=0&flow=0&start=0&lens=0&wall=0&align=0&shade=0&camera=0&fabric=0&street=0&weather=0&score=0&section=36"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "309553601",
+      "url": "/relay/?bank=depot&edition=1&section=1&take=1",
+      "original": "/cutaway/depot/fort-cross/?tint=0&rise=0&paper=0&grain=0&detail=0&sun=0&flow=0&start=0&lens=0&wall=0&align=0&shade=0&camera=0&fabric=0&street=0&weather=0&score=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "310417600",
+      "url": "/relay/?bank=depot&edition=1598211005349888000000001&section=36&take=100",
+      "original": "/cutaway/depot/lower-end/?tint=0&rise=0&paper=0&grain=0&detail=0&sun=0&flow=0&start=0&lens=0&wall=0&align=0&shade=0&camera=0&fabric=0&street=0&weather=0&score=0&section=36"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "310417601",
+      "url": "/relay/?bank=stack&edition=1&section=1&take=1",
+      "original": "/cutaway/stack/far-hill/?tint=0&rise=0&paper=0&grain=0&detail=0&sun=0&flow=0&start=0&lens=0&wall=0&align=0&shade=0&camera=0&fabric=0&street=0&weather=0&score=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "311281600",
+      "url": "/relay/?bank=stack&edition=1598211005349888000000001&section=36&take=100",
+      "original": "/cutaway/stack/great-glen/?tint=0&rise=0&paper=0&grain=0&detail=0&sun=0&flow=0&start=0&lens=0&wall=0&align=0&shade=0&camera=0&fabric=0&street=0&weather=0&score=0&section=36"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "311281601",
+      "url": "/relay/?bank=quay&edition=1&section=1&take=1",
+      "original": "/cutaway/quay/long-bell/?tint=0&rise=0&paper=0&grain=0&detail=0&sun=0&flow=0&start=0&lens=0&wall=0&align=0&shade=0&camera=0&fabric=0&street=0&weather=0&score=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "312145600",
+      "url": "/relay/?bank=quay&edition=1598211005349888000000001&section=36&take=100",
+      "original": "/cutaway/quay/white-moss/?tint=0&rise=0&paper=0&grain=0&detail=0&sun=0&flow=0&start=0&lens=0&wall=0&align=0&shade=0&camera=0&fabric=0&street=0&weather=0&score=0&section=36"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "312145601",
+      "url": "/relay/?bank=rotor&edition=1&section=1&take=1",
+      "original": "/cutaway/rotor/cape-end/?tint=0&rise=0&paper=0&grain=0&detail=0&sun=0&flow=0&start=0&lens=0&wall=0&align=0&shade=0&camera=0&fabric=0&street=0&weather=0&score=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "313009600",
+      "url": "/relay/?bank=rotor&edition=1598211005349888000000001&section=36&take=100",
+      "original": "/cutaway/rotor/port-vale/?tint=0&rise=0&paper=0&grain=0&detail=0&sun=0&flow=0&start=0&lens=0&wall=0&align=0&shade=0&camera=0&fabric=0&street=0&weather=0&score=0&section=36"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "313009601",
+      "url": "/relay/?bank=apex&edition=1&section=1&take=1",
+      "original": "/overdrive/apex/zero-rush/?ink=0&width=0&surface=0&grain=0&detail=0&beacon=0&velocity=0&start=0&lens=0&stripe=0&bank=0&shade=0&camera=0&finish=0&gate=0&weather=0&course=0&trail=0&score=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "313921600",
+      "url": "/relay/?bank=apex&edition=191785320641986560000000001&section=38&take=100",
+      "original": "/overdrive/apex/hyper-drive/?ink=0&width=0&surface=0&grain=0&detail=0&beacon=0&velocity=0&start=0&lens=0&stripe=0&bank=0&shade=0&camera=0&finish=0&gate=0&weather=0&course=0&trail=0&score=0&section=38"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "313921601",
+      "url": "/relay/?bank=spray&edition=1&section=1&take=1",
+      "original": "/overdrive/spray/ultra-line/?ink=0&width=0&surface=0&grain=0&detail=0&beacon=0&velocity=0&start=0&lens=0&stripe=0&bank=0&shade=0&camera=0&finish=0&gate=0&weather=0&course=0&trail=0&score=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "314833600",
+      "url": "/relay/?bank=spray&edition=191785320641986560000000001&section=38&take=100",
+      "original": "/overdrive/spray/sonic-arc/?ink=0&width=0&surface=0&grain=0&detail=0&beacon=0&velocity=0&start=0&lens=0&stripe=0&bank=0&shade=0&camera=0&finish=0&gate=0&weather=0&course=0&trail=0&score=0&section=38"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "314833601",
+      "url": "/relay/?bank=vector&edition=1&section=1&take=1",
+      "original": "/overdrive/vector/blue-run/?ink=0&width=0&surface=0&grain=0&detail=0&beacon=0&velocity=0&start=0&lens=0&stripe=0&bank=0&shade=0&camera=0&finish=0&gate=0&weather=0&course=0&trail=0&score=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "315745600",
+      "url": "/relay/?bank=vector&edition=191785320641986560000000001&section=38&take=100",
+      "original": "/overdrive/vector/high-peak/?ink=0&width=0&surface=0&grain=0&detail=0&beacon=0&velocity=0&start=0&lens=0&stripe=0&bank=0&shade=0&camera=0&finish=0&gate=0&weather=0&course=0&trail=0&score=0&section=38"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "315745601",
+      "url": "/relay/?bank=bolt&edition=1&section=1&take=1",
+      "original": "/overdrive/bolt/wild-drive/?ink=0&width=0&surface=0&grain=0&detail=0&beacon=0&velocity=0&start=0&lens=0&stripe=0&bank=0&shade=0&camera=0&finish=0&gate=0&weather=0&course=0&trail=0&score=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "316657600",
+      "url": "/relay/?bank=bolt&edition=191785320641986560000000001&section=38&take=100",
+      "original": "/overdrive/bolt/final-loop/?ink=0&width=0&surface=0&grain=0&detail=0&beacon=0&velocity=0&start=0&lens=0&stripe=0&bank=0&shade=0&camera=0&finish=0&gate=0&weather=0&course=0&trail=0&score=0&section=38"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "316657601",
+      "url": "/relay/?bank=frost&edition=1&section=1&take=1",
+      "original": "/overdrive/frost/neon-arc/?ink=0&width=0&surface=0&grain=0&detail=0&beacon=0&velocity=0&start=0&lens=0&stripe=0&bank=0&shade=0&camera=0&finish=0&gate=0&weather=0&course=0&trail=0&score=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "317569600",
+      "url": "/relay/?bank=frost&edition=191785320641986560000000001&section=38&take=100",
+      "original": "/overdrive/frost/gold-shift/?ink=0&width=0&surface=0&grain=0&detail=0&beacon=0&velocity=0&start=0&lens=0&stripe=0&bank=0&shade=0&camera=0&finish=0&gate=0&weather=0&course=0&trail=0&score=0&section=38"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "317569601",
+      "url": "/relay/?bank=burn&edition=1&section=1&take=1",
+      "original": "/overdrive/burn/red-peak/?ink=0&width=0&surface=0&grain=0&detail=0&beacon=0&velocity=0&start=0&lens=0&stripe=0&bank=0&shade=0&camera=0&finish=0&gate=0&weather=0&course=0&trail=0&score=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "318481600",
+      "url": "/relay/?bank=burn&edition=191785320641986560000000001&section=38&take=100",
+      "original": "/overdrive/burn/zero-pulse/?ink=0&width=0&surface=0&grain=0&detail=0&beacon=0&velocity=0&start=0&lens=0&stripe=0&bank=0&shade=0&camera=0&finish=0&gate=0&weather=0&course=0&trail=0&score=0&section=38"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "318481601",
+      "url": "/relay/?bank=brio&edition=1&section=1&take=1",
+      "original": "/vitrine/brio/opal-mist/?ink=0&profile=0&studio=0&grain=0&detail=0&key=0&spin=0&start=0&lens=0&metal=0&incline=0&shade=0&camera=0&gloss=0&backdrop=0&dust=0&cut=0&polish=0&mount=0&beam=0&score=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "319441600",
+      "url": "/relay/?bank=brio&edition=23014238477038387200000000001&section=40&take=100",
+      "original": "/vitrine/brio/mauve-veil/?ink=0&profile=0&studio=0&grain=0&detail=0&key=0&spin=0&start=0&lens=0&metal=0&incline=0&shade=0&camera=0&gloss=0&backdrop=0&dust=0&cut=0&polish=0&mount=0&beam=0&score=0&section=40"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "319441601",
+      "url": "/relay/?bank=halo&edition=1&section=1&take=1",
+      "original": "/vitrine/halo/pure-light/?ink=0&profile=0&studio=0&grain=0&detail=0&key=0&spin=0&start=0&lens=0&metal=0&incline=0&shade=0&camera=0&gloss=0&backdrop=0&dust=0&cut=0&polish=0&mount=0&beam=0&score=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "320401600",
+      "url": "/relay/?bank=halo&edition=23014238477038387200000000001&section=40&take=100",
+      "original": "/vitrine/halo/pink-spire/?ink=0&profile=0&studio=0&grain=0&detail=0&key=0&spin=0&start=0&lens=0&metal=0&incline=0&shade=0&camera=0&gloss=0&backdrop=0&dust=0&cut=0&polish=0&mount=0&beam=0&score=0&section=40"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "320401601",
+      "url": "/relay/?bank=strand&edition=1&section=1&take=1",
+      "original": "/vitrine/strand/dark-bloom/?ink=0&profile=0&studio=0&grain=0&detail=0&key=0&spin=0&start=0&lens=0&metal=0&incline=0&shade=0&camera=0&gloss=0&backdrop=0&dust=0&cut=0&polish=0&mount=0&beam=0&score=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "321361600",
+      "url": "/relay/?bank=strand&edition=23014238477038387200000000001&section=40&take=100",
+      "original": "/vitrine/strand/rose-tide/?ink=0&profile=0&studio=0&grain=0&detail=0&key=0&spin=0&start=0&lens=0&metal=0&incline=0&shade=0&camera=0&gloss=0&backdrop=0&dust=0&cut=0&polish=0&mount=0&beam=0&score=0&section=40"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "321361601",
+      "url": "/relay/?bank=dial&edition=1&section=1&take=1",
+      "original": "/vitrine/dial/sea-veil/?ink=0&profile=0&studio=0&grain=0&detail=0&key=0&spin=0&start=0&lens=0&metal=0&incline=0&shade=0&camera=0&gloss=0&backdrop=0&dust=0&cut=0&polish=0&mount=0&beam=0&score=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "322321600",
+      "url": "/relay/?bank=dial&edition=23014238477038387200000000001&section=40&take=100",
+      "original": "/vitrine/dial/amber-facet/?ink=0&profile=0&studio=0&grain=0&detail=0&key=0&spin=0&start=0&lens=0&metal=0&incline=0&shade=0&camera=0&gloss=0&backdrop=0&dust=0&cut=0&polish=0&mount=0&beam=0&score=0&section=40"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "322321601",
+      "url": "/relay/?bank=plume&edition=1&section=1&take=1",
+      "original": "/vitrine/plume/plum-spire/?ink=0&profile=0&studio=0&grain=0&detail=0&key=0&spin=0&start=0&lens=0&metal=0&incline=0&shade=0&camera=0&gloss=0&backdrop=0&dust=0&cut=0&polish=0&mount=0&beam=0&score=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "323281600",
+      "url": "/relay/?bank=plume&edition=23014238477038387200000000001&section=40&take=100",
+      "original": "/vitrine/plume/pale-glow/?ink=0&profile=0&studio=0&grain=0&detail=0&key=0&spin=0&start=0&lens=0&metal=0&incline=0&shade=0&camera=0&gloss=0&backdrop=0&dust=0&cut=0&polish=0&mount=0&beam=0&score=0&section=40"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "323281601",
+      "url": "/relay/?bank=fold&edition=1&section=1&take=1",
+      "original": "/vitrine/fold/jade-tide/?ink=0&profile=0&studio=0&grain=0&detail=0&key=0&spin=0&start=0&lens=0&metal=0&incline=0&shade=0&camera=0&gloss=0&backdrop=0&dust=0&cut=0&polish=0&mount=0&beam=0&score=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "324241600",
+      "url": "/relay/?bank=fold&edition=23014238477038387200000000001&section=40&take=100",
+      "original": "/vitrine/fold/opal-arc/?ink=0&profile=0&studio=0&grain=0&detail=0&key=0&spin=0&start=0&lens=0&metal=0&incline=0&shade=0&camera=0&gloss=0&backdrop=0&dust=0&cut=0&polish=0&mount=0&beam=0&score=0&section=40"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "324241601",
+      "url": "/relay/?bank=fells&edition=1&section=1&take=1",
+      "original": "/wildlight/fells/amber-reach/?ink=0&peak=0&sky=0&texture=0&strata=0&azimuth=0&wind=0&hour=0&lens=0&sun=0&slope=0&depth=0&drift=0&haze=0&clouds=0&spray=0&edge=0&glow=0&flight=0&weather=0&beacon=0&orbit=0&score=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "325249600",
+      "url": "/relay/?bank=fells&edition=2761708617244606464000000000001&section=42&take=100",
+      "original": "/wildlight/fells/last-rise/?ink=0&peak=0&sky=0&texture=0&strata=0&azimuth=0&wind=0&hour=0&lens=0&sun=0&slope=0&depth=0&drift=0&haze=0&clouds=0&spray=0&edge=0&glow=0&flight=0&weather=0&beacon=0&orbit=0&score=0&section=42"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "325249601",
+      "url": "/relay/?bank=skerry&edition=1&section=1&take=1",
+      "original": "/wildlight/skerry/twin-light/?ink=0&peak=0&sky=0&texture=0&strata=0&azimuth=0&wind=0&hour=0&lens=0&sun=0&slope=0&depth=0&drift=0&haze=0&clouds=0&spray=0&edge=0&glow=0&flight=0&weather=0&beacon=0&orbit=0&score=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "326257600",
+      "url": "/relay/?bank=skerry&edition=2761708617244606464000000000001&section=42&take=100",
+      "original": "/wildlight/skerry/elder-pass/?ink=0&peak=0&sky=0&texture=0&strata=0&azimuth=0&wind=0&hour=0&lens=0&sun=0&slope=0&depth=0&drift=0&haze=0&clouds=0&spray=0&edge=0&glow=0&flight=0&weather=0&beacon=0&orbit=0&score=0&section=42"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "326257601",
+      "url": "/relay/?bank=erg&edition=1&section=1&take=1",
+      "original": "/wildlight/erg/dark-line/?ink=0&peak=0&sky=0&texture=0&strata=0&azimuth=0&wind=0&hour=0&lens=0&sun=0&slope=0&depth=0&drift=0&haze=0&clouds=0&spray=0&edge=0&glow=0&flight=0&weather=0&beacon=0&orbit=0&score=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "327265600",
+      "url": "/relay/?bank=erg&edition=2761708617244606464000000000001&section=42&take=100",
+      "original": "/wildlight/erg/lone-bend/?ink=0&peak=0&sky=0&texture=0&strata=0&azimuth=0&wind=0&hour=0&lens=0&sun=0&slope=0&depth=0&drift=0&haze=0&clouds=0&spray=0&edge=0&glow=0&flight=0&weather=0&beacon=0&orbit=0&score=0&section=42"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "327265601",
+      "url": "/relay/?bank=taiga&edition=1&section=1&take=1",
+      "original": "/wildlight/taiga/deep-rise/?ink=0&peak=0&sky=0&texture=0&strata=0&azimuth=0&wind=0&hour=0&lens=0&sun=0&slope=0&depth=0&drift=0&haze=0&clouds=0&spray=0&edge=0&glow=0&flight=0&weather=0&beacon=0&orbit=0&score=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "328273600",
+      "url": "/relay/?bank=taiga&edition=2761708617244606464000000000001&section=42&take=100",
+      "original": "/wildlight/taiga/wolf-lake/?ink=0&peak=0&sky=0&texture=0&strata=0&azimuth=0&wind=0&hour=0&lens=0&sun=0&slope=0&depth=0&drift=0&haze=0&clouds=0&spray=0&edge=0&glow=0&flight=0&weather=0&beacon=0&orbit=0&score=0&section=42"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "328273601",
+      "url": "/relay/?bank=cinderfall&edition=1&section=1&take=1",
+      "original": "/wildlight/cinderfall/echo-pass/?ink=0&peak=0&sky=0&texture=0&strata=0&azimuth=0&wind=0&hour=0&lens=0&sun=0&slope=0&depth=0&drift=0&haze=0&clouds=0&spray=0&edge=0&glow=0&flight=0&weather=0&beacon=0&orbit=0&score=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "329281600",
+      "url": "/relay/?bank=cinderfall&edition=2761708617244606464000000000001&section=42&take=100",
+      "original": "/wildlight/cinderfall/blue-run/?ink=0&peak=0&sky=0&texture=0&strata=0&azimuth=0&wind=0&hour=0&lens=0&sun=0&slope=0&depth=0&drift=0&haze=0&clouds=0&spray=0&edge=0&glow=0&flight=0&weather=0&beacon=0&orbit=0&score=0&section=42"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "329281601",
+      "url": "/relay/?bank=boreal&edition=1&section=1&take=1",
+      "original": "/wildlight/boreal/still-bend/?ink=0&peak=0&sky=0&texture=0&strata=0&azimuth=0&wind=0&hour=0&lens=0&sun=0&slope=0&depth=0&drift=0&haze=0&clouds=0&spray=0&edge=0&glow=0&flight=0&weather=0&beacon=0&orbit=0&score=0&section=1"
+    },
+    {
+      "physical": true,
+      "chapter": true,
+      "position": "330289600",
+      "url": "/relay/?bank=boreal&edition=2761708617244606464000000000001&section=42&take=100",
+      "original": "/wildlight/boreal/amber-way/?ink=0&peak=0&sky=0&texture=0&strata=0&azimuth=0&wind=0&hour=0&lens=0&sun=0&slope=0&depth=0&drift=0&haze=0&clouds=0&spray=0&edge=0&glow=0&flight=0&weather=0&beacon=0&orbit=0&score=0&section=42"
+    }
+  ],
+  "samples": [
+    {
+      "name": "evidence/relay-brio.zip",
+      "n": 8,
+      "volume": "vitrine",
+      "folio": 1,
+      "take": 8,
+      "sections": 40
+    },
+    {
+      "name": "evidence/relay-halo.zip",
+      "n": 388800047,
+      "volume": "vitrine",
+      "folio": 3888001,
+      "take": 47,
+      "sections": 40
+    },
+    {
+      "name": "evidence/relay-strand.zip",
+      "n": 777600086,
+      "volume": "vitrine",
+      "folio": 7776001,
+      "take": 86,
+      "sections": 40
+    },
+    {
+      "name": "evidence/relay-dial.zip",
+      "n": 1166400025,
+      "volume": "vitrine",
+      "folio": 11664001,
+      "take": 25,
+      "sections": 40
+    },
+    {
+      "name": "evidence/relay-plume.zip",
+      "n": 1555200064,
+      "volume": "vitrine",
+      "folio": 15552001,
+      "take": 64,
+      "sections": 40
+    },
+    {
+      "name": "evidence/relay-fold.zip",
+      "n": 1944000003,
+      "volume": "vitrine",
+      "folio": 19440001,
+      "take": 3,
+      "sections": 40
+    },
+    {
+      "name": "evidence/relay-fells.zip",
+      "n": 2332800042,
+      "volume": "wildlight",
+      "folio": 1,
+      "take": 42,
+      "sections": 42
+    },
+    {
+      "name": "evidence/relay-skerry.zip",
+      "n": 2342400081,
+      "volume": "wildlight",
+      "folio": 96001,
+      "take": 81,
+      "sections": 42
+    },
+    {
+      "name": "evidence/relay-erg.zip",
+      "n": 2352000020,
+      "volume": "wildlight",
+      "folio": 192001,
+      "take": 20,
+      "sections": 42
+    },
+    {
+      "name": "evidence/relay-taiga.zip",
+      "n": 2361600059,
+      "volume": "wildlight",
+      "folio": 288001,
+      "take": 59,
+      "sections": 42
+    },
+    {
+      "name": "evidence/relay-cinderfall.zip",
+      "n": 2371200098,
+      "volume": "wildlight",
+      "folio": 384001,
+      "take": 98,
+      "sections": 42
+    },
+    {
+      "name": "evidence/relay-boreal.zip",
+      "n": 2380800037,
+      "volume": "wildlight",
+      "folio": 480001,
+      "take": 37,
+      "sections": 42
+    }
+  ],
+  "dictionaryBoundaryChecks": 5760
+}

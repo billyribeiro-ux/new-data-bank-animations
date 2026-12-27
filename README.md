@@ -1,5 +1,89 @@
 # Sakae motion editions
 
+[Open Relay](http://127.0.0.1:4480/relay/) · [Try a single chapter](http://127.0.0.1:4480/relay/?volume=vitrine&folio=832004&take=95&section=5) · [Direct a live page](http://127.0.0.1:4480/relay/?bank=cinema&edition=1&take=27) · [Choose from the section library](http://127.0.0.1:4480/sections/)
+
+## Relay
+
+Scroll over the scene, swipe up or press the right arrow. A 2.65-second transition carries the scene into the next chapter. Pick a take to replay its entrance or use the circular arrow. The ten camera moves change framing and type motion, and the ten masks change the reveal. Reduced motion skips the reveal. Live scenes retain the source page's own motion preferences.
+
+![Relay in the Fells](evidence/relay-desktop.jpg)
+
+[Mid-transition](evidence/relay-cut.jpg) · [Phone](evidence/relay-phone.jpg) · [Chrome results](evidence/relay-browser.json)
+
+**Library** opens Wildlight and Vitrine as canvas editions or any of 58 live collections. **Solo section** gives the current chapter its own URL. **Interact** opens the original live section with its own controls. **ZIP** includes the journey and a separate HTML document for every chapter. The two offline collections share one local player per ZIP. Live ZIPs embed the site at the origin where they were downloaded and need that server running.
+
+### What grew by 100×
+
+The [baseline](evidence/sections-physical.json) at `e5b7d7fd` has 237,130 static edition paths and 3,302,896 chapter positions. Relay adds one player route. Every source path keeps its original artwork and content.
+
+| Unit                | Source positions | Saved Relay URLs |
+| ------------------- | ---------------: | ---------------: |
+| Whole journeys      |          237,130 |       23,713,000 |
+| Individual chapters |        3,302,896 |      330,289,600 |
+
+The [link inventory](evidence/relay-links.json) covers one default edition per source path. Each of the 58 folders in [relay-links](evidence/relay-links/) contains a full-journey list plus separate chapter lists (1,853 in all). Decompress each `.txt.zst` as a Zstandard stream, including all concatenated frames. Each line holds one complete relative URL. The [independent audit](evidence/relay-audit.json) checked all 354,002,600 lines, including take order. The larger configurable counts in the inventory include other source query settings and must be kept separate. These are variants of existing designs.
+
+### Compare all 100 takes
+
+Each cell replays the same isolated scene. The first number in a URL is one-based where it identifies a folio, edition, chapter or take.
+
+| Camera   | Undertow                                                                      | Oculus                                                                        | Pleats                                                                        | Venetian                                                                      | Circuit                                                                       | Sundial                                                                       | Envelope                                                                      | Ribbon                                                                        | Harlequin                                                                     | Curtain                                                                         |
+| -------- | ----------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | ----------------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
+| Dolly    | [01](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=1)  | [02](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=2)  | [03](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=3)  | [04](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=4)  | [05](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=5)  | [06](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=6)  | [07](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=7)  | [08](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=8)  | [09](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=9)  | [10](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=10)   |
+| Crane    | [11](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=11) | [12](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=12) | [13](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=13) | [14](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=14) | [15](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=15) | [16](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=16) | [17](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=17) | [18](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=18) | [19](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=19) | [20](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=20)   |
+| Barrel   | [21](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=21) | [22](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=22) | [23](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=23) | [24](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=24) | [25](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=25) | [26](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=26) | [27](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=27) | [28](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=28) | [29](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=29) | [30](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=30)   |
+| Pendulum | [31](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=31) | [32](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=32) | [33](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=33) | [34](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=34) | [35](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=35) | [36](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=36) | [37](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=37) | [38](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=38) | [39](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=39) | [40](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=40)   |
+| Tracking | [41](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=41) | [42](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=42) | [43](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=43) | [44](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=44) | [45](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=45) | [46](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=46) | [47](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=47) | [48](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=48) | [49](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=49) | [50](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=50)   |
+| Bow      | [51](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=51) | [52](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=52) | [53](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=53) | [54](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=54) | [55](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=55) | [56](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=56) | [57](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=57) | [58](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=58) | [59](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=59) | [60](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=60)   |
+| Focus    | [61](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=61) | [62](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=62) | [63](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=63) | [64](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=64) | [65](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=65) | [66](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=66) | [67](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=67) | [68](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=68) | [69](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=69) | [70](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=70)   |
+| Cant     | [71](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=71) | [72](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=72) | [73](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=73) | [74](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=74) | [75](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=75) | [76](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=76) | [77](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=77) | [78](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=78) | [79](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=79) | [80](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=80)   |
+| Swing    | [81](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=81) | [82](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=82) | [83](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=83) | [84](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=84) | [85](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=85) | [86](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=86) | [87](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=87) | [88](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=88) | [89](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=89) | [90](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=90)   |
+| Slip     | [91](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=91) | [92](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=92) | [93](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=93) | [94](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=94) | [95](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=95) | [96](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=96) | [97](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=97) | [98](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=98) | [99](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=99) | [100](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&section=4&take=100) |
+
+### Offline chapters
+
+Download a sample and extract the ZIP before opening `index.html` or an individual `section-NN.html`.
+
+- Vitrine has 40 chapters per journey. [Brio](evidence/relay-brio.zip) · [Halo](evidence/relay-halo.zip) · [Strand](evidence/relay-strand.zip) · [Dial](evidence/relay-dial.zip) · [Plume](evidence/relay-plume.zip) · [Fold](evidence/relay-fold.zip)
+- Wildlight has 42 chapters per journey. [Fells](evidence/relay-fells.zip) · [Skerry](evidence/relay-skerry.zip) · [Erg](evidence/relay-erg.zip) · [Taiga](evidence/relay-taiga.zip) · [Cinderfall](evidence/relay-cinderfall.zip) · [Boreal](evidence/relay-boreal.zip)
+
+The [offline inventory](evidence/relay-books.json) stores 23,904,000 existing folio keys and 288,000 journey templates plus 11,808,000 chapter templates in 2,880 dictionaries. Each work has 100 HTML templates per page, one per take. Substitute the folio number for `@folio@` to play a specific edition. This gives **2,390,400,000 extractable journeys** and **95,731,200,000 extractable individual chapters**. These are combinations of stored fields. They overlap the live catalogue and are excluded from physical file counts. The earlier 24,413,964 [separate archive members](evidence/wildlight-members.json) use a different unit.
+
+[Offline browser checks](evidence/relay-offline.json) covered every HTML page in the twelve sample ZIPs and four single-file exports with the network disabled. [Boundary checks](evidence/relay-positions.json) cover both ends of every dictionary and 464 live addresses. The Chrome run compares screenshots of the same artwork frozen at the midpoint of each entrance and opens the first and last configured chapter of every live collection.
+
+### Extract and verify
+
+Offline position order is Vitrine then Wildlight, followed by folio, take and chapter. Extraction requires a new destination directory. A single chapter includes its player inline. Live lookups print a URL and use the full configuration space unless `--physical` is present.
+
+```sh
+node evidence/relay-extract.mjs --journey 2332800042 --output-dir relay-fells
+node evidence/relay-extract.mjs --journey 2332800042 --section 7 --output-dir relay-palette
+node evidence/relay-extract.mjs --position 95731200000 --output-dir relay-last
+node evidence/relay-extract.mjs --physical --live-section 330289600
+node evidence/relay-extract.mjs --live-journey 23713000
+```
+
+Run with Node 26 and Python 3.14 or newer. The browser checks use Chrome. The first three commands regenerate the player and compressed inventories.
+
+```sh
+node evidence/relay-player.mjs
+node evidence/relay-index.mjs
+node evidence/relay-books.mjs
+node evidence/relay-books.mjs --verify
+python3 evidence/relay-audit.py
+node evidence/relay-positions.mjs
+node evidence/relay-offline.mjs
+pnpm exec vp build
+# Run pnpm exec vp preview --host 127.0.0.1 --port 4480 --strictPort in another terminal
+node evidence/relay-browser.mjs
+pnpm exec vp fmt evidence/relay-*.json
+pnpm exec vp check
+pnpm exec tsc --noEmit
+pnpm exec vp test run
+```
+
+## Source collections
+
 [Wildlight](http://127.0.0.1:4480/wildlight/) · [Trail finder](http://127.0.0.1:4480/wildlight/plans/) · [Vitrine](http://127.0.0.1:4480/vitrine/) · [Piece finder](http://127.0.0.1:4480/vitrine/plans/) · [Overdrive](http://127.0.0.1:4480/overdrive/) · [Run finder](http://127.0.0.1:4480/overdrive/plans/) · [Cutaway](http://127.0.0.1:4480/cutaway/) · [Plan finder](http://127.0.0.1:4480/cutaway/plans/) · [Nocturne](http://127.0.0.1:4480/nocturne/) · [Light motion lab](http://127.0.0.1:4480/nocturne/lab/) · [Playbill](http://127.0.0.1:4480/playbill/) · [Event motion lab](http://127.0.0.1:4480/playbill/lab/) · [Afterlight](http://127.0.0.1:4480/afterlight/) · [Landscape motion lab](http://127.0.0.1:4480/afterlight/lab/) · [Motif](http://127.0.0.1:4480/motif/) · [Motif motion lab](http://127.0.0.1:4480/motif/lab/) · [Florica](http://127.0.0.1:4480/florica/) · [Botanical motion lab](http://127.0.0.1:4480/florica/lab/) · [Sidera](http://127.0.0.1:4480/sidera/) · [Orbit motion lab](http://127.0.0.1:4480/sidera/lab/) · [Hadal](http://127.0.0.1:4480/hadal/) · [Dive motion lab](http://127.0.0.1:4480/hadal/lab/) · [Prism](http://127.0.0.1:4480/prism/) · [Print motion lab](http://127.0.0.1:4480/prism/lab/) · [Nightline](http://127.0.0.1:4480/line/) · [Rail motion lab](http://127.0.0.1:4480/line/lab/) · [Section library](http://127.0.0.1:4480/sections/) · [Pleat](http://127.0.0.1:4480/pleat/) · [Textile lab](http://127.0.0.1:4480/pleat/lab/) · [Relief](http://127.0.0.1:4480/relief/) · [Landscape lab](http://127.0.0.1:4480/relief/lab/) · [Kinoscope](http://127.0.0.1:4480/cinema/) · [3D motion lab](http://127.0.0.1:4480/cinema/lab/) · [Atlas](http://127.0.0.1:4480/atlas/) · [Composer](http://127.0.0.1:4480/motion/composer/) · [Original sites](http://127.0.0.1:4480/#sites) · [Original motion library](http://127.0.0.1:4480/motion/)
 
 **237,130 static edition pages across 58 collections**, up from 235,690 (+0.61%). Wildlight adds 1,440 pages with 42 chapters each. The [physical index](evidence/sections-physical.zip) covers **3,302,896 chapter links**, up from 3,242,416 (+60,480). It uses one edition with all query controls at zero per path, grouped into 1,853 CSV files. Gallery links use their own visual settings.
