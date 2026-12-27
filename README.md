@@ -1,5 +1,63 @@
 # Sakae motion editions
 
+[Play a full journey](http://127.0.0.1:4480/relay/?volume=wildlight&folio=1&take=31&cue=34) · [Open one chapter](http://127.0.0.1:4480/relay/?volume=vitrine&folio=832004&take=95&section=5&cue=48) · [Try a live collection](http://127.0.0.1:4480/relay/?bank=cinema&edition=1&take=38&cue=64) · [Download the offline gallery](evidence/cue-gallery.zip)
+
+## Cue Studio
+
+Choose **Cue** in Relay to pair one of ten animated scenes with one of ten title motions. Each 3.6-second transition uses the current chapter name. Change **Take** to vary the reveal and camera movement. The 100 takes and 100 cues provide 10,000 combinations per source. Choose **No cue** for the original 2.65-second transition. The new artwork and animated titles are skipped with reduced motion.
+
+[![Offline screening room](evidence/cue-gallery.jpg)](evidence/cue-gallery.zip)
+
+[Desktop](evidence/cue-desktop.jpg) · [Studio](evidence/cue-studio.jpg) · [Phone](evidence/cue-phone.jpg) · [Offline checks](evidence/cue-gallery.json) · [Live checks](evidence/cue-browser.json)
+
+- **Offline gallery** — Unzip [cue-gallery.zip](evidence/cue-gallery.zip) and open its top-level `index.html`. Pick one of twelve collections, then select a full journey or a chapter. The ZIP contains 1,200 complete journey documents, 49,200 individual chapter documents, 100 thumbnails, a gallery page and one shared player. Keep the folders together. The gallery samples use different underlying folios and takes.
+- **Live samples** — [cue-samples.zip](evidence/cue-samples.zip) has 58 folders, one per live collection. Each folder has a journey CSV and one CSV per chapter number. Open any of the 191,100 example links with the production preview on port 4480. Each file includes all 100 cues.
+- **Individual exports** — **Solo section** opens the current chapter with its own URL. **ZIP** exports the whole journey plus each chapter in a separate file. Wildlight and Vitrine volumes work offline. Live collection exports need the server at the saved origin. Use the extraction command below for a single self-contained chapter.
+
+### Verified scope
+
+The baseline is the [Relay index](evidence/relay-links.json) at `6bb59533`. A physical source is one of the 237,130 existing static edition paths with its default settings. Each URL includes a take and a cue. The counts describe motion variants of the existing catalogue. The number of independently authored source sites did not grow by 100×.
+
+| Unit                                      |       Previous |     With 100 cues |
+| ----------------------------------------- | -------------: | ----------------: |
+| Journey URLs on physical sources          |     23,713,000 |     2,371,300,000 |
+| Separate chapter URLs on physical sources |    330,289,600 |    33,028,960,000 |
+| Extractable offline journeys              |  2,390,400,000 |   239,040,000,000 |
+| Extractable offline chapters              | 95,731,200,000 | 9,573,120,000,000 |
+
+The [stream audit](evidence/cue-index.json) expands every source URL and records a SHA-256 digest, byte count and URL count for each of 1,911 groups. The compressed source lists and ordered cue suffixes reconstruct the exact streams. The expanded 35,400,260,000 URLs were hashed as text. Browser checks covered samples. The [range audit](evidence/cue-ranges.json) checks numerical boundaries, including all 2,880 offline dictionaries. Offline counts refer to combinations extractable on demand. They overlap the live library and should be reported separately. Only the gallery samples are unpacked into actual named HTML members in the new ZIP.
+
+### Look up or export by number
+
+Positions start at 1. Live order follows collection, edition, chapter when requested, take and cue. Use `--configured` for all source query settings. Offline order follows volume, work, folio, take, chapter when requested and cue. The last index is always the cue. Use a new output directory for each export.
+
+```sh
+node evidence/cue-extract.mjs --live-journey 2371300000
+node evidence/cue-extract.mjs --live-section 33028960000
+node evidence/cue-extract.mjs --journey 233280003034 --output-dir fells-journey
+node evidence/cue-extract.mjs --journey 233280003034 --section 7 --output-dir fells-colour
+node evidence/cue-extract.mjs --position 9573120000000 --output-dir last-chapter
+python3 evidence/cue-list.py fells/04 --start 99 --limit 5
+```
+
+The list command uses the order within a particular group, with all cues adjacent for each URL. Replace `fells/04` with `fells/full` for journeys. `--all` writes the entire group and verifies its digest.
+
+### Reproduce the checks
+
+Use Node 26, Python 3.14+ and Chrome. The bulk hashing helper uses Apple clang and CommonCrypto on macOS. It streams the complete expansion without writing the expanded lists to disk. The offline checks use the shared player and the existing Relay dictionaries. Start the production preview separately for the live checks.
+
+```sh
+python3 evidence/relay-audit.py
+python3 evidence/cue-index.py
+node evidence/cue-ranges.mjs
+node evidence/cue-gallery.mjs
+node evidence/cue-browser.mjs
+pnpm exec vp fmt evidence/cue-*.json evidence/relay-audit.json
+pnpm exec vp check
+pnpm exec tsc --noEmit
+pnpm exec vp test run
+```
+
 [Open Relay](http://127.0.0.1:4480/relay/) · [Try a single chapter](http://127.0.0.1:4480/relay/?volume=vitrine&folio=832004&take=95&section=5) · [Direct a live page](http://127.0.0.1:4480/relay/?bank=cinema&edition=1&take=27) · [Choose from the section library](http://127.0.0.1:4480/sections/)
 
 ## Relay

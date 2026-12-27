@@ -82,7 +82,7 @@ try {
   await wait(3);
   const still = () =>
     p
-      .locator("canvas")
+      .locator("canvas[data-index]")
       .evaluate((el) => el.toDataURL())
       .then(hash);
   const frozen = await still();

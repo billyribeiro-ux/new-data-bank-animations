@@ -25,11 +25,14 @@ try {
   });
   const visit = async (path, take, scene) => {
     await p.goto(pathToFileURL(path).href);
-    await p.waitForSelector('.booth[data-take="' + take + '"][data-scene="' + scene + '"] canvas', {
-      timeout: 4000,
-    });
-    assert.equal(await p.locator("canvas").count(), 1);
-    const pixels = await p.locator("canvas").evaluate((el) => {
+    await p.waitForSelector(
+      '.booth[data-take="' + take + '"][data-scene="' + scene + '"] canvas[data-index]',
+      {
+        timeout: 4000,
+      },
+    );
+    assert.equal(await p.locator("canvas[data-index]").count(), 1);
+    const pixels = await p.locator("canvas[data-index]").evaluate((el) => {
       const ctx = el.getContext("2d"),
         w = el.width,
         h = el.height;

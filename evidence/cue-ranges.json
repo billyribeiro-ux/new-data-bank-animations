@@ -1,0 +1,2952 @@
+{
+  "method": "One-based indices. Live order is collection, edition, chapter if present, take, cue. Offline order is volume, work, folio, take, chapter if present, cue. Physical uses the first configured edition of each static path. Extractable positions overlap the live library. The sample ZIP holds one URL per cue per collection and chapter number.",
+  "count": {
+    "physical": {
+      "journeys": "2371300000",
+      "sections": "33028960000"
+    },
+    "configured": {
+      "journeys": "167794117316503638488456394442000000",
+      "sections": "7044532858094556109690288646299360000"
+    },
+    "offline": {
+      "journeys": "239040000000",
+      "sections": "9573120000000"
+    }
+  },
+  "cues": [
+    {
+      "scene": "Solstice",
+      "title": "High rise",
+      "number": 1
+    },
+    {
+      "scene": "Solstice",
+      "title": "Book fold",
+      "number": 2
+    },
+    {
+      "scene": "Solstice",
+      "title": "Elastic",
+      "number": 3
+    },
+    {
+      "scene": "Solstice",
+      "title": "Ticker",
+      "number": 4
+    },
+    {
+      "scene": "Solstice",
+      "title": "Pendulum",
+      "number": 5
+    },
+    {
+      "scene": "Solstice",
+      "title": "Carbon copy",
+      "number": 6
+    },
+    {
+      "scene": "Solstice",
+      "title": "Scan lines",
+      "number": 7
+    },
+    {
+      "scene": "Solstice",
+      "title": "Roller",
+      "number": 8
+    },
+    {
+      "scene": "Solstice",
+      "title": "Split plate",
+      "number": 9
+    },
+    {
+      "scene": "Solstice",
+      "title": "Converge",
+      "number": 10
+    },
+    {
+      "scene": "Tide table",
+      "title": "High rise",
+      "number": 11
+    },
+    {
+      "scene": "Tide table",
+      "title": "Book fold",
+      "number": 12
+    },
+    {
+      "scene": "Tide table",
+      "title": "Elastic",
+      "number": 13
+    },
+    {
+      "scene": "Tide table",
+      "title": "Ticker",
+      "number": 14
+    },
+    {
+      "scene": "Tide table",
+      "title": "Pendulum",
+      "number": 15
+    },
+    {
+      "scene": "Tide table",
+      "title": "Carbon copy",
+      "number": 16
+    },
+    {
+      "scene": "Tide table",
+      "title": "Scan lines",
+      "number": 17
+    },
+    {
+      "scene": "Tide table",
+      "title": "Roller",
+      "number": 18
+    },
+    {
+      "scene": "Tide table",
+      "title": "Split plate",
+      "number": 19
+    },
+    {
+      "scene": "Tide table",
+      "title": "Converge",
+      "number": 20
+    },
+    {
+      "scene": "Double helix",
+      "title": "High rise",
+      "number": 21
+    },
+    {
+      "scene": "Double helix",
+      "title": "Book fold",
+      "number": 22
+    },
+    {
+      "scene": "Double helix",
+      "title": "Elastic",
+      "number": 23
+    },
+    {
+      "scene": "Double helix",
+      "title": "Ticker",
+      "number": 24
+    },
+    {
+      "scene": "Double helix",
+      "title": "Pendulum",
+      "number": 25
+    },
+    {
+      "scene": "Double helix",
+      "title": "Carbon copy",
+      "number": 26
+    },
+    {
+      "scene": "Double helix",
+      "title": "Scan lines",
+      "number": 27
+    },
+    {
+      "scene": "Double helix",
+      "title": "Roller",
+      "number": 28
+    },
+    {
+      "scene": "Double helix",
+      "title": "Split plate",
+      "number": 29
+    },
+    {
+      "scene": "Double helix",
+      "title": "Converge",
+      "number": 30
+    },
+    {
+      "scene": "Northern lights",
+      "title": "High rise",
+      "number": 31
+    },
+    {
+      "scene": "Northern lights",
+      "title": "Book fold",
+      "number": 32
+    },
+    {
+      "scene": "Northern lights",
+      "title": "Elastic",
+      "number": 33
+    },
+    {
+      "scene": "Northern lights",
+      "title": "Ticker",
+      "number": 34
+    },
+    {
+      "scene": "Northern lights",
+      "title": "Pendulum",
+      "number": 35
+    },
+    {
+      "scene": "Northern lights",
+      "title": "Carbon copy",
+      "number": 36
+    },
+    {
+      "scene": "Northern lights",
+      "title": "Scan lines",
+      "number": 37
+    },
+    {
+      "scene": "Northern lights",
+      "title": "Roller",
+      "number": 38
+    },
+    {
+      "scene": "Northern lights",
+      "title": "Split plate",
+      "number": 39
+    },
+    {
+      "scene": "Northern lights",
+      "title": "Converge",
+      "number": 40
+    },
+    {
+      "scene": "Camellia",
+      "title": "High rise",
+      "number": 41
+    },
+    {
+      "scene": "Camellia",
+      "title": "Book fold",
+      "number": 42
+    },
+    {
+      "scene": "Camellia",
+      "title": "Elastic",
+      "number": 43
+    },
+    {
+      "scene": "Camellia",
+      "title": "Ticker",
+      "number": 44
+    },
+    {
+      "scene": "Camellia",
+      "title": "Pendulum",
+      "number": 45
+    },
+    {
+      "scene": "Camellia",
+      "title": "Carbon copy",
+      "number": 46
+    },
+    {
+      "scene": "Camellia",
+      "title": "Scan lines",
+      "number": 47
+    },
+    {
+      "scene": "Camellia",
+      "title": "Roller",
+      "number": 48
+    },
+    {
+      "scene": "Camellia",
+      "title": "Split plate",
+      "number": 49
+    },
+    {
+      "scene": "Camellia",
+      "title": "Converge",
+      "number": 50
+    },
+    {
+      "scene": "Slipstream",
+      "title": "High rise",
+      "number": 51
+    },
+    {
+      "scene": "Slipstream",
+      "title": "Book fold",
+      "number": 52
+    },
+    {
+      "scene": "Slipstream",
+      "title": "Elastic",
+      "number": 53
+    },
+    {
+      "scene": "Slipstream",
+      "title": "Ticker",
+      "number": 54
+    },
+    {
+      "scene": "Slipstream",
+      "title": "Pendulum",
+      "number": 55
+    },
+    {
+      "scene": "Slipstream",
+      "title": "Carbon copy",
+      "number": 56
+    },
+    {
+      "scene": "Slipstream",
+      "title": "Scan lines",
+      "number": 57
+    },
+    {
+      "scene": "Slipstream",
+      "title": "Roller",
+      "number": 58
+    },
+    {
+      "scene": "Slipstream",
+      "title": "Split plate",
+      "number": 59
+    },
+    {
+      "scene": "Slipstream",
+      "title": "Converge",
+      "number": 60
+    },
+    {
+      "scene": "Orrery",
+      "title": "High rise",
+      "number": 61
+    },
+    {
+      "scene": "Orrery",
+      "title": "Book fold",
+      "number": 62
+    },
+    {
+      "scene": "Orrery",
+      "title": "Elastic",
+      "number": 63
+    },
+    {
+      "scene": "Orrery",
+      "title": "Ticker",
+      "number": 64
+    },
+    {
+      "scene": "Orrery",
+      "title": "Pendulum",
+      "number": 65
+    },
+    {
+      "scene": "Orrery",
+      "title": "Carbon copy",
+      "number": 66
+    },
+    {
+      "scene": "Orrery",
+      "title": "Scan lines",
+      "number": 67
+    },
+    {
+      "scene": "Orrery",
+      "title": "Roller",
+      "number": 68
+    },
+    {
+      "scene": "Orrery",
+      "title": "Split plate",
+      "number": 69
+    },
+    {
+      "scene": "Orrery",
+      "title": "Converge",
+      "number": 70
+    },
+    {
+      "scene": "Wayfinder",
+      "title": "High rise",
+      "number": 71
+    },
+    {
+      "scene": "Wayfinder",
+      "title": "Book fold",
+      "number": 72
+    },
+    {
+      "scene": "Wayfinder",
+      "title": "Elastic",
+      "number": 73
+    },
+    {
+      "scene": "Wayfinder",
+      "title": "Ticker",
+      "number": 74
+    },
+    {
+      "scene": "Wayfinder",
+      "title": "Pendulum",
+      "number": 75
+    },
+    {
+      "scene": "Wayfinder",
+      "title": "Carbon copy",
+      "number": 76
+    },
+    {
+      "scene": "Wayfinder",
+      "title": "Scan lines",
+      "number": 77
+    },
+    {
+      "scene": "Wayfinder",
+      "title": "Roller",
+      "number": 78
+    },
+    {
+      "scene": "Wayfinder",
+      "title": "Split plate",
+      "number": 79
+    },
+    {
+      "scene": "Wayfinder",
+      "title": "Converge",
+      "number": 80
+    },
+    {
+      "scene": "Snow field",
+      "title": "High rise",
+      "number": 81
+    },
+    {
+      "scene": "Snow field",
+      "title": "Book fold",
+      "number": 82
+    },
+    {
+      "scene": "Snow field",
+      "title": "Elastic",
+      "number": 83
+    },
+    {
+      "scene": "Snow field",
+      "title": "Ticker",
+      "number": 84
+    },
+    {
+      "scene": "Snow field",
+      "title": "Pendulum",
+      "number": 85
+    },
+    {
+      "scene": "Snow field",
+      "title": "Carbon copy",
+      "number": 86
+    },
+    {
+      "scene": "Snow field",
+      "title": "Scan lines",
+      "number": 87
+    },
+    {
+      "scene": "Snow field",
+      "title": "Roller",
+      "number": 88
+    },
+    {
+      "scene": "Snow field",
+      "title": "Split plate",
+      "number": 89
+    },
+    {
+      "scene": "Snow field",
+      "title": "Converge",
+      "number": 90
+    },
+    {
+      "scene": "Mercury",
+      "title": "High rise",
+      "number": 91
+    },
+    {
+      "scene": "Mercury",
+      "title": "Book fold",
+      "number": 92
+    },
+    {
+      "scene": "Mercury",
+      "title": "Elastic",
+      "number": 93
+    },
+    {
+      "scene": "Mercury",
+      "title": "Ticker",
+      "number": 94
+    },
+    {
+      "scene": "Mercury",
+      "title": "Pendulum",
+      "number": 95
+    },
+    {
+      "scene": "Mercury",
+      "title": "Carbon copy",
+      "number": 96
+    },
+    {
+      "scene": "Mercury",
+      "title": "Scan lines",
+      "number": 97
+    },
+    {
+      "scene": "Mercury",
+      "title": "Roller",
+      "number": 98
+    },
+    {
+      "scene": "Mercury",
+      "title": "Split plate",
+      "number": 99
+    },
+    {
+      "scene": "Mercury",
+      "title": "Converge",
+      "number": 100
+    }
+  ],
+  "journeySamples": 5800,
+  "sectionSamples": 185300,
+  "files": 1911,
+  "sha256": "59d2ca5e1e5a71734e40aea6266a7a37f6ac0b0c655caaa100d117ef8d2e5bab",
+  "offlineBoundaryChecks": 5760,
+  "offline": [
+    {
+      "journey": "1",
+      "section": 1,
+      "cue": 1,
+      "folio": 1,
+      "take": 1
+    },
+    {
+      "journey": "162000000",
+      "section": 40,
+      "cue": 100,
+      "folio": 16200,
+      "take": 100
+    },
+    {
+      "journey": "38718000001",
+      "section": 1,
+      "cue": 1,
+      "folio": 3871801,
+      "take": 1
+    },
+    {
+      "journey": "38880000000",
+      "section": 40,
+      "cue": 100,
+      "folio": 3888000,
+      "take": 100
+    },
+    {
+      "journey": "38880000001",
+      "section": 1,
+      "cue": 1,
+      "folio": 3888001,
+      "take": 1
+    },
+    {
+      "journey": "39042000000",
+      "section": 40,
+      "cue": 100,
+      "folio": 3904200,
+      "take": 100
+    },
+    {
+      "journey": "77598000001",
+      "section": 1,
+      "cue": 1,
+      "folio": 7759801,
+      "take": 1
+    },
+    {
+      "journey": "77760000000",
+      "section": 40,
+      "cue": 100,
+      "folio": 7776000,
+      "take": 100
+    },
+    {
+      "journey": "77760000001",
+      "section": 1,
+      "cue": 1,
+      "folio": 7776001,
+      "take": 1
+    },
+    {
+      "journey": "77922000000",
+      "section": 40,
+      "cue": 100,
+      "folio": 7792200,
+      "take": 100
+    },
+    {
+      "journey": "116478000001",
+      "section": 1,
+      "cue": 1,
+      "folio": 11647801,
+      "take": 1
+    },
+    {
+      "journey": "116640000000",
+      "section": 40,
+      "cue": 100,
+      "folio": 11664000,
+      "take": 100
+    },
+    {
+      "journey": "116640000001",
+      "section": 1,
+      "cue": 1,
+      "folio": 11664001,
+      "take": 1
+    },
+    {
+      "journey": "116802000000",
+      "section": 40,
+      "cue": 100,
+      "folio": 11680200,
+      "take": 100
+    },
+    {
+      "journey": "155358000001",
+      "section": 1,
+      "cue": 1,
+      "folio": 15535801,
+      "take": 1
+    },
+    {
+      "journey": "155520000000",
+      "section": 40,
+      "cue": 100,
+      "folio": 15552000,
+      "take": 100
+    },
+    {
+      "journey": "155520000001",
+      "section": 1,
+      "cue": 1,
+      "folio": 15552001,
+      "take": 1
+    },
+    {
+      "journey": "155682000000",
+      "section": 40,
+      "cue": 100,
+      "folio": 15568200,
+      "take": 100
+    },
+    {
+      "journey": "194238000001",
+      "section": 1,
+      "cue": 1,
+      "folio": 19423801,
+      "take": 1
+    },
+    {
+      "journey": "194400000000",
+      "section": 40,
+      "cue": 100,
+      "folio": 19440000,
+      "take": 100
+    },
+    {
+      "journey": "194400000001",
+      "section": 1,
+      "cue": 1,
+      "folio": 19440001,
+      "take": 1
+    },
+    {
+      "journey": "194562000000",
+      "section": 40,
+      "cue": 100,
+      "folio": 19456200,
+      "take": 100
+    },
+    {
+      "journey": "233118000001",
+      "section": 1,
+      "cue": 1,
+      "folio": 23311801,
+      "take": 1
+    },
+    {
+      "journey": "233280000000",
+      "section": 40,
+      "cue": 100,
+      "folio": 23328000,
+      "take": 100
+    },
+    {
+      "journey": "233280000001",
+      "section": 1,
+      "cue": 1,
+      "folio": 1,
+      "take": 1
+    },
+    {
+      "journey": "233284000000",
+      "section": 42,
+      "cue": 100,
+      "folio": 400,
+      "take": 100
+    },
+    {
+      "journey": "234236000001",
+      "section": 1,
+      "cue": 1,
+      "folio": 95601,
+      "take": 1
+    },
+    {
+      "journey": "234240000000",
+      "section": 42,
+      "cue": 100,
+      "folio": 96000,
+      "take": 100
+    },
+    {
+      "journey": "234240000001",
+      "section": 1,
+      "cue": 1,
+      "folio": 96001,
+      "take": 1
+    },
+    {
+      "journey": "234244000000",
+      "section": 42,
+      "cue": 100,
+      "folio": 96400,
+      "take": 100
+    },
+    {
+      "journey": "235196000001",
+      "section": 1,
+      "cue": 1,
+      "folio": 191601,
+      "take": 1
+    },
+    {
+      "journey": "235200000000",
+      "section": 42,
+      "cue": 100,
+      "folio": 192000,
+      "take": 100
+    },
+    {
+      "journey": "235200000001",
+      "section": 1,
+      "cue": 1,
+      "folio": 192001,
+      "take": 1
+    },
+    {
+      "journey": "235204000000",
+      "section": 42,
+      "cue": 100,
+      "folio": 192400,
+      "take": 100
+    },
+    {
+      "journey": "236156000001",
+      "section": 1,
+      "cue": 1,
+      "folio": 287601,
+      "take": 1
+    },
+    {
+      "journey": "236160000000",
+      "section": 42,
+      "cue": 100,
+      "folio": 288000,
+      "take": 100
+    },
+    {
+      "journey": "236160000001",
+      "section": 1,
+      "cue": 1,
+      "folio": 288001,
+      "take": 1
+    },
+    {
+      "journey": "236164000000",
+      "section": 42,
+      "cue": 100,
+      "folio": 288400,
+      "take": 100
+    },
+    {
+      "journey": "237116000001",
+      "section": 1,
+      "cue": 1,
+      "folio": 383601,
+      "take": 1
+    },
+    {
+      "journey": "237120000000",
+      "section": 42,
+      "cue": 100,
+      "folio": 384000,
+      "take": 100
+    },
+    {
+      "journey": "237120000001",
+      "section": 1,
+      "cue": 1,
+      "folio": 384001,
+      "take": 1
+    },
+    {
+      "journey": "237124000000",
+      "section": 42,
+      "cue": 100,
+      "folio": 384400,
+      "take": 100
+    },
+    {
+      "journey": "238076000001",
+      "section": 1,
+      "cue": 1,
+      "folio": 479601,
+      "take": 1
+    },
+    {
+      "journey": "238080000000",
+      "section": 42,
+      "cue": 100,
+      "folio": 480000,
+      "take": 100
+    },
+    {
+      "journey": "238080000001",
+      "section": 1,
+      "cue": 1,
+      "folio": 480001,
+      "take": 1
+    },
+    {
+      "journey": "238084000000",
+      "section": 42,
+      "cue": 100,
+      "folio": 480400,
+      "take": 100
+    },
+    {
+      "journey": "239036000001",
+      "section": 1,
+      "cue": 1,
+      "folio": 575601,
+      "take": 1
+    },
+    {
+      "journey": "239040000000",
+      "section": 42,
+      "cue": 100,
+      "folio": 576000,
+      "take": 100
+    }
+  ],
+  "ranges": [
+    {
+      "bank": "pleat",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "1",
+      "last": "2100000",
+      "begin": "/relay/?bank=pleat&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=pleat&edition=2090001&take=100&cue=100"
+    },
+    {
+      "bank": "relief",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2100001",
+      "last": "1802100000",
+      "begin": "/relay/?bank=relief&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=relief&edition=180000&take=100&cue=100"
+    },
+    {
+      "bank": "cinema",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "1802100001",
+      "last": "2202100000",
+      "begin": "/relay/?bank=cinema&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=cinema&edition=40000&take=100&cue=100"
+    },
+    {
+      "bank": "atlas",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2202100001",
+      "last": "2242100000",
+      "begin": "/relay/?bank=atlas&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=atlas&edition=4000&take=100&cue=100"
+    },
+    {
+      "bank": "original",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2242100001",
+      "last": "2244100000",
+      "begin": "/relay/?bank=original&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=original&edition=200&take=100&cue=100"
+    },
+    {
+      "bank": "line",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2244100001",
+      "last": "2246500000",
+      "begin": "/relay/?bank=line&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=line&edition=68832001&take=100&cue=100"
+    },
+    {
+      "bank": "prism",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2246500001",
+      "last": "2248900000",
+      "begin": "/relay/?bank=prism&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=prism&edition=2294400001&take=100&cue=100"
+    },
+    {
+      "bank": "hadal",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2248900001",
+      "last": "2251300000",
+      "begin": "/relay/?bank=hadal&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=hadal&edition=73420800001&take=100&cue=100"
+    },
+    {
+      "bank": "sidera",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2251300001",
+      "last": "2253700000",
+      "begin": "/relay/?bank=sidera&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=sidera&edition=3964723200001&take=100&cue=100"
+    },
+    {
+      "bank": "florica",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2253700001",
+      "last": "2256100000",
+      "begin": "/relay/?bank=florica&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=florica&edition=428190105600001&take=100&cue=100"
+    },
+    {
+      "bank": "calibre",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2256100001",
+      "last": "2258500000",
+      "begin": "/relay/?bank=calibre&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=calibre&edition=7707421900800001&take=100&cue=100"
+    },
+    {
+      "bank": "argile",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2258500001",
+      "last": "2260900000",
+      "begin": "/relay/?bank=argile&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=argile&edition=7707421900800001&take=100&cue=100"
+    },
+    {
+      "bank": "lumen",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2260900001",
+      "last": "2263300000",
+      "begin": "/relay/?bank=lumen&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=lumen&edition=7707421900800001&take=100&cue=100"
+    },
+    {
+      "bank": "trame",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2263300001",
+      "last": "2265700000",
+      "begin": "/relay/?bank=trame&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=trame&edition=7707421900800001&take=100&cue=100"
+    },
+    {
+      "bank": "strata",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2265700001",
+      "last": "2268100000",
+      "begin": "/relay/?bank=strata&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=strata&edition=7707421900800001&take=100&cue=100"
+    },
+    {
+      "bank": "flux",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2268100001",
+      "last": "2270500000",
+      "begin": "/relay/?bank=flux&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=flux&edition=7707421900800001&take=100&cue=100"
+    },
+    {
+      "bank": "meridian",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2270500001",
+      "last": "2272900000",
+      "begin": "/relay/?bank=meridian&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=meridian&edition=924890628096000001&take=100&cue=100"
+    },
+    {
+      "bank": "shoal",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2272900001",
+      "last": "2275300000",
+      "begin": "/relay/?bank=shoal&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=shoal&edition=924890628096000001&take=100&cue=100"
+    },
+    {
+      "bank": "alpine",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2275300001",
+      "last": "2277700000",
+      "begin": "/relay/?bank=alpine&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=alpine&edition=924890628096000001&take=100&cue=100"
+    },
+    {
+      "bank": "timber",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2277700001",
+      "last": "2280100000",
+      "begin": "/relay/?bank=timber&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=timber&edition=924890628096000001&take=100&cue=100"
+    },
+    {
+      "bank": "metro",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2280100001",
+      "last": "2282500000",
+      "begin": "/relay/?bank=metro&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=metro&edition=924890628096000001&take=100&cue=100"
+    },
+    {
+      "bank": "zenith",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2282500001",
+      "last": "2284900000",
+      "begin": "/relay/?bank=zenith&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=zenith&edition=924890628096000001&take=100&cue=100"
+    },
+    {
+      "bank": "loop",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2284900001",
+      "last": "2287300000",
+      "begin": "/relay/?bank=loop&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=loop&edition=110986875371520000001&take=100&cue=100"
+    },
+    {
+      "bank": "quire",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2287300001",
+      "last": "2289700000",
+      "begin": "/relay/?bank=quire&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=quire&edition=110986875371520000001&take=100&cue=100"
+    },
+    {
+      "bank": "rally",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2289700001",
+      "last": "2292100000",
+      "begin": "/relay/?bank=rally&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=rally&edition=110986875371520000001&take=100&cue=100"
+    },
+    {
+      "bank": "forma",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2292100001",
+      "last": "2294500000",
+      "begin": "/relay/?bank=forma&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=forma&edition=110986875371520000001&take=100&cue=100"
+    },
+    {
+      "bank": "spoke",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2294500001",
+      "last": "2296900000",
+      "begin": "/relay/?bank=spoke&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=spoke&edition=110986875371520000001&take=100&cue=100"
+    },
+    {
+      "bank": "pivot",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2296900001",
+      "last": "2299300000",
+      "begin": "/relay/?bank=pivot&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=pivot&edition=110986875371520000001&take=100&cue=100"
+    },
+    {
+      "bank": "medusa",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2299300001",
+      "last": "2301700000",
+      "begin": "/relay/?bank=medusa&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=medusa&edition=13318425044582400000001&take=100&cue=100"
+    },
+    {
+      "bank": "echo",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2301700001",
+      "last": "2304100000",
+      "begin": "/relay/?bank=echo&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=echo&edition=13318425044582400000001&take=100&cue=100"
+    },
+    {
+      "bank": "helix",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2304100001",
+      "last": "2306500000",
+      "begin": "/relay/?bank=helix&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=helix&edition=13318425044582400000001&take=100&cue=100"
+    },
+    {
+      "bank": "veil",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2306500001",
+      "last": "2308900000",
+      "begin": "/relay/?bank=veil&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=veil&edition=13318425044582400000001&take=100&cue=100"
+    },
+    {
+      "bank": "corolla",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2308900001",
+      "last": "2311300000",
+      "begin": "/relay/?bank=corolla&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=corolla&edition=13318425044582400000001&take=100&cue=100"
+    },
+    {
+      "bank": "orrery",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2311300001",
+      "last": "2313700000",
+      "begin": "/relay/?bank=orrery&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=orrery&edition=13318425044582400000001&take=100&cue=100"
+    },
+    {
+      "bank": "cove",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2313700001",
+      "last": "2316100000",
+      "begin": "/relay/?bank=cove&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=cove&edition=1598211005349888000000001&take=100&cue=100"
+    },
+    {
+      "bank": "pines",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2316100001",
+      "last": "2318500000",
+      "begin": "/relay/?bank=pines&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=pines&edition=1598211005349888000000001&take=100&cue=100"
+    },
+    {
+      "bank": "depot",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2318500001",
+      "last": "2320900000",
+      "begin": "/relay/?bank=depot&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=depot&edition=1598211005349888000000001&take=100&cue=100"
+    },
+    {
+      "bank": "stack",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2320900001",
+      "last": "2323300000",
+      "begin": "/relay/?bank=stack&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=stack&edition=1598211005349888000000001&take=100&cue=100"
+    },
+    {
+      "bank": "quay",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2323300001",
+      "last": "2325700000",
+      "begin": "/relay/?bank=quay&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=quay&edition=1598211005349888000000001&take=100&cue=100"
+    },
+    {
+      "bank": "rotor",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2325700001",
+      "last": "2328100000",
+      "begin": "/relay/?bank=rotor&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=rotor&edition=1598211005349888000000001&take=100&cue=100"
+    },
+    {
+      "bank": "apex",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2328100001",
+      "last": "2330500000",
+      "begin": "/relay/?bank=apex&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=apex&edition=191785320641986560000000001&take=100&cue=100"
+    },
+    {
+      "bank": "spray",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2330500001",
+      "last": "2332900000",
+      "begin": "/relay/?bank=spray&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=spray&edition=191785320641986560000000001&take=100&cue=100"
+    },
+    {
+      "bank": "vector",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2332900001",
+      "last": "2335300000",
+      "begin": "/relay/?bank=vector&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=vector&edition=191785320641986560000000001&take=100&cue=100"
+    },
+    {
+      "bank": "bolt",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2335300001",
+      "last": "2337700000",
+      "begin": "/relay/?bank=bolt&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=bolt&edition=191785320641986560000000001&take=100&cue=100"
+    },
+    {
+      "bank": "frost",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2337700001",
+      "last": "2340100000",
+      "begin": "/relay/?bank=frost&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=frost&edition=191785320641986560000000001&take=100&cue=100"
+    },
+    {
+      "bank": "burn",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2340100001",
+      "last": "2342500000",
+      "begin": "/relay/?bank=burn&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=burn&edition=191785320641986560000000001&take=100&cue=100"
+    },
+    {
+      "bank": "brio",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2342500001",
+      "last": "2344900000",
+      "begin": "/relay/?bank=brio&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=brio&edition=23014238477038387200000000001&take=100&cue=100"
+    },
+    {
+      "bank": "halo",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2344900001",
+      "last": "2347300000",
+      "begin": "/relay/?bank=halo&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=halo&edition=23014238477038387200000000001&take=100&cue=100"
+    },
+    {
+      "bank": "strand",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2347300001",
+      "last": "2349700000",
+      "begin": "/relay/?bank=strand&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=strand&edition=23014238477038387200000000001&take=100&cue=100"
+    },
+    {
+      "bank": "dial",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2349700001",
+      "last": "2352100000",
+      "begin": "/relay/?bank=dial&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=dial&edition=23014238477038387200000000001&take=100&cue=100"
+    },
+    {
+      "bank": "plume",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2352100001",
+      "last": "2354500000",
+      "begin": "/relay/?bank=plume&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=plume&edition=23014238477038387200000000001&take=100&cue=100"
+    },
+    {
+      "bank": "fold",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2354500001",
+      "last": "2356900000",
+      "begin": "/relay/?bank=fold&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=fold&edition=23014238477038387200000000001&take=100&cue=100"
+    },
+    {
+      "bank": "fells",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2356900001",
+      "last": "2359300000",
+      "begin": "/relay/?bank=fells&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=fells&edition=2761708617244606464000000000001&take=100&cue=100"
+    },
+    {
+      "bank": "skerry",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2359300001",
+      "last": "2361700000",
+      "begin": "/relay/?bank=skerry&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=skerry&edition=2761708617244606464000000000001&take=100&cue=100"
+    },
+    {
+      "bank": "erg",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2361700001",
+      "last": "2364100000",
+      "begin": "/relay/?bank=erg&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=erg&edition=2761708617244606464000000000001&take=100&cue=100"
+    },
+    {
+      "bank": "taiga",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2364100001",
+      "last": "2366500000",
+      "begin": "/relay/?bank=taiga&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=taiga&edition=2761708617244606464000000000001&take=100&cue=100"
+    },
+    {
+      "bank": "cinderfall",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2366500001",
+      "last": "2368900000",
+      "begin": "/relay/?bank=cinderfall&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=cinderfall&edition=2761708617244606464000000000001&take=100&cue=100"
+    },
+    {
+      "bank": "boreal",
+      "type": "physical",
+      "unit": "journeys",
+      "first": "2368900001",
+      "last": "2371300000",
+      "begin": "/relay/?bank=boreal&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=boreal&edition=2761708617244606464000000000001&take=100&cue=100"
+    },
+    {
+      "bank": "pleat",
+      "type": "physical",
+      "unit": "sections",
+      "first": "1",
+      "last": "33600000",
+      "begin": "/relay/?bank=pleat&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=pleat&edition=2090001&section=16&take=100&cue=100"
+    },
+    {
+      "bank": "relief",
+      "type": "physical",
+      "unit": "sections",
+      "first": "33600001",
+      "last": "23433600000",
+      "begin": "/relay/?bank=relief&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=relief&edition=180000&section=13&take=100&cue=100"
+    },
+    {
+      "bank": "cinema",
+      "type": "physical",
+      "unit": "sections",
+      "first": "23433600001",
+      "last": "28233600000",
+      "begin": "/relay/?bank=cinema&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=cinema&edition=40000&section=12&take=100&cue=100"
+    },
+    {
+      "bank": "atlas",
+      "type": "physical",
+      "unit": "sections",
+      "first": "28233600001",
+      "last": "28713600000",
+      "begin": "/relay/?bank=atlas&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=atlas&edition=4000&section=12&take=100&cue=100"
+    },
+    {
+      "bank": "original",
+      "type": "physical",
+      "unit": "sections",
+      "first": "28713600001",
+      "last": "28732960000",
+      "begin": "/relay/?bank=original&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=original&edition=200&section=10&take=100&cue=100"
+    },
+    {
+      "bank": "line",
+      "type": "physical",
+      "unit": "sections",
+      "first": "28732960001",
+      "last": "28776160000",
+      "begin": "/relay/?bank=line&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=line&edition=68832001&section=18&take=100&cue=100"
+    },
+    {
+      "bank": "prism",
+      "type": "physical",
+      "unit": "sections",
+      "first": "28776160001",
+      "last": "28824160000",
+      "begin": "/relay/?bank=prism&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=prism&edition=2294400001&section=20&take=100&cue=100"
+    },
+    {
+      "bank": "hadal",
+      "type": "physical",
+      "unit": "sections",
+      "first": "28824160001",
+      "last": "28876960000",
+      "begin": "/relay/?bank=hadal&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=hadal&edition=73420800001&section=22&take=100&cue=100"
+    },
+    {
+      "bank": "sidera",
+      "type": "physical",
+      "unit": "sections",
+      "first": "28876960001",
+      "last": "28934560000",
+      "begin": "/relay/?bank=sidera&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=sidera&edition=3964723200001&section=24&take=100&cue=100"
+    },
+    {
+      "bank": "florica",
+      "type": "physical",
+      "unit": "sections",
+      "first": "28934560001",
+      "last": "28996960000",
+      "begin": "/relay/?bank=florica&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=florica&edition=428190105600001&section=26&take=100&cue=100"
+    },
+    {
+      "bank": "calibre",
+      "type": "physical",
+      "unit": "sections",
+      "first": "28996960001",
+      "last": "29064160000",
+      "begin": "/relay/?bank=calibre&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=calibre&edition=7707421900800001&section=28&take=100&cue=100"
+    },
+    {
+      "bank": "argile",
+      "type": "physical",
+      "unit": "sections",
+      "first": "29064160001",
+      "last": "29131360000",
+      "begin": "/relay/?bank=argile&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=argile&edition=7707421900800001&section=28&take=100&cue=100"
+    },
+    {
+      "bank": "lumen",
+      "type": "physical",
+      "unit": "sections",
+      "first": "29131360001",
+      "last": "29198560000",
+      "begin": "/relay/?bank=lumen&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=lumen&edition=7707421900800001&section=28&take=100&cue=100"
+    },
+    {
+      "bank": "trame",
+      "type": "physical",
+      "unit": "sections",
+      "first": "29198560001",
+      "last": "29265760000",
+      "begin": "/relay/?bank=trame&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=trame&edition=7707421900800001&section=28&take=100&cue=100"
+    },
+    {
+      "bank": "strata",
+      "type": "physical",
+      "unit": "sections",
+      "first": "29265760001",
+      "last": "29332960000",
+      "begin": "/relay/?bank=strata&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=strata&edition=7707421900800001&section=28&take=100&cue=100"
+    },
+    {
+      "bank": "flux",
+      "type": "physical",
+      "unit": "sections",
+      "first": "29332960001",
+      "last": "29400160000",
+      "begin": "/relay/?bank=flux&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=flux&edition=7707421900800001&section=28&take=100&cue=100"
+    },
+    {
+      "bank": "meridian",
+      "type": "physical",
+      "unit": "sections",
+      "first": "29400160001",
+      "last": "29472160000",
+      "begin": "/relay/?bank=meridian&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=meridian&edition=924890628096000001&section=30&take=100&cue=100"
+    },
+    {
+      "bank": "shoal",
+      "type": "physical",
+      "unit": "sections",
+      "first": "29472160001",
+      "last": "29544160000",
+      "begin": "/relay/?bank=shoal&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=shoal&edition=924890628096000001&section=30&take=100&cue=100"
+    },
+    {
+      "bank": "alpine",
+      "type": "physical",
+      "unit": "sections",
+      "first": "29544160001",
+      "last": "29616160000",
+      "begin": "/relay/?bank=alpine&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=alpine&edition=924890628096000001&section=30&take=100&cue=100"
+    },
+    {
+      "bank": "timber",
+      "type": "physical",
+      "unit": "sections",
+      "first": "29616160001",
+      "last": "29688160000",
+      "begin": "/relay/?bank=timber&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=timber&edition=924890628096000001&section=30&take=100&cue=100"
+    },
+    {
+      "bank": "metro",
+      "type": "physical",
+      "unit": "sections",
+      "first": "29688160001",
+      "last": "29760160000",
+      "begin": "/relay/?bank=metro&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=metro&edition=924890628096000001&section=30&take=100&cue=100"
+    },
+    {
+      "bank": "zenith",
+      "type": "physical",
+      "unit": "sections",
+      "first": "29760160001",
+      "last": "29832160000",
+      "begin": "/relay/?bank=zenith&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=zenith&edition=924890628096000001&section=30&take=100&cue=100"
+    },
+    {
+      "bank": "loop",
+      "type": "physical",
+      "unit": "sections",
+      "first": "29832160001",
+      "last": "29908960000",
+      "begin": "/relay/?bank=loop&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=loop&edition=110986875371520000001&section=32&take=100&cue=100"
+    },
+    {
+      "bank": "quire",
+      "type": "physical",
+      "unit": "sections",
+      "first": "29908960001",
+      "last": "29985760000",
+      "begin": "/relay/?bank=quire&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=quire&edition=110986875371520000001&section=32&take=100&cue=100"
+    },
+    {
+      "bank": "rally",
+      "type": "physical",
+      "unit": "sections",
+      "first": "29985760001",
+      "last": "30062560000",
+      "begin": "/relay/?bank=rally&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=rally&edition=110986875371520000001&section=32&take=100&cue=100"
+    },
+    {
+      "bank": "forma",
+      "type": "physical",
+      "unit": "sections",
+      "first": "30062560001",
+      "last": "30139360000",
+      "begin": "/relay/?bank=forma&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=forma&edition=110986875371520000001&section=32&take=100&cue=100"
+    },
+    {
+      "bank": "spoke",
+      "type": "physical",
+      "unit": "sections",
+      "first": "30139360001",
+      "last": "30216160000",
+      "begin": "/relay/?bank=spoke&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=spoke&edition=110986875371520000001&section=32&take=100&cue=100"
+    },
+    {
+      "bank": "pivot",
+      "type": "physical",
+      "unit": "sections",
+      "first": "30216160001",
+      "last": "30292960000",
+      "begin": "/relay/?bank=pivot&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=pivot&edition=110986875371520000001&section=32&take=100&cue=100"
+    },
+    {
+      "bank": "medusa",
+      "type": "physical",
+      "unit": "sections",
+      "first": "30292960001",
+      "last": "30374560000",
+      "begin": "/relay/?bank=medusa&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=medusa&edition=13318425044582400000001&section=34&take=100&cue=100"
+    },
+    {
+      "bank": "echo",
+      "type": "physical",
+      "unit": "sections",
+      "first": "30374560001",
+      "last": "30456160000",
+      "begin": "/relay/?bank=echo&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=echo&edition=13318425044582400000001&section=34&take=100&cue=100"
+    },
+    {
+      "bank": "helix",
+      "type": "physical",
+      "unit": "sections",
+      "first": "30456160001",
+      "last": "30537760000",
+      "begin": "/relay/?bank=helix&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=helix&edition=13318425044582400000001&section=34&take=100&cue=100"
+    },
+    {
+      "bank": "veil",
+      "type": "physical",
+      "unit": "sections",
+      "first": "30537760001",
+      "last": "30619360000",
+      "begin": "/relay/?bank=veil&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=veil&edition=13318425044582400000001&section=34&take=100&cue=100"
+    },
+    {
+      "bank": "corolla",
+      "type": "physical",
+      "unit": "sections",
+      "first": "30619360001",
+      "last": "30700960000",
+      "begin": "/relay/?bank=corolla&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=corolla&edition=13318425044582400000001&section=34&take=100&cue=100"
+    },
+    {
+      "bank": "orrery",
+      "type": "physical",
+      "unit": "sections",
+      "first": "30700960001",
+      "last": "30782560000",
+      "begin": "/relay/?bank=orrery&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=orrery&edition=13318425044582400000001&section=34&take=100&cue=100"
+    },
+    {
+      "bank": "cove",
+      "type": "physical",
+      "unit": "sections",
+      "first": "30782560001",
+      "last": "30868960000",
+      "begin": "/relay/?bank=cove&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=cove&edition=1598211005349888000000001&section=36&take=100&cue=100"
+    },
+    {
+      "bank": "pines",
+      "type": "physical",
+      "unit": "sections",
+      "first": "30868960001",
+      "last": "30955360000",
+      "begin": "/relay/?bank=pines&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=pines&edition=1598211005349888000000001&section=36&take=100&cue=100"
+    },
+    {
+      "bank": "depot",
+      "type": "physical",
+      "unit": "sections",
+      "first": "30955360001",
+      "last": "31041760000",
+      "begin": "/relay/?bank=depot&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=depot&edition=1598211005349888000000001&section=36&take=100&cue=100"
+    },
+    {
+      "bank": "stack",
+      "type": "physical",
+      "unit": "sections",
+      "first": "31041760001",
+      "last": "31128160000",
+      "begin": "/relay/?bank=stack&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=stack&edition=1598211005349888000000001&section=36&take=100&cue=100"
+    },
+    {
+      "bank": "quay",
+      "type": "physical",
+      "unit": "sections",
+      "first": "31128160001",
+      "last": "31214560000",
+      "begin": "/relay/?bank=quay&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=quay&edition=1598211005349888000000001&section=36&take=100&cue=100"
+    },
+    {
+      "bank": "rotor",
+      "type": "physical",
+      "unit": "sections",
+      "first": "31214560001",
+      "last": "31300960000",
+      "begin": "/relay/?bank=rotor&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=rotor&edition=1598211005349888000000001&section=36&take=100&cue=100"
+    },
+    {
+      "bank": "apex",
+      "type": "physical",
+      "unit": "sections",
+      "first": "31300960001",
+      "last": "31392160000",
+      "begin": "/relay/?bank=apex&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=apex&edition=191785320641986560000000001&section=38&take=100&cue=100"
+    },
+    {
+      "bank": "spray",
+      "type": "physical",
+      "unit": "sections",
+      "first": "31392160001",
+      "last": "31483360000",
+      "begin": "/relay/?bank=spray&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=spray&edition=191785320641986560000000001&section=38&take=100&cue=100"
+    },
+    {
+      "bank": "vector",
+      "type": "physical",
+      "unit": "sections",
+      "first": "31483360001",
+      "last": "31574560000",
+      "begin": "/relay/?bank=vector&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=vector&edition=191785320641986560000000001&section=38&take=100&cue=100"
+    },
+    {
+      "bank": "bolt",
+      "type": "physical",
+      "unit": "sections",
+      "first": "31574560001",
+      "last": "31665760000",
+      "begin": "/relay/?bank=bolt&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=bolt&edition=191785320641986560000000001&section=38&take=100&cue=100"
+    },
+    {
+      "bank": "frost",
+      "type": "physical",
+      "unit": "sections",
+      "first": "31665760001",
+      "last": "31756960000",
+      "begin": "/relay/?bank=frost&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=frost&edition=191785320641986560000000001&section=38&take=100&cue=100"
+    },
+    {
+      "bank": "burn",
+      "type": "physical",
+      "unit": "sections",
+      "first": "31756960001",
+      "last": "31848160000",
+      "begin": "/relay/?bank=burn&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=burn&edition=191785320641986560000000001&section=38&take=100&cue=100"
+    },
+    {
+      "bank": "brio",
+      "type": "physical",
+      "unit": "sections",
+      "first": "31848160001",
+      "last": "31944160000",
+      "begin": "/relay/?bank=brio&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=brio&edition=23014238477038387200000000001&section=40&take=100&cue=100"
+    },
+    {
+      "bank": "halo",
+      "type": "physical",
+      "unit": "sections",
+      "first": "31944160001",
+      "last": "32040160000",
+      "begin": "/relay/?bank=halo&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=halo&edition=23014238477038387200000000001&section=40&take=100&cue=100"
+    },
+    {
+      "bank": "strand",
+      "type": "physical",
+      "unit": "sections",
+      "first": "32040160001",
+      "last": "32136160000",
+      "begin": "/relay/?bank=strand&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=strand&edition=23014238477038387200000000001&section=40&take=100&cue=100"
+    },
+    {
+      "bank": "dial",
+      "type": "physical",
+      "unit": "sections",
+      "first": "32136160001",
+      "last": "32232160000",
+      "begin": "/relay/?bank=dial&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=dial&edition=23014238477038387200000000001&section=40&take=100&cue=100"
+    },
+    {
+      "bank": "plume",
+      "type": "physical",
+      "unit": "sections",
+      "first": "32232160001",
+      "last": "32328160000",
+      "begin": "/relay/?bank=plume&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=plume&edition=23014238477038387200000000001&section=40&take=100&cue=100"
+    },
+    {
+      "bank": "fold",
+      "type": "physical",
+      "unit": "sections",
+      "first": "32328160001",
+      "last": "32424160000",
+      "begin": "/relay/?bank=fold&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=fold&edition=23014238477038387200000000001&section=40&take=100&cue=100"
+    },
+    {
+      "bank": "fells",
+      "type": "physical",
+      "unit": "sections",
+      "first": "32424160001",
+      "last": "32524960000",
+      "begin": "/relay/?bank=fells&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=fells&edition=2761708617244606464000000000001&section=42&take=100&cue=100"
+    },
+    {
+      "bank": "skerry",
+      "type": "physical",
+      "unit": "sections",
+      "first": "32524960001",
+      "last": "32625760000",
+      "begin": "/relay/?bank=skerry&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=skerry&edition=2761708617244606464000000000001&section=42&take=100&cue=100"
+    },
+    {
+      "bank": "erg",
+      "type": "physical",
+      "unit": "sections",
+      "first": "32625760001",
+      "last": "32726560000",
+      "begin": "/relay/?bank=erg&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=erg&edition=2761708617244606464000000000001&section=42&take=100&cue=100"
+    },
+    {
+      "bank": "taiga",
+      "type": "physical",
+      "unit": "sections",
+      "first": "32726560001",
+      "last": "32827360000",
+      "begin": "/relay/?bank=taiga&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=taiga&edition=2761708617244606464000000000001&section=42&take=100&cue=100"
+    },
+    {
+      "bank": "cinderfall",
+      "type": "physical",
+      "unit": "sections",
+      "first": "32827360001",
+      "last": "32928160000",
+      "begin": "/relay/?bank=cinderfall&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=cinderfall&edition=2761708617244606464000000000001&section=42&take=100&cue=100"
+    },
+    {
+      "bank": "boreal",
+      "type": "physical",
+      "unit": "sections",
+      "first": "32928160001",
+      "last": "33028960000",
+      "begin": "/relay/?bank=boreal&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=boreal&edition=2761708617244606464000000000001&section=42&take=100&cue=100"
+    },
+    {
+      "bank": "pleat",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "1",
+      "last": "21000000000",
+      "begin": "/relay/?bank=pleat&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=pleat&edition=2100000&take=100&cue=100"
+    },
+    {
+      "bank": "relief",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "21000000001",
+      "last": "22800000000",
+      "begin": "/relay/?bank=relief&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=relief&edition=180000&take=100&cue=100"
+    },
+    {
+      "bank": "cinema",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "22800000001",
+      "last": "23200000000",
+      "begin": "/relay/?bank=cinema&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=cinema&edition=40000&take=100&cue=100"
+    },
+    {
+      "bank": "atlas",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "23200000001",
+      "last": "23240000000",
+      "begin": "/relay/?bank=atlas&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=atlas&edition=4000&take=100&cue=100"
+    },
+    {
+      "bank": "original",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "23240000001",
+      "last": "23242000000",
+      "begin": "/relay/?bank=original&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=original&edition=200&take=100&cue=100"
+    },
+    {
+      "bank": "line",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "23242000001",
+      "last": "714442000000",
+      "begin": "/relay/?bank=line&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=line&edition=69120000&take=100&cue=100"
+    },
+    {
+      "bank": "prism",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "714442000001",
+      "last": "23754442000000",
+      "begin": "/relay/?bank=prism&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=prism&edition=2304000000&take=100&cue=100"
+    },
+    {
+      "bank": "hadal",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "23754442000001",
+      "last": "761034442000000",
+      "begin": "/relay/?bank=hadal&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=hadal&edition=73728000000&take=100&cue=100"
+    },
+    {
+      "bank": "sidera",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "761034442000001",
+      "last": "40574154442000000",
+      "begin": "/relay/?bank=sidera&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=sidera&edition=3981312000000&take=100&cue=100"
+    },
+    {
+      "bank": "florica",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "40574154442000001",
+      "last": "4340391114442000000",
+      "begin": "/relay/?bank=florica&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=florica&edition=429981696000000&take=100&cue=100"
+    },
+    {
+      "bank": "calibre",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "4340391114442000001",
+      "last": "81737096394442000000",
+      "begin": "/relay/?bank=calibre&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=calibre&edition=7739670528000000&take=100&cue=100"
+    },
+    {
+      "bank": "argile",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "81737096394442000001",
+      "last": "159133801674442000000",
+      "begin": "/relay/?bank=argile&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=argile&edition=7739670528000000&take=100&cue=100"
+    },
+    {
+      "bank": "lumen",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "159133801674442000001",
+      "last": "236530506954442000000",
+      "begin": "/relay/?bank=lumen&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=lumen&edition=7739670528000000&take=100&cue=100"
+    },
+    {
+      "bank": "trame",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "236530506954442000001",
+      "last": "313927212234442000000",
+      "begin": "/relay/?bank=trame&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=trame&edition=7739670528000000&take=100&cue=100"
+    },
+    {
+      "bank": "strata",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "313927212234442000001",
+      "last": "391323917514442000000",
+      "begin": "/relay/?bank=strata&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=strata&edition=7739670528000000&take=100&cue=100"
+    },
+    {
+      "bank": "flux",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "391323917514442000001",
+      "last": "468720622794442000000",
+      "begin": "/relay/?bank=flux&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=flux&edition=7739670528000000&take=100&cue=100"
+    },
+    {
+      "bank": "meridian",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "468720622794442000001",
+      "last": "9756325256394442000000",
+      "begin": "/relay/?bank=meridian&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=meridian&edition=928760463360000000&take=100&cue=100"
+    },
+    {
+      "bank": "shoal",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "9756325256394442000001",
+      "last": "19043929889994442000000",
+      "begin": "/relay/?bank=shoal&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=shoal&edition=928760463360000000&take=100&cue=100"
+    },
+    {
+      "bank": "alpine",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "19043929889994442000001",
+      "last": "28331534523594442000000",
+      "begin": "/relay/?bank=alpine&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=alpine&edition=928760463360000000&take=100&cue=100"
+    },
+    {
+      "bank": "timber",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "28331534523594442000001",
+      "last": "37619139157194442000000",
+      "begin": "/relay/?bank=timber&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=timber&edition=928760463360000000&take=100&cue=100"
+    },
+    {
+      "bank": "metro",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "37619139157194442000001",
+      "last": "46906743790794442000000",
+      "begin": "/relay/?bank=metro&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=metro&edition=928760463360000000&take=100&cue=100"
+    },
+    {
+      "bank": "zenith",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "46906743790794442000001",
+      "last": "56194348424394442000000",
+      "begin": "/relay/?bank=zenith&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=zenith&edition=928760463360000000&take=100&cue=100"
+    },
+    {
+      "bank": "loop",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "56194348424394442000001",
+      "last": "1170706904456394442000000",
+      "begin": "/relay/?bank=loop&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=loop&edition=111451255603200000000&take=100&cue=100"
+    },
+    {
+      "bank": "quire",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "1170706904456394442000001",
+      "last": "2285219460488394442000000",
+      "begin": "/relay/?bank=quire&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=quire&edition=111451255603200000000&take=100&cue=100"
+    },
+    {
+      "bank": "rally",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "2285219460488394442000001",
+      "last": "3399732016520394442000000",
+      "begin": "/relay/?bank=rally&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=rally&edition=111451255603200000000&take=100&cue=100"
+    },
+    {
+      "bank": "forma",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "3399732016520394442000001",
+      "last": "4514244572552394442000000",
+      "begin": "/relay/?bank=forma&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=forma&edition=111451255603200000000&take=100&cue=100"
+    },
+    {
+      "bank": "spoke",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "4514244572552394442000001",
+      "last": "5628757128584394442000000",
+      "begin": "/relay/?bank=spoke&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=spoke&edition=111451255603200000000&take=100&cue=100"
+    },
+    {
+      "bank": "pivot",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "5628757128584394442000001",
+      "last": "6743269684616394442000000",
+      "begin": "/relay/?bank=pivot&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=pivot&edition=111451255603200000000&take=100&cue=100"
+    },
+    {
+      "bank": "medusa",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "6743269684616394442000001",
+      "last": "140484776408456394442000000",
+      "begin": "/relay/?bank=medusa&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=medusa&edition=13374150672384000000000&take=100&cue=100"
+    },
+    {
+      "bank": "echo",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "140484776408456394442000001",
+      "last": "274226283132296394442000000",
+      "begin": "/relay/?bank=echo&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=echo&edition=13374150672384000000000&take=100&cue=100"
+    },
+    {
+      "bank": "helix",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "274226283132296394442000001",
+      "last": "407967789856136394442000000",
+      "begin": "/relay/?bank=helix&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=helix&edition=13374150672384000000000&take=100&cue=100"
+    },
+    {
+      "bank": "veil",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "407967789856136394442000001",
+      "last": "541709296579976394442000000",
+      "begin": "/relay/?bank=veil&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=veil&edition=13374150672384000000000&take=100&cue=100"
+    },
+    {
+      "bank": "corolla",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "541709296579976394442000001",
+      "last": "675450803303816394442000000",
+      "begin": "/relay/?bank=corolla&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=corolla&edition=13374150672384000000000&take=100&cue=100"
+    },
+    {
+      "bank": "orrery",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "675450803303816394442000001",
+      "last": "809192310027656394442000000",
+      "begin": "/relay/?bank=orrery&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=orrery&edition=13374150672384000000000&take=100&cue=100"
+    },
+    {
+      "bank": "cove",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "809192310027656394442000001",
+      "last": "16858173116888456394442000000",
+      "begin": "/relay/?bank=cove&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=cove&edition=1604898080686080000000000&take=100&cue=100"
+    },
+    {
+      "bank": "pines",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "16858173116888456394442000001",
+      "last": "32907153923749256394442000000",
+      "begin": "/relay/?bank=pines&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=pines&edition=1604898080686080000000000&take=100&cue=100"
+    },
+    {
+      "bank": "depot",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "32907153923749256394442000001",
+      "last": "48956134730610056394442000000",
+      "begin": "/relay/?bank=depot&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=depot&edition=1604898080686080000000000&take=100&cue=100"
+    },
+    {
+      "bank": "stack",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "48956134730610056394442000001",
+      "last": "65005115537470856394442000000",
+      "begin": "/relay/?bank=stack&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=stack&edition=1604898080686080000000000&take=100&cue=100"
+    },
+    {
+      "bank": "quay",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "65005115537470856394442000001",
+      "last": "81054096344331656394442000000",
+      "begin": "/relay/?bank=quay&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=quay&edition=1604898080686080000000000&take=100&cue=100"
+    },
+    {
+      "bank": "rotor",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "81054096344331656394442000001",
+      "last": "97103077151192456394442000000",
+      "begin": "/relay/?bank=rotor&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=rotor&edition=1604898080686080000000000&take=100&cue=100"
+    },
+    {
+      "bank": "apex",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "97103077151192456394442000001",
+      "last": "2022980773974488456394442000000",
+      "begin": "/relay/?bank=apex&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=apex&edition=192587769682329600000000000&take=100&cue=100"
+    },
+    {
+      "bank": "spray",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "2022980773974488456394442000001",
+      "last": "3948858470797784456394442000000",
+      "begin": "/relay/?bank=spray&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=spray&edition=192587769682329600000000000&take=100&cue=100"
+    },
+    {
+      "bank": "vector",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "3948858470797784456394442000001",
+      "last": "5874736167621080456394442000000",
+      "begin": "/relay/?bank=vector&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=vector&edition=192587769682329600000000000&take=100&cue=100"
+    },
+    {
+      "bank": "bolt",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "5874736167621080456394442000001",
+      "last": "7800613864444376456394442000000",
+      "begin": "/relay/?bank=bolt&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=bolt&edition=192587769682329600000000000&take=100&cue=100"
+    },
+    {
+      "bank": "frost",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "7800613864444376456394442000001",
+      "last": "9726491561267672456394442000000",
+      "begin": "/relay/?bank=frost&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=frost&edition=192587769682329600000000000&take=100&cue=100"
+    },
+    {
+      "bank": "burn",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "9726491561267672456394442000001",
+      "last": "11652369258090968456394442000000",
+      "begin": "/relay/?bank=burn&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=burn&edition=192587769682329600000000000&take=100&cue=100"
+    },
+    {
+      "bank": "brio",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "11652369258090968456394442000001",
+      "last": "242757692876886488456394442000000",
+      "begin": "/relay/?bank=brio&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=brio&edition=23110532361879552000000000000&take=100&cue=100"
+    },
+    {
+      "bank": "halo",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "242757692876886488456394442000001",
+      "last": "473863016495682008456394442000000",
+      "begin": "/relay/?bank=halo&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=halo&edition=23110532361879552000000000000&take=100&cue=100"
+    },
+    {
+      "bank": "strand",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "473863016495682008456394442000001",
+      "last": "704968340114477528456394442000000",
+      "begin": "/relay/?bank=strand&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=strand&edition=23110532361879552000000000000&take=100&cue=100"
+    },
+    {
+      "bank": "dial",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "704968340114477528456394442000001",
+      "last": "936073663733273048456394442000000",
+      "begin": "/relay/?bank=dial&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=dial&edition=23110532361879552000000000000&take=100&cue=100"
+    },
+    {
+      "bank": "plume",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "936073663733273048456394442000001",
+      "last": "1167178987352068568456394442000000",
+      "begin": "/relay/?bank=plume&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=plume&edition=23110532361879552000000000000&take=100&cue=100"
+    },
+    {
+      "bank": "fold",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "1167178987352068568456394442000001",
+      "last": "1398284310970864088456394442000000",
+      "begin": "/relay/?bank=fold&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=fold&edition=23110532361879552000000000000&take=100&cue=100"
+    },
+    {
+      "bank": "fells",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "1398284310970864088456394442000001",
+      "last": "29130923145226326488456394442000000",
+      "begin": "/relay/?bank=fells&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=fells&edition=2773263883425546240000000000000&take=100&cue=100"
+    },
+    {
+      "bank": "skerry",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "29130923145226326488456394442000001",
+      "last": "56863561979481788888456394442000000",
+      "begin": "/relay/?bank=skerry&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=skerry&edition=2773263883425546240000000000000&take=100&cue=100"
+    },
+    {
+      "bank": "erg",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "56863561979481788888456394442000001",
+      "last": "84596200813737251288456394442000000",
+      "begin": "/relay/?bank=erg&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=erg&edition=2773263883425546240000000000000&take=100&cue=100"
+    },
+    {
+      "bank": "taiga",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "84596200813737251288456394442000001",
+      "last": "112328839647992713688456394442000000",
+      "begin": "/relay/?bank=taiga&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=taiga&edition=2773263883425546240000000000000&take=100&cue=100"
+    },
+    {
+      "bank": "cinderfall",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "112328839647992713688456394442000001",
+      "last": "140061478482248176088456394442000000",
+      "begin": "/relay/?bank=cinderfall&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=cinderfall&edition=2773263883425546240000000000000&take=100&cue=100"
+    },
+    {
+      "bank": "boreal",
+      "type": "configured",
+      "unit": "journeys",
+      "first": "140061478482248176088456394442000001",
+      "last": "167794117316503638488456394442000000",
+      "begin": "/relay/?bank=boreal&edition=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=boreal&edition=2773263883425546240000000000000&take=100&cue=100"
+    },
+    {
+      "bank": "pleat",
+      "type": "configured",
+      "unit": "sections",
+      "first": "1",
+      "last": "336000000000",
+      "begin": "/relay/?bank=pleat&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=pleat&edition=2100000&section=16&take=100&cue=100"
+    },
+    {
+      "bank": "relief",
+      "type": "configured",
+      "unit": "sections",
+      "first": "336000000001",
+      "last": "359400000000",
+      "begin": "/relay/?bank=relief&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=relief&edition=180000&section=13&take=100&cue=100"
+    },
+    {
+      "bank": "cinema",
+      "type": "configured",
+      "unit": "sections",
+      "first": "359400000001",
+      "last": "364200000000",
+      "begin": "/relay/?bank=cinema&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=cinema&edition=40000&section=12&take=100&cue=100"
+    },
+    {
+      "bank": "atlas",
+      "type": "configured",
+      "unit": "sections",
+      "first": "364200000001",
+      "last": "364680000000",
+      "begin": "/relay/?bank=atlas&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=atlas&edition=4000&section=12&take=100&cue=100"
+    },
+    {
+      "bank": "original",
+      "type": "configured",
+      "unit": "sections",
+      "first": "364680000001",
+      "last": "364699360000",
+      "begin": "/relay/?bank=original&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=original&edition=200&section=10&take=100&cue=100"
+    },
+    {
+      "bank": "line",
+      "type": "configured",
+      "unit": "sections",
+      "first": "364699360001",
+      "last": "12806299360000",
+      "begin": "/relay/?bank=line&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=line&edition=69120000&section=18&take=100&cue=100"
+    },
+    {
+      "bank": "prism",
+      "type": "configured",
+      "unit": "sections",
+      "first": "12806299360001",
+      "last": "473606299360000",
+      "begin": "/relay/?bank=prism&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=prism&edition=2304000000&section=20&take=100&cue=100"
+    },
+    {
+      "bank": "hadal",
+      "type": "configured",
+      "unit": "sections",
+      "first": "473606299360001",
+      "last": "16693766299360000",
+      "begin": "/relay/?bank=hadal&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=hadal&edition=73728000000&section=22&take=100&cue=100"
+    },
+    {
+      "bank": "sidera",
+      "type": "configured",
+      "unit": "sections",
+      "first": "16693766299360001",
+      "last": "972208646299360000",
+      "begin": "/relay/?bank=sidera&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=sidera&edition=3981312000000&section=24&take=100&cue=100"
+    },
+    {
+      "bank": "florica",
+      "type": "configured",
+      "unit": "sections",
+      "first": "972208646299360001",
+      "last": "112767449606299360000",
+      "begin": "/relay/?bank=florica&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=florica&edition=429981696000000&section=26&take=100&cue=100"
+    },
+    {
+      "bank": "calibre",
+      "type": "configured",
+      "unit": "sections",
+      "first": "112767449606299360001",
+      "last": "2279875197446299360000",
+      "begin": "/relay/?bank=calibre&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=calibre&edition=7739670528000000&section=28&take=100&cue=100"
+    },
+    {
+      "bank": "argile",
+      "type": "configured",
+      "unit": "sections",
+      "first": "2279875197446299360001",
+      "last": "4446982945286299360000",
+      "begin": "/relay/?bank=argile&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=argile&edition=7739670528000000&section=28&take=100&cue=100"
+    },
+    {
+      "bank": "lumen",
+      "type": "configured",
+      "unit": "sections",
+      "first": "4446982945286299360001",
+      "last": "6614090693126299360000",
+      "begin": "/relay/?bank=lumen&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=lumen&edition=7739670528000000&section=28&take=100&cue=100"
+    },
+    {
+      "bank": "trame",
+      "type": "configured",
+      "unit": "sections",
+      "first": "6614090693126299360001",
+      "last": "8781198440966299360000",
+      "begin": "/relay/?bank=trame&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=trame&edition=7739670528000000&section=28&take=100&cue=100"
+    },
+    {
+      "bank": "strata",
+      "type": "configured",
+      "unit": "sections",
+      "first": "8781198440966299360001",
+      "last": "10948306188806299360000",
+      "begin": "/relay/?bank=strata&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=strata&edition=7739670528000000&section=28&take=100&cue=100"
+    },
+    {
+      "bank": "flux",
+      "type": "configured",
+      "unit": "sections",
+      "first": "10948306188806299360001",
+      "last": "13115413936646299360000",
+      "begin": "/relay/?bank=flux&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=flux&edition=7739670528000000&section=28&take=100&cue=100"
+    },
+    {
+      "bank": "meridian",
+      "type": "configured",
+      "unit": "sections",
+      "first": "13115413936646299360001",
+      "last": "291743552944646299360000",
+      "begin": "/relay/?bank=meridian&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=meridian&edition=928760463360000000&section=30&take=100&cue=100"
+    },
+    {
+      "bank": "shoal",
+      "type": "configured",
+      "unit": "sections",
+      "first": "291743552944646299360001",
+      "last": "570371691952646299360000",
+      "begin": "/relay/?bank=shoal&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=shoal&edition=928760463360000000&section=30&take=100&cue=100"
+    },
+    {
+      "bank": "alpine",
+      "type": "configured",
+      "unit": "sections",
+      "first": "570371691952646299360001",
+      "last": "848999830960646299360000",
+      "begin": "/relay/?bank=alpine&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=alpine&edition=928760463360000000&section=30&take=100&cue=100"
+    },
+    {
+      "bank": "timber",
+      "type": "configured",
+      "unit": "sections",
+      "first": "848999830960646299360001",
+      "last": "1127627969968646299360000",
+      "begin": "/relay/?bank=timber&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=timber&edition=928760463360000000&section=30&take=100&cue=100"
+    },
+    {
+      "bank": "metro",
+      "type": "configured",
+      "unit": "sections",
+      "first": "1127627969968646299360001",
+      "last": "1406256108976646299360000",
+      "begin": "/relay/?bank=metro&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=metro&edition=928760463360000000&section=30&take=100&cue=100"
+    },
+    {
+      "bank": "zenith",
+      "type": "configured",
+      "unit": "sections",
+      "first": "1406256108976646299360001",
+      "last": "1684884247984646299360000",
+      "begin": "/relay/?bank=zenith&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=zenith&edition=928760463360000000&section=30&take=100&cue=100"
+    },
+    {
+      "bank": "loop",
+      "type": "configured",
+      "unit": "sections",
+      "first": "1684884247984646299360001",
+      "last": "37349286041008646299360000",
+      "begin": "/relay/?bank=loop&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=loop&edition=111451255603200000000&section=32&take=100&cue=100"
+    },
+    {
+      "bank": "quire",
+      "type": "configured",
+      "unit": "sections",
+      "first": "37349286041008646299360001",
+      "last": "73013687834032646299360000",
+      "begin": "/relay/?bank=quire&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=quire&edition=111451255603200000000&section=32&take=100&cue=100"
+    },
+    {
+      "bank": "rally",
+      "type": "configured",
+      "unit": "sections",
+      "first": "73013687834032646299360001",
+      "last": "108678089627056646299360000",
+      "begin": "/relay/?bank=rally&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=rally&edition=111451255603200000000&section=32&take=100&cue=100"
+    },
+    {
+      "bank": "forma",
+      "type": "configured",
+      "unit": "sections",
+      "first": "108678089627056646299360001",
+      "last": "144342491420080646299360000",
+      "begin": "/relay/?bank=forma&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=forma&edition=111451255603200000000&section=32&take=100&cue=100"
+    },
+    {
+      "bank": "spoke",
+      "type": "configured",
+      "unit": "sections",
+      "first": "144342491420080646299360001",
+      "last": "180006893213104646299360000",
+      "begin": "/relay/?bank=spoke&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=spoke&edition=111451255603200000000&section=32&take=100&cue=100"
+    },
+    {
+      "bank": "pivot",
+      "type": "configured",
+      "unit": "sections",
+      "first": "180006893213104646299360001",
+      "last": "215671295006128646299360000",
+      "begin": "/relay/?bank=pivot&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=pivot&edition=111451255603200000000&section=32&take=100&cue=100"
+    },
+    {
+      "bank": "medusa",
+      "type": "configured",
+      "unit": "sections",
+      "first": "215671295006128646299360001",
+      "last": "4762882523616688646299360000",
+      "begin": "/relay/?bank=medusa&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=medusa&edition=13374150672384000000000&section=34&take=100&cue=100"
+    },
+    {
+      "bank": "echo",
+      "type": "configured",
+      "unit": "sections",
+      "first": "4762882523616688646299360001",
+      "last": "9310093752227248646299360000",
+      "begin": "/relay/?bank=echo&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=echo&edition=13374150672384000000000&section=34&take=100&cue=100"
+    },
+    {
+      "bank": "helix",
+      "type": "configured",
+      "unit": "sections",
+      "first": "9310093752227248646299360001",
+      "last": "13857304980837808646299360000",
+      "begin": "/relay/?bank=helix&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=helix&edition=13374150672384000000000&section=34&take=100&cue=100"
+    },
+    {
+      "bank": "veil",
+      "type": "configured",
+      "unit": "sections",
+      "first": "13857304980837808646299360001",
+      "last": "18404516209448368646299360000",
+      "begin": "/relay/?bank=veil&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=veil&edition=13374150672384000000000&section=34&take=100&cue=100"
+    },
+    {
+      "bank": "corolla",
+      "type": "configured",
+      "unit": "sections",
+      "first": "18404516209448368646299360001",
+      "last": "22951727438058928646299360000",
+      "begin": "/relay/?bank=corolla&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=corolla&edition=13374150672384000000000&section=34&take=100&cue=100"
+    },
+    {
+      "bank": "orrery",
+      "type": "configured",
+      "unit": "sections",
+      "first": "22951727438058928646299360001",
+      "last": "27498938666669488646299360000",
+      "begin": "/relay/?bank=orrery&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=orrery&edition=13374150672384000000000&section=34&take=100&cue=100"
+    },
+    {
+      "bank": "cove",
+      "type": "configured",
+      "unit": "sections",
+      "first": "27498938666669488646299360001",
+      "last": "605262247713658288646299360000",
+      "begin": "/relay/?bank=cove&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=cove&edition=1604898080686080000000000&section=36&take=100&cue=100"
+    },
+    {
+      "bank": "pines",
+      "type": "configured",
+      "unit": "sections",
+      "first": "605262247713658288646299360001",
+      "last": "1183025556760647088646299360000",
+      "begin": "/relay/?bank=pines&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=pines&edition=1604898080686080000000000&section=36&take=100&cue=100"
+    },
+    {
+      "bank": "depot",
+      "type": "configured",
+      "unit": "sections",
+      "first": "1183025556760647088646299360001",
+      "last": "1760788865807635888646299360000",
+      "begin": "/relay/?bank=depot&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=depot&edition=1604898080686080000000000&section=36&take=100&cue=100"
+    },
+    {
+      "bank": "stack",
+      "type": "configured",
+      "unit": "sections",
+      "first": "1760788865807635888646299360001",
+      "last": "2338552174854624688646299360000",
+      "begin": "/relay/?bank=stack&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=stack&edition=1604898080686080000000000&section=36&take=100&cue=100"
+    },
+    {
+      "bank": "quay",
+      "type": "configured",
+      "unit": "sections",
+      "first": "2338552174854624688646299360001",
+      "last": "2916315483901613488646299360000",
+      "begin": "/relay/?bank=quay&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=quay&edition=1604898080686080000000000&section=36&take=100&cue=100"
+    },
+    {
+      "bank": "rotor",
+      "type": "configured",
+      "unit": "sections",
+      "first": "2916315483901613488646299360001",
+      "last": "3494078792948602288646299360000",
+      "begin": "/relay/?bank=rotor&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=rotor&edition=1604898080686080000000000&section=36&take=100&cue=100"
+    },
+    {
+      "bank": "apex",
+      "type": "configured",
+      "unit": "sections",
+      "first": "3494078792948602288646299360001",
+      "last": "76677431272233850288646299360000",
+      "begin": "/relay/?bank=apex&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=apex&edition=192587769682329600000000000&section=38&take=100&cue=100"
+    },
+    {
+      "bank": "spray",
+      "type": "configured",
+      "unit": "sections",
+      "first": "76677431272233850288646299360001",
+      "last": "149860783751519098288646299360000",
+      "begin": "/relay/?bank=spray&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=spray&edition=192587769682329600000000000&section=38&take=100&cue=100"
+    },
+    {
+      "bank": "vector",
+      "type": "configured",
+      "unit": "sections",
+      "first": "149860783751519098288646299360001",
+      "last": "223044136230804346288646299360000",
+      "begin": "/relay/?bank=vector&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=vector&edition=192587769682329600000000000&section=38&take=100&cue=100"
+    },
+    {
+      "bank": "bolt",
+      "type": "configured",
+      "unit": "sections",
+      "first": "223044136230804346288646299360001",
+      "last": "296227488710089594288646299360000",
+      "begin": "/relay/?bank=bolt&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=bolt&edition=192587769682329600000000000&section=38&take=100&cue=100"
+    },
+    {
+      "bank": "frost",
+      "type": "configured",
+      "unit": "sections",
+      "first": "296227488710089594288646299360001",
+      "last": "369410841189374842288646299360000",
+      "begin": "/relay/?bank=frost&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=frost&edition=192587769682329600000000000&section=38&take=100&cue=100"
+    },
+    {
+      "bank": "burn",
+      "type": "configured",
+      "unit": "sections",
+      "first": "369410841189374842288646299360001",
+      "last": "442594193668660090288646299360000",
+      "begin": "/relay/?bank=burn&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=burn&edition=192587769682329600000000000&section=38&take=100&cue=100"
+    },
+    {
+      "bank": "brio",
+      "type": "configured",
+      "unit": "sections",
+      "first": "442594193668660090288646299360001",
+      "last": "9686807138420480890288646299360000",
+      "begin": "/relay/?bank=brio&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=brio&edition=23110532361879552000000000000&section=40&take=100&cue=100"
+    },
+    {
+      "bank": "halo",
+      "type": "configured",
+      "unit": "sections",
+      "first": "9686807138420480890288646299360001",
+      "last": "18931020083172301690288646299360000",
+      "begin": "/relay/?bank=halo&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=halo&edition=23110532361879552000000000000&section=40&take=100&cue=100"
+    },
+    {
+      "bank": "strand",
+      "type": "configured",
+      "unit": "sections",
+      "first": "18931020083172301690288646299360001",
+      "last": "28175233027924122490288646299360000",
+      "begin": "/relay/?bank=strand&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=strand&edition=23110532361879552000000000000&section=40&take=100&cue=100"
+    },
+    {
+      "bank": "dial",
+      "type": "configured",
+      "unit": "sections",
+      "first": "28175233027924122490288646299360001",
+      "last": "37419445972675943290288646299360000",
+      "begin": "/relay/?bank=dial&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=dial&edition=23110532361879552000000000000&section=40&take=100&cue=100"
+    },
+    {
+      "bank": "plume",
+      "type": "configured",
+      "unit": "sections",
+      "first": "37419445972675943290288646299360001",
+      "last": "46663658917427764090288646299360000",
+      "begin": "/relay/?bank=plume&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=plume&edition=23110532361879552000000000000&section=40&take=100&cue=100"
+    },
+    {
+      "bank": "fold",
+      "type": "configured",
+      "unit": "sections",
+      "first": "46663658917427764090288646299360001",
+      "last": "55907871862179584890288646299360000",
+      "begin": "/relay/?bank=fold&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=fold&edition=23110532361879552000000000000&section=40&take=100&cue=100"
+    },
+    {
+      "bank": "fells",
+      "type": "configured",
+      "unit": "sections",
+      "first": "55907871862179584890288646299360001",
+      "last": "1220678702900909005690288646299360000",
+      "begin": "/relay/?bank=fells&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=fells&edition=2773263883425546240000000000000&section=42&take=100&cue=100"
+    },
+    {
+      "bank": "skerry",
+      "type": "configured",
+      "unit": "sections",
+      "first": "1220678702900909005690288646299360001",
+      "last": "2385449533939638426490288646299360000",
+      "begin": "/relay/?bank=skerry&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=skerry&edition=2773263883425546240000000000000&section=42&take=100&cue=100"
+    },
+    {
+      "bank": "erg",
+      "type": "configured",
+      "unit": "sections",
+      "first": "2385449533939638426490288646299360001",
+      "last": "3550220364978367847290288646299360000",
+      "begin": "/relay/?bank=erg&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=erg&edition=2773263883425546240000000000000&section=42&take=100&cue=100"
+    },
+    {
+      "bank": "taiga",
+      "type": "configured",
+      "unit": "sections",
+      "first": "3550220364978367847290288646299360001",
+      "last": "4714991196017097268090288646299360000",
+      "begin": "/relay/?bank=taiga&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=taiga&edition=2773263883425546240000000000000&section=42&take=100&cue=100"
+    },
+    {
+      "bank": "cinderfall",
+      "type": "configured",
+      "unit": "sections",
+      "first": "4714991196017097268090288646299360001",
+      "last": "5879762027055826688890288646299360000",
+      "begin": "/relay/?bank=cinderfall&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=cinderfall&edition=2773263883425546240000000000000&section=42&take=100&cue=100"
+    },
+    {
+      "bank": "boreal",
+      "type": "configured",
+      "unit": "sections",
+      "first": "5879762027055826688890288646299360001",
+      "last": "7044532858094556109690288646299360000",
+      "begin": "/relay/?bank=boreal&edition=1&section=1&take=1&cue=1",
+      "lastURL": "/relay/?bank=boreal&edition=2773263883425546240000000000000&section=42&take=100&cue=100"
+    }
+  ]
+}

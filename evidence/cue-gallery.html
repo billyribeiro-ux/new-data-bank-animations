@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Relay / Screening room</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #171816;
+        color: #fffaf1;
+        font:
+          15px Arial,
+          sans-serif;
+      }
+      main,
+      header {
+        width: 94%;
+        margin: auto;
+        max-width: 1700px;
+      }
+      header {
+        position: sticky;
+        top: 0;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        background: #171816f8;
+        padding: 24px 0;
+        border-bottom: 1px solid #ffffff38;
+        z-index: 1;
+      }
+      strong {
+        font: bold 34px/1 Arial;
+        letter-spacing: -2px;
+      }
+      i {
+        display: inline-block;
+        width: 28px;
+        height: 24px;
+        transform: skew(-22deg);
+        background: repeating-linear-gradient(90deg, #ff6242 0 7px, transparent 7px 10px);
+        margin-right: 11px;
+      }
+      div {
+        display: flex;
+        gap: 14px;
+      }
+      label {
+        display: flex;
+        gap: 9px;
+        align-items: center;
+        color: #d0d0c9;
+      }
+      select {
+        color: white;
+        background: #2a2d27;
+        border-radius: 6px;
+        border: 1px solid #ffffff50;
+        padding: 12px;
+        font: inherit;
+        min-width: 0;
+      }
+      h1 {
+        font: normal clamp(40px, 6vw, 104px)/1 Georgia;
+        letter-spacing: -0.065em;
+        margin: 0.66em 0 0.2em;
+      }
+      p {
+        color: #c9c7c0;
+        font-size: 16px;
+        line-height: 1.5;
+        margin: 12px 0 34px;
+      }
+      section {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(min(270px, 100%), 1fr));
+        gap: 28px 18px;
+        padding-bottom: 48px;
+      }
+      img {
+        display: block;
+        width: 100%;
+        border-radius: 6px;
+        transition: transform 0.25s;
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+        display: block;
+      }
+      a:hover img {
+        transform: translateY(-4px);
+      }
+      a:hover {
+        color: #ff815f;
+      }
+      span {
+        display: flex;
+        gap: 8px;
+        align-items: baseline;
+        margin-top: 12px;
+        white-space: nowrap;
+      }
+      b {
+        color: #ff815f;
+        font: 12px monospace;
+      }
+      small {
+        margin-left: auto;
+        color: #b6b5aa;
+        font: 12px monospace;
+      }
+      @media (max-width: 800px) {
+        header {
+          align-items: flex-start;
+          flex-direction: column;
+          padding-block: 16px;
+        }
+        div {
+          width: 100%;
+        }
+        label {
+          flex: 1;
+          min-width: 0;
+          display: grid;
+          gap: 5px;
+        }
+        strong {
+          font-size: 28px;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        img {
+          transition: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <strong><i></i>Relay</strong>
+      <div>
+        <label>Collection<select id="world"></select></label>
+        <label>Play<select id="section"></select></label>
+      </div>
+    </header>
+    <main>
+      <h1>Screening room</h1>
+      <p>
+        100 animated titles for each collection. Choose a full journey or jump straight to a
+        chapter.
+      </p>
+      <section></section>
+    </main>
+    <script>
+      const cues = /*CUES*/ [],
+        worlds = /*WORLDS*/ [];
+      const catalog = document.querySelector("section"),
+        world = document.querySelector("#world"),
+        chapter = document.querySelector("#section");
+      for (const { key } of worlds) world.add(new Option(key[0].toUpperCase() + key.slice(1), key));
+      function list() {
+        catalog.replaceChildren();
+        const file = +chapter.value
+          ? "section-" + chapter.value.padStart(2, "0") + ".html"
+          : "index.html";
+        // A diagonal through the matrix shows a different scene on each adjacent card.
+        const mixed = cues.map(
+          (_, i) => cues[(i % 10) * 10 + (((i % 10) + 1 + Math.floor(i / 10)) % 10)],
+        );
+        for (const { number, scene, title } of mixed) {
+          const code = String(number).padStart(3, "0");
+          const article = document.createElement("article");
+          article.innerHTML =
+            '<a href="' +
+            world.value +
+            "/" +
+            code +
+            "/" +
+            file +
+            '"><img alt="" src="thumbs/' +
+            code +
+            '.jpg"><span><b>' +
+            code +
+            "</b>" +
+            scene +
+            "<small>" +
+            title +
+            " ↗</small></span></a>";
+          catalog.append(article);
+        }
+      }
+      function select() {
+        const current = chapter.value;
+        chapter.replaceChildren(new Option("Full journey", "0"));
+        const { size } = worlds.find((r) => r.key === world.value);
+        for (let i = 1; i <= size; i++) chapter.add(new Option("Chapter " + i, String(i)));
+        if (current && Number(current) <= size) chapter.value = current;
+        list();
+      }
+      world.onchange = select;
+      chapter.onchange = list;
+      select();
+    </script>
+  </body>
+</html>

@@ -8,7 +8,7 @@
       "folio": 1,
       "take": 8,
       "sections": 40,
-      "sha256": "6edf6eefd4a7c3a7b00d44adc46ed9e4a5853f93103aaecf22005ffd91469ae7"
+      "sha256": "d8e4f5010e6dc48c82d016d5df53fd922beda956c971ca5bc83b268c4e81b690"
     },
     {
       "name": "evidence/relay-halo.zip",
@@ -17,7 +17,7 @@
       "folio": 3888001,
       "take": 47,
       "sections": 40,
-      "sha256": "0aaedb324a9e4ba333273cd3e1d46bd0eb9ed0e40128433b1bfa80dc84af3594"
+      "sha256": "13d5387b041a483c1933777997ed3a9131fa293b0c5a536f6eea039e19263a26"
     },
     {
       "name": "evidence/relay-strand.zip",
@@ -26,7 +26,7 @@
       "folio": 7776001,
       "take": 86,
       "sections": 40,
-      "sha256": "9f6457f4fa0a277d5b7d65c1f30e28dd2507006bd49745f043211d111bbe357b"
+      "sha256": "d19a9e3885d1f4db1bf2aba1d3c83cebce515e5793b156c71b3c59f5c23164cf"
     },
     {
       "name": "evidence/relay-dial.zip",
@@ -35,7 +35,7 @@
       "folio": 11664001,
       "take": 25,
       "sections": 40,
-      "sha256": "78075938921d2c4cf1ed37a825595f6ad30cef279e779499eab064f2807f1070"
+      "sha256": "92ba26d03447c696dabf8977b7ab283c96de586ef588bc19560789d21a9d5e81"
     },
     {
       "name": "evidence/relay-plume.zip",
@@ -44,7 +44,7 @@
       "folio": 15552001,
       "take": 64,
       "sections": 40,
-      "sha256": "e93005c177bce4e78f67506df87e1d74c7ecf80b3c3bbd6958c3ff7db44a84e5"
+      "sha256": "2e4246688ca4fcc2a22760e2761cb485810ce083c8ae7f4114f6bab6e88d33a7"
     },
     {
       "name": "evidence/relay-fold.zip",
@@ -53,7 +53,7 @@
       "folio": 19440001,
       "take": 3,
       "sections": 40,
-      "sha256": "512b0892c7e7b5154daa515bd1fc52407fd3cc888f8fb68c12591fce96ce8df9"
+      "sha256": "843043f68fc40ad1e0bac2e6ef1d4c2bed535606514cf934ec1e4f62881d8824"
     },
     {
       "name": "evidence/relay-fells.zip",
@@ -62,7 +62,7 @@
       "folio": 1,
       "take": 42,
       "sections": 42,
-      "sha256": "00ffe2bf4f3ffd12fef03158ef5e20d4a560ede35c0e943f81e9d6a5a777e1a0"
+      "sha256": "e0191f32d6a7ede4da1786201cf7cacb423fd0a0edc9bb359187b197c0182f86"
     },
     {
       "name": "evidence/relay-skerry.zip",
@@ -71,7 +71,7 @@
       "folio": 96001,
       "take": 81,
       "sections": 42,
-      "sha256": "af486e2728a3b9b14f2330bc286b0c74a4e86eb90b1ae1fb1469c7100ca0e6b7"
+      "sha256": "10964a72fcb7ffe1ef3ba027830896dede04b600143daea4e86f067b6fede944"
     },
     {
       "name": "evidence/relay-erg.zip",
@@ -80,7 +80,7 @@
       "folio": 192001,
       "take": 20,
       "sections": 42,
-      "sha256": "b72cb80cee067e9d9ba47c4f5478bd7a5acff4c9dc5d9d8fc8af502241b03fe6"
+      "sha256": "cbd10e559f97b177362c82d0cbf3a5c231e7e86ee9ed80799caa4e17a0d4e6a5"
     },
     {
       "name": "evidence/relay-taiga.zip",
@@ -89,7 +89,7 @@
       "folio": 288001,
       "take": 59,
       "sections": 42,
-      "sha256": "d93c792a3a489ebff06f7bcd426e9ef1397064e026671f3e5b55c19b292e6e15"
+      "sha256": "5b4a93aba0710728587ddda210dcaf81cb7127ee4de98bfb0055721715c47676"
     },
     {
       "name": "evidence/relay-cinderfall.zip",
@@ -98,7 +98,7 @@
       "folio": 384001,
       "take": 98,
       "sections": 42,
-      "sha256": "40f5ea3da724c8eab77108c128514e466e3885dcccbe26f4eb7897c819da8665"
+      "sha256": "6416c033c5c2e6bea663860cc017c4b12c1c72eec35648009b6bceb08410b227"
     },
     {
       "name": "evidence/relay-boreal.zip",
@@ -107,7 +107,7 @@
       "folio": 480001,
       "take": 37,
       "sections": 42,
-      "sha256": "2aee803679f4437b95214d104d975b286006b5c304c294d599e54a7ead02ffa0"
+      "sha256": "b97fbbd0d3ff3d602e9fe6d19bbe9efb119f4a4001b73cc13745c17641505a9c"
     }
   ],
   "standalone": [

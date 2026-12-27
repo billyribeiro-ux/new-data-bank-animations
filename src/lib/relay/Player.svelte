@@ -1,12 +1,15 @@
 <script lang="ts">
   import { onMount, tick, type Snippet } from "svelte";
   import { gate, camera, takes, smooth, clamp } from "./score";
+  import CuePicker from "./CuePicker.svelte";
+  import { paintCue } from "./cue";
   import { two, type Film } from "./volume";
   let {
     movie,
     title,
     labels,
     initial,
+    direction = 0,
     chapter,
     offline,
     urls,
@@ -17,13 +20,16 @@
     title: string;
     labels: readonly string[];
     initial: number;
+    direction?: number;
     chapter: number;
     offline?: "pack" | "single";
     urls?: string[];
     menu?: Snippet;
-    download?: (n: number) => Promise<void>;
+    download?: (n: number, cue: number) => Promise<void>;
   } = $props();
-  let take = $state(1),
+  let cueId = $state(0),
+    overlay = $state<HTMLCanvasElement>(),
+    take = $state(1),
     current = $state(0),
     previous = $state(-1),
     playing = $state(false),
@@ -57,11 +63,25 @@
       return { i, active, u, shot: camera(take, u) };
     }),
   );
-  const duration = 2650;
+  const duration = $derived(cueId ? 3600 : 2650);
+  function selectCue(n: number) {
+    cueId = n;
+    if (!offline) {
+      const address = new URL(location.href);
+      if (n) address.searchParams.set("cue", String(n));
+      else address.searchParams.delete("cue");
+      history.replaceState(history.state, "", address);
+    }
+    cue(current);
+  }
+  $effect(() => {
+    if (overlay && playing && cueId && !quiet)
+      paintCue(overlay, cueId, p, labels[current], current + 1, travel < 0);
+  });
   const loaded = new WeakMap<HTMLCanvasElement, CanvasRenderingContext2D>();
   function draw() {
     if (!movie) return;
-    for (const el of frame.querySelectorAll("canvas")) {
+    for (const el of frame.querySelectorAll<HTMLCanvasElement>("canvas[data-index]")) {
       const i = Number(el.dataset.index),
         ratio = Math.min(1.75, window.devicePixelRatio, 1750 / Math.max(w, h)),
         width = Math.max(1, Math.round(w * ratio)),
@@ -127,7 +147,10 @@
     cue(current);
   }
   function link(i: number) {
-    if (offline) return i ? "section-" + two(i) + ".html" : "index.html#" + (current + 1);
+    if (offline) {
+      const q = "?cue=" + cueId + "&take=" + take;
+      return i ? "section-" + two(i) + ".html" + q : "index.html" + q + "#" + (current + 1);
+    }
     const url = new URL(location.href);
     if (i) {
       url.searchParams.set("section", String(i));
@@ -137,6 +160,8 @@
       url.searchParams.set("at", String(current + 1));
     }
     url.searchParams.set("take", String(take));
+    if (cueId) url.searchParams.set("cue", String(cueId));
+    else url.searchParams.delete("cue");
     return url.pathname + url.search;
   }
   async function save() {
@@ -144,7 +169,7 @@
     busy = true;
     failure = false;
     try {
-      await download(take);
+      await download(take, cueId);
     } catch {
       failure = true;
     } finally {
@@ -153,7 +178,7 @@
   }
   function key(e: KeyboardEvent) {
     if (
-      dialog?.open ||
+      document.querySelector("dialog[open]") ||
       e.altKey ||
       e.ctrlKey ||
       e.metaKey ||
@@ -185,6 +210,7 @@
     observer.observe(frame);
     preference.addEventListener("change", motion);
     take = initial;
+    cueId = direction;
     const at = Number(
       offline ? location.hash.slice(1) : new URLSearchParams(location.search).get("at"),
     );
@@ -193,7 +219,7 @@
       : Number.isSafeInteger(at) && at > 0 && at <= labels.length
         ? at - 1
         : 0;
-    if (chapter && !quiet) {
+    if ((chapter || direction) && !quiet) {
       playing = true;
       p = 0;
       if (movie) void tick().then(begin);
@@ -234,7 +260,13 @@
   });
 </script>
 
-<div class="booth" data-take={take} data-scene={current + 1} data-playing={playing}>
+<div
+  class="booth"
+  data-cue={cueId}
+  data-take={take}
+  data-scene={current + 1}
+  data-playing={playing}
+>
   <header>
     <div class="brand"><i></i>Relay</div>
     {#if menu}
@@ -245,6 +277,13 @@
         </button>{@render menu()}
       </dialog>
     {/if}
+    <CuePicker
+      value={cueId}
+      change={selectCue}
+      {quiet}
+      label={labels[current]}
+      chapter={current + 1}
+    />
     <div class="name">{movie?.room ?? "Live"} <b>/</b> {title}</div>
     {#if offline !== "single"}
       <a data-sveltekit-reload href={link(solo ? 0 : current + 1)}>
@@ -311,7 +350,16 @@
         {/if}
       </div>
     {/each}
-    {#if playing}
+    {#if playing && cueId}
+      <canvas
+        aria-hidden="true"
+        class="cue-art"
+        bind:this={overlay}
+        width={Math.max(1, Math.round(w * Math.min(1.5, 1600 / Math.max(w, h))))}
+        height={Math.max(1, Math.round(h * Math.min(1.5, 1600 / Math.max(w, h))))}
+        style:opacity={smooth(clamp(p / 0.18)) * smooth(clamp((1 - p) / 0.4))}
+      ></canvas>
+    {:else if playing}
       <div
         class="intertitle"
         style:opacity={Math.sin(progress * Math.PI)}
@@ -352,7 +400,7 @@
           <button
             aria-label={two(j + 1) + " " + name}
             title={name}
-            class:lit={j === current}
+            class={{ lit: j === current }}
             onclick={() => cue(j)}
           ></button>
         {/each}
@@ -476,6 +524,9 @@
   dialog::backdrop {
     background: #0a0a09b5;
     backdrop-filter: blur(9px);
+  }
+  .cue-art {
+    pointer-events: none;
   }
   .stage,
   .layer,
@@ -630,6 +681,25 @@
   .ruler button.lit:before {
     background: var(--red);
     height: 30px;
+  }
+  @media (max-width: 420px) {
+    .brand i {
+      display: none;
+    }
+    .brand {
+      font-size: 19px;
+    }
+    .library {
+      padding-inline: 4px;
+    }
+    header {
+      gap: 3px;
+    }
+  }
+  @media (max-width: 350px) {
+    .brand {
+      display: none;
+    }
   }
   @media (max-width: 840px) {
     .ruler,

@@ -2,6 +2,7 @@
   import { onMount } from "svelte";
   import { banks, source, sectionFor } from "#lib/sections";
   import { film, volumes, two, paper, print, type Volume, type Film } from "#lib/relay/volume";
+  import { stamp, validCue } from "#lib/relay/cue";
   import Player from "#lib/relay/Player.svelte";
   import { zipSync, strToU8 } from "fflate";
   let movie = $state.raw<Film>(),
@@ -9,6 +10,7 @@
     labels = $state.raw<readonly string[]>([]),
     title = $state(""),
     initial = $state(1),
+    direction = $state(0),
     chapter = $state(0),
     problem = $state(""),
     selected = $state("wildlight"),
@@ -35,6 +37,9 @@
       const code = q.get("take") ?? "1";
       if (!digits(code) || +code > 100) throw Error();
       initial = +code;
+      const cue = q.get("cue");
+      if (cue !== null && !validCue(cue)) throw Error();
+      direction = Number(cue);
       let book;
       if (bank) {
         const b = banks.findIndex((x) => x.key === bank),
@@ -51,7 +56,7 @@
       title = book.title;
       labels = book.labels;
     } catch {
-      problem = "This edition, chapter or take is outside the library.";
+      problem = "This edition, chapter, take or cue is outside the library.";
     }
   });
   function open(e: SubmitEvent) {
@@ -61,9 +66,11 @@
     url.searchParams.set(volume ? "volume" : "bank", selected);
     url.searchParams.set(volume ? "folio" : "edition", number);
     url.searchParams.set("take", new URLSearchParams(location.search).get("take") ?? "1");
+    const cue = new URLSearchParams(location.search).get("cue");
+    if (cue) url.searchParams.set("cue", cue);
     location.assign(url);
   }
-  async function download(take: number) {
+  async function download(take: number, cue: number) {
     const files: Record<string, Uint8Array> = {};
     if (movie) {
       const res = await fetch("/relay/player.js");
@@ -72,12 +79,13 @@
     }
     for (let i = 0; i <= labels.length; i++) {
       let html;
-      if (movie) html = print(paper(movie.volume, movie.r, movie.d, i), movie.n, take);
+      if (movie) html = stamp(print(paper(movie.volume, movie.r, movie.d, i), movie.n, take), cue);
       else {
         const query = new URLSearchParams(location.search);
         const url = new URL("/relay/", location.href);
         for (const key of ["bank", "edition"]) url.searchParams.set(key, query.get(key) ?? "1");
         url.searchParams.set("take", String(take));
+        if (cue) url.searchParams.set("cue", String(cue));
         if (i) url.searchParams.set("section", String(i));
         html =
           '<!doctype html><meta name="viewport" content="width=device-width,initial-scale=1"><title>Relay</title><iframe title="Relay" style="position:fixed;inset:0;width:100%;height:100%;border:0" src="' +
@@ -88,7 +96,8 @@
     }
     const blob = new Blob([new Uint8Array(zipSync(files))], { type: "application/zip" });
     const a = document.createElement("a");
-    a.download = "Relay-" + (movie ? "offline" : "live") + "-" + take + ".zip";
+    a.download =
+      "Relay-" + (movie ? "offline" : "live") + "-" + take + (cue ? "-cue-" + cue : "") + ".zip";
     a.href = URL.createObjectURL(blob);
     a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 15000);
@@ -101,7 +110,7 @@
 {#if problem}
   <p>{problem} <a href="/relay/" data-sveltekit-reload>Open Relay</a></p>
 {:else if labels.length}
-  <Player {movie} {urls} {title} {labels} {chapter} {initial} {download}>
+  <Player {movie} {urls} {title} {labels} {chapter} {initial} {direction} {download}>
     {#snippet menu()}
       <h2>Library</h2>
       <form onsubmit={open}>
