@@ -30,7 +30,11 @@
       </a>
     {/each}
   </div>
-  <footer><a href="/florica/">← Florica</a><a href="/#sites">Originals ↗</a></footer>
+  <footer>
+    <a href="/florica/">← Florica</a><a href="/afterlight/">Afterlight ↗</a><a href="/#sites">
+      Originals ↗
+    </a>
+  </footer>
 </main>
 
 <style>

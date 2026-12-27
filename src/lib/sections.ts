@@ -9,7 +9,8 @@ import * as hadal from "./hadal/catalog";
 import * as sidera from "./sidera/catalog";
 import * as florica from "./florica/catalog";
 import * as motif from "./motif/catalog";
-export const banks = [
+import * as after from "./afterlight/catalog";
+const originalBanks = [
   { name: "Pleat", key: "pleat", count: pleat.pages, size: pleat.chapters.length },
   { name: "Relief", key: "relief", count: relief.pages, size: relief.chapterNames.length },
   { name: "Kinoscope", key: "cinema", count: cinema.pages, size: cinema.chapters.length },
@@ -35,13 +36,38 @@ export const banks = [
         ? b.count * b.size
         : editions.reduce((a, e) => a + e.chapters.length, 0),
 }));
+export const banks = [
+  ...originalBanks,
+  ...after.worlds.map((w) => ({
+    key: w.key,
+    name: w.name,
+    count: after.pages,
+    size: w.labels.length,
+    sections: after.pages * BigInt(w.labels.length),
+  })),
+];
 export const total = banks.reduce((a, b) => a + BigInt(b.sections), 0n);
 export function source(
   bank: number,
-  id: number,
+  value: number | bigint,
 ): { url: string; title: string; labels: readonly string[] } {
-  if (!banks[bank] || !Number.isSafeInteger(id) || id < 0 || id >= banks[bank].count)
+  if (
+    !banks[bank] ||
+    (typeof value !== "bigint" && !Number.isSafeInteger(value)) ||
+    value < 0 ||
+    value >= banks[bank].count
+  )
     throw RangeError("Unknown edition");
+  const j = after.worlds.findIndex((w) => w.key === banks[bank].key);
+  if (j >= 0) {
+    const id = BigInt(value);
+    return {
+      url: after.link(j, id),
+      title: after.edition(j, id).title,
+      labels: after.worlds[j].labels,
+    };
+  }
+  const id = Number(value);
   const r = motif.rooms.findIndex((room) => room.key === banks[bank].key);
   if (r >= 0)
     return {
@@ -76,14 +102,19 @@ export function source(
     }
   }
 }
-export function entry(bank: number, id: number, s: number) {
+export function entry(bank: number, id: number | bigint, s: number) {
   return sectionFor(source(bank, id), bank, id, s);
 }
-export function sectionFor(e: ReturnType<typeof source>, bank: number, id: number, s: number) {
+export function sectionFor(
+  e: ReturnType<typeof source>,
+  bank: number,
+  id: number | bigint,
+  s: number,
+) {
   if (!Number.isInteger(s) || !e.labels[s]) throw RangeError("Unknown section");
   return {
     bank,
-    id,
+    id: typeof banks[bank].count === "bigint" ? String(id) : Number(id),
     s,
     edition: e.title,
     name: e.labels[s],
@@ -95,15 +126,12 @@ export type Entry = ReturnType<typeof entry>;
 export function parse(text: string): Entry[] {
   const result: Entry[] = [];
   for (const key of text.split(",").slice(0, 64)) {
-    if (!/^\d{1,2}-\d{1,16}-\d{1,2}$/.test(key)) continue;
-    const [bank, id, s] = key.split("-").map(Number);
-    if (
-      !banks[bank] ||
-      !Number.isSafeInteger(id) ||
-      id >= banks[bank].count ||
-      s >= source(bank, id).labels.length
-    )
-      continue;
+    if (!/^\d{1,2}-\d{1,18}-\d{1,2}$/.test(key)) continue;
+    const [b, raw, chapter] = key.split("-"),
+      bank = Number(b),
+      s = Number(chapter),
+      id = BigInt(raw);
+    if (!banks[bank] || id >= banks[bank].count || s >= source(bank, id).labels.length) continue;
     result.push(entry(bank, id, s));
   }
   return result;

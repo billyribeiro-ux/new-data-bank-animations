@@ -29,7 +29,7 @@ test("catalog dimensions, names and paths", () => {
   expect(pages).toBe(2100000);
   expect(total).toBe(134400000);
   expect(cuts).toBe(138240);
-  expect(sectionCount).toBe(1311541393664629936n);
+  expect(sectionCount).toBe(168488424798464629936n);
   expect(banks.map((x) => x.sections)).toEqual([
     33600000,
     2340000,
@@ -42,6 +42,7 @@ test("catalog dimensions, names and paths", () => {
     95551488000000,
     11179524096000000n,
     ...Array(6).fill(216710774784000000n),
+    ...Array(6).fill(27862813900800000000n),
   ]);
 });
 test("chapter links, defaults and transition coverage", () => {
@@ -101,7 +102,7 @@ test("motion and cut handles can be edited without collisions", () => {
 });
 for (const [i, b] of banks.entries())
   test(b.name + " section links survive sequence serialization", () => {
-    for (const n of [0, Math.floor(b.count / 2), b.count - 1]) {
+    for (const n of [0n, BigInt(b.count) / 2n, BigInt(b.count) - 1n]) {
       const e = source(i, n),
         items = e.labels.map((_, j) => entry(i, n, j));
       expect(parse(items.map((x) => x.key).join(","))).toEqual(items);

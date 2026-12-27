@@ -6,7 +6,7 @@
   import { saveFile } from "#lib/catalog";
   import { banks, entry, source, total, parse, type Entry } from "#lib/sections";
   let bank = $state(0),
-    id = $state(0),
+    id = $state(0n),
     s = $state(0),
     ready = $state(false),
     message = $state(""),
@@ -30,8 +30,9 @@
     }
     void goto("?" + params.toString(), { shallow: true, replace: true, state: page.state });
   }
-  function select(b: number, i: number, k: number) {
-    if (!Number.isInteger(i) || i < 0 || i >= banks[b].count) i = 0;
+  function select(b: number, value: number | string | bigint, k: number) {
+    let i = BigInt(value);
+    if (i < 0n || i >= banks[b].count) i = 0n;
     const labels = source(b, i).labels;
     bank = b;
     id = i;
@@ -144,10 +145,11 @@
       0,
       banks.findIndex((a) => a.key === q.get("bank")),
     );
-    const i = Number(q.get("id")),
+    const raw = q.get("id") ?? "",
+      i = /^\d{1,18}$/.test(raw) ? BigInt(raw) : 0n,
       k = Number(q.get("s"));
     bank = b;
-    id = Number.isInteger(i) && i >= 0 && i < banks[b].count ? i : 0;
+    id = i < banks[b].count ? i : 0n;
     s = Number.isInteger(k) && k >= 0 && k < source(bank, id).labels.length ? k : 0;
     ready = true;
   });
@@ -162,11 +164,9 @@
     <div class="mast">
       <a href="/hadal/">Hadal ↗</a><a href="/sidera/">✴ Sidera</a><a href="/florica/">
         ✽ Florica
-      </a><a href="/motif/">↯ Motif</a><small>{fmt(total)} section instances</small><a
-        href="/#sites"
-      >
-        All sites ↗
-      </a>
+      </a><a href="/motif/">↯ Motif</a><a href="/afterlight/">◒ Afterlight</a><small>
+        {fmt(total)} section instances
+      </small><a href="/#sites">All sites ↗</a>
     </div>
     <h1>Section library</h1>
     <div class="layout">
@@ -188,24 +188,32 @@
             type="text"
             inputmode="numeric"
             pattern="[0-9]+"
-            value={id + 1}
+            value={String(id + 1n)}
             onchange={(e) => {
               const v = e.currentTarget.value;
-              if (/^\d{1,16}$/.test(v) && Number(v) > 0 && Number(v) <= banks[bank].count)
-                select(bank, Number(v) - 1, s);
+              if (/^\d{1,18}$/.test(v) && BigInt(v) > 0n && BigInt(v) <= banks[bank].count)
+                select(bank, BigInt(v) - 1n, s);
               else message = "Enter an edition number in the displayed range.";
-              e.currentTarget.value = String(id + 1);
+              e.currentTarget.value = String(id + 1n);
             }}
           />
         </label>
         <div class="bar">
-          <button onclick={() => select(bank, id === 0 ? banks[bank].count - 1 : id - 1, s)}>
+          <button
+            onclick={() => select(bank, id === 0n ? BigInt(banks[bank].count) - 1n : id - 1n, s)}
+          >
             ← Prev
           </button><button
-            onclick={() => select(bank, Math.floor(Math.random() * banks[bank].count), s)}
+            onclick={() =>
+              select(
+                bank,
+                crypto.getRandomValues(new BigUint64Array(1))[0] % BigInt(banks[bank].count),
+                s,
+              )
+            }
           >
             Shuffle
-          </button><button onclick={() => select(bank, (id + 1) % banks[bank].count, s)}>
+          </button><button onclick={() => select(bank, (id + 1n) % BigInt(banks[bank].count), s)}>
             Next →
           </button>
         </div>
