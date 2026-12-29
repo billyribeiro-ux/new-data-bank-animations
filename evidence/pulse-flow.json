@@ -1,0 +1,74 @@
+{
+  "method": "Filter and open a single chapter. Save, reorder and play a reel. Edit a print and tempo, download a PNG, animated SVG, section CSV, site, chapter and reel. Open the HTML files with networking disabled and verify saved state. Swipe and reach the footer of the last edition. Send pairs of wheel events to ten featured sites and check they each advance once.",
+  "base": "http://127.0.0.1:4498/pulse/",
+  "files": [
+    {
+      "name": "reel.html",
+      "bytes": 475140
+    },
+    {
+      "name": "frame.png",
+      "bytes": 152773
+    },
+    {
+      "name": "sections.csv",
+      "bytes": 6281
+    },
+    {
+      "name": "motion.svg",
+      "bytes": 26991
+    },
+    {
+      "name": "site.html",
+      "bytes": 475096
+    },
+    {
+      "name": "scene.html",
+      "bytes": 475081
+    }
+  ],
+  "requests": [],
+  "errors": [],
+  "durations": [
+    {
+      "name": "Halo · Hollow Dawn Atlas",
+      "milliseconds": 2864
+    },
+    {
+      "name": "Meridian · Veloce Nitro Works",
+      "milliseconds": 2866
+    },
+    {
+      "name": "Stairwell · Atrium Chalk Form",
+      "milliseconds": 3364
+    },
+    {
+      "name": "Helix · Phono Echo Signal",
+      "milliseconds": 3358
+    },
+    {
+      "name": "Gridfall · Carmine Rouge Mode",
+      "milliseconds": 3362
+    },
+    {
+      "name": "Orrery · Apogee Void Observatory",
+      "milliseconds": 3355
+    },
+    {
+      "name": "Eclipse · Corolla Bud Flora",
+      "milliseconds": 2864
+    },
+    {
+      "name": "Meteor · Dissolve Cut Pictures",
+      "milliseconds": 2860
+    },
+    {
+      "name": "Pulsar · Offset Lab Ink Type",
+      "milliseconds": 3364
+    },
+    {
+      "name": "Nova · Baleen Pool Tide",
+      "milliseconds": 3382
+    }
+  ]
+}

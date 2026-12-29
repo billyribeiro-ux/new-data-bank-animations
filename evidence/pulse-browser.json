@@ -1,0 +1,811 @@
+{
+  "method": "Run every featured studio in Chrome. Check that two sampled frames of every lead differ and contain visible pixels. Switch to reduced motion and walk through each complete programme via keyboard, checking the expected order, text and horizontal fit. Alternate 390 and 1360 pixel viewports between the two passes.",
+  "base": "http://127.0.0.1:4498/pulse/",
+  "chapters": 2374,
+  "motions": [
+    {
+      "name": "Halo · Hollow Dawn Atlas",
+      "first": {
+        "hash": 160917428,
+        "pixels": 1074
+      },
+      "later": {
+        "hash": 2264557186,
+        "pixels": 1078
+      }
+    },
+    {
+      "name": "Meridian · Veloce Nitro Works",
+      "first": {
+        "hash": 2775306533,
+        "pixels": 2782
+      },
+      "later": {
+        "hash": 1236198629,
+        "pixels": 2732
+      }
+    },
+    {
+      "name": "Stairwell · Atrium Chalk Form",
+      "first": {
+        "hash": 4044560318,
+        "pixels": 593
+      },
+      "later": {
+        "hash": 2229047122,
+        "pixels": 608
+      }
+    },
+    {
+      "name": "Helix · Phono Echo Signal",
+      "first": {
+        "hash": 1143568295,
+        "pixels": 1513
+      },
+      "later": {
+        "hash": 610898586,
+        "pixels": 1507
+      }
+    },
+    {
+      "name": "Gridfall · Carmine Rouge Mode",
+      "first": {
+        "hash": 2294941445,
+        "pixels": 1073
+      },
+      "later": {
+        "hash": 2705513021,
+        "pixels": 1075
+      }
+    },
+    {
+      "name": "Orrery · Apogee Void Observatory",
+      "first": {
+        "hash": 3908405347,
+        "pixels": 627
+      },
+      "later": {
+        "hash": 1355587582,
+        "pixels": 622
+      }
+    },
+    {
+      "name": "Eclipse · Corolla Bud Flora",
+      "first": {
+        "hash": 3491520266,
+        "pixels": 3136
+      },
+      "later": {
+        "hash": 2856771921,
+        "pixels": 3135
+      }
+    },
+    {
+      "name": "Meteor · Dissolve Cut Pictures",
+      "first": {
+        "hash": 3747468611,
+        "pixels": 419
+      },
+      "later": {
+        "hash": 4228327110,
+        "pixels": 428
+      }
+    },
+    {
+      "name": "Pulsar · Offset Lab Ink Type",
+      "first": {
+        "hash": 552835086,
+        "pixels": 1101
+      },
+      "later": {
+        "hash": 4261668644,
+        "pixels": 1101
+      }
+    },
+    {
+      "name": "Nova · Baleen Pool Tide",
+      "first": {
+        "hash": 2141422690,
+        "pixels": 520
+      },
+      "later": {
+        "hash": 219026462,
+        "pixels": 523
+      }
+    },
+    {
+      "name": "Undertow · Slip Terra Kiln",
+      "first": {
+        "hash": 3832112887,
+        "pixels": 1501
+      },
+      "later": {
+        "hash": 2720225595,
+        "pixels": 1544
+      }
+    },
+    {
+      "name": "Raindrop · Escapement Chrome Time",
+      "first": {
+        "hash": 3464795798,
+        "pixels": 1009
+      },
+      "later": {
+        "hash": 692876264,
+        "pixels": 962
+      }
+    },
+    {
+      "name": "Current · Cue Gel Stage",
+      "first": {
+        "hash": 604103169,
+        "pixels": 601
+      },
+      "later": {
+        "hash": 4037404965,
+        "pixels": 608
+      }
+    },
+    {
+      "name": "Lagoon · Cornice Pine Relief",
+      "first": {
+        "hash": 1167794730,
+        "pixels": 1085
+      },
+      "later": {
+        "hash": 1918663816,
+        "pixels": 1083
+      }
+    },
+    {
+      "name": "Whirlpool · Inlet Rose Atlas",
+      "first": {
+        "hash": 990361479,
+        "pixels": 1490
+      },
+      "later": {
+        "hash": 3402150733,
+        "pixels": 1421
+      }
+    },
+    {
+      "name": "Sunflower · Grid Nine Deep Works",
+      "first": {
+        "hash": 289358297,
+        "pixels": 1668
+      },
+      "later": {
+        "hash": 4030289792,
+        "pixels": 1631
+      }
+    },
+    {
+      "name": "Anemone · Corner Mist Form",
+      "first": {
+        "hash": 979427721,
+        "pixels": 1420
+      },
+      "later": {
+        "hash": 1595815573,
+        "pixels": 1427
+      }
+    },
+    {
+      "name": "Orchid · Flutter Heat Signal",
+      "first": {
+        "hash": 3207482573,
+        "pixels": 1144
+      },
+      "later": {
+        "hash": 2976260600,
+        "pixels": 1148
+      }
+    },
+    {
+      "name": "Sapling · Dart Plum Mode",
+      "first": {
+        "hash": 3591043902,
+        "pixels": 427
+      },
+      "later": {
+        "hash": 3897487373,
+        "pixels": 395
+      }
+    },
+    {
+      "name": "Pollen · Blue Shift Salt Observatory",
+      "first": {
+        "hash": 3047098177,
+        "pixels": 586
+      },
+      "later": {
+        "hash": 3307920181,
+        "pixels": 586
+      }
+    },
+    {
+      "name": "Moire · Dahlia Dawn Flora",
+      "first": {
+        "hash": 1900599089,
+        "pixels": 3977
+      },
+      "later": {
+        "hash": 3947487267,
+        "pixels": 3957
+      }
+    },
+    {
+      "name": "Iris · Grain Nitro Pictures",
+      "first": {
+        "hash": 901957161,
+        "pixels": 2412
+      },
+      "later": {
+        "hash": 1275463126,
+        "pixels": 2418
+      }
+    },
+    {
+      "name": "Tunnel · Dot Gain Chalk Type",
+      "first": {
+        "hash": 3613480069,
+        "pixels": 1416
+      },
+      "later": {
+        "hash": 790946629,
+        "pixels": 1424
+      }
+    },
+    {
+      "name": "Prism · Abyss Echo Tide",
+      "first": {
+        "hash": 351842855,
+        "pixels": 914
+      },
+      "later": {
+        "hash": 1457254201,
+        "pixels": 918
+      }
+    },
+    {
+      "name": "Fresnel · Kiln Club Rouge Kiln",
+      "first": {
+        "hash": 3593229312,
+        "pixels": 1392
+      },
+      "later": {
+        "hash": 1124601789,
+        "pixels": 1434
+      }
+    },
+    {
+      "name": "Arcade · Second Hand Void Time",
+      "first": {
+        "hash": 1599174951,
+        "pixels": 917
+      },
+      "later": {
+        "hash": 4282115949,
+        "pixels": 958
+      }
+    },
+    {
+      "name": "Brut · Balcony Bud Stage",
+      "first": {
+        "hash": 1045324389,
+        "pixels": 2681
+      },
+      "later": {
+        "hash": 2183170932,
+        "pixels": 2676
+      }
+    },
+    {
+      "name": "Scaffold · Nival Cut Relief",
+      "first": {
+        "hash": 3792323819,
+        "pixels": 1149
+      },
+      "later": {
+        "hash": 4080728211,
+        "pixels": 1141
+      }
+    },
+    {
+      "name": "Facade · Far Shore Ink Atlas",
+      "first": {
+        "hash": 2549986033,
+        "pixels": 2481
+      },
+      "later": {
+        "hash": 1229571697,
+        "pixels": 2482
+      }
+    },
+    {
+      "name": "Cantilever · Hairpin Pool Works",
+      "first": {
+        "hash": 4054901058,
+        "pixels": 2453
+      },
+      "later": {
+        "hash": 4017397437,
+        "pixels": 2453
+      }
+    },
+    {
+      "name": "Flock · In Situ Terra Form",
+      "first": {
+        "hash": 21282403,
+        "pixels": 562
+      },
+      "later": {
+        "hash": 2478389445,
+        "pixels": 495
+      }
+    },
+    {
+      "name": "Dust · Hertz Chrome Signal",
+      "first": {
+        "hash": 2170297937,
+        "pixels": 280
+      },
+      "later": {
+        "hash": 3944970782,
+        "pixels": 304
+      }
+    },
+    {
+      "name": "Lattice · Loam Gel Mode",
+      "first": {
+        "hash": 74880357,
+        "pixels": 1176
+      },
+      "later": {
+        "hash": 1113991588,
+        "pixels": 1152
+      }
+    },
+    {
+      "name": "Fountain · Vela Pine Observatory",
+      "first": {
+        "hash": 3633614303,
+        "pixels": 343
+      },
+      "later": {
+        "hash": 1826305511,
+        "pixels": 355
+      }
+    },
+    {
+      "name": "Magnet · Iris Rose Flora",
+      "first": {
+        "hash": 1327804349,
+        "pixels": 478
+      },
+      "later": {
+        "hash": 2396329238,
+        "pixels": 455
+      }
+    },
+    {
+      "name": "Echo · Scope Deep Pictures",
+      "first": {
+        "hash": 2080717105,
+        "pixels": 2668
+      },
+      "later": {
+        "hash": 967010575,
+        "pixels": 2640
+      }
+    },
+    {
+      "name": "Carousel · Vector Mist Type",
+      "first": {
+        "hash": 1985738599,
+        "pixels": 252
+      },
+      "later": {
+        "hash": 2785745962,
+        "pixels": 250
+      }
+    },
+    {
+      "name": "Ticker · Cove Heat Tide",
+      "first": {
+        "hash": 93081177,
+        "pixels": 1349
+      },
+      "later": {
+        "hash": 3565943313,
+        "pixels": 1390
+      }
+    },
+    {
+      "name": "Elastic · Glaze Plum Kiln",
+      "first": {
+        "hash": 3323004140,
+        "pixels": 993
+      },
+      "later": {
+        "hash": 3635388206,
+        "pixels": 993
+      }
+    },
+    {
+      "name": "Monogram · Calibre Club Salt Time",
+      "first": {
+        "hash": 1092687483,
+        "pixels": 1026
+      },
+      "later": {
+        "hash": 2162838576,
+        "pixels": 1038
+      }
+    },
+    {
+      "name": "Pendulum · Interlude Dawn Stage",
+      "first": {
+        "hash": 3266788325,
+        "pixels": 369
+      },
+      "later": {
+        "hash": 1473451111,
+        "pixels": 350
+      }
+    },
+    {
+      "name": "Escapement · Highline Nitro Relief",
+      "first": {
+        "hash": 607044775,
+        "pixels": 952
+      },
+      "later": {
+        "hash": 3314172260,
+        "pixels": 952
+      }
+    },
+    {
+      "name": "Sweep · Curl Chalk Atlas",
+      "first": {
+        "hash": 534937854,
+        "pixels": 287
+      },
+      "later": {
+        "hash": 291654365,
+        "pixels": 282
+      }
+    },
+    {
+      "name": "Hourglass · Marque Echo Works",
+      "first": {
+        "hash": 248467818,
+        "pixels": 598
+      },
+      "later": {
+        "hash": 2980143794,
+        "pixels": 615
+      }
+    },
+    {
+      "name": "Chronicle · Relief Rouge Form",
+      "first": {
+        "hash": 1142097728,
+        "pixels": 907
+      },
+      "later": {
+        "hash": 2330490070,
+        "pixels": 911
+      }
+    },
+    {
+      "name": "Loom · Room Tone Void Signal",
+      "first": {
+        "hash": 1444577480,
+        "pixels": 4066
+      },
+      "later": {
+        "hash": 1181957443,
+        "pixels": 4057
+      }
+    },
+    {
+      "name": "Pleats · Seam Bud Mode",
+      "first": {
+        "hash": 50773593,
+        "pixels": 3793
+      },
+      "later": {
+        "hash": 3790040648,
+        "pixels": 3793
+      }
+    },
+    {
+      "name": "Braid · Transit Cut Observatory",
+      "first": {
+        "hash": 21075608,
+        "pixels": 1867
+      },
+      "later": {
+        "hash": 2974059784,
+        "pixels": 1850
+      }
+    },
+    {
+      "name": "Fringe · Orchid Ink Flora",
+      "first": {
+        "hash": 810785466,
+        "pixels": 2188
+      },
+      "later": {
+        "hash": 3974573186,
+        "pixels": 2191
+      }
+    },
+    {
+      "name": "Quilt · Backlot Pool Pictures",
+      "first": {
+        "hash": 1767053365,
+        "pixels": 2344
+      },
+      "later": {
+        "hash": 3055188429,
+        "pixels": 2351
+      }
+    }
+  ],
+  "visits": [
+    {
+      "site": "Halo · Hollow Dawn Atlas",
+      "phone": true,
+      "chapters": 38
+    },
+    {
+      "site": "Meridian · Veloce Nitro Works",
+      "phone": false,
+      "chapters": 44
+    },
+    {
+      "site": "Stairwell · Atrium Chalk Form",
+      "phone": true,
+      "chapters": 50
+    },
+    {
+      "site": "Helix · Phono Echo Signal",
+      "phone": false,
+      "chapters": 56
+    },
+    {
+      "site": "Gridfall · Carmine Rouge Mode",
+      "phone": true,
+      "chapters": 42
+    },
+    {
+      "site": "Orrery · Apogee Void Observatory",
+      "phone": false,
+      "chapters": 48
+    },
+    {
+      "site": "Eclipse · Corolla Bud Flora",
+      "phone": true,
+      "chapters": 54
+    },
+    {
+      "site": "Meteor · Dissolve Cut Pictures",
+      "phone": false,
+      "chapters": 40
+    },
+    {
+      "site": "Pulsar · Offset Lab Ink Type",
+      "phone": true,
+      "chapters": 46
+    },
+    {
+      "site": "Nova · Baleen Pool Tide",
+      "phone": false,
+      "chapters": 52
+    },
+    {
+      "site": "Undertow · Slip Terra Kiln",
+      "phone": true,
+      "chapters": 38
+    },
+    {
+      "site": "Raindrop · Escapement Chrome Time",
+      "phone": false,
+      "chapters": 44
+    },
+    {
+      "site": "Current · Cue Gel Stage",
+      "phone": true,
+      "chapters": 50
+    },
+    {
+      "site": "Lagoon · Cornice Pine Relief",
+      "phone": false,
+      "chapters": 56
+    },
+    {
+      "site": "Whirlpool · Inlet Rose Atlas",
+      "phone": true,
+      "chapters": 56
+    },
+    {
+      "site": "Sunflower · Grid Nine Deep Works",
+      "phone": false,
+      "chapters": 42
+    },
+    {
+      "site": "Anemone · Corner Mist Form",
+      "phone": true,
+      "chapters": 48
+    },
+    {
+      "site": "Orchid · Flutter Heat Signal",
+      "phone": false,
+      "chapters": 54
+    },
+    {
+      "site": "Sapling · Dart Plum Mode",
+      "phone": true,
+      "chapters": 40
+    },
+    {
+      "site": "Pollen · Blue Shift Salt Observatory",
+      "phone": false,
+      "chapters": 46
+    },
+    {
+      "site": "Moire · Dahlia Dawn Flora",
+      "phone": true,
+      "chapters": 52
+    },
+    {
+      "site": "Iris · Grain Nitro Pictures",
+      "phone": false,
+      "chapters": 38
+    },
+    {
+      "site": "Tunnel · Dot Gain Chalk Type",
+      "phone": true,
+      "chapters": 44
+    },
+    {
+      "site": "Prism · Abyss Echo Tide",
+      "phone": false,
+      "chapters": 50
+    },
+    {
+      "site": "Fresnel · Kiln Club Rouge Kiln",
+      "phone": true,
+      "chapters": 56
+    },
+    {
+      "site": "Arcade · Second Hand Void Time",
+      "phone": false,
+      "chapters": 42
+    },
+    {
+      "site": "Brut · Balcony Bud Stage",
+      "phone": true,
+      "chapters": 48
+    },
+    {
+      "site": "Scaffold · Nival Cut Relief",
+      "phone": false,
+      "chapters": 54
+    },
+    {
+      "site": "Facade · Far Shore Ink Atlas",
+      "phone": true,
+      "chapters": 54
+    },
+    {
+      "site": "Cantilever · Hairpin Pool Works",
+      "phone": false,
+      "chapters": 40
+    },
+    {
+      "site": "Flock · In Situ Terra Form",
+      "phone": true,
+      "chapters": 46
+    },
+    {
+      "site": "Dust · Hertz Chrome Signal",
+      "phone": false,
+      "chapters": 52
+    },
+    {
+      "site": "Lattice · Loam Gel Mode",
+      "phone": true,
+      "chapters": 38
+    },
+    {
+      "site": "Fountain · Vela Pine Observatory",
+      "phone": false,
+      "chapters": 44
+    },
+    {
+      "site": "Magnet · Iris Rose Flora",
+      "phone": true,
+      "chapters": 50
+    },
+    {
+      "site": "Echo · Scope Deep Pictures",
+      "phone": false,
+      "chapters": 56
+    },
+    {
+      "site": "Carousel · Vector Mist Type",
+      "phone": true,
+      "chapters": 42
+    },
+    {
+      "site": "Ticker · Cove Heat Tide",
+      "phone": false,
+      "chapters": 48
+    },
+    {
+      "site": "Elastic · Glaze Plum Kiln",
+      "phone": true,
+      "chapters": 54
+    },
+    {
+      "site": "Monogram · Calibre Club Salt Time",
+      "phone": false,
+      "chapters": 40
+    },
+    {
+      "site": "Pendulum · Interlude Dawn Stage",
+      "phone": true,
+      "chapters": 46
+    },
+    {
+      "site": "Escapement · Highline Nitro Relief",
+      "phone": false,
+      "chapters": 52
+    },
+    {
+      "site": "Sweep · Curl Chalk Atlas",
+      "phone": true,
+      "chapters": 52
+    },
+    {
+      "site": "Hourglass · Marque Echo Works",
+      "phone": false,
+      "chapters": 38
+    },
+    {
+      "site": "Chronicle · Relief Rouge Form",
+      "phone": true,
+      "chapters": 44
+    },
+    {
+      "site": "Loom · Room Tone Void Signal",
+      "phone": false,
+      "chapters": 50
+    },
+    {
+      "site": "Pleats · Seam Bud Mode",
+      "phone": true,
+      "chapters": 56
+    },
+    {
+      "site": "Braid · Transit Cut Observatory",
+      "phone": false,
+      "chapters": 42
+    },
+    {
+      "site": "Fringe · Orchid Ink Flora",
+      "phone": true,
+      "chapters": 48
+    },
+    {
+      "site": "Quilt · Backlot Pool Pictures",
+      "phone": false,
+      "chapters": 54
+    }
+  ],
+  "errors": [],
+  "overflow": []
+}

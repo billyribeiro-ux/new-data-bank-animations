@@ -10,6 +10,7 @@ export default defineConfig({
       "static/vitrine/player.js",
       "static/wildlight/player.js",
       "static/relay/player.js",
+      "static/pulse.html",
     ],
   },
   lint: {
@@ -17,6 +18,7 @@ export default defineConfig({
       "static/vitrine/player.js",
       "static/wildlight/player.js",
       "static/relay/player.js",
+      "static/pulse.html",
     ],
   },
   plugins: [

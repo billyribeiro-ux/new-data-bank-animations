@@ -1,5 +1,13 @@
 # Sakae motion editions
 
+## Pulse
+
+[Browse the gallery](http://127.0.0.1:4498/pulse/) · [Tour 50 animations](http://127.0.0.1:4498/pulse/#tour/0) · [Get the offline player](static/pulse.html) · [Section links by topic](http://127.0.0.1:4496/pulse-chapters/) · [Guide and evidence](PULSE.md)
+
+[![Pulse motion library](evidence/pulse-index.jpg)](http://127.0.0.1:4498/pulse/)
+
+Originals, Dispatch, Vista and Pulse together contain **5,000,000 named editions and 233,677,136 section positions**. Pulse adds 50 original motion pieces and pairs each with the 98,000 existing Vista combinations to produce 4.9 million procedural editions. Each programme has 38–56 chapters. Use **Reel 50** to compare the motions, or star any chapter to build an offline reel. The [inventory](PULSE.md#catalogue) explains the reuse of studio formats, artwork and content.
+
 ## Vista
 
 [Open Vista](http://127.0.0.1:4498/vista/) · [All 14 featured studios and verification](VISTA.md) · [Download 14 animated SVGs](evidence/vista-prints.zip) · [98,000 site URLs](evidence/vista-sites.zip)
