@@ -176,16 +176,17 @@
         ✧ Nocturne
       </a><a href="/playbill/">✳ Playbill</a><a href="/afterlight/">◒ Afterlight</a><small>
         {fmt(total)} section instances
-      </small><a href="/pulse/" data-sveltekit-reload>Pulse · 230,300,000 sections ↗</a><a
-        href="/vista/"
+      </small><a href="/forma/" data-sveltekit-reload>Forma · 2,103,094,224 sections ↗</a><a
+        href="/pulse/"
         data-sveltekit-reload
       >
-        Vista · 3,332,000 sections ↗
-      </a><a href="/dispatch/" data-sveltekit-reload>Dispatch · 43,200 sections ↗</a><a
-        href="/relay/"
+        Pulse · 230,300,000 sections ↗
+      </a><a href="/vista/" data-sveltekit-reload>Vista · 3,332,000 sections ↗</a><a
+        href="/dispatch/"
+        data-sveltekit-reload
       >
-        Relay ↗
-      </a><a href="/#sites">All sites ↗</a>
+        Dispatch · 43,200 sections ↗
+      </a><a href="/relay/">Relay ↗</a><a href="/#sites">All sites ↗</a>
     </div>
     <h1>Section library</h1>
     <div class="layout">

@@ -1,0 +1,703 @@
+{
+  "baseline": "e9174dc6e8dbecb4d9ca7ce4c83f2fa17eabb835",
+  "method": "Recount Pulse against the earlier Vista inventory. Check independent name fields for distinct values and unambiguous separators. For every Forma ID reconstruct its inputs, round-trip the site and each solo chapter through the browser resolver, verify the order and write a compact CSV per lead sculpture. The audit counts routes and positions. Rendering is tested separately.",
+  "base": {
+    "sites": 5000000,
+    "sections": 233677136,
+    "multiplier": 50
+  },
+  "added": {
+    "sites": 45000000,
+    "sections": 2103094224,
+    "lengths": {
+      "42": 3440577,
+      "43": 4500000,
+      "44": 4500000,
+      "45": 4500000,
+      "46": 4500001,
+      "47": 4500000,
+      "48": 4500000,
+      "49": 4500000,
+      "50": 4500000,
+      "51": 4500000,
+      "52": 1059422
+    },
+    "sculptures": 45,
+    "subjects": 400,
+    "editorialRoles": 16
+  },
+  "combined": {
+    "sites": 50000000,
+    "sections": 2336771360
+  },
+  "catalogBytes": 2249126779,
+  "legend": [
+    {
+      "code": "A",
+      "name": "Aureole",
+      "count": 30739915
+    },
+    {
+      "code": "B",
+      "name": "Lasso",
+      "count": 30736141
+    },
+    {
+      "code": "C",
+      "name": "Cinch",
+      "count": 30735125
+    },
+    {
+      "code": "D",
+      "name": "Solstice",
+      "count": 30735451
+    },
+    {
+      "code": "E",
+      "name": "Rosette",
+      "count": 30738584
+    },
+    {
+      "code": "F",
+      "name": "Amphora",
+      "count": 30737975
+    },
+    {
+      "code": "G",
+      "name": "Chalice",
+      "count": 30734977
+    },
+    {
+      "code": "H",
+      "name": "Bellows",
+      "count": 30735945
+    },
+    {
+      "code": "I",
+      "name": "Crucible",
+      "count": 30733148
+    },
+    {
+      "code": "J",
+      "name": "Rippleware",
+      "count": 30734947
+    },
+    {
+      "code": "K",
+      "name": "Sail",
+      "count": 30736495
+    },
+    {
+      "code": "L",
+      "name": "Canopy",
+      "count": 30732169
+    },
+    {
+      "code": "M",
+      "name": "Cascade",
+      "count": 30734271
+    },
+    {
+      "code": "N",
+      "name": "Vortex",
+      "count": 30731685
+    },
+    {
+      "code": "O",
+      "name": "Drape",
+      "count": 30738550
+    },
+    {
+      "code": "P",
+      "name": "Dahlia",
+      "count": 30739218
+    },
+    {
+      "code": "Q",
+      "name": "Calix",
+      "count": 30732806
+    },
+    {
+      "code": "R",
+      "name": "Poppy",
+      "count": 30729866
+    },
+    {
+      "code": "S",
+      "name": "Thistle",
+      "count": 30738670
+    },
+    {
+      "code": "T",
+      "name": "Lotus",
+      "count": 30736843
+    },
+    {
+      "code": "U",
+      "name": "Corkscrew",
+      "count": 30734874
+    },
+    {
+      "code": "V",
+      "name": "Orbitals",
+      "count": 30736494
+    },
+    {
+      "code": "W",
+      "name": "Transit",
+      "count": 30736199
+    },
+    {
+      "code": "X",
+      "name": "Ribbon",
+      "count": 30737075
+    },
+    {
+      "code": "Y",
+      "name": "Waverider",
+      "count": 30732356
+    },
+    {
+      "code": "Z",
+      "name": "Lantern",
+      "count": 30733006
+    },
+    {
+      "code": "a",
+      "name": "Concertina",
+      "count": 30734998
+    },
+    {
+      "code": "b",
+      "name": "Chevron",
+      "count": 30732506
+    },
+    {
+      "code": "c",
+      "name": "Pinwheel",
+      "count": 30739290
+    },
+    {
+      "code": "d",
+      "name": "Parasol",
+      "count": 30730942
+    },
+    {
+      "code": "e",
+      "name": "Nautilus",
+      "count": 30733619
+    },
+    {
+      "code": "f",
+      "name": "Conch",
+      "count": 30734950
+    },
+    {
+      "code": "g",
+      "name": "Cowrie",
+      "count": 30733562
+    },
+    {
+      "code": "h",
+      "name": "Spindle",
+      "count": 30737327
+    },
+    {
+      "code": "i",
+      "name": "Scallop",
+      "count": 30732193
+    },
+    {
+      "code": "j",
+      "name": "Caldera",
+      "count": 30733590
+    },
+    {
+      "code": "k",
+      "name": "Glacier",
+      "count": 30736758
+    },
+    {
+      "code": "l",
+      "name": "Delta",
+      "count": 30735435
+    },
+    {
+      "code": "m",
+      "name": "Mesa",
+      "count": 30738950
+    },
+    {
+      "code": "n",
+      "name": "Monsoon",
+      "count": 30733572
+    },
+    {
+      "code": "o",
+      "name": "Flywheel",
+      "count": 30733455
+    },
+    {
+      "code": "p",
+      "name": "Turbine",
+      "count": 30731400
+    },
+    {
+      "code": "q",
+      "name": "Auger",
+      "count": 30746228
+    },
+    {
+      "code": "r",
+      "name": "Bearing",
+      "count": 30734624
+    },
+    {
+      "code": "s",
+      "name": "Rotor",
+      "count": 30738040
+    },
+    {
+      "code": "t",
+      "name": "Opening",
+      "count": 45000000
+    },
+    {
+      "code": "u",
+      "name": "Commission",
+      "count": 45000000
+    },
+    {
+      "code": "v",
+      "name": "Synopsis",
+      "count": 45000000
+    },
+    {
+      "code": "w",
+      "name": "Contact sheet",
+      "count": 45000000
+    },
+    {
+      "code": "x",
+      "name": "Field study I",
+      "count": 45000000
+    },
+    {
+      "code": "y",
+      "name": "Field study II",
+      "count": 45000000
+    },
+    {
+      "code": "z",
+      "name": "Field study III",
+      "count": 45000000
+    },
+    {
+      "code": "0",
+      "name": "Silhouette",
+      "count": 45000000
+    },
+    {
+      "code": "1",
+      "name": "Pigments",
+      "count": 45000000
+    },
+    {
+      "code": "2",
+      "name": "Camera",
+      "count": 45000000
+    },
+    {
+      "code": "3",
+      "name": "Finish",
+      "count": 45000000
+    },
+    {
+      "code": "4",
+      "name": "Sculpt",
+      "count": 45000000
+    },
+    {
+      "code": "5",
+      "name": "Motion",
+      "count": 45000000
+    },
+    {
+      "code": "6",
+      "name": "Director’s notes",
+      "count": 45000000
+    },
+    {
+      "code": "7",
+      "name": "Export",
+      "count": 45000000
+    },
+    {
+      "code": "8",
+      "name": "Credits",
+      "count": 45000000
+    }
+  ],
+  "entries": [
+    {
+      "work": 0,
+      "path": "aureole.csv.gz",
+      "sites": 1000000,
+      "sections": 46735714,
+      "bytes": 49890480,
+      "sha256": "480e9fe32b351f33d71a078fd8a5fd3d0141e85ab6326f07aadb4127fdf8cd56"
+    },
+    {
+      "work": 1,
+      "path": "lasso.csv.gz",
+      "sites": 1000000,
+      "sections": 46735486,
+      "bytes": 49950550,
+      "sha256": "19d1c0cfcf89f3957c8df998601e2b873fc8e902c1f3b9c217d406186fea0318"
+    },
+    {
+      "work": 2,
+      "path": "cinch.csv.gz",
+      "sites": 1000000,
+      "sections": 46735258,
+      "bytes": 49953011,
+      "sha256": "a170d6c3247a7f47d70816ac2bb1d5c2b5a3f03a7cb1d197c26af7ec5fb9a29e"
+    },
+    {
+      "work": 3,
+      "path": "solstice.csv.gz",
+      "sites": 1000000,
+      "sections": 46735712,
+      "bytes": 49946745,
+      "sha256": "4d6c351fdcd94e6c98d646065c127e41fb023e984605f4fe377c3b131445f77a"
+    },
+    {
+      "work": 4,
+      "path": "rosette.csv.gz",
+      "sites": 1000000,
+      "sections": 46735041,
+      "bytes": 49945524,
+      "sha256": "a65f99227834e071f730b4c4aba748891fd02da91b873b4f742d36794530526e"
+    },
+    {
+      "work": 5,
+      "path": "amphora.csv.gz",
+      "sites": 1000000,
+      "sections": 46735714,
+      "bytes": 49946769,
+      "sha256": "ab55901c0184fe6a2a89ba0ad5bfb817b726894d08a9f0f39b3ea38199ec5e32"
+    },
+    {
+      "work": 6,
+      "path": "chalice.csv.gz",
+      "sites": 1000000,
+      "sections": 46735168,
+      "bytes": 49947688,
+      "sha256": "10a189fa921f6cf09bb4a37e371d4e017ddf27a8a8931890923b4dff199a84b7"
+    },
+    {
+      "work": 7,
+      "path": "bellows.csv.gz",
+      "sites": 1000000,
+      "sections": 46735576,
+      "bytes": 49949027,
+      "sha256": "409a1d04029eafc2a8b84105ec51ed670ebb84322e0b87af84ae434909cec934"
+    },
+    {
+      "work": 8,
+      "path": "crucible.csv.gz",
+      "sites": 1000000,
+      "sections": 46735611,
+      "bytes": 49937606,
+      "sha256": "5aea4626fe737e9abeb5f98e274a6f44ece174099bc34784c31bbe9c45e419fd"
+    },
+    {
+      "work": 9,
+      "path": "rippleware.csv.gz",
+      "sites": 1000000,
+      "sections": 46735142,
+      "bytes": 49915924,
+      "sha256": "2f28602810e204cbabcb01f9df8fa4037dce150d5ac1b0b63bfb0d2f414754cb"
+    },
+    {
+      "work": 10,
+      "path": "sail.csv.gz",
+      "sites": 1000000,
+      "sections": 46735714,
+      "bytes": 49970194,
+      "sha256": "c6eba0d96b8f575bc0cbefecba15ecabcdd1c9b596cca42bc3894d884250302a"
+    },
+    {
+      "work": 11,
+      "path": "canopy.csv.gz",
+      "sites": 1000000,
+      "sections": 46735040,
+      "bytes": 49983766,
+      "sha256": "8f47e4e37835d47a2948132d7215e66c1af7249e4c9ad58274f83d3baeecfd08"
+    },
+    {
+      "work": 12,
+      "path": "cascade.csv.gz",
+      "sites": 1000000,
+      "sections": 46735703,
+      "bytes": 49984343,
+      "sha256": "9a80a4b7a0272d276b3158dc1dd21ffdf5cef82057b2b98e33d5b67d9992cfdb"
+    },
+    {
+      "work": 13,
+      "path": "vortex.csv.gz",
+      "sites": 1000000,
+      "sections": 46735294,
+      "bytes": 49982293,
+      "sha256": "abf7ba1b0e578b2586b8c406e941e60839d47ace22d51bb1ffc5765beaf52815"
+    },
+    {
+      "work": 14,
+      "path": "drape.csv.gz",
+      "sites": 1000000,
+      "sections": 46735459,
+      "bytes": 49970796,
+      "sha256": "317384578df985c71f8d4b464ea367257398722da77197078e07b81dfa2731f2"
+    },
+    {
+      "work": 15,
+      "path": "dahlia.csv.gz",
+      "sites": 1000000,
+      "sections": 46735714,
+      "bytes": 49989182,
+      "sha256": "9d4db51a4e9040692dcdde0e8c004de3a1ab1ad66aa68546068395b44bd5c45b"
+    },
+    {
+      "work": 16,
+      "path": "calix.csv.gz",
+      "sites": 1000000,
+      "sections": 46735040,
+      "bytes": 49982818,
+      "sha256": "93c8379ac59b8da9f0ef5810984b982952d6df448112289e21c90ebd9e83ca0a"
+    },
+    {
+      "work": 17,
+      "path": "poppy.csv.gz",
+      "sites": 1000000,
+      "sections": 46735703,
+      "bytes": 49988479,
+      "sha256": "dce9f979e1f870533ca4885fe6f602910aa6e6062c0b4ba088f1827a4e0dbf2c"
+    },
+    {
+      "work": 18,
+      "path": "thistle.csv.gz",
+      "sites": 1000000,
+      "sections": 46735039,
+      "bytes": 50003567,
+      "sha256": "66c57511168b7714c7a74be9e32d446aabc347d797792579afcab2f59624e647"
+    },
+    {
+      "work": 19,
+      "path": "lotus.csv.gz",
+      "sites": 1000000,
+      "sections": 46735714,
+      "bytes": 49989225,
+      "sha256": "d1da8c9a273097649909c610700025d75e9cea9e789b7c8f9df90fb7fe858885"
+    },
+    {
+      "work": 20,
+      "path": "corkscrew.csv.gz",
+      "sites": 1000000,
+      "sections": 46735422,
+      "bytes": 49980869,
+      "sha256": "f6d4c5f37c8139697647ebf803c0852224d0bf5b33fca27617bcebc83835c20b"
+    },
+    {
+      "work": 21,
+      "path": "orbitals.csv.gz",
+      "sites": 1000000,
+      "sections": 46735333,
+      "bytes": 49992900,
+      "sha256": "5344c4ed7ad797c1f7b8cbf7d4d92eb91f61790668a2c2f7e561827e06ff1da0"
+    },
+    {
+      "work": 22,
+      "path": "transit.csv.gz",
+      "sites": 1000000,
+      "sections": 46735703,
+      "bytes": 49999185,
+      "sha256": "d976ef6e814508d6551ed90f76dcf59b47e34f59d2d7b313b52384f81c4c6d7e"
+    },
+    {
+      "work": 23,
+      "path": "ribbon.csv.gz",
+      "sites": 1000000,
+      "sections": 46735039,
+      "bytes": 49995073,
+      "sha256": "5a0bbcfbd3c44cf5a8e9165a5857cbfb267788d2f035b9a0104ccaab48f2f782"
+    },
+    {
+      "work": 24,
+      "path": "waverider.csv.gz",
+      "sites": 1000000,
+      "sections": 46735714,
+      "bytes": 49980803,
+      "sha256": "0d47a12ef03d38e72325e20034d90710fba7163d9e5d5fc68c8aa19fe390e625"
+    },
+    {
+      "work": 25,
+      "path": "lantern.csv.gz",
+      "sites": 1000000,
+      "sections": 46735105,
+      "bytes": 49996939,
+      "sha256": "07685a26a3c28a0223ec8b65eff10c3a6b36aecf26ca55947c79d64b049e3d46"
+    },
+    {
+      "work": 26,
+      "path": "concertina.csv.gz",
+      "sites": 1000000,
+      "sections": 46735650,
+      "bytes": 49974012,
+      "sha256": "f9d5286e1fbed302af9ac558df4528206c1041ce9d55c5d98ead49ebc646c59b"
+    },
+    {
+      "work": 27,
+      "path": "chevron.csv.gz",
+      "sites": 1000000,
+      "sections": 46735539,
+      "bytes": 50003109,
+      "sha256": "f3b53eba1dda4badfe77eeef477b8224368877b7da8e7909546a60b648f97e4e"
+    },
+    {
+      "work": 28,
+      "path": "pinwheel.csv.gz",
+      "sites": 1000000,
+      "sections": 46735203,
+      "bytes": 49998135,
+      "sha256": "5171fc50c8cc57f5f21bd5a2c6e0452633855aab807c48319f87f37172c7597c"
+    },
+    {
+      "work": 29,
+      "path": "parasol.csv.gz",
+      "sites": 1000000,
+      "sections": 46735715,
+      "bytes": 50004305,
+      "sha256": "792408cd85c717012928e0fe3f3e139aebaf18661d9720f40927e7819f8f67f8"
+    },
+    {
+      "work": 30,
+      "path": "nautilus.csv.gz",
+      "sites": 1000000,
+      "sections": 46735040,
+      "bytes": 49999113,
+      "sha256": "9301854b9539ee8fc4c1c37ab1b3cce33e550226e3fb526c6be5f356dbc5d397"
+    },
+    {
+      "work": 31,
+      "path": "conch.csv.gz",
+      "sites": 1000000,
+      "sections": 46735715,
+      "bytes": 49985932,
+      "sha256": "241866c2d6984e4250d4b1ffb59af89f6e51feefcef4c14b32c2fb771f5480c1"
+    },
+    {
+      "work": 32,
+      "path": "cowrie.csv.gz",
+      "sites": 1000000,
+      "sections": 46735220,
+      "bytes": 50002079,
+      "sha256": "1845192f42163bbc2ea27ffdaafb60c2add76eae7b14a890778bea04e9b46068"
+    },
+    {
+      "work": 33,
+      "path": "spindle.csv.gz",
+      "sites": 1000000,
+      "sections": 46735523,
+      "bytes": 49998701,
+      "sha256": "4e97b4e0ef54163d14ebd8e8ba5c7c424456a7f54a4f03e119a9194523082b4a"
+    },
+    {
+      "work": 34,
+      "path": "scallop.csv.gz",
+      "sites": 1000000,
+      "sections": 46735676,
+      "bytes": 50017198,
+      "sha256": "5d79af24e8a4d8b35c885a8f894016290f0a40d215d2e5dfa83142c3df4365b4"
+    },
+    {
+      "work": 35,
+      "path": "caldera.csv.gz",
+      "sites": 1000000,
+      "sections": 46735078,
+      "bytes": 49999691,
+      "sha256": "567baf3c96dc2e8fb987002c1701a7e7c7b9530d70ee4453128e86aac259fcd3"
+    },
+    {
+      "work": 36,
+      "path": "glacier.csv.gz",
+      "sites": 1000000,
+      "sections": 46735714,
+      "bytes": 50002372,
+      "sha256": "33d99c7c215bdd263c54fdfad06351c02d2975a861a5b1e86529e2d07c018737"
+    },
+    {
+      "work": 37,
+      "path": "delta.csv.gz",
+      "sites": 1000000,
+      "sections": 46735029,
+      "bytes": 49994352,
+      "sha256": "17a4c620b8459c180f93b878e6d787d0f12c9cee6a158de424a968b0c6195faf"
+    },
+    {
+      "work": 38,
+      "path": "mesa.csv.gz",
+      "sites": 1000000,
+      "sections": 46735713,
+      "bytes": 49980126,
+      "sha256": "2c6712abca4a15366291cfb5998f9b97a6cae2f88deff3d8d2ff2913ab053ac0"
+    },
+    {
+      "work": 39,
+      "path": "monsoon.csv.gz",
+      "sites": 1000000,
+      "sections": 46735358,
+      "bytes": 50006740,
+      "sha256": "96a99bf34fb6752f1cfa92af342f2864467c27dda06684359572426beec29f22"
+    },
+    {
+      "work": 40,
+      "path": "flywheel.csv.gz",
+      "sites": 1000000,
+      "sections": 46735396,
+      "bytes": 50003659,
+      "sha256": "b148c01aefce52285fbe0dc1f5d4938d23a5d261b3e72a7212a4a25f7db108a0"
+    },
+    {
+      "work": 41,
+      "path": "turbine.csv.gz",
+      "sites": 1000000,
+      "sections": 46735714,
+      "bytes": 50001701,
+      "sha256": "ca3c1d8a6bdbb15a4e2aa480691b2fa5dcb0e1ca0ceb0a4f92b933634389be8e"
+    },
+    {
+      "work": 42,
+      "path": "auger.csv.gz",
+      "sites": 1000000,
+      "sections": 46735030,
+      "bytes": 49981199,
+      "sha256": "d32f14a778551d7e1faf5e9c2c722e73bca8e6e4feb71588054e02150984e838"
+    },
+    {
+      "work": 43,
+      "path": "bearing.csv.gz",
+      "sites": 1000000,
+      "sections": 46735712,
+      "bytes": 50013883,
+      "sha256": "920e65a70625652c20b5dfb2c625ecc562eef5ee5e0cff759ae4230bd14cf09b"
+    },
+    {
+      "work": 44,
+      "path": "rotor.csv.gz",
+      "sites": 1000000,
+      "sections": 46735041,
+      "bytes": 49986716,
+      "sha256": "788d42a070af8001b15a6564484d35e2806d996b5598f636c6ff1edb04eb142c"
+    }
+  ]
+}

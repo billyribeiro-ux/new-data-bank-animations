@@ -1,5 +1,13 @@
 # Sakae motion editions
 
+## Forma
+
+[Browse the gallery](http://127.0.0.1:4498/forma/) · [Tour 45 sculptures](http://127.0.0.1:4498/forma/#tour/0) · [Portable player](static/forma.html) · [Chapter index](http://127.0.0.1:4496/forma-index/) · [Featured sites, downloads and verification](FORMA.md)
+
+[![Forma kinetic sculpture gallery](evidence/forma-index.jpg)](http://127.0.0.1:4498/forma/)
+
+Originals, Dispatch, Vista, Pulse and Forma together contain **50,000,000 named editions and 2,336,771,360 section positions**. Forma adds 45 animated sculptures and generates 45 million editions from shared artwork, subjects, camera paths, finishes, palettes and layouts. Each has 42–52 individually addressable chapters. Adjust a sculpture, export its mesh or assemble an offline reel from saved chapters.
+
 ## Pulse
 
 [Browse the gallery](http://127.0.0.1:4498/pulse/) · [Tour 50 animations](http://127.0.0.1:4498/pulse/#tour/0) · [Get the offline player](static/pulse.html) · [Section links by topic](http://127.0.0.1:4496/pulse-chapters/) · [Guide and evidence](PULSE.md)

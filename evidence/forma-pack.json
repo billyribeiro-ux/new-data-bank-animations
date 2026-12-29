@@ -1,0 +1,331 @@
+{
+  "files": [
+    {
+      "name": "forma-meshes.zip",
+      "bytes": 4767358,
+      "sha256": "31bebffb26dc166c5a7c93d1d2ed145cea6c540ebc218ca11f6e9766fb1f8f69"
+    },
+    {
+      "name": "forma.zip",
+      "bytes": 341801,
+      "sha256": "8f3e2d87445b4ec00b95e20c424aa50efc4b7d72a09f7944261a26ebf2aa0bd3"
+    }
+  ],
+  "stats": [
+    {
+      "name": "Aureole.obj",
+      "edition": 0,
+      "vertices": 6048,
+      "faces": 12096,
+      "sha256": "79ff6e5db6a2861bfebbf1615a869b0e74b6a199f3856e4f65ebb4dab8bcc391"
+    },
+    {
+      "name": "Lasso.obj",
+      "edition": 1184330,
+      "vertices": 6048,
+      "faces": 12096,
+      "sha256": "fbae8814b17d834cd01ce38ee6f3c13f037f313dee4f3f2f4082a4445bb9c0d5"
+    },
+    {
+      "name": "Cinch.obj",
+      "edition": 2366161,
+      "vertices": 6048,
+      "faces": 12096,
+      "sha256": "ff7aeb5275002aa726daf3139c58fc186155c03e78d6ae45f13f7bd9a68c4f1b"
+    },
+    {
+      "name": "Solstice.obj",
+      "edition": 3547991,
+      "vertices": 6048,
+      "faces": 12096,
+      "sha256": "bd58d81f8e771572a77dc7a3210b76a867b637642fc13e89ffd6194e1b763417"
+    },
+    {
+      "name": "Rosette.obj",
+      "edition": 4732072,
+      "vertices": 6048,
+      "faces": 12096,
+      "sha256": "3f1c2e5dd3ff62f2f43ad0d4ece30fe8812497657f71339682b9398a451ccbd4"
+    },
+    {
+      "name": "Amphora.obj",
+      "edition": 5913882,
+      "vertices": 6192,
+      "faces": 12096,
+      "sha256": "02c62e110a09d1f004f426c07af591c0c43f25309e6c07890ce5812a97106f8d"
+    },
+    {
+      "name": "Chalice.obj",
+      "edition": 6095713,
+      "vertices": 6192,
+      "faces": 12096,
+      "sha256": "8a752694955c2e20417ff56b5908c54430cd4dd67eb3e07ca214a3d94de8aee9"
+    },
+    {
+      "name": "Bellows.obj",
+      "edition": 7279793,
+      "vertices": 6192,
+      "faces": 12096,
+      "sha256": "8873591f05fc39d4b7ab6e713b897cbb156e9a2fa79c7e3f361422d70c896191"
+    },
+    {
+      "name": "Crucible.obj",
+      "edition": 8461624,
+      "vertices": 6192,
+      "faces": 12096,
+      "sha256": "0f07fa4804728c94f5255c6d982f38011d38665c0a585d9c248fcf3159537ec0"
+    },
+    {
+      "name": "Rippleware.obj",
+      "edition": 9643429,
+      "vertices": 6192,
+      "faces": 12096,
+      "sha256": "c3c2eb50d064e5a98f90cac0b00a2d5079b28c585e2b074daced87963043e824"
+    },
+    {
+      "name": "Sail.obj",
+      "edition": 10825010,
+      "vertices": 6235,
+      "faces": 12096,
+      "sha256": "eeee00ecd5c74e32d6a6588817edfa69b6a5e551429784eaf3de16a3d3092908"
+    },
+    {
+      "name": "Canopy.obj",
+      "edition": 11009340,
+      "vertices": 6235,
+      "faces": 12096,
+      "sha256": "fdede493eba226c549e2b3ffa96a51b586c2247365d66a7607f6e97d769ef428"
+    },
+    {
+      "name": "Cascade.obj",
+      "edition": 12191171,
+      "vertices": 6235,
+      "faces": 12096,
+      "sha256": "c24d9544bcc2e985632eb21cb5831fb8c3bf89c975a79abf1fd4da071757cb26"
+    },
+    {
+      "name": "Vortex.obj",
+      "edition": 13372976,
+      "vertices": 6235,
+      "faces": 12096,
+      "sha256": "3fe3acc6550705ebd67a67380990148897d2a609e53a182dc056aa26a529c448"
+    },
+    {
+      "name": "Drape.obj",
+      "edition": 14557057,
+      "vertices": 6235,
+      "faces": 12096,
+      "sha256": "c2166114610f11f6f39c1bab5cd30cd0c1f310e27e407353f8fe9a23f9fd8dc1"
+    },
+    {
+      "name": "Dahlia.obj",
+      "edition": 15738892,
+      "vertices": 6192,
+      "faces": 12096,
+      "sha256": "15693edb7ae2bbe7fa9729232763144703aa8a9aa70a998d0e8326a8e8ee02a9"
+    },
+    {
+      "name": "Calix.obj",
+      "edition": 16920723,
+      "vertices": 6192,
+      "faces": 12096,
+      "sha256": "a96d17c00453e156cb7ea04e710fb2991180b4219c87ea1c11dddea224f8993a"
+    },
+    {
+      "name": "Poppy.obj",
+      "edition": 17104778,
+      "vertices": 6049,
+      "faces": 11952,
+      "sha256": "b9d0d1854aecebeacae9910bf64991b8209e38a128cb3d84bad5b319370c0da3"
+    },
+    {
+      "name": "Thistle.obj",
+      "edition": 18286609,
+      "vertices": 6192,
+      "faces": 12096,
+      "sha256": "c195f6fc9e1ab6fad4354d3cf6dcb81b8c2a691d9f5382f9e1f3703c775e6c29"
+    },
+    {
+      "name": "Lotus.obj",
+      "edition": 19468439,
+      "vertices": 6192,
+      "faces": 12096,
+      "sha256": "46782bdfe1421b5064457551025c627d212e672ff93747dff660a428354902f1"
+    },
+    {
+      "name": "Corkscrew.obj",
+      "edition": 20650020,
+      "vertices": 6090,
+      "faces": 12096,
+      "sha256": "1f3469c0cb2b178b4fd7b09f8b9a4bb6c04abccfaac3da9e8136b58ba91ac595"
+    },
+    {
+      "name": "Orbitals.obj",
+      "edition": 21834325,
+      "vertices": 6048,
+      "faces": 12096,
+      "sha256": "1e2a11a331053596c7636cc2fd9792793f43bc78ae7df58a775d13b6f668de36"
+    },
+    {
+      "name": "Transit.obj",
+      "edition": 22016156,
+      "vertices": 6048,
+      "faces": 12096,
+      "sha256": "c5f7219dba23ea24c55fa2bc9592376e25c9e389377f9a530707bc3bbd192c4a"
+    },
+    {
+      "name": "Ribbon.obj",
+      "edition": 23197986,
+      "vertices": 6192,
+      "faces": 12096,
+      "sha256": "f07ebb48822da88e5bf773ee09854392054295f16d930b22587d65d4cbc4b694"
+    },
+    {
+      "name": "Waverider.obj",
+      "edition": 24382067,
+      "vertices": 6090,
+      "faces": 12096,
+      "sha256": "e90180dc568243eec87646f811ad67da67c1e07daef9c4b1af66a66d6f82eea1"
+    },
+    {
+      "name": "Lantern.obj",
+      "edition": 25563877,
+      "vertices": 6192,
+      "faces": 12096,
+      "sha256": "5263a56eb2377091c5888df929975bd6d9f02ab3e84926649fa5e0bb40cf5018"
+    },
+    {
+      "name": "Concertina.obj",
+      "edition": 26745708,
+      "vertices": 6235,
+      "faces": 12096,
+      "sha256": "24561a8a87cc19b351bd21ce1a01439f1564c55ba10eb1e5972ff1096998054f"
+    },
+    {
+      "name": "Chevron.obj",
+      "edition": 27929788,
+      "vertices": 6235,
+      "faces": 12096,
+      "sha256": "e3f1c48068cba2310f6788dc9c6f496ccf4302b48ec1e9f2ee564baeb8526993"
+    },
+    {
+      "name": "Pinwheel.obj",
+      "edition": 28111619,
+      "vertices": 6192,
+      "faces": 12096,
+      "sha256": "ad0d16e448af7affedb51539328cb616c6dfb02e081846a041ffd05adf574c7a"
+    },
+    {
+      "name": "Parasol.obj",
+      "edition": 29293449,
+      "vertices": 6049,
+      "faces": 11952,
+      "sha256": "7193d52ecf8c75fa5c6b90fabd7bd244a9cf4fb9f62f8b89cbf5eb3cb165698d"
+    },
+    {
+      "name": "Nautilus.obj",
+      "edition": 30475005,
+      "vertices": 6090,
+      "faces": 12096,
+      "sha256": "20162f5b92785964941111afdd2a951ba99f38a69b37d5790cc443b048824218"
+    },
+    {
+      "name": "Conch.obj",
+      "edition": 31659335,
+      "vertices": 6090,
+      "faces": 12096,
+      "sha256": "2e2586b43b390c3eabd669b2d33ed8c7ba558037b835873e35074f1eee8bd25b"
+    },
+    {
+      "name": "Cowrie.obj",
+      "edition": 32841166,
+      "vertices": 5906,
+      "faces": 11808,
+      "sha256": "93375a23f05a32e0f94f1532152ae884204009185c88fb95d64e45f1c3337c7a"
+    },
+    {
+      "name": "Spindle.obj",
+      "edition": 33022996,
+      "vertices": 5906,
+      "faces": 11808,
+      "sha256": "cc540a9072b1a27a63015e3b2b62c30a5ae0e712d322bb362fd85bfd1cbb78e5"
+    },
+    {
+      "name": "Scallop.obj",
+      "edition": 34207052,
+      "vertices": 6091,
+      "faces": 11952,
+      "sha256": "33122db9f587f41c7c00830d632cfef355d1d6a38fabf0acb0908d456bdeaa41"
+    },
+    {
+      "name": "Caldera.obj",
+      "edition": 35388887,
+      "vertices": 6235,
+      "faces": 12096,
+      "sha256": "c105e0bd393508e95dbffb9e073a9d838ad87a4c5f1778580f44a5cd07e0bcfe"
+    },
+    {
+      "name": "Glacier.obj",
+      "edition": 36570718,
+      "vertices": 6235,
+      "faces": 12096,
+      "sha256": "87ebd302c10fb5c234d49ba56f3aae84db7cc1d324621a8c476100307eed1c1f"
+    },
+    {
+      "name": "Delta.obj",
+      "edition": 37754798,
+      "vertices": 6235,
+      "faces": 12096,
+      "sha256": "bf3b46a8a865e311ab2a67badcf2ef412c290232ac084d4bac85e6be508f915e"
+    },
+    {
+      "name": "Mesa.obj",
+      "edition": 38936604,
+      "vertices": 6235,
+      "faces": 12096,
+      "sha256": "59f56de5b33c94289a2afd2b49dd0d23cf2e737ad601082cc1f758c7b8eb6755"
+    },
+    {
+      "name": "Monsoon.obj",
+      "edition": 39118434,
+      "vertices": 6235,
+      "faces": 12096,
+      "sha256": "5d29fa6a561fd275e7d2bf0d1109e6ee046ca44cfd3696dc09b4fdabb4a3549d"
+    },
+    {
+      "name": "Flywheel.obj",
+      "edition": 40300015,
+      "vertices": 6192,
+      "faces": 12096,
+      "sha256": "b6b3ff005447b596520fc18b3b9f4e0b9a8418063347ad9224f40a9d1f9bf6d3"
+    },
+    {
+      "name": "Turbine.obj",
+      "edition": 41484345,
+      "vertices": 6192,
+      "faces": 12096,
+      "sha256": "5f669c2888364584934747fd02be01e9c84dcb946e80911e84ef13e46646ca28"
+    },
+    {
+      "name": "Auger.obj",
+      "edition": 42666151,
+      "vertices": 6235,
+      "faces": 12096,
+      "sha256": "e619d7bb54cf668702977b2762cbb3ca9e8b5e005fc6cbd9cabe28a5adb6b444"
+    },
+    {
+      "name": "Bearing.obj",
+      "edition": 43847981,
+      "vertices": 6048,
+      "faces": 12096,
+      "sha256": "ee3a72c2653d3eb01eedb6ad3c249a1d93f64062e3706046b6a3851cc9a3652b"
+    },
+    {
+      "name": "Rotor.obj",
+      "edition": 44032062,
+      "vertices": 6192,
+      "faces": 12096,
+      "sha256": "0ec7e0f79d40cc858ce4ca31cbcadd3ff36ded54107c4eaf659f1710b6a9103d"
+    }
+  ]
+}
