@@ -1,0 +1,70 @@
+{
+  "browser": "159.0.8154.113",
+  "method": "Chrome, reduced motion, WebGL2 disabled. Check filtering, persisted favorite, chapter CSV, film seek, pointer drawing to animated SVG, studio selections across solo and full routes and downloaded JSON notes.",
+  "csvRows": 20,
+  "filmEnd": 3.98,
+  "sketch": "apex",
+  "studios": [
+    {
+      "name": "Apex",
+      "choice": "Diversion 100",
+      "estimateUSD": 250
+    },
+    {
+      "name": "Aether",
+      "choice": "Shots -60°",
+      "estimateUSD": 320
+    },
+    {
+      "name": "Maison",
+      "choice": "Weave 1",
+      "estimateUSD": 180
+    },
+    {
+      "name": "Monolith",
+      "choice": "Bays 1",
+      "estimateUSD": 950
+    },
+    {
+      "name": "Prismatic",
+      "choice": "Wordmark TEST",
+      "estimateUSD": 2200
+    },
+    {
+      "name": "Kernel",
+      "choice": "Channels 1",
+      "estimateUSD": 420
+    },
+    {
+      "name": "Essence",
+      "choice": "Hue 360°",
+      "estimateUSD": 36
+    },
+    {
+      "name": "Pace",
+      "choice": "Response 507 ms",
+      "estimateUSD": 55
+    },
+    {
+      "name": "Cove",
+      "choice": "Arrival 2027-04-01",
+      "estimateUSD": 160
+    },
+    {
+      "name": "Press",
+      "choice": "Taste Bright",
+      "estimateUSD": 18
+    },
+    {
+      "name": "Museum",
+      "choice": "Seats 1",
+      "estimateUSD": 25
+    },
+    {
+      "name": "Flux",
+      "choice": "Wave 100",
+      "estimateUSD": 120
+    }
+  ],
+  "errors": []
+}

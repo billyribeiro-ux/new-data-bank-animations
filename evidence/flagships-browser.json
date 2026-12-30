@@ -1,0 +1,730 @@
+{
+  "method": "Chromium reduced motion with WebGL unavailable. Check every chapter by dispatching ArrowDown key events, HTML width, setting, palette, package, tier, quantity, estimate and linked footer.",
+  "sites": 120,
+  "positions": 2514,
+  "controls": 720,
+  "issues": [],
+  "errors": [],
+  "rows": [
+    {
+      "name": "Apex",
+      "width": 1360,
+      "chapters": 20,
+      "controls": 6
+    },
+    {
+      "name": "Vektor",
+      "width": 390,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Silt",
+      "width": 1360,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Moto",
+      "width": 390,
+      "chapters": 20,
+      "controls": 6
+    },
+    {
+      "name": "Spoke",
+      "width": 1360,
+      "chapters": 22,
+      "controls": 6
+    },
+    {
+      "name": "Torque",
+      "width": 390,
+      "chapters": 20,
+      "controls": 6
+    },
+    {
+      "name": "Chicane",
+      "width": 1360,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Rim",
+      "width": 390,
+      "chapters": 22,
+      "controls": 6
+    },
+    {
+      "name": "Turbine",
+      "width": 1360,
+      "chapters": 20,
+      "controls": 6
+    },
+    {
+      "name": "Tarmac",
+      "width": 390,
+      "chapters": 20,
+      "controls": 6
+    },
+    {
+      "name": "Maison",
+      "width": 1360,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Bias",
+      "width": 390,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Fold",
+      "width": 1360,
+      "chapters": 20,
+      "controls": 6
+    },
+    {
+      "name": "Loop",
+      "width": 390,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Husk",
+      "width": 1360,
+      "chapters": 20,
+      "controls": 6
+    },
+    {
+      "name": "Veil",
+      "width": 390,
+      "chapters": 22,
+      "controls": 6
+    },
+    {
+      "name": "Lune",
+      "width": 1360,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Chroma",
+      "width": 390,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Selvedge",
+      "width": 1360,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Dial",
+      "width": 390,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Monolith",
+      "width": 1360,
+      "chapters": 20,
+      "controls": 6
+    },
+    {
+      "name": "Stair",
+      "width": 390,
+      "chapters": 20,
+      "controls": 6
+    },
+    {
+      "name": "Portico",
+      "width": 1360,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Grid",
+      "width": 390,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Eaves",
+      "width": 1360,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Span",
+      "width": 390,
+      "chapters": 22,
+      "controls": 6
+    },
+    {
+      "name": "Fenestra",
+      "width": 1360,
+      "chapters": 20,
+      "controls": 6
+    },
+    {
+      "name": "Courtyard",
+      "width": 390,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Oculus",
+      "width": 1360,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Contour",
+      "width": 390,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Aether",
+      "width": 1360,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Strata",
+      "width": 390,
+      "chapters": 22,
+      "controls": 6
+    },
+    {
+      "name": "Umbra",
+      "width": 1360,
+      "chapters": 20,
+      "controls": 6
+    },
+    {
+      "name": "Drift",
+      "width": 390,
+      "chapters": 22,
+      "controls": 6
+    },
+    {
+      "name": "Reed",
+      "width": 1360,
+      "chapters": 22,
+      "controls": 6
+    },
+    {
+      "name": "Parallax",
+      "width": 390,
+      "chapters": 20,
+      "controls": 6
+    },
+    {
+      "name": "Ember",
+      "width": 1360,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Shoal",
+      "width": 390,
+      "chapters": 22,
+      "controls": 6
+    },
+    {
+      "name": "Aeon",
+      "width": 1360,
+      "chapters": 20,
+      "controls": 6
+    },
+    {
+      "name": "Spore",
+      "width": 390,
+      "chapters": 20,
+      "controls": 6
+    },
+    {
+      "name": "Kernel",
+      "width": 1360,
+      "chapters": 22,
+      "controls": 6
+    },
+    {
+      "name": "Relay",
+      "width": 390,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Raster",
+      "width": 1360,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Tactile",
+      "width": 390,
+      "chapters": 22,
+      "controls": 6
+    },
+    {
+      "name": "Stack",
+      "width": 1360,
+      "chapters": 20,
+      "controls": 6
+    },
+    {
+      "name": "Rotor",
+      "width": 390,
+      "chapters": 20,
+      "controls": 6
+    },
+    {
+      "name": "Vector",
+      "width": 1360,
+      "chapters": 22,
+      "controls": 6
+    },
+    {
+      "name": "Cache",
+      "width": 390,
+      "chapters": 20,
+      "controls": 6
+    },
+    {
+      "name": "Matrix",
+      "width": 1360,
+      "chapters": 20,
+      "controls": 6
+    },
+    {
+      "name": "Beacon",
+      "width": 390,
+      "chapters": 22,
+      "controls": 6
+    },
+    {
+      "name": "Prismatic",
+      "width": 1360,
+      "chapters": 20,
+      "controls": 6
+    },
+    {
+      "name": "Offset",
+      "width": 390,
+      "chapters": 22,
+      "controls": 6
+    },
+    {
+      "name": "Bracket",
+      "width": 1360,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Voxel",
+      "width": 390,
+      "chapters": 20,
+      "controls": 6
+    },
+    {
+      "name": "Typecast",
+      "width": 1360,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Facet",
+      "width": 390,
+      "chapters": 22,
+      "controls": 6
+    },
+    {
+      "name": "Banner",
+      "width": 1360,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Marque",
+      "width": 390,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Moiré",
+      "width": 1360,
+      "chapters": 22,
+      "controls": 6
+    },
+    {
+      "name": "Folio",
+      "width": 390,
+      "chapters": 20,
+      "controls": 6
+    },
+    {
+      "name": "Essence",
+      "width": 1360,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Nacre",
+      "width": 390,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Ritual",
+      "width": 1360,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Satin",
+      "width": 390,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Dew",
+      "width": 1360,
+      "chapters": 22,
+      "controls": 6
+    },
+    {
+      "name": "Palm",
+      "width": 390,
+      "chapters": 20,
+      "controls": 6
+    },
+    {
+      "name": "Smudge",
+      "width": 1360,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Flora",
+      "width": 390,
+      "chapters": 22,
+      "controls": 6
+    },
+    {
+      "name": "Silica",
+      "width": 1360,
+      "chapters": 20,
+      "controls": 6
+    },
+    {
+      "name": "Tonic",
+      "width": 390,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Pace",
+      "width": 1360,
+      "chapters": 22,
+      "controls": 6
+    },
+    {
+      "name": "Arc",
+      "width": 390,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Serve",
+      "width": 1360,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Crest",
+      "width": 390,
+      "chapters": 22,
+      "controls": 6
+    },
+    {
+      "name": "Summit",
+      "width": 1360,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Velvet",
+      "width": 390,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Flight",
+      "width": 1360,
+      "chapters": 22,
+      "controls": 6
+    },
+    {
+      "name": "Paddle",
+      "width": 390,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Lineup",
+      "width": 1360,
+      "chapters": 20,
+      "controls": 6
+    },
+    {
+      "name": "Powder",
+      "width": 390,
+      "chapters": 22,
+      "controls": 6
+    },
+    {
+      "name": "Cove",
+      "width": 1360,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Taiga",
+      "width": 390,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Caravan",
+      "width": 1360,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Harbour",
+      "width": 390,
+      "chapters": 20,
+      "controls": 6
+    },
+    {
+      "name": "Peak",
+      "width": 1360,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Canal",
+      "width": 390,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Lagoon",
+      "width": 1360,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Atlas",
+      "width": 390,
+      "chapters": 20,
+      "controls": 6
+    },
+    {
+      "name": "Onsen",
+      "width": 1360,
+      "chapters": 22,
+      "controls": 6
+    },
+    {
+      "name": "Polar",
+      "width": 390,
+      "chapters": 20,
+      "controls": 6
+    },
+    {
+      "name": "Press",
+      "width": 1360,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Zest",
+      "width": 390,
+      "chapters": 22,
+      "controls": 6
+    },
+    {
+      "name": "Malt",
+      "width": 1360,
+      "chapters": 20,
+      "controls": 6
+    },
+    {
+      "name": "Olive",
+      "width": 390,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Glaze",
+      "width": 1360,
+      "chapters": 22,
+      "controls": 6
+    },
+    {
+      "name": "Cacao",
+      "width": 390,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Miso",
+      "width": 1360,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Vine",
+      "width": 390,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Roll",
+      "width": 1360,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Steam",
+      "width": 390,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Museum",
+      "width": 1360,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Tempo",
+      "width": 390,
+      "chapters": 20,
+      "controls": 6
+    },
+    {
+      "name": "Cinema",
+      "width": 1360,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Orbit",
+      "width": 390,
+      "chapters": 22,
+      "controls": 6
+    },
+    {
+      "name": "Script",
+      "width": 1360,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Stage",
+      "width": 390,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Lens",
+      "width": 1360,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Sound",
+      "width": 390,
+      "chapters": 20,
+      "controls": 6
+    },
+    {
+      "name": "Lantern",
+      "width": 1360,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Tile",
+      "width": 390,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Flux",
+      "width": 1360,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Knot",
+      "width": 390,
+      "chapters": 20,
+      "controls": 6
+    },
+    {
+      "name": "Fracture",
+      "width": 1360,
+      "chapters": 22,
+      "controls": 6
+    },
+    {
+      "name": "Mirror",
+      "width": 390,
+      "chapters": 20,
+      "controls": 6
+    },
+    {
+      "name": "Morph",
+      "width": 1360,
+      "chapters": 20,
+      "controls": 6
+    },
+    {
+      "name": "Fibre",
+      "width": 390,
+      "chapters": 22,
+      "controls": 6
+    },
+    {
+      "name": "Gyro",
+      "width": 1360,
+      "chapters": 20,
+      "controls": 6
+    },
+    {
+      "name": "Portal",
+      "width": 390,
+      "chapters": 21,
+      "controls": 6
+    },
+    {
+      "name": "Mist",
+      "width": 1360,
+      "chapters": 22,
+      "controls": 6
+    },
+    {
+      "name": "Bloom",
+      "width": 390,
+      "chapters": 21,
+      "controls": 6
+    }
+  ]
+}

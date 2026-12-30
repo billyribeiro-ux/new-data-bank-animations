@@ -1,0 +1,200 @@
+{
+  "method": "Isolated SvelteKit production build. Check every site and standalone page against the expected slug, chapter and role in rendered HTML. Compare poster SHA-256 checksums, decode video frame counts and hash every file after extracting the ZIP.",
+  "sites": 120,
+  "chapters": 2514,
+  "pages": 2635,
+  "orders": 120,
+  "lengths": {
+    "20": 34,
+    "21": 58,
+    "22": 28
+  },
+  "disciplines": [
+    {
+      "industry": "Motorsport",
+      "sites": 10
+    },
+    {
+      "industry": "Fashion",
+      "sites": 10
+    },
+    {
+      "industry": "Architecture",
+      "sites": 10
+    },
+    {
+      "industry": "Film",
+      "sites": 10
+    },
+    {
+      "industry": "Technology",
+      "sites": 10
+    },
+    {
+      "industry": "Studios",
+      "sites": 10
+    },
+    {
+      "industry": "Beauty",
+      "sites": 10
+    },
+    {
+      "industry": "Sport",
+      "sites": 10
+    },
+    {
+      "industry": "Travel",
+      "sites": 10
+    },
+    {
+      "industry": "Food",
+      "sites": 10
+    },
+    {
+      "industry": "Culture",
+      "sites": 10
+    },
+    {
+      "industry": "Experiments",
+      "sites": 10
+    }
+  ],
+  "archive": {
+    "bytes": 24848812,
+    "sha256": "8c594f827648536266ac9ba5ac7e37899ebc1af764fa9c6cf5e3829fdb4ee31a"
+  },
+  "videos": [
+    {
+      "name": "apex.mp4",
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 768,
+      "height": 480,
+      "duration": "4.000000",
+      "nb_read_frames": "48",
+      "side_data_list": [{}],
+      "sha256": "030f57d0ed07cb597bd49373d25b79211d51759b9d00aacaf6e8e11c189f6722"
+    },
+    {
+      "name": "aether.mp4",
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 768,
+      "height": 480,
+      "duration": "4.000000",
+      "nb_read_frames": "48",
+      "side_data_list": [{}],
+      "sha256": "721c0ee1a5ea10ca37a2b7d3e983113007a6db6312f189297621553bf5a3500d"
+    },
+    {
+      "name": "maison.mp4",
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 768,
+      "height": 480,
+      "duration": "4.000000",
+      "nb_read_frames": "48",
+      "side_data_list": [{}],
+      "sha256": "8688ff3e1c3641bf8e158428674eeef52d6987a18553043eb982508bb279d812"
+    },
+    {
+      "name": "monolith.mp4",
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 768,
+      "height": 480,
+      "duration": "4.000000",
+      "nb_read_frames": "48",
+      "side_data_list": [{}],
+      "sha256": "91a7ffb8469a8f97597fff50f02336710c0a985d0879a93525766211d41165bb"
+    },
+    {
+      "name": "prismatic.mp4",
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 768,
+      "height": 480,
+      "duration": "4.000000",
+      "nb_read_frames": "48",
+      "side_data_list": [{}],
+      "sha256": "13023c93a1574bab915f258d63b9b83167e719d92693999696a37e6922aee6d0"
+    },
+    {
+      "name": "kernel.mp4",
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 768,
+      "height": 480,
+      "duration": "4.000000",
+      "nb_read_frames": "48",
+      "side_data_list": [{}],
+      "sha256": "3d7e0456e09cc61f7869b0ec7109ece4cba793a09c1d1b7f1d9578a822c28339"
+    },
+    {
+      "name": "essence.mp4",
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 768,
+      "height": 480,
+      "duration": "4.000000",
+      "nb_read_frames": "48",
+      "side_data_list": [{}],
+      "sha256": "9124548245bd44c7fee9bfd9b78f9f182ea0663572da073599b7ce4f382e7e23"
+    },
+    {
+      "name": "pace.mp4",
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 768,
+      "height": 480,
+      "duration": "4.000000",
+      "nb_read_frames": "48",
+      "side_data_list": [{}],
+      "sha256": "5f3f39efb85d735ce5a9df76f509d29cf491bd49ba5bdff80c6efd6689bfaa0b"
+    },
+    {
+      "name": "cove.mp4",
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 768,
+      "height": 480,
+      "duration": "4.000000",
+      "nb_read_frames": "48",
+      "side_data_list": [{}],
+      "sha256": "6c3b69a5f06d8d12593c682e667720232dbe832ac64b95cbd8216b0f65fb3860"
+    },
+    {
+      "name": "press.mp4",
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 768,
+      "height": 480,
+      "duration": "4.000000",
+      "nb_read_frames": "48",
+      "side_data_list": [{}],
+      "sha256": "d70a32300704cb4d83cde7de488353cb125531824c2faf52215186a11cca7c4c"
+    },
+    {
+      "name": "museum.mp4",
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 768,
+      "height": 480,
+      "duration": "4.000000",
+      "nb_read_frames": "48",
+      "side_data_list": [{}],
+      "sha256": "0055100a23a250f31190ffdefcadb67ed6ddb8bea5cc3182c23b3b4ad72c555f"
+    },
+    {
+      "name": "flux.mp4",
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 768,
+      "height": 480,
+      "duration": "4.000000",
+      "nb_read_frames": "48",
+      "side_data_list": [{}],
+      "sha256": "2277840d8b4c27a23aaf30a75a0693959cd8389e8de1a82bb7cca2f3dee21f86"
+    }
+  ]
+}

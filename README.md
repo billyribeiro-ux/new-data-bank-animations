@@ -1,5 +1,13 @@
 # Sakae motion editions
 
+## Flagships
+
+[Browse 120 sites](http://127.0.0.1:4510/flagships/) · [Find a standalone section](http://127.0.0.1:4510/sections.csv) · [Download the local build](http://127.0.0.1:4510/flagships.zip) · [Project directory and verification](FLAGSHIPS.md)
+
+[![Sakae Flagships gallery](evidence/flagships-index.jpg)](http://127.0.0.1:4510/flagships/)
+
+Twelve disciplines, 20–22 chapters per site and 2,514 standalone routes. These projects share a motion engine and layout system. The inventory is tracked separately from the procedural editions below.
+
 ## Kino
 
 [Browse the films](http://127.0.0.1:4498/kino/) · [Tour 150 compositions](http://127.0.0.1:4498/kino/#tour/0) · [Offline storyboard](http://127.0.0.1:4496/kino.zip) · [Portable HTML](static/kino.html) · [Inventory, evidence and featured scenes](KINO.md)

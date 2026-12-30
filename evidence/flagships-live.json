@@ -1,0 +1,268 @@
+{
+  "method": "WebGL artwork sampled twice, native wheel down then immediate reversal, then next chapter. Browser callback timings on this host are not device benchmarks.",
+  "report": [
+    {
+      "name": "chromium",
+      "version": "161.0.8219.4",
+      "rows": [
+        {
+          "slug": "apex",
+          "width": 1160,
+          "hashes": [3069678728, 364301889],
+          "forward": 0.2569,
+          "reverse": 0,
+          "last": 1,
+          "quality": 0.78,
+          "medianRafMs": 33,
+          "maxRafMs": 50
+        },
+        {
+          "slug": "aether",
+          "width": 390,
+          "hashes": [595400557, 464748782],
+          "forward": 0.2192,
+          "reverse": 0,
+          "last": 1,
+          "quality": 1,
+          "medianRafMs": 17,
+          "maxRafMs": 17
+        },
+        {
+          "slug": "maison",
+          "width": 1160,
+          "hashes": [1200983744, 3287197354],
+          "forward": 0.2569,
+          "reverse": 0,
+          "last": 1,
+          "quality": 1,
+          "medianRafMs": 17,
+          "maxRafMs": 17
+        },
+        {
+          "slug": "monolith",
+          "width": 390,
+          "hashes": [4220861691, 1856336572],
+          "forward": 0.2192,
+          "reverse": 0,
+          "last": 1,
+          "quality": 1,
+          "medianRafMs": 17,
+          "maxRafMs": 17
+        },
+        {
+          "slug": "prismatic",
+          "width": 1160,
+          "hashes": [3759546767, 3217331665],
+          "forward": 0.2569,
+          "reverse": 0,
+          "last": 1,
+          "quality": 1,
+          "medianRafMs": 17,
+          "maxRafMs": 17
+        },
+        {
+          "slug": "kernel",
+          "width": 390,
+          "hashes": [2173433874, 3126209446],
+          "forward": 0.2192,
+          "reverse": 0,
+          "last": 1,
+          "quality": 1,
+          "medianRafMs": 17,
+          "maxRafMs": 17
+        },
+        {
+          "slug": "essence",
+          "width": 1160,
+          "hashes": [4228327134, 95253638],
+          "forward": 0.2569,
+          "reverse": 0,
+          "last": 1,
+          "quality": 1,
+          "medianRafMs": 17,
+          "maxRafMs": 17
+        },
+        {
+          "slug": "pace",
+          "width": 390,
+          "hashes": [1981945598, 4103368014],
+          "forward": 0.2192,
+          "reverse": 0,
+          "last": 1,
+          "quality": 1,
+          "medianRafMs": 17,
+          "maxRafMs": 17
+        },
+        {
+          "slug": "cove",
+          "width": 1160,
+          "hashes": [2885882852, 523576886],
+          "forward": 0.2569,
+          "reverse": 0,
+          "last": 1,
+          "quality": 1,
+          "medianRafMs": 17,
+          "maxRafMs": 17
+        },
+        {
+          "slug": "press",
+          "width": 390,
+          "hashes": [696556917, 3732605256],
+          "forward": 0.2192,
+          "reverse": 0,
+          "last": 1,
+          "quality": 1,
+          "medianRafMs": 17,
+          "maxRafMs": 17
+        },
+        {
+          "slug": "museum",
+          "width": 1160,
+          "hashes": [2988003107, 2211851672],
+          "forward": 0.2569,
+          "reverse": 0,
+          "last": 1,
+          "quality": 1,
+          "medianRafMs": 17,
+          "maxRafMs": 17
+        },
+        {
+          "slug": "flux",
+          "width": 390,
+          "hashes": [1130356217, 4137437897],
+          "forward": 0.2192,
+          "reverse": 0,
+          "last": 1,
+          "quality": 1,
+          "medianRafMs": 17,
+          "maxRafMs": 17
+        }
+      ],
+      "errors": []
+    },
+    {
+      "name": "webkit",
+      "version": "27.2",
+      "rows": [
+        {
+          "slug": "apex",
+          "width": 1160,
+          "hashes": [2591953070, 2931979149],
+          "forward": 0.2569,
+          "reverse": 0,
+          "last": 1,
+          "quality": 1,
+          "medianRafMs": 17,
+          "maxRafMs": 17
+        },
+        {
+          "slug": "aether",
+          "width": 390,
+          "hashes": [4237235406, 2918887067],
+          "forward": 0.2192,
+          "reverse": 0,
+          "last": 1,
+          "quality": 1,
+          "medianRafMs": 17,
+          "maxRafMs": 18
+        },
+        {
+          "slug": "maison",
+          "width": 1160,
+          "hashes": [166135108, 3722958154],
+          "forward": 0.2569,
+          "reverse": 0,
+          "last": 1,
+          "quality": 1,
+          "medianRafMs": 17,
+          "maxRafMs": 18
+        },
+        {
+          "slug": "monolith",
+          "width": 390,
+          "hashes": [3197764478, 2725956611],
+          "forward": 0.2192,
+          "reverse": 0,
+          "last": 1,
+          "quality": 1,
+          "medianRafMs": 17,
+          "maxRafMs": 18
+        },
+        {
+          "slug": "prismatic",
+          "width": 1160,
+          "hashes": [2449453336, 1529780783],
+          "forward": 0.2569,
+          "reverse": 0,
+          "last": 1,
+          "quality": 1,
+          "medianRafMs": 17,
+          "maxRafMs": 17
+        }
+      ],
+      "errors": []
+    },
+    {
+      "name": "firefox",
+      "version": "162.0.1",
+      "rows": [
+        {
+          "slug": "apex",
+          "width": 1160,
+          "hashes": [2485081239, 632810735],
+          "forward": 0.2569,
+          "reverse": 0,
+          "last": 1,
+          "quality": 1,
+          "medianRafMs": 17,
+          "maxRafMs": 17
+        },
+        {
+          "slug": "aether",
+          "width": 390,
+          "hashes": [3339157036, 606814693],
+          "forward": 0.2192,
+          "reverse": 0,
+          "last": 1,
+          "quality": 1,
+          "medianRafMs": 17,
+          "maxRafMs": 18
+        },
+        {
+          "slug": "maison",
+          "width": 1160,
+          "hashes": [3093712384, 1518801633],
+          "forward": 0.2569,
+          "reverse": 0,
+          "last": 1,
+          "quality": 1,
+          "medianRafMs": 17,
+          "maxRafMs": 17
+        },
+        {
+          "slug": "monolith",
+          "width": 390,
+          "hashes": [2439298309, 4003017190],
+          "forward": 0.2192,
+          "reverse": 0,
+          "last": 1,
+          "quality": 1,
+          "medianRafMs": 17,
+          "maxRafMs": 18
+        },
+        {
+          "slug": "prismatic",
+          "width": 1160,
+          "hashes": [343911942, 2392355678],
+          "forward": 0.2569,
+          "reverse": 0,
+          "last": 1,
+          "quality": 1,
+          "medianRafMs": 17,
+          "maxRafMs": 17
+        }
+      ],
+      "errors": []
+    }
+  ]
+}

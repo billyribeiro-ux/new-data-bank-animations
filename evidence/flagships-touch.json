@@ -1,0 +1,31 @@
+{
+  "method": "Chromium touch emulation, 390 × 844 at 2x with the poster fallback and motion on. Swipe to chapter two, then back to the opening. Check the URL and final scroll position in both directions.",
+  "rows": [
+    {
+      "site": "apex",
+      "second": 844,
+      "first": 0
+    },
+    {
+      "site": "aether",
+      "second": 844,
+      "first": 0
+    },
+    {
+      "site": "maison",
+      "second": 844,
+      "first": 0
+    },
+    {
+      "site": "monolith",
+      "second": 844,
+      "first": 0
+    },
+    {
+      "site": "prismatic",
+      "second": 844,
+      "first": 0
+    }
+  ],
+  "errors": []
+}
