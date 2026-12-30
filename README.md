@@ -1,5 +1,13 @@
 # Sakae motion editions
 
+## Kino
+
+[Browse the films](http://127.0.0.1:4498/kino/) · [Tour 150 compositions](http://127.0.0.1:4498/kino/#tour/0) · [Offline storyboard](http://127.0.0.1:4496/kino.zip) · [Portable HTML](static/kino.html) · [Inventory, evidence and featured scenes](KINO.md)
+
+[![Kino illustrated film archive](evidence/kino-index.jpg)](http://127.0.0.1:4498/kino/)
+
+The six named collections now cover **5,000,000,000 procedural editions and 893,336,771,360 section positions**. Kino pairs 15 illustrated settings with 10 moving subjects, then varies the programme order, commission, palette, camera, weather, cuts and layout. Every new edition contains 180 individually linked chapters. Draw an animated SVG, record a clip or build an offline reel from saved sections.
+
 ## Forma
 
 [Browse the gallery](http://127.0.0.1:4498/forma/) · [Tour 45 sculptures](http://127.0.0.1:4498/forma/#tour/0) · [Portable player](static/forma.html) · [Chapter index](http://127.0.0.1:4496/forma-index/) · [Featured sites, downloads and verification](FORMA.md)

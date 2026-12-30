@@ -1,0 +1,805 @@
+@import "@fontsource/manrope/latin-500.css";
+@import "@fontsource/manrope/latin-800.css";
+@import "@fontsource/instrument-serif/latin-400.css";
+@import "@fontsource/instrument-serif/latin-400-italic.css";
+@import "@fontsource/space-mono/latin-400.css";
+@import "@fontsource/barlow-condensed/latin-700.css";
+@import "@fontsource/archivo-black/latin-400.css";
+body:has(.kino) {
+  margin: 0;
+  background: #11100f;
+}
+.kino {
+  --paper: #fff6e3;
+  --black: #141312;
+  --stroke: #fff5df42;
+  --yellow: #ffca66;
+  --g: 4.2vw;
+  color: var(--paper);
+  background: var(--black);
+  font:
+    500 15px/1.45 Manrope,
+    sans-serif;
+  * {
+    box-sizing: border-box;
+  }
+  h1,
+  h2,
+  p {
+    margin: 0;
+  }
+  a,
+  button {
+    color: inherit;
+    text-decoration: none;
+    transition:
+      color 0.26s,
+      background 0.26s,
+      border-color 0.26s;
+    cursor: pointer;
+  }
+  button,
+  input,
+  textarea,
+  select {
+    font: inherit;
+    border: none;
+    color: inherit;
+    background: none;
+    padding: 0;
+  }
+  button:disabled {
+    opacity: 0.43;
+    cursor: default;
+  }
+  a:hover,
+  button:hover:not(:disabled) {
+    color: var(--yellow);
+  }
+  canvas {
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+  small {
+    font:
+      400 11px/1.48 "Space Mono",
+      monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+  }
+  .ki-art {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+  }
+  .ki-art:after,
+  .ki-thumbnail:after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='156' height='156'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.77' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect filter='url%28%23n%29' width='100%25' height='100%25' opacity='.45'/%3E%3C/svg%3E");
+    opacity: 0.56;
+    mix-blend-mode: overlay;
+  }
+  .ki-hero {
+    position: relative;
+    height: clamp(610px, 91svh, 1150px);
+    overflow: hidden;
+    isolation: isolate;
+    border-bottom: 1px solid var(--stroke);
+  }
+  .ki-hero .ki-art {
+    animation: ki-appear 1.2s both;
+  }
+  .ki-hero:after,
+  .ki-layout-0:after,
+  .ki-layout-3:after,
+  .ki-act:after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background:
+      linear-gradient(0deg, #130e16b0, transparent 45%, transparent 80%, #1d090e5c),
+      linear-gradient(75deg, #160d1db8, transparent 63%);
+  }
+  .ki-row,
+  .ki-rail,
+  .ki-pages,
+  .ki-line,
+  .ki-actions,
+  .ki-head,
+  .ki-switch,
+  .ki-options,
+  .ki-grid article > div {
+    display: flex;
+    align-items: center;
+    gap: 1.45rem;
+  }
+  .ki-row {
+    padding: 0 var(--g);
+    height: 90px;
+  }
+  .ki-hero .ki-row {
+    position: relative;
+    z-index: 2;
+  }
+  .ki-logo {
+    display: flex;
+    align-items: center;
+    font:
+      400 36px/0.95 "Archivo Black",
+      sans-serif;
+    letter-spacing: -0.095em;
+  }
+  .ki-logo i {
+    height: 29px;
+    width: 35px;
+    transform: skew(-22deg);
+    background: repeating-linear-gradient(to right, currentColor 0 7px, transparent 7px 12px);
+    margin-right: 9px;
+  }
+  .ki-logo sup {
+    font: 800 11px Manrope;
+    align-self: start;
+    margin-left: 4px;
+  }
+  .ki-hero .ki-row small {
+    margin-right: auto;
+    border-left: 1px solid var(--stroke);
+    padding-left: 24px;
+    font-size: 10px;
+  }
+  .ki-save,
+  .ki-options > *,
+  .ki-actions button,
+  .ki-dialog .ki-row button {
+    padding: 11px 17px;
+    border: 1px solid var(--stroke);
+    border-radius: 40px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 14px;
+    min-height: 44px;
+  }
+  .ki-save {
+    border-color: #fff6e3aa;
+  }
+  .ki-hero .ki-copy,
+  .ki-layout-0 .ki-copy,
+  .ki-layout-3 .ki-copy {
+    position: absolute;
+    z-index: 1;
+    left: var(--g);
+    bottom: 18%;
+    width: 48%;
+    animation: ki-intro 1.4s both;
+  }
+  .ki-copy {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 21px;
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  .ki-copy small i,
+  .ki-options i {
+    display: inline-block;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--yellow);
+    margin-right: 8px;
+  }
+  h1,
+  h2 {
+    font:
+      400 clamp(54px, 7vw, 160px)/0.96 "Instrument Serif",
+      Georgia,
+      serif;
+    letter-spacing: -0.046em;
+    text-wrap: balance;
+  }
+  h1 {
+    font-size: min(17vw, calc(94vw / var(--letters)), 21vh);
+    line-height: 0.96;
+  }
+  .ki-hero h1 {
+    font-size: min(17vw, calc(106vw / var(--letters)), 24vh);
+    padding-bottom: 0.06em;
+  }
+  .ki-copy p {
+    max-width: 38ch;
+    font-size: clamp(15px, 1.25vw, 23px);
+    text-wrap: pretty;
+  }
+  .ki-button {
+    display: inline-flex;
+    gap: 24px;
+    border-radius: 64px;
+    background: var(--paper);
+    color: #19140f;
+    padding: 17px 24px;
+    font-weight: 800;
+    align-items: center;
+    font-size: 15px;
+  }
+  .ki-button span {
+    font: 400 11px "Space Mono";
+    letter-spacing: -0.02em;
+    border-left: 1px solid #28231c55;
+    padding-left: 21px;
+    text-transform: uppercase;
+  }
+  .ki-button:hover:not(:disabled),
+  .ki-options button[aria-pressed="true"] {
+    color: #171310;
+    background: var(--yellow);
+    border-color: var(--yellow);
+  }
+  .ki-rail {
+    position: absolute;
+    bottom: 5%;
+    left: var(--g);
+    right: var(--g);
+    z-index: 2;
+  }
+  .ki-arrow {
+    display: grid;
+    place-items: center;
+    font-size: 24px;
+    line-height: 1;
+    flex: none;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    border: 1px solid #fff7db80;
+  }
+  .ki-arrow:hover:not(:disabled) {
+    color: #151515;
+    background: var(--paper);
+  }
+  .ki-meter {
+    flex: 1;
+    height: 2px;
+    background: var(--stroke);
+  }
+  .ki-meter i {
+    display: block;
+    height: 100%;
+    background: var(--yellow);
+    transition: width 0.8s;
+    min-width: 4px;
+  }
+  .ki-index {
+    padding: 60px var(--g);
+  }
+  .ki-head,
+  .ki-grid article > div,
+  .ki-dialog .ki-row {
+    justify-content: space-between;
+  }
+  .ki-head {
+    margin-bottom: 36px;
+  }
+  .ki-head p {
+    text-align: right;
+  }
+  .ki-head em {
+    color: #fb7145;
+  }
+  .ki-filters {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .ki-filters > * {
+    padding: 13px 10px;
+    border-bottom: 1px solid var(--stroke);
+    min-width: 0;
+    flex: 1;
+    background: #211f1d;
+  }
+  .ki-filters input {
+    flex: 1.6;
+  }
+  .ki-pages {
+    margin: 25px 0;
+  }
+  .ki-pages small:first-child {
+    margin-right: auto;
+  }
+  .ki-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 36px 22px;
+  }
+  .ki-thumbnail {
+    display: block;
+    position: relative;
+    aspect-ratio: 1.54;
+    overflow: hidden;
+  }
+  .ki-thumbnail canvas {
+    position: absolute;
+    inset: 0;
+    transition: transform 1.3s;
+  }
+  .ki-thumbnail:hover canvas {
+    transform: scale(1.07);
+  }
+  .ki-thumbnail small,
+  .ki-contact small {
+    position: absolute;
+    left: 14px;
+    bottom: 14px;
+    background: #130f12c9;
+    color: var(--paper);
+    padding: 5px 10px;
+  }
+  .ki-grid article > div {
+    margin: 14px 0 4px;
+    gap: 6px;
+  }
+  .ki-grid article > div a {
+    font: 400 36px/0.98 "Instrument Serif";
+    letter-spacing: -0.025em;
+  }
+  .ki-grid article > div button {
+    font-size: 13px;
+    flex-shrink: 0;
+  }
+  .ki-grid article > small {
+    opacity: 0.7;
+  }
+  .ki-dialog {
+    max-height: 86dvh;
+    max-width: min(92vw, 710px);
+    width: 100%;
+    color: var(--paper);
+    background: #181715;
+    border: 1px solid var(--stroke);
+    padding: 0 23px 20px;
+  }
+  .ki-dialog::backdrop {
+    background: #0d090bc9;
+  }
+  .ki-dialog .ki-row {
+    padding: 12px 0;
+    position: sticky;
+    top: 0;
+    background: #181715;
+    z-index: 2;
+  }
+  .ki-dialog .ki-row button {
+    flex: none;
+  }
+  .ki-line {
+    padding: 12px 0;
+    border-top: 1px solid var(--stroke);
+  }
+  .ki-line > *:first-child {
+    text-align: left;
+    flex: 1;
+  }
+  .ki-line small {
+    margin-right: 10px;
+  }
+  .ki-line button:not(:first-child) {
+    font-size: 21px;
+    padding: 4px 10px;
+  }
+  .ki-actions,
+  .ki-options {
+    margin: 7px 0;
+    flex-wrap: wrap;
+    gap: 7px;
+  }
+  .ki-player {
+    height: 100dvh;
+    display: grid;
+    grid-template-rows: 64px minmax(0, 1fr) 64px;
+    overflow: hidden;
+  }
+  .ki-player .ki-logo {
+    font-size: 26px;
+  }
+  .ki-player .ki-logo i {
+    height: 22px;
+    width: 28px;
+  }
+  .ki-player .ki-row {
+    height: auto;
+    padding: 0 3vw;
+    gap: 1.5vw;
+  }
+  .ki-player .ki-row strong {
+    margin-right: auto;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    min-width: 0;
+    overflow: hidden;
+  }
+  .ki-player .ki-star {
+    font-size: 28px;
+    color: var(--yellow);
+  }
+  .ki-player .ki-arrow {
+    height: 39px;
+    width: 39px;
+  }
+  .ki-stage,
+  .ki-scene,
+  .ki-exhibit,
+  .ki-act,
+  .ki-edit,
+  .ki-contact {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    isolation: isolate;
+  }
+  .ki-reel .ki-stage {
+    animation: ki-appear 1.2s both;
+  }
+  .ki-stage {
+    touch-action: pan-y;
+  }
+  .ki-track {
+    position: absolute;
+    inset: 0;
+  }
+  .ki-scene {
+    background: var(--dark);
+  }
+  .ki-layout-3 .ki-copy {
+    left: 53%;
+    width: 45%;
+    bottom: 16%;
+  }
+  .ki-layout-3:after {
+    transform: scaleX(-1);
+  }
+  .ki-layout-3 h1 {
+    font: 700 min(10vw, calc(80vw / var(--letters)))/0.87 "Barlow Condensed";
+    text-transform: uppercase;
+  }
+  .ki-layout-0 .ki-copy {
+    bottom: 13%;
+  }
+  .ki-edit,
+  .ki-layout-1,
+  .ki-layout-2,
+  .ki-layout-4,
+  .ki-layout-5 {
+    display: grid;
+    grid-template-columns: 55% 45%;
+  }
+  .ki-layout-1,
+  .ki-layout-5 {
+    background: #efe8d9;
+    color: #151311;
+    --stroke: #18171666;
+    --yellow: #b42f16;
+  }
+  .ki-layout-1 {
+    padding: 3vw;
+  }
+  .ki-layout-1 h1 {
+    font-style: italic;
+  }
+  .ki-layout-2 h1 {
+    font: 400 min(6vw, calc(62vw / var(--letters)))/0.96 "Archivo Black";
+    letter-spacing: -0.08em;
+  }
+  .ki-layout-4 {
+    grid-template-columns: 42% 58%;
+    padding: 2vw;
+    background: #161616;
+  }
+  .ki-layout-4 h1 {
+    font: 500 min(7vw, calc(63vw / var(--letters)))/1 "Space Mono";
+    letter-spacing: -0.1em;
+  }
+  .ki-layout-5 {
+    grid-template-columns: 44% 56%;
+    padding: 3vw;
+  }
+  .ki-layout-5 h1 {
+    font: 700 min(9vw, calc(73vw / var(--letters)))/0.9 "Barlow Condensed";
+    text-transform: uppercase;
+  }
+  :is(.ki-edit, .ki-layout-1, .ki-layout-2, .ki-layout-4, .ki-layout-5) .ki-art {
+    position: relative;
+    min-height: 0;
+    min-width: 0;
+  }
+  :is(.ki-reverse, .ki-layout-4, .ki-layout-5) .ki-art {
+    order: 2;
+  }
+  :is(.ki-edit, .ki-layout-1, .ki-layout-2, .ki-layout-4, .ki-layout-5) .ki-copy {
+    overflow: auto;
+    justify-content: safe center;
+    padding: 4vw;
+    max-height: 100%;
+  }
+  .ki-edit .ki-copy,
+  .ki-copy textarea {
+    overscroll-behavior: contain;
+  }
+  .ki-copy label,
+  .ki-copy textarea {
+    display: grid;
+    width: 100%;
+    gap: 10px;
+  }
+  .ki-copy textarea {
+    border: 1px solid var(--stroke);
+    padding: 1em;
+  }
+  .ki-copy input {
+    accent-color: var(--accent);
+  }
+  .ki-pad {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    touch-action: none;
+    z-index: 1;
+    cursor: crosshair;
+  }
+  .ki-act:after {
+    background: #110d156e;
+  }
+  .ki-act .ki-copy {
+    position: absolute;
+    inset: 0;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    z-index: 2;
+    padding: 5vw;
+  }
+  .ki-act h2 {
+    font-size: min(13vw, 22vh);
+  }
+  .ki-act h2 span {
+    display: inline-block;
+    animation: ki-wave 5.4s infinite alternate ease-in-out;
+    animation-delay: calc(var(--i) * -0.19s);
+  }
+  .ki-text {
+    height: 100%;
+    display: grid;
+    align-content: center;
+    background: var(--accent);
+    color: var(--dark);
+    transform: rotate(-4deg) scale(1.2);
+  }
+  .ki-text > div {
+    font: 400 min(14vw, 23vh)/1 "Instrument Serif";
+    white-space: nowrap;
+    animation: ki-roll 50s linear infinite;
+    width: max-content;
+  }
+  .ki-text > div:nth-child(2) {
+    font-style: italic;
+    animation-direction: reverse;
+  }
+  .ki-contact {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 1fr 1fr;
+  }
+  .ki-contact a {
+    position: relative;
+    min-height: 0;
+    overflow: hidden;
+  }
+  .ki-stop,
+  .ki-toast {
+    position: fixed;
+    top: 74px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 8;
+    color: #111;
+    background: #ffd992;
+    padding: 12px 16px;
+  }
+  .quiet * {
+    animation: none !important;
+  }
+  @media (max-width: 1000px) {
+    .ki-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .ki-filters > * {
+      flex: 1 1 24%;
+    }
+    .ki-row,
+    .ki-rail {
+      gap: 12px;
+    }
+    .ki-wide {
+      display: none;
+    }
+    .ki-hero .ki-logo {
+      margin-right: auto;
+    }
+    .ki-options > * {
+      font-size: 13px;
+      padding: 9px 12px;
+    }
+  }
+  @media (max-width: 740px), (max-aspect-ratio: 1/1) {
+    .ki-hero {
+      min-height: 620px;
+      height: 90svh;
+    }
+    .ki-hero .ki-row {
+      height: 68px;
+      font-size: 13px;
+    }
+    .ki-hero .ki-logo {
+      font-size: 28px;
+    }
+    .ki-save {
+      padding: 8px 12px;
+      font-size: 13px;
+    }
+    .ki-hero .ki-copy,
+    .ki-layout-0 .ki-copy,
+    .ki-layout-3 .ki-copy {
+      left: 5%;
+      width: 91%;
+      bottom: 15%;
+      gap: 13px;
+    }
+    .ki-hero:after,
+    .ki-layout-0:after,
+    .ki-layout-3:after {
+      background: linear-gradient(0deg, #0f0b13e8, transparent 60%, transparent 80%, #170c1466);
+    }
+    .ki-hero h1,
+    .ki-player .ki-exhibit h1 {
+      font-size: min(21vw, calc(152vw / var(--letters)), 13vh);
+    }
+    .ki-index {
+      padding-top: 36px;
+    }
+    .ki-head {
+      align-items: start;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .ki-head p {
+      text-align: left;
+    }
+    .ki-grid {
+      grid-template-columns: 1fr;
+    }
+    .ki-pages {
+      gap: 9px;
+      font-size: 12px;
+      flex-wrap: wrap;
+    }
+    .ki-pages small {
+      letter-spacing: 0;
+      font-size: 10px;
+    }
+    .ki-filters > * {
+      flex: 1 1 44%;
+      font-size: 13px;
+    }
+    .ki-player {
+      grid-template-rows: 55px minmax(0, 1fr) 56px;
+    }
+    .ki-player .ki-row {
+      gap: 10px;
+      font-size: 13px;
+    }
+    .ki-player .ki-logo {
+      font-size: 22px;
+    }
+    .ki-player .ki-logo i {
+      width: 20px;
+      height: 16px;
+    }
+    .ki-player .ki-arrow {
+      height: 34px;
+      width: 34px;
+    }
+    .ki-player .ki-exhibit:not(.ki-layout-0, .ki-layout-3),
+    .ki-edit {
+      grid-template-columns: 1fr;
+      grid-template-rows: minmax(0, 52%) minmax(0, 48%);
+    }
+    .ki-player .ki-art {
+      order: 0;
+    }
+    .ki-player .ki-copy {
+      gap: 12px;
+    }
+    .ki-player .ki-edit .ki-copy,
+    .ki-player .ki-exhibit .ki-copy {
+      padding: 5vw;
+    }
+    .ki-player :is(.ki-layout-0, .ki-layout-3) .ki-copy {
+      bottom: 2%;
+      left: 0;
+      width: 100%;
+    }
+    .ki-contact {
+      grid-template-columns: repeat(2, 1fr);
+      grid-template-rows: repeat(3, 1fr);
+    }
+    .ki-contact small {
+      left: 5px;
+      bottom: 5px;
+      letter-spacing: 0;
+    }
+    .ki-options {
+      margin: 0;
+    }
+    .ki-options > * {
+      min-height: 38px;
+    }
+  }
+  @media (max-height: 570px) {
+    .ki-player .ki-copy {
+      max-height: 95%;
+      overflow: auto;
+      gap: 8px;
+      padding: 1.4vw;
+    }
+    .ki-player h1,
+    .ki-player h2 {
+      font-size: 11vh !important;
+    }
+    .ki-player .ki-copy p {
+      font-size: 13px;
+    }
+    .ki-player :is(.ki-layout-0, .ki-layout-3) .ki-copy {
+      bottom: 3%;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    * {
+      animation: none !important;
+      transition: none !important;
+    }
+  }
+}
+@keyframes ki-appear {
+  from {
+    opacity: 0.5;
+    transform: scale(1.05);
+  }
+}
+@keyframes ki-intro {
+  from {
+    opacity: 0;
+    transform: translateY(2rem);
+  }
+}
+@keyframes ki-wave {
+  from {
+    transform: translateY(-0.05em);
+  }
+  to {
+    transform: translateY(0.09em);
+  }
+}
+@keyframes ki-roll {
+  to {
+    transform: translateX(-50%);
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "revision": "acad9bf70c95a333c6edbbab9122254f69c1b7bc",
+  "base": {
+    "sites": 50000000,
+    "sections": 2336771360
+  },
+  "dimensions": ["lead", "subject", "palette", "camera", "weather", "transition", "layout"],
+  "counts": [150, 500, 11, 10, 10, 10, 6],
+  "added": {
+    "sites": 4950000000,
+    "sections": 891000000000
+  },
+  "combined": {
+    "sites": 5000000000,
+    "sections": 893336771360
+  },
+  "chapters": 180,
+  "methods": "Sum prior published inventories. Prove the Cartesian product by unique labels and contiguous blocks. Test every style offset within the first block plus both endpoints of every block. Invert the plotted act order to recover the ID. Check every solo link of these test sequences. Counts beyond these checks are algebraic.",
+  "perLead": 33000000,
+  "ordersAvailable": 87178291200,
+  "distinctProgramsChecked": 215998,
+  "distinctSoloLinksChecked": 38879640,
+  "files": [
+    {
+      "path": "styles.csv.gz",
+      "rows": 66000,
+      "bytes": 313766,
+      "sha256": "61f2251676672f5fa456818db1ff3c91942d518caf656d019a251b1ebeb69c73"
+    },
+    {
+      "path": "ranges.csv.gz",
+      "rows": 75000,
+      "bytes": 1496674,
+      "sha256": "3f42d3e3db1219d9e755dd8197dc1d8b372304a90d3e43b47d2e33151c4e21cd"
+    },
+    {
+      "path": "featured.csv.gz",
+      "rows": 27000,
+      "bytes": 303914,
+      "sha256": "1dae1a4d8a786d39efc909fd7336ce7db3cc9c2a46660dd6d98c43326ff8149a"
+    }
+  ]
+}
