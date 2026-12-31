@@ -1,0 +1,8 @@
+{
+  "method": "Use Chrome to draw every opening canvas with the thumbnail renderer at time zero, without text. Count pixels with alpha above 80. Hash RGBA buffers with SHA-256 and count distinct digests. This detects identical frames, not perceived similarity.",
+  "size": 96,
+  "sites": 12000,
+  "hashes": 12000,
+  "minimum": 180,
+  "sequence": "71813a7e500a23a61bc53cde62cf9f17a6a93f7dfc88a3fb2aaacc98dee990e0"
+}

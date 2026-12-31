@@ -1,0 +1,41 @@
+{
+  "method": "Mobile Chrome emulation. Filter, save, export CSV, draw and return from solo, verify SVG, PNG and itinerary downloads and swipe each way.",
+  "slug": "modulo-tour-pool",
+  "csvRows": 30,
+  "svgBytes": 449,
+  "pngBytes": 2837532,
+  "brief": {
+    "edition": "Modulo / Tour / Pool",
+    "program": "Guided exhibition",
+    "day": "2027-04-07",
+    "people": 12,
+    "pass": "Collector print",
+    "estimateUSD": 564,
+    "route": [
+      {
+        "at": "15:00",
+        "room": "Rule desk",
+        "prompt": "Ask what changed"
+      }
+    ],
+    "note": "Keep the final study",
+    "art": {
+      "depth": 45,
+      "phase": 36,
+      "layers": 65,
+      "tone": 40,
+      "tempo": 42,
+      "trail": 48,
+      "grid": 54,
+      "mirror": 60,
+      "scatter": 25,
+      "focus": 78,
+      "orbit": 50,
+      "line": 56
+    },
+    "notice": "Fictional programme. No reservation or payment."
+  },
+  "second": 844,
+  "back": 0,
+  "errors": []
+}

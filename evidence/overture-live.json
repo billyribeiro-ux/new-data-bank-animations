@@ -1,0 +1,296 @@
+{
+  "method": "For each motion family compare live canvas samples in Chrome, WebKit and Firefox. Apply a wheel delta then reverse it. Navigate to chapter 2 and check the canvas after the transition.",
+  "results": [
+    {
+      "engine": "chromium",
+      "version": "159.0.8154.113",
+      "rows": [
+        {
+          "slug": "undertow-open-lagoon",
+          "width": 1260,
+          "first": [-1743584060, 1588],
+          "last": [-67710334, 1556],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [-1275414602, 1541]
+        },
+        {
+          "slug": "pollen-night-ember",
+          "width": 390,
+          "first": [421972817, 2586],
+          "last": [-206607992, 2625],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [1987750053, 2621]
+        },
+        {
+          "slug": "coda-sketch-ivory",
+          "width": 1260,
+          "first": [1645808914, 2903],
+          "last": [-1501318639, 2901],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [-1378823172, 2909]
+        },
+        {
+          "slug": "gutter-studio-iris",
+          "width": 390,
+          "first": [-947862248, 965],
+          "last": [1087327352, 966],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [736875835, 944]
+        },
+        {
+          "slug": "ochre-play-moss",
+          "width": 1260,
+          "first": [1773157775, 3065],
+          "last": [268492990, 3069],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [-1948601331, 3081]
+        },
+        {
+          "slug": "afterimage-frame-volt",
+          "width": 390,
+          "first": [-342628447, 1124],
+          "last": [1377371289, 1193],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [-516166511, 1142]
+        },
+        {
+          "slug": "luff-form-rouge",
+          "width": 1260,
+          "first": [-915414739, 4121],
+          "last": [233037599, 4164],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [-804614689, 3762]
+        },
+        {
+          "slug": "bower-echo-cobalt",
+          "width": 390,
+          "first": [-1873593209, 1765],
+          "last": [1903775953, 1765],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [-1018476170, 1750]
+        },
+        {
+          "slug": "concertina-film-carbon",
+          "width": 1260,
+          "first": [-1536424463, 1728],
+          "last": [970412421, 1702],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [-85310300, 1742]
+        },
+        {
+          "slug": "flake-tour-pool",
+          "width": 390,
+          "first": [1023501093, 1317],
+          "last": [2131068155, 1280],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [31820919, 1299]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "version": "162.0.1",
+      "rows": [
+        {
+          "slug": "undertow-open-lagoon",
+          "width": 1260,
+          "first": [13337369, 1620],
+          "last": [-404464905, 1527],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [-1611341301, 1550]
+        },
+        {
+          "slug": "pollen-night-ember",
+          "width": 390,
+          "first": [-318202221, 2538],
+          "last": [2022140097, 2569],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [1033668284, 2635]
+        },
+        {
+          "slug": "coda-sketch-ivory",
+          "width": 1260,
+          "first": [2060684361, 2813],
+          "last": [1782907364, 2804],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [782174242, 2872]
+        },
+        {
+          "slug": "gutter-studio-iris",
+          "width": 390,
+          "first": [-827132342, 965],
+          "last": [688390019, 938],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [-1826313825, 923]
+        },
+        {
+          "slug": "ochre-play-moss",
+          "width": 1260,
+          "first": [1380266950, 3092],
+          "last": [492288247, 3048],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [-288378962, 3073]
+        },
+        {
+          "slug": "afterimage-frame-volt",
+          "width": 390,
+          "first": [-1868748943, 1123],
+          "last": [2056123597, 1187],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [-845388318, 1188]
+        },
+        {
+          "slug": "luff-form-rouge",
+          "width": 1260,
+          "first": [-837421874, 4133],
+          "last": [74544787, 4097],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [217511757, 2922]
+        },
+        {
+          "slug": "bower-echo-cobalt",
+          "width": 390,
+          "first": [1973954459, 1732],
+          "last": [12643244, 1694],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [441567987, 1740]
+        },
+        {
+          "slug": "concertina-film-carbon",
+          "width": 1260,
+          "first": [1296520120, 1742],
+          "last": [-1999400361, 1749],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [-561953640, 1737]
+        },
+        {
+          "slug": "flake-tour-pool",
+          "width": 390,
+          "first": [-186859031, 1370],
+          "last": [-658719919, 1347],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [-51415849, 1315]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "version": "27.2",
+      "rows": [
+        {
+          "slug": "undertow-open-lagoon",
+          "width": 1260,
+          "first": [1546119978, 1596],
+          "last": [79696979, 1576],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [706510078, 1599]
+        },
+        {
+          "slug": "pollen-night-ember",
+          "width": 390,
+          "first": [2011685909, 2587],
+          "last": [-2098612345, 2628],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [618787549, 2646]
+        },
+        {
+          "slug": "coda-sketch-ivory",
+          "width": 1260,
+          "first": [812476959, 2929],
+          "last": [1120539838, 2915],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [814894449, 2923]
+        },
+        {
+          "slug": "gutter-studio-iris",
+          "width": 390,
+          "first": [1552750710, 981],
+          "last": [916397673, 990],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [-917575194, 961]
+        },
+        {
+          "slug": "ochre-play-moss",
+          "width": 1260,
+          "first": [-715166495, 3088],
+          "last": [1820587521, 3073],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [1006059773, 3107]
+        },
+        {
+          "slug": "afterimage-frame-volt",
+          "width": 390,
+          "first": [1274840156, 1129],
+          "last": [2075675984, 1189],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [838990244, 1118]
+        },
+        {
+          "slug": "luff-form-rouge",
+          "width": 1260,
+          "first": [1227710331, 4129],
+          "last": [1893036460, 4170],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [2050595090, 3765]
+        },
+        {
+          "slug": "bower-echo-cobalt",
+          "width": 390,
+          "first": [-1864132936, 1797],
+          "last": [-503050846, 1757],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [928422168, 1722]
+        },
+        {
+          "slug": "concertina-film-carbon",
+          "width": 1260,
+          "first": [-1168895251, 1787],
+          "last": [1821765752, 1761],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [1443365815, 1777]
+        },
+        {
+          "slug": "flake-tour-pool",
+          "width": 390,
+          "first": [-796636810, 1412],
+          "last": [1896945688, 1346],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [1543109393, 1377]
+        }
+      ],
+      "errors": []
+    }
+  ]
+}

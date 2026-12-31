@@ -30,7 +30,7 @@ export function pose(s: Site, p: number) {
 }
 export function follow(
   element: HTMLElement,
-  s: Site,
+  s: { chapters: readonly unknown[] },
   solo: number,
   change: (p: number) => void,
   reduced: () => boolean,

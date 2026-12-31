@@ -1,0 +1,730 @@
+{
+  "method": "Chrome reduced motion. One edition per subject, alternating desktop and phone widths. Dispatch ArrowDown events, check chapter keys and horizontal widths, change all twelve artwork controls, route selection, visitor count and pass.",
+  "sites": 120,
+  "chapters": 3600,
+  "controls": 1800,
+  "errors": [],
+  "issues": [],
+  "rows": [
+    {
+      "slug": "undertow-open-lagoon",
+      "width": 390,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "pelagic-studio-cobalt",
+      "width": 1280,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "brine-echo-moss",
+      "width": 360,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "wake-night-ember",
+      "width": 1440,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "hadal-play-carbon",
+      "width": 390,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "umbra-film-volt",
+      "width": 1280,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "perigee-sketch-ivory",
+      "width": 360,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "zenith-frame-pool",
+      "width": 1440,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "parallax-tour-rouge",
+      "width": 390,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "corona-studio-iris",
+      "width": 1280,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "whorl-film-lagoon",
+      "width": 360,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "pollen-night-cobalt",
+      "width": 1440,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "linden-frame-moss",
+      "width": 390,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "spore-tour-ember",
+      "width": 1280,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "tendril-sketch-carbon",
+      "width": 360,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "firn-form-volt",
+      "width": 1440,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "calving-open-ivory",
+      "width": 390,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "moraine-studio-pool",
+      "width": 1280,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "rime-echo-rouge",
+      "width": 360,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "serein-night-iris",
+      "width": 1440,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "overtone-form-lagoon",
+      "width": 390,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "flutter-tour-cobalt",
+      "width": 1280,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "coda-studio-moss",
+      "width": 360,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "drone-echo-ember",
+      "width": 1440,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "hush-open-carbon",
+      "width": 390,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "engobe-play-volt",
+      "width": 1280,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "shard-film-ivory",
+      "width": 360,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "bisque-night-pool",
+      "width": 1440,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "celadon-frame-rouge",
+      "width": 390,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "coil-tour-iris",
+      "width": 1280,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "counter-play-lagoon",
+      "width": 360,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "ligature-echo-cobalt",
+      "width": 1440,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "folio-night-moss",
+      "width": 390,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "gutter-frame-ember",
+      "width": 1280,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "kerning-film-carbon",
+      "width": 360,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "selvedge-sketch-volt",
+      "width": 1440,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "ikat-form-ivory",
+      "width": 390,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "twill-tour-pool",
+      "width": 1280,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "felt-studio-rouge",
+      "width": 360,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "muslin-echo-iris",
+      "width": 1440,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "basalt-sketch-lagoon",
+      "width": 390,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "strata-frame-cobalt",
+      "width": 1280,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "mica-tour-moss",
+      "width": 360,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "karst-studio-ember",
+      "width": 1440,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "ochre-form-carbon",
+      "width": 390,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "virga-open-volt",
+      "width": 1280,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "cirrus-play-ivory",
+      "width": 360,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "squall-echo-pool",
+      "width": 1440,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "halo-night-rouge",
+      "width": 390,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "front-frame-iris",
+      "width": 1280,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "arcade-open-lagoon",
+      "width": 360,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "viaduct-studio-cobalt",
+      "width": 1440,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "plaza-echo-moss",
+      "width": 390,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "laneway-night-ember",
+      "width": 1280,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "crossing-play-carbon",
+      "width": 360,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "afterimage-film-volt",
+      "width": 1440,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "pinhole-sketch-ivory",
+      "width": 390,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "silver-frame-pool",
+      "width": 1280,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "grain-tour-rouge",
+      "width": 360,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "shutter-studio-iris",
+      "width": 1440,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "pivot-film-lagoon",
+      "width": 390,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "unison-night-cobalt",
+      "width": 1280,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "relay-frame-moss",
+      "width": 360,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "suspension-tour-ember",
+      "width": 1440,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "canon-sketch-carbon",
+      "width": 390,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "keel-form-volt",
+      "width": 1280,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "luff-open-ivory",
+      "width": 360,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "rigging-studio-pool",
+      "width": 1440,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "bilge-echo-rouge",
+      "width": 390,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "beacon-night-iris",
+      "width": 1280,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "caustic-form-lagoon",
+      "width": 360,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "gobo-tour-cobalt",
+      "width": 1440,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "lumen-studio-moss",
+      "width": 390,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "penumbra-echo-ember",
+      "width": 1280,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "diffusion-open-carbon",
+      "width": 360,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "murmur-play-volt",
+      "width": 1440,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "tern-film-ivory",
+      "width": 390,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "bower-night-pool",
+      "width": 1280,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "swallow-frame-rouge",
+      "width": 360,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "plume-tour-iris",
+      "width": 1440,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "servo-play-lagoon",
+      "width": 390,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "gimbal-echo-cobalt",
+      "width": 1280,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "tactile-night-moss",
+      "width": 360,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "swarm-frame-ember",
+      "width": 1440,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "torque-film-carbon",
+      "width": 390,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "crease-sketch-volt",
+      "width": 1280,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "deckle-form-ivory",
+      "width": 360,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "poplar-tour-pool",
+      "width": 1440,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "concertina-studio-rouge",
+      "width": 390,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "cutout-echo-iris",
+      "width": 1280,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "contour-sketch-lagoon",
+      "width": 360,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "meridian-frame-cobalt",
+      "width": 1440,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "isle-tour-moss",
+      "width": 390,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "delta-studio-ember",
+      "width": 1280,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "scale-form-carbon",
+      "width": 360,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "crumb-open-volt",
+      "width": 1440,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "zest-play-ivory",
+      "width": 390,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "bloom-echo-pool",
+      "width": 1280,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "rind-night-rouge",
+      "width": 360,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "flake-frame-iris",
+      "width": 1440,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "escapement-open-lagoon",
+      "width": 390,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "balance-studio-cobalt",
+      "width": 1280,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "chime-echo-moss",
+      "width": 360,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "sundial-night-ember",
+      "width": 1440,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "quartz-play-carbon",
+      "width": 390,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "gather-film-volt",
+      "width": 1280,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "anneal-sketch-ivory",
+      "width": 360,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "cane-frame-pool",
+      "width": 1440,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "facet-tour-rouge",
+      "width": 390,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "vessel-studio-iris",
+      "width": 1280,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "estuary-film-lagoon",
+      "width": 360,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "canopy-night-cobalt",
+      "width": 1440,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "peat-frame-moss",
+      "width": 390,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "reef-tour-ember",
+      "width": 1280,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "prairie-sketch-carbon",
+      "width": 360,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "recursion-form-volt",
+      "width": 1440,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "lattice-open-ivory",
+      "width": 390,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "orbit-studio-pool",
+      "width": 1280,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "vector-echo-rouge",
+      "width": 360,
+      "controls": 15,
+      "chapters": 30
+    },
+    {
+      "slug": "modulo-night-iris",
+      "width": 1440,
+      "controls": 15,
+      "chapters": 30
+    }
+  ]
+}
