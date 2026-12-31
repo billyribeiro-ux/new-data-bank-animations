@@ -445,6 +445,7 @@
             {group || "All"}
           </button>
         {/each}
+        <a href="/duet/" data-sveltekit-reload>Duet · 2,000 paired projects ↗</a>
         <a href="/festival/" data-sveltekit-reload>Festival · 200 themed sites ↗</a><a
           href="/paper/"
           data-sveltekit-reload

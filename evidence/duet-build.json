@@ -1,0 +1,36 @@
+{
+  "stats": {
+    "names": 2000,
+    "slugs": 2000,
+    "categories": 200,
+    "palettes": 200,
+    "typeCombinations": 100,
+    "ordered": 2000,
+    "unordered": 1100
+  },
+  "distinctHTML": 2000,
+  "distinctPosters": 2000,
+  "reports": [
+    {
+      "medium": "2D",
+      "projects": 1000,
+      "positions": 640000,
+      "soloLinks": 640000,
+      "chapterLinks": 640000,
+      "effectCombinationsPerProject": 160,
+      "transitionCombinationsPerProject": 80
+    },
+    {
+      "medium": "3D",
+      "projects": 1000,
+      "positions": 640000,
+      "soloLinks": 640000,
+      "chapterLinks": 640000,
+      "effectCombinationsPerProject": 160,
+      "transitionCombinationsPerProject": 80
+    }
+  ],
+  "zipBytes": 59236708,
+  "sha256": "960430a7a4c2f95f348c16e38ffc3348bb7bc1fe1ba3b9108af0f2d7ed982308",
+  "method": "Verified every page against its title and slug, each poster against its art hash, each section URL against the plan, and each ZIP member against the original bytes."
+}

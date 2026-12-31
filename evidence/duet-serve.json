@@ -1,0 +1,9 @@
+{
+  "root": "http://127.0.0.1:4518",
+  "viewport": [375, 812],
+  "pages": 84,
+  "cardsAndDecodedPreviews": 2000,
+  "httpPagesWithMatchingProjectID": 2000,
+  "zipSHA": "960430a7a4c2f95f348c16e38ffc3348bb7bc1fe1ba3b9108af0f2d7ed982308",
+  "errors": []
+}

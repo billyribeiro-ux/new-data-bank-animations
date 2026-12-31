@@ -1,0 +1,204 @@
+.du-gallery {
+  min-height: 100svh;
+  padding: 0 var(--pad);
+  --bg: #f8f5ed;
+  --fg: #211d1b;
+  --accent: #f54221;
+}
+.du-gallery .du-logo {
+  color: var(--accent);
+}
+.du-mast {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  padding: 3.5vw 0 4vw;
+}
+.du-mast h1 {
+  font: 700 clamp(76px, 10.75vw, 260px)/0.91 "Space Grotesk";
+  letter-spacing: -0.094em;
+  margin-left: -0.05em;
+}
+.du-mast em {
+  font: italic 400 1.23em/0.76 "Instrument Serif";
+  letter-spacing: -0.048em;
+  color: var(--accent);
+}
+.du-mast p {
+  font-size: clamp(16px, 1.56vw, 32px);
+  line-height: 1.2;
+  margin-top: 9px;
+  letter-spacing: -0.044em;
+}
+.du-mast small {
+  font-size: clamp(10px, 0.95vw, 16px);
+}
+.du-controls {
+  display: grid;
+  grid-template-columns: auto 1.29fr 1.1fr 1fr 1fr auto;
+  gap: 8px;
+  padding-top: 1.35vw;
+  border-top: 1px solid var(--rule);
+}
+.du-controls > * {
+  min-width: 0;
+}
+.du-tabs {
+  display: flex;
+  gap: 2px;
+}
+.du-gallery .du-browse {
+  padding-block: 15px;
+  flex-wrap: wrap;
+}
+.du-browse button,
+.du-browse select {
+  border: none;
+}
+.du-browse .du-row button,
+.du-browse .du-row input {
+  border: 1px solid var(--rule);
+  min-height: 36px;
+  width: 40px;
+}
+.du-browse .du-row input {
+  padding: 0 5px;
+  text-align: center;
+  width: 58px;
+}
+.du-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.45vw;
+}
+.du-gallery .du-tile {
+  display: flex;
+  position: relative;
+  aspect-ratio: 1/1;
+  overflow: hidden;
+  isolation: isolate;
+  border: 0;
+  border-radius: 5px;
+  padding: 0;
+}
+.du-tile img {
+  width: 90%;
+  height: auto;
+  display: block;
+  transition: transform 0.82s cubic-bezier(0.19, 1, 0.22, 1);
+  filter: drop-shadow(0 15px 13px #19132f27);
+}
+.du-gallery .du-tile:hover img {
+  transform: scale(1.12) rotate(-6deg);
+}
+.du-tile small,
+.du-tile span {
+  position: absolute;
+  top: 11px;
+  left: 11px;
+  font-size: 10px;
+  line-height: 1.1;
+  border-radius: 99px;
+  background: var(--bg);
+  padding: 7px 10px;
+  color: var(--fg);
+}
+.du-tile span {
+  left: auto;
+  right: 11px;
+  font-size: 16px;
+  padding: 6px 9px;
+  transform: scale(0);
+  transition: transform 0.22s;
+}
+.du-tile:hover span {
+  transform: scale(1);
+}
+.du-grid article .du-bar {
+  padding: 12px 0;
+}
+.du-grid h2 {
+  font: 700 clamp(19px, 1.82vw, 39px)/1.04 "Space Grotesk";
+  letter-spacing: -0.06em;
+  margin-bottom: 5px;
+}
+.du-grid .du-bar small {
+  opacity: 0.76;
+}
+.du-gallery footer {
+  padding: 25px 0 40px;
+  border-top: 1px solid var(--rule);
+  justify-content: space-between;
+}
+@media (max-width: 1060px) {
+  .du-controls {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .du-tabs button {
+    flex: 1;
+    padding: 0;
+  }
+  .du-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .du-mast p {
+    font-size: 1.7vw;
+  }
+}
+@media (max-width: 790px) {
+  .du-mast {
+    display: block;
+    padding: 26px 0;
+  }
+  .du-mast h1 {
+    font-size: 15vw;
+    margin-bottom: 20px;
+  }
+  .du-mast p {
+    font-size: 16px;
+  }
+  .du-controls {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding-top: 16px;
+  }
+  .du-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .du-gallery .du-browse {
+    gap: 4px;
+  }
+  .du-browse button,
+  .du-browse select {
+    padding-inline: 6px;
+  }
+  .du-browse .du-row {
+    margin-left: auto;
+  }
+  .du-grid article .du-bar {
+    align-items: start;
+    gap: 3px;
+  }
+  .du-grid article .du-bar .du-round {
+    width: 32px;
+    min-height: 32px;
+    font-size: 16px;
+  }
+  .du-grid .du-bar small {
+    font-size: 9px;
+  }
+  .du-grid h2 {
+    font-size: 17px;
+  }
+  .du-tile small {
+    font-size: 8px;
+    padding: 5px 7px;
+    top: 6px;
+    left: 6px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .du-gallery .du-tile:hover img {
+    transform: none;
+  }
+}

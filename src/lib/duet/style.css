@@ -1,0 +1,665 @@
+@import "@fontsource/manrope/latin-500.css";
+@import "@fontsource/manrope/latin-800.css";
+@import "@fontsource/instrument-serif/latin-400.css";
+@import "@fontsource/instrument-serif/latin-400-italic.css";
+@import "@fontsource/archivo-black/latin-400.css";
+@import "@fontsource/barlow-condensed/latin-700.css";
+@import "@fontsource/space-mono/latin-400.css";
+@import "@fontsource/bodoni-moda/latin-700.css";
+@import "@fontsource/space-grotesk/latin-700.css";
+@import "@fontsource-variable/roboto-flex/standard.css";
+body:has(.du) {
+  margin: 0;
+}
+.du {
+  --pad: 4vw;
+  --face: "Instrument Serif", serif;
+  --bg: #f4f2ec;
+  --fg: #15140f;
+  --rule: color-mix(in srgb, currentColor 28%, transparent);
+  background: var(--bg);
+  color: var(--fg);
+  font:
+    500 16px/1.36 Manrope,
+    sans-serif;
+  letter-spacing: -0.035em;
+  * {
+    box-sizing: border-box;
+  }
+  a,
+  button,
+  input,
+  select {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 0 1.3em;
+    border: 1px solid var(--rule);
+    border-radius: 100px;
+    cursor: pointer;
+    letter-spacing: -0.025em;
+    font:
+      800 14px/1.18 Manrope,
+      sans-serif;
+    text-decoration: none;
+    color: inherit;
+    background: none;
+    transition:
+      color 0.22s,
+      background 0.22s,
+      transform 0.24s;
+  }
+  input {
+    cursor: text;
+  }
+  input[type="range"] {
+    accent-color: var(--fg);
+    cursor: pointer;
+    padding: 0;
+  }
+  option {
+    color: var(--fg);
+    background: var(--bg);
+  }
+  input::placeholder {
+    opacity: 0.67;
+    color: inherit;
+  }
+  button:disabled {
+    opacity: 0.4;
+    cursor: default;
+  }
+  .du-action,
+  [aria-pressed="true"],
+  [aria-current="step"],
+  :is(button, a):hover:not(:disabled) {
+    background: var(--fg);
+    color: var(--bg);
+  }
+  .du-action:hover:not(:disabled) {
+    transform: translateY(-3px);
+  }
+  :focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 3px;
+  }
+  h1,
+  h2,
+  p {
+    margin: 0;
+  }
+  header,
+  nav,
+  footer,
+  .du-row,
+  .du-list,
+  .du-bar {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+  }
+  header,
+  nav {
+    position: relative;
+    height: clamp(72px, 10vh, 112px);
+    z-index: 3;
+    flex: none;
+  }
+  header {
+    border-bottom: 1px solid var(--rule);
+  }
+  nav {
+    border-top: 1px solid var(--rule);
+  }
+  header > :first-child,
+  .du-list > :first-child,
+  .du-bar > :first-child {
+    margin-right: auto;
+  }
+  header small {
+    margin-right: 1.9vw;
+  }
+  small,
+  label {
+    font:
+      400 clamp(10px, 0.82vw, 15px)/1.45 "Space Mono",
+      monospace;
+    letter-spacing: 0.045em;
+    text-transform: uppercase;
+  }
+  .du-brand {
+    font: 700 32px/1 "Space Grotesk";
+    letter-spacing: -0.082em;
+    border: none;
+    gap: 10px;
+    padding: 0;
+  }
+  .du-brand:hover {
+    color: inherit !important;
+    background: transparent !important;
+  }
+  .du-round {
+    font-size: 18px;
+    width: 44px;
+    padding: 0;
+    flex: none;
+  }
+  .du-row,
+  footer {
+    flex-wrap: wrap;
+  }
+}
+.du-logo {
+  width: 48px;
+  height: 30px;
+  display: inline-block;
+  position: relative;
+  transform: rotate(-24deg);
+}
+.du-logo:before,
+.du-logo:after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 30px;
+  border-radius: 50%;
+  background: currentColor;
+}
+.du-logo:after {
+  left: auto;
+  right: 0;
+  box-sizing: border-box;
+  border: 6px solid currentColor;
+  background: var(--bg);
+}
+.du-film {
+  height: 64000svh;
+}
+.du-film.solo {
+  height: 100dvh;
+}
+.du-pin {
+  position: sticky;
+  top: 0;
+  height: 100dvh;
+  display: flex;
+  isolation: isolate;
+  flex-direction: column;
+  overflow: hidden;
+  padding: 0 var(--pad);
+  background:
+    radial-gradient(
+      ellipse at 66% 24%,
+      color-mix(in srgb, var(--paper), transparent 79%),
+      transparent 67%
+    ),
+    var(--bg);
+}
+.du-pin:before {
+  position: absolute;
+  content: "";
+  inset: 0;
+  z-index: -4;
+  opacity: 0.12;
+  background-image: radial-gradient(currentColor 0.72px, transparent 0.8px);
+  background-size: 5px 5px;
+  mask-image: linear-gradient(120deg, transparent 14%, black);
+}
+.du-stage {
+  position: absolute;
+  z-index: -1;
+  left: 70.5%;
+  top: 50%;
+  width: min(56vw, 81svh);
+  transform: translate(-50%, -50%);
+}
+.du-stage canvas {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  filter: drop-shadow(0 2vh 14px #20102526);
+}
+.du-fallback {
+  position: absolute;
+  bottom: 10%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--bg);
+  padding: 5px;
+}
+.du-pin main {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  min-height: 0;
+}
+.du-copy {
+  width: 45%;
+  max-height: 99%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: clamp(14px, 2.45vh, 36px);
+  padding: 12px 0;
+  overflow: auto;
+  scrollbar-width: thin;
+  transform: translateY(calc(var(--d) * -11svh));
+}
+.du-copy > * {
+  max-width: 100%;
+  flex: none;
+}
+.du-tag i {
+  display: inline-block;
+  vertical-align: middle;
+  width: 8px;
+  height: 8px;
+  background: currentColor;
+  border-radius: 50%;
+  margin-right: 12px;
+}
+.du-copy h1 {
+  font: 400 min(9vw, 14svh)/0.98 var(--face);
+  letter-spacing: -0.046em;
+  padding-bottom: 0.06em;
+}
+.du-copy.cover h1 {
+  font-size: min(13vw, 21svh);
+  line-height: 0.91;
+}
+.du-copy p {
+  max-width: min(100%, 29ch);
+  font-size: clamp(17px, 1.85vw, 36px);
+  line-height: 1.22;
+  letter-spacing: -0.045em;
+}
+.du-copy label {
+  display: grid;
+  gap: 12px;
+  width: min(100%, 365px);
+}
+.du-copy :is(input, select) {
+  width: 100%;
+}
+.du-copy .du-action {
+  min-height: 53px;
+  padding-inline: 26px;
+}
+.du-copy .du-row small {
+  padding-left: 0.6em;
+}
+.du-word {
+  white-space: nowrap;
+  display: inline-block;
+}
+.du-word > span {
+  display: inline-block;
+  transform-origin: left bottom;
+  transform: translateY(calc(var(--d) * (var(--k) * 12px + 24px))) rotate(calc(var(--d) * 13deg));
+}
+.du-chips button {
+  width: 44px;
+  padding: 0;
+}
+.du-chips [aria-pressed="true"] {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+  color: inherit !important;
+}
+.du-track {
+  display: flex;
+  gap: 4px;
+  flex: 1;
+  padding-inline: 1vw;
+}
+.du-track button {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  padding: 0;
+  border: none;
+}
+.du-track button:hover:not(:disabled) {
+  background: none;
+  color: inherit;
+}
+.du-track button:before,
+.du-track button:after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 3px;
+  background: var(--rule);
+}
+.du-track button:after {
+  transform: scaleX(var(--at));
+  transform-origin: left;
+  background: currentColor;
+}
+.du-track button:hover:after {
+  height: 7px;
+  transform: none;
+}
+.du-band {
+  position: absolute;
+  top: 28%;
+  left: 0;
+  white-space: nowrap;
+  display: flex;
+  pointer-events: none;
+  z-index: -2;
+  opacity: 0.105;
+  text-transform: uppercase;
+  font: 700 24vw/1 "Barlow Condensed";
+  letter-spacing: -0.04em;
+  animation: du-tape 40s linear infinite;
+}
+@keyframes du-tape {
+  to {
+    transform: translateX(-50%);
+  }
+}
+.du-veil {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  display: grid;
+  place-items: center;
+  background: var(--fg);
+  color: var(--bg);
+  font: 700 min(9vw, 15svh)/1 "Space Grotesk";
+  letter-spacing: -0.07em;
+}
+.du-font1 {
+  --face: "Archivo Black", sans-serif;
+}
+.du-font2 {
+  --face: "Bodoni Moda", serif;
+}
+.du-font3 {
+  --face: "Barlow Condensed", sans-serif;
+}
+.du-font4 {
+  --face: "Space Grotesk", sans-serif;
+}
+.du-font5 {
+  --face: "Roboto Flex Variable", sans-serif;
+}
+.du-font6 {
+  --face: "Space Mono", monospace;
+}
+.du-font7 {
+  --face: Manrope, sans-serif;
+}
+.du-font8 {
+  --face: Georgia, serif;
+}
+.du-font9 {
+  --face: "Barlow Condensed", sans-serif;
+}
+.du-font9 h1 {
+  text-transform: uppercase;
+  font-style: italic;
+  font-weight: 700;
+}
+.du-font5 h1 {
+  font-weight: 930;
+  font-stretch: 76%;
+}
+.du-font7 h1 {
+  font-weight: 800;
+}
+.du-font8 h1 {
+  letter-spacing: -0.082em;
+}
+.du-type1 h1 {
+  transform: skewX(-8deg);
+  padding-left: 0.05em;
+}
+.du-type2 h1 {
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+.du-type3 h1 {
+  letter-spacing: 0.06em;
+  font-variant: small-caps;
+}
+.du-type4 h1 {
+  -webkit-text-stroke: 1.5px var(--fg);
+  -webkit-text-fill-color: transparent;
+}
+.du-type5 h1 {
+  text-shadow: 4px 5px var(--pop);
+}
+.du-type6 h1 {
+  -webkit-text-stroke: 1.2px var(--fg);
+  -webkit-text-fill-color: var(--paper);
+  text-transform: uppercase;
+}
+.du-type7 h1 {
+  text-shadow:
+    5px 0 var(--paper),
+    8px 0 var(--fg);
+}
+.du-type8 h1 .du-word > span:nth-child(even) {
+  transform: translateY(calc(0.043em + var(--d) * -54px)) skewY(6deg);
+}
+.du-type9 h1 .du-word > span {
+  transform: rotate(calc(-6deg + var(--k) * var(--d) * 8deg));
+}
+:is(.du-layout1, .du-layout4) main {
+  justify-content: flex-end;
+}
+:is(.du-layout1, .du-layout4) .du-stage {
+  left: 29%;
+}
+.du-layout1 .du-pin {
+  background: linear-gradient(108deg, var(--rule) 37%, transparent 37.1%);
+}
+.du-layout2 .du-copy {
+  align-items: center;
+  text-align: center;
+}
+.du-layout2 .du-row {
+  justify-content: center;
+}
+.du-layout2 .du-pin {
+  background: radial-gradient(
+    circle at 71% 50%,
+    color-mix(in srgb, var(--pop), transparent 53%) 0 32%,
+    transparent 32.1%
+  );
+}
+.du-layout3 main {
+  align-items: end;
+  padding-bottom: 6svh;
+}
+.du-layout3 .du-stage {
+  top: 47%;
+}
+.du-layout4 .du-pin:after {
+  position: absolute;
+  content: "";
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 1px;
+  background: var(--rule);
+}
+.du-layout4 .du-copy h1 {
+  font-weight: bold;
+}
+.du-layout1 .du-word > span,
+.du-layout3 .du-word > span {
+  transform: perspective(500px) rotateX(calc(var(--d) * 120deg)) scaleY(calc(1 - var(--d) * 0.45));
+}
+.du-layout2 .du-word > span {
+  transform: skewX(calc(var(--d) * -37deg)) translateX(calc(var(--k) * var(--d) * 12px));
+}
+.du-layout4 .du-word > span {
+  transform: rotate(calc(var(--d) * var(--k) * -12deg));
+}
+.du.quiet * {
+  animation-play-state: paused;
+  transition: none;
+}
+.du dialog {
+  background: var(--bg);
+  color: var(--fg);
+  margin: auto;
+  width: min(96vw, 724px);
+  max-height: 88svh;
+  border: none;
+  overscroll-behavior: contain;
+  padding: 0 22px 26px;
+}
+.du dialog header {
+  position: sticky;
+  top: 0;
+  background: var(--bg);
+  height: 70px;
+}
+.du dialog::backdrop {
+  background: #100f17ac;
+  backdrop-filter: blur(10px);
+}
+.du-menu {
+  padding-block: 12px;
+}
+.du-list {
+  padding: 5px 0;
+  border-top: 1px solid var(--rule);
+}
+.du-list button,
+.du-list a {
+  border: 0;
+  padding-inline: 12px;
+}
+.du-list button:first-child {
+  text-align: left;
+}
+
+@media (max-aspect-ratio: 1/1), (max-width: 760px) and (min-height: 530px) {
+  .du-film .du-stage {
+    left: 50%;
+    top: 31%;
+    width: min(93vw, 46svh);
+  }
+  .du-film .du-pin {
+    background: radial-gradient(
+      circle at 50% 23%,
+      color-mix(in srgb, var(--paper), transparent 61%),
+      transparent 54%
+    );
+  }
+  .du-film .du-pin:after {
+    display: none;
+  }
+  .du-film main {
+    align-items: end;
+    justify-content: flex-start;
+    padding-bottom: 1svh;
+  }
+  .du-film .du-copy {
+    width: 100%;
+    max-height: 54%;
+    text-align: left;
+    align-items: flex-start;
+    gap: 11px;
+    padding: 7px 0 12px;
+  }
+  .du-film .du-copy h1 {
+    font-size: min(12vw, 8.5svh);
+  }
+  .du-film .du-copy.cover h1 {
+    font-size: min(19vw, 10.7svh);
+    line-height: 0.98;
+  }
+  .du-film .du-copy p {
+    max-width: min(100%, 36ch);
+  }
+  .du-copy .du-action {
+    min-height: 43px;
+  }
+  .du-copy .du-row {
+    justify-content: flex-start;
+  }
+  .du-band {
+    top: 25%;
+  }
+}
+@media (max-width: 790px), (max-height: 565px) {
+  .du .du-wide {
+    display: none;
+  }
+  .du {
+    --pad: 5vw;
+  }
+  .du :is(a, button, select, input) {
+    font-size: 13px;
+    padding: 0 12px;
+    min-height: 40px;
+  }
+  .du header,
+  .du nav {
+    height: 61px;
+    gap: 7px;
+  }
+  .du .du-round {
+    padding: 0;
+    width: 40px;
+    font-size: 17px;
+  }
+  .du .du-brand {
+    font-size: 24px;
+    gap: 6px;
+  }
+  .du .du-logo {
+    transform: scale(0.8) rotate(-24deg);
+  }
+  .du .du-track {
+    padding: 0;
+    gap: 2px;
+  }
+  .du .du-track button {
+    padding: 0;
+  }
+  .du dialog {
+    padding-inline: 12px;
+  }
+  .du dialog :is(button, a, select) {
+    padding-inline: 9px;
+    min-width: 0;
+  }
+  .du-list {
+    gap: 4px;
+  }
+  .du-list a {
+    flex: none;
+  }
+}
+@media (max-height: 530px) {
+  .du header,
+  .du nav {
+    height: 51px;
+  }
+  .du-film main {
+    padding-bottom: 0;
+  }
+  .du-film .du-copy {
+    gap: 9px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .du * {
+    transition: none !important;
+    animation: none !important;
+  }
+}

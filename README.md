@@ -1,5 +1,13 @@
 # Sakae motion editions
 
+## Duet
+
+[1,000 illustrated pairings](http://127.0.0.1:4518/duet/?medium=2D) · [1,000 3D pairings](http://127.0.0.1:4518/duet/?medium=3D) · [Guide and evidence](DUET.md) · [Offline ZIP](http://127.0.0.1:4518/duet.zip)
+
+[![Duet gallery](evidence/duet-gallery.jpg)](http://127.0.0.1:4518/duet/)
+
+Direct two Festival subjects in a shared frame. Each project has ten reels of 64 positions, separate scene links and a print editor.
+
 ## Festival
 
 [100 illustrated sites](http://127.0.0.1:4516/festival/?medium=2D) · [100 three-dimensional sites](http://127.0.0.1:4516/festival/?medium=3D) · [All themes and evidence](FESTIVAL.md) · [Offline ZIP](http://127.0.0.1:4516/festival.zip)

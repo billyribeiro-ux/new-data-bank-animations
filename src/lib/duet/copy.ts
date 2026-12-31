@@ -1,0 +1,13 @@
+export const prompts =
+  `Give the larger subject room to breathe.|Match one curve in the foreground to a curve behind it.|Place a short name along the outer arc.|Let the orbit complete a full turn.|Keep one accent bright enough to lead the eye.|Look for a gap between the two outlines.
+Follow the figure eight to its widest point.|Separate the shapes until a ribbon fits between them.|Leave a current of space between the letters.|Pause at the instant the paths cross.|Try a ground where the fine lines almost disappear.|Catch the two figures at opposite ends of their arcs.
+Measure the margins in squares.|Find a corner that sits on a registration mark.|Space the title like labels on a ruler.|Let one axis settle before following the next.|Compare the fine grid against the darkest swatch.|Keep a straight edge in sight for scale.
+Pick a downbeat for the first entrance.|Watch the landing as the second subject rises.|Set a title you can say in two beats.|Slow the bounce until you can follow its crest.|Choose a colour that holds steady against the pulse.|Save the frame just before the handoff.
+Follow the first edge into shadow.|Bring the two centres close enough to hide a detail.|Leave a narrow slit of light between letters.|Stop as the silhouettes begin to separate.|Look for a ground that joins the two shadows.|Frame the crescent left by the overlap.
+Set the word behind the larger form.|Leave a window for the first letter.|Try one long word and then a pair of initials.|Catch the swing on its return.|Match the ground to the counter of a letter.|Keep half the headline out of sight.
+Watch where the rain meets the nearest edge.|Follow the angle of the gust across both shapes.|Use a short name that stays clear in the rain.|Wait for the moment between gusts.|Look for a colour that brings the drops into focus.|Save a still with a diagonal through its centre.
+Find the lowest point of the reflection.|Look for an edge that continues below the surface.|Try a word with a strong horizontal bar.|Catch the rise of one form against the fall of the other.|Cool the ground to pull the horizon forward.|Frame the ripple at its widest.
+Find the second outline inside the glow.|Watch for a split along the fastest edge.|Set a heavy word against the fine fringe.|Trace the little loop inside the larger orbit.|Use a dark ground to isolate the colour shift.|Save the moment the outlines come back together.
+Set both figures against a clear field.|Keep a little space for confetti around each edge.|Sign the print with two initials.|Follow the last twist back to the opening pose.|Try a final change of paper colour.|Choose the still you would hang on a wall.`
+    .split("\n")
+    .map((row) => row.split("|"));
