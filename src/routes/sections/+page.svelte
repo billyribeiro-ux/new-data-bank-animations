@@ -176,32 +176,36 @@
         ✧ Nocturne
       </a><a href="/playbill/">✳ Playbill</a><a href="/afterlight/">◒ Afterlight</a><small>
         {fmt(total)} section instances
-      </small><a href="/paper/" data-sveltekit-reload>Paper 2D · 5,760,000 sections ↗</a><a
-        href="/volume/"
+      </small><a href="/festival/" data-sveltekit-reload>Festival · 12,800 scenes ↗</a><a
+        href="/paper/"
         data-sveltekit-reload
       >
-        Volume 3D · 5,760,000 sections ↗
-      </a><a href="/meridian/" data-sveltekit-reload>Meridian · 5,760,000 sections ↗</a><a
-        href="/overture/"
+        Paper 2D · 5,760,000 sections ↗
+      </a><a href="/volume/" data-sveltekit-reload>Volume 3D · 5,760,000 sections ↗</a><a
+        href="/meridian/"
         data-sveltekit-reload
       >
-        Overture · 360,000 scenes ↗
-      </a><a href="/flagships/" data-sveltekit-reload>Flagships · 2,514 sections ↗</a><a
-        href="/kino/"
+        Meridian · 5,760,000 sections ↗
+      </a><a href="/overture/" data-sveltekit-reload>Overture · 360,000 scenes ↗</a><a
+        href="/flagships/"
         data-sveltekit-reload
       >
-        Kino · 891,000,000,000 sections ↗
-      </a><a href="/forma/" data-sveltekit-reload>Forma · 2,103,094,224 sections ↗</a><a
-        href="/pulse/"
+        Flagships · 2,514 sections ↗
+      </a><a href="/kino/" data-sveltekit-reload>Kino · 891,000,000,000 sections ↗</a><a
+        href="/forma/"
         data-sveltekit-reload
       >
-        Pulse · 230,300,000 sections ↗
-      </a><a href="/vista/" data-sveltekit-reload>Vista · 3,332,000 sections ↗</a><a
-        href="/dispatch/"
+        Forma · 2,103,094,224 sections ↗
+      </a><a href="/pulse/" data-sveltekit-reload>Pulse · 230,300,000 sections ↗</a><a
+        href="/vista/"
         data-sveltekit-reload
       >
-        Dispatch · 43,200 sections ↗
-      </a><a href="/relay/">Relay ↗</a><a href="/#sites">All sites ↗</a>
+        Vista · 3,332,000 sections ↗
+      </a><a href="/dispatch/" data-sveltekit-reload>Dispatch · 43,200 sections ↗</a><a
+        href="/relay/"
+      >
+        Relay ↗
+      </a><a href="/#sites">All sites ↗</a>
     </div>
     <h1>Section library</h1>
     <div class="layout">

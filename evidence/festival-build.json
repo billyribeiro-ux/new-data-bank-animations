@@ -1,0 +1,23 @@
+{
+  "distinctHTML": 200,
+  "distinctPosters": 200,
+  "reports": [
+    {
+      "medium": "2D",
+      "sites": 100,
+      "distinctThemes": 100,
+      "distinctSolo": 6400,
+      "distinctFull": 6400
+    },
+    {
+      "medium": "3D",
+      "sites": 100,
+      "distinctThemes": 100,
+      "distinctSolo": 6400,
+      "distinctFull": 6400
+    }
+  ],
+  "zipBytes": 4100471,
+  "sha256": "069be9893207f1f8faed5940ba3970dbf02975fd37f37686663f0f6d4f474cd8",
+  "method": "Verified every page against its brief, each section URL against the plan, and each ZIP member against the original bytes."
+}

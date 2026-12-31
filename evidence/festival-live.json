@@ -1,0 +1,85 @@
+{
+  "host": "http://127.0.0.1:4516",
+  "reports": [
+    {
+      "engine": "chromium",
+      "version": "159.0.8154.113",
+      "live": [
+        {
+          "slug": "roar",
+          "width": 1440,
+          "pause": true,
+          "reverse": true,
+          "step": true
+        },
+        {
+          "slug": "focal",
+          "width": 390,
+          "pause": true,
+          "reverse": true,
+          "step": true
+        },
+        {
+          "slug": "delta",
+          "width": 390,
+          "pause": true,
+          "reverse": true,
+          "step": true
+        },
+        {
+          "slug": "vinyl",
+          "width": 1440,
+          "pause": true,
+          "reverse": true,
+          "step": true
+        }
+      ],
+      "errors": [],
+      "gallery": "medium, search, saved state, direct link and return",
+      "exports": "Two 64-row CSVs, two PNG dimensions, persisted star and custom title in two JSON files",
+      "fallback": "WebGL disabled"
+    },
+    {
+      "engine": "webkit",
+      "version": "27.2",
+      "live": [
+        {
+          "slug": "roar",
+          "width": 1440,
+          "pause": true,
+          "reverse": true,
+          "step": true
+        },
+        {
+          "slug": "focal",
+          "width": 1440,
+          "pause": true,
+          "reverse": true,
+          "step": true
+        }
+      ],
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "version": "162.0.1",
+      "live": [
+        {
+          "slug": "roar",
+          "width": 1440,
+          "pause": true,
+          "reverse": true,
+          "step": true
+        },
+        {
+          "slug": "focal",
+          "width": 1440,
+          "pause": true,
+          "reverse": true,
+          "step": true
+        }
+      ],
+      "errors": []
+    }
+  ]
+}
