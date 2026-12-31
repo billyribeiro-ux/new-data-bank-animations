@@ -1,0 +1,22 @@
+{
+  "batch": "volume",
+  "subjects": [
+    "Gyro",
+    "Spire",
+    "Iris",
+    "Cradle",
+    "Petal",
+    "Rotor",
+    "Coil",
+    "Prism",
+    "Loom",
+    "Vault",
+    "Orrery",
+    "Relay"
+  ],
+  "uniqueHTML": 120000,
+  "distinctSubjectOrders": 120000,
+  "sectionsPerEdition": 48,
+  "sectionLinks": 5760000,
+  "method": "Verified each static page slug, medium, first chapter and lead name. Counted distinct HTML SHA-256 digests, subject permutations and emitted CSV rows. Section URLs use query parameters on shared pages."
+}

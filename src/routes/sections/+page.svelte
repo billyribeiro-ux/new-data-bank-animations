@@ -176,7 +176,12 @@
         ✧ Nocturne
       </a><a href="/playbill/">✳ Playbill</a><a href="/afterlight/">◒ Afterlight</a><small>
         {fmt(total)} section instances
-      </small><a href="/meridian/" data-sveltekit-reload>Meridian · 5,760,000 sections ↗</a><a
+      </small><a href="/paper/" data-sveltekit-reload>Paper 2D · 5,760,000 sections ↗</a><a
+        href="/volume/"
+        data-sveltekit-reload
+      >
+        Volume 3D · 5,760,000 sections ↗
+      </a><a href="/meridian/" data-sveltekit-reload>Meridian · 5,760,000 sections ↗</a><a
         href="/overture/"
         data-sveltekit-reload
       >

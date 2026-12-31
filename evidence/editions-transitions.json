@@ -1,0 +1,226 @@
+{
+  "browser": "159.0.8154.113",
+  "method": "Synthetic held scroll across the first subject boundary, sampled in both directions. Compared scene, canvas subject, CSS transform, clip and cover amount.",
+  "runs": [
+    {
+      "batch": "paper",
+      "host": "http://127.0.0.1:4514",
+      "slug": "tide-0000",
+      "transition": "Iris",
+      "worlds": [0, 1],
+      "reveal": [
+        0, 0.680508744038156, 1, 0.6159618441971384, 0, 0.6159618441971384, 1, 0.680508744038156, 0
+      ],
+      "reversible": true
+    },
+    {
+      "batch": "paper",
+      "host": "http://127.0.0.1:4514",
+      "slug": "drift-1111",
+      "transition": "Roll",
+      "worlds": [1, 8],
+      "reveal": [
+        0, 0.680508744038156, 1, 0.6159618441971384, 0, 0.6159618441971384, 1, 0.680508744038156, 0
+      ],
+      "reversible": true
+    },
+    {
+      "batch": "paper",
+      "host": "http://127.0.0.1:4514",
+      "slug": "pines-2222",
+      "transition": "Curtain",
+      "worlds": [2, 4],
+      "reveal": [
+        0, 0.680508744038156, 1, 0.6159618441971384, 0, 0.6159618441971384, 1, 0.680508744038156, 0
+      ],
+      "reversible": true
+    },
+    {
+      "batch": "paper",
+      "host": "http://127.0.0.1:4514",
+      "slug": "dune-3333",
+      "transition": "Slats",
+      "worlds": [3, 11],
+      "reveal": [
+        0, 0.680508744038156, 1, 0.6159618441971384, 0, 0.6159618441971384, 1, 0.680508744038156, 0
+      ],
+      "reversible": true
+    },
+    {
+      "batch": "paper",
+      "host": "http://127.0.0.1:4514",
+      "slug": "jetty-4444",
+      "transition": "Diamond",
+      "worlds": [4, 7],
+      "reveal": [
+        0, 0.680508744038156, 1, 0.6159618441971384, 0, 0.6159618441971384, 1, 0.680508744038156, 0
+      ],
+      "reversible": true
+    },
+    {
+      "batch": "paper",
+      "host": "http://127.0.0.1:4514",
+      "slug": "peak-5555",
+      "transition": "Split",
+      "worlds": [5, 2],
+      "reveal": [
+        0, 0.680508744038156, 1, 0.6159618441971384, 0, 0.6159618441971384, 1, 0.680508744038156, 0
+      ],
+      "reversible": true
+    },
+    {
+      "batch": "paper",
+      "host": "http://127.0.0.1:4514",
+      "slug": "neon-6666",
+      "transition": "Wipe",
+      "worlds": [6, 10],
+      "reveal": [
+        0, 0.680508744038156, 1, 0.6159618441971384, 0, 0.6159618441971384, 1, 0.680508744038156, 0
+      ],
+      "reversible": true
+    },
+    {
+      "batch": "paper",
+      "host": "http://127.0.0.1:4514",
+      "slug": "falls-7777",
+      "transition": "Louvre",
+      "worlds": [7, 5],
+      "reveal": [
+        0, 0.680508744038156, 1, 0.6159618441971384, 0, 0.6159618441971384, 1, 0.680508744038156, 0
+      ],
+      "reversible": true
+    },
+    {
+      "batch": "paper",
+      "host": "http://127.0.0.1:4514",
+      "slug": "halo-8888",
+      "transition": "Shutter",
+      "worlds": [8, 1],
+      "reveal": [
+        0, 0.680508744038156, 1, 0.6159618441971384, 0, 0.6159618441971384, 1, 0.680508744038156, 0
+      ],
+      "reversible": true
+    },
+    {
+      "batch": "paper",
+      "host": "http://127.0.0.1:4514",
+      "slug": "grove-9999",
+      "transition": "Sweep",
+      "worlds": [9, 8],
+      "reveal": [
+        0, 0.680508744038156, 1, 0.6159618441971384, 0, 0.6159618441971384, 1, 0.680508744038156, 0
+      ],
+      "reversible": true
+    },
+    {
+      "batch": "volume",
+      "host": "http://127.0.0.1:4515",
+      "slug": "gyro-0000",
+      "transition": "Iris",
+      "worlds": [0, 1],
+      "reveal": [
+        0, 0.680508744038156, 1, 0.6159618441971384, 0, 0.6159618441971384, 1, 0.680508744038156, 0
+      ],
+      "reversible": true
+    },
+    {
+      "batch": "volume",
+      "host": "http://127.0.0.1:4515",
+      "slug": "spire-1111",
+      "transition": "Roll",
+      "worlds": [1, 8],
+      "reveal": [
+        0, 0.680508744038156, 1, 0.6159618441971384, 0, 0.6159618441971384, 1, 0.680508744038156, 0
+      ],
+      "reversible": true
+    },
+    {
+      "batch": "volume",
+      "host": "http://127.0.0.1:4515",
+      "slug": "iris-2222",
+      "transition": "Curtain",
+      "worlds": [2, 4],
+      "reveal": [
+        0, 0.680508744038156, 1, 0.6159618441971384, 0, 0.6159618441971384, 1, 0.680508744038156, 0
+      ],
+      "reversible": true
+    },
+    {
+      "batch": "volume",
+      "host": "http://127.0.0.1:4515",
+      "slug": "cradle-3333",
+      "transition": "Slats",
+      "worlds": [3, 11],
+      "reveal": [
+        0, 0.680508744038156, 1, 0.6159618441971384, 0, 0.6159618441971384, 1, 0.680508744038156, 0
+      ],
+      "reversible": true
+    },
+    {
+      "batch": "volume",
+      "host": "http://127.0.0.1:4515",
+      "slug": "petal-4444",
+      "transition": "Diamond",
+      "worlds": [4, 7],
+      "reveal": [
+        0, 0.680508744038156, 1, 0.6159618441971384, 0, 0.6159618441971384, 1, 0.680508744038156, 0
+      ],
+      "reversible": true
+    },
+    {
+      "batch": "volume",
+      "host": "http://127.0.0.1:4515",
+      "slug": "rotor-5555",
+      "transition": "Split",
+      "worlds": [5, 2],
+      "reveal": [
+        0, 0.680508744038156, 1, 0.6159618441971384, 0, 0.6159618441971384, 1, 0.680508744038156, 0
+      ],
+      "reversible": true
+    },
+    {
+      "batch": "volume",
+      "host": "http://127.0.0.1:4515",
+      "slug": "coil-6666",
+      "transition": "Wipe",
+      "worlds": [6, 10],
+      "reveal": [
+        0, 0.680508744038156, 1, 0.6159618441971384, 0, 0.6159618441971384, 1, 0.680508744038156, 0
+      ],
+      "reversible": true
+    },
+    {
+      "batch": "volume",
+      "host": "http://127.0.0.1:4515",
+      "slug": "prism-7777",
+      "transition": "Louvre",
+      "worlds": [7, 5],
+      "reveal": [
+        0, 0.680508744038156, 1, 0.6159618441971384, 0, 0.6159618441971384, 1, 0.680508744038156, 0
+      ],
+      "reversible": true
+    },
+    {
+      "batch": "volume",
+      "host": "http://127.0.0.1:4515",
+      "slug": "loom-8888",
+      "transition": "Shutter",
+      "worlds": [8, 1],
+      "reveal": [
+        0, 0.680508744038156, 1, 0.6159618441971384, 0, 0.6159618441971384, 1, 0.680508744038156, 0
+      ],
+      "reversible": true
+    },
+    {
+      "batch": "volume",
+      "host": "http://127.0.0.1:4515",
+      "slug": "vault-9999",
+      "transition": "Sweep",
+      "worlds": [9, 8],
+      "reveal": [
+        0, 0.680508744038156, 1, 0.6159618441971384, 0, 0.6159618441971384, 1, 0.680508744038156, 0
+      ],
+      "reversible": true
+    }
+  ]
+}

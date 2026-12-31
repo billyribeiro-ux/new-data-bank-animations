@@ -1,0 +1,146 @@
+{
+  "batch": "paper",
+  "host": "http://127.0.0.1:4514",
+  "reports": [
+    {
+      "engine": "chromium",
+      "version": "159.0.8154.113",
+      "errors": [],
+      "live": [
+        {
+          "slug": "tide-0000",
+          "renderer": "animated, paused and resumed",
+          "wheelReversed": true
+        },
+        {
+          "slug": "pines-3642",
+          "renderer": "animated, paused and resumed",
+          "wheelReversed": true
+        },
+        {
+          "slug": "grove-8999",
+          "renderer": "animated, paused and resumed",
+          "wheelReversed": true
+        }
+      ],
+      "editions": [
+        {
+          "id": 0,
+          "slug": "tide-0000",
+          "width": 1440,
+          "chapters": 48,
+          "settings": 12
+        },
+        {
+          "id": 11731,
+          "slug": "drift-1731",
+          "width": 390,
+          "chapters": 48,
+          "settings": 12
+        },
+        {
+          "id": 23462,
+          "slug": "pines-3462",
+          "width": 1440,
+          "chapters": 48,
+          "settings": 12
+        },
+        {
+          "id": 35193,
+          "slug": "dune-5193",
+          "width": 390,
+          "chapters": 48,
+          "settings": 12
+        },
+        {
+          "id": 46924,
+          "slug": "jetty-6924",
+          "width": 1440,
+          "chapters": 48,
+          "settings": 12
+        },
+        {
+          "id": 58655,
+          "slug": "peak-8655",
+          "width": 390,
+          "chapters": 48,
+          "settings": 12
+        },
+        {
+          "id": 60386,
+          "slug": "neon-0386",
+          "width": 1440,
+          "chapters": 48,
+          "settings": 12
+        },
+        {
+          "id": 72117,
+          "slug": "falls-2117",
+          "width": 390,
+          "chapters": 48,
+          "settings": 12
+        },
+        {
+          "id": 83848,
+          "slug": "halo-3848",
+          "width": 1440,
+          "chapters": 48,
+          "settings": 12
+        },
+        {
+          "id": 95579,
+          "slug": "grove-5579",
+          "width": 390,
+          "chapters": 48,
+          "settings": 12
+        },
+        {
+          "id": 107310,
+          "slug": "reed-7310",
+          "width": 1440,
+          "chapters": 48,
+          "settings": 12
+        },
+        {
+          "id": 119041,
+          "slug": "orbit-9041",
+          "width": 390,
+          "chapters": 48,
+          "settings": 12
+        }
+      ],
+      "gallery": "pagination, search, saved state, scene filter, dialog, solo and return",
+      "downloads": {
+        "pngBytes": 932886,
+        "settings": 1,
+        "csvRows": 48
+      }
+    },
+    {
+      "engine": "webkit",
+      "version": "27.2",
+      "errors": [],
+      "live": [
+        {
+          "slug": "tide-0000",
+          "renderer": "animated, paused and resumed",
+          "wheelReversed": true
+        }
+      ],
+      "editions": []
+    },
+    {
+      "engine": "firefox",
+      "version": "162.0.1",
+      "errors": [],
+      "live": [
+        {
+          "slug": "tide-0000",
+          "renderer": "animated, paused and resumed",
+          "wheelReversed": true
+        }
+      ],
+      "editions": []
+    }
+  ]
+}

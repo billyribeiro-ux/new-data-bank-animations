@@ -1,0 +1,20 @@
+[
+  {
+    "batch": "paper",
+    "host": "http://127.0.0.1:4514",
+    "guidePages": 16,
+    "zipBytes": 378480035,
+    "sha256": "4da236e04b2d4a35b85a5fa83573c4ef5fc112f4dd70c7fb01eb63c4f6ef884c",
+    "siteRows": 120000,
+    "checkedSoloAndChapterPairs": 5760000
+  },
+  {
+    "batch": "volume",
+    "host": "http://127.0.0.1:4515",
+    "guidePages": 16,
+    "zipBytes": 370106876,
+    "sha256": "1ade5074449f22066ce5598be05baa80bce44a827fac2a49e30e4436f73c953e",
+    "siteRows": 120000,
+    "checkedSoloAndChapterPairs": 5760000
+  }
+]

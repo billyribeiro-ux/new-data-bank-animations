@@ -1,5 +1,15 @@
 # Sakae motion editions
 
+## Paper and Volume
+
+[Paper · 2D landscapes](http://127.0.0.1:4514/paper/) · [Volume · 3D sculptures](http://127.0.0.1:4515/volume/) · [Preview instructions and evidence](EDITIONS.md)
+
+| [Paper](http://127.0.0.1:4514/paper/tide-0000/)       | [Volume](http://127.0.0.1:4515/volume/gyro-0000/)   |
+| ----------------------------------------------------- | --------------------------------------------------- |
+| ![Light keeper at sunset](evidence/paper-desktop.jpg) | ![Gyroscope in motion](evidence/volume-desktop.jpg) |
+
+Each collection combines 12 original subjects into 120,000 generated editions with 48 individually linked sections each. Scroll through the subjects, adjust the artwork, collect frames and export your settings.
+
 ## Meridian
 
 [Browse 120,000 editions](http://127.0.0.1:4512/meridian/) · [Scene directories](http://127.0.0.1:4512/directories/) · [Download ZIP](http://127.0.0.1:4512/meridian.zip) · [Theme guide and evidence](MERIDIAN.md)

@@ -445,7 +445,12 @@
             {group || "All"}
           </button>
         {/each}
-        <a href="/meridian/" data-sveltekit-reload>Meridian · 120,000 sites ↗</a><a
+        <a href="/paper/" data-sveltekit-reload>Paper 2D · 120,000 editions ↗</a><a
+          href="/volume/"
+          data-sveltekit-reload
+        >
+          Volume 3D · 120,000 editions ↗
+        </a><a href="/meridian/" data-sveltekit-reload>Meridian · 120,000 sites ↗</a><a
           href="/overture/"
           data-sveltekit-reload
         >

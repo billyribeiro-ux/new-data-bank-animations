@@ -1,0 +1,147 @@
+{
+  "batch": "volume",
+  "host": "http://127.0.0.1:4515",
+  "reports": [
+    {
+      "engine": "chromium",
+      "version": "159.0.8154.113",
+      "errors": [],
+      "live": [
+        {
+          "slug": "gyro-0000",
+          "renderer": "animated, paused and resumed",
+          "wheelReversed": true
+        },
+        {
+          "slug": "iris-3642",
+          "renderer": "animated, paused and resumed",
+          "wheelReversed": true
+        },
+        {
+          "slug": "vault-8999",
+          "renderer": "animated, paused and resumed",
+          "wheelReversed": true
+        }
+      ],
+      "editions": [
+        {
+          "id": 0,
+          "slug": "gyro-0000",
+          "width": 1440,
+          "chapters": 48,
+          "settings": 12
+        },
+        {
+          "id": 11731,
+          "slug": "spire-1731",
+          "width": 390,
+          "chapters": 48,
+          "settings": 12
+        },
+        {
+          "id": 23462,
+          "slug": "iris-3462",
+          "width": 1440,
+          "chapters": 48,
+          "settings": 12
+        },
+        {
+          "id": 35193,
+          "slug": "cradle-5193",
+          "width": 390,
+          "chapters": 48,
+          "settings": 12
+        },
+        {
+          "id": 46924,
+          "slug": "petal-6924",
+          "width": 1440,
+          "chapters": 48,
+          "settings": 12
+        },
+        {
+          "id": 58655,
+          "slug": "rotor-8655",
+          "width": 390,
+          "chapters": 48,
+          "settings": 12
+        },
+        {
+          "id": 60386,
+          "slug": "coil-0386",
+          "width": 1440,
+          "chapters": 48,
+          "settings": 12
+        },
+        {
+          "id": 72117,
+          "slug": "prism-2117",
+          "width": 390,
+          "chapters": 48,
+          "settings": 12
+        },
+        {
+          "id": 83848,
+          "slug": "loom-3848",
+          "width": 1440,
+          "chapters": 48,
+          "settings": 12
+        },
+        {
+          "id": 95579,
+          "slug": "vault-5579",
+          "width": 390,
+          "chapters": 48,
+          "settings": 12
+        },
+        {
+          "id": 107310,
+          "slug": "orrery-7310",
+          "width": 1440,
+          "chapters": 48,
+          "settings": 12
+        },
+        {
+          "id": 119041,
+          "slug": "relay-9041",
+          "width": 390,
+          "chapters": 48,
+          "settings": 12
+        }
+      ],
+      "gallery": "pagination, search, saved state, scene filter, dialog, solo and return",
+      "downloads": {
+        "pngBytes": 1029624,
+        "settings": 1,
+        "csvRows": 48
+      },
+      "noWebGL": "static artwork and navigation"
+    },
+    {
+      "engine": "webkit",
+      "version": "27.2",
+      "errors": [],
+      "live": [
+        {
+          "slug": "gyro-0000",
+          "renderer": "animated, paused and resumed",
+          "wheelReversed": true
+        }
+      ],
+      "editions": []
+    },
+    {
+      "engine": "firefox",
+      "version": "162.0.1",
+      "errors": [],
+      "live": [
+        {
+          "slug": "gyro-0000",
+          "renderer": "animated, paused and resumed",
+          "wheelReversed": true
+        }
+      ],
+      "editions": []
+    }
+  ]
+}
