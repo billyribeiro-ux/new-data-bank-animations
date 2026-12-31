@@ -445,26 +445,27 @@
             {group || "All"}
           </button>
         {/each}
-        <a href="/overture/" data-sveltekit-reload>Overture · 12,000 exhibitions ↗</a><a
-          href="/flagships/"
+        <a href="/meridian/" data-sveltekit-reload>Meridian · 120,000 sites ↗</a><a
+          href="/overture/"
           data-sveltekit-reload
         >
-          Flagships · 120 sites ↗
-        </a><a href="/kino/" data-sveltekit-reload>Kino · 4,950,000,000 editions ↗</a><a
-          href="/forma/"
+          Overture · 12,000 exhibitions ↗
+        </a><a href="/flagships/" data-sveltekit-reload>Flagships · 120 sites ↗</a><a
+          href="/kino/"
           data-sveltekit-reload
         >
-          Forma · 45,000,000 editions ↗
-        </a><a href="/pulse/" data-sveltekit-reload>Pulse · 4,900,000 editions ↗</a><a
-          href="/vista/"
+          Kino · 4,950,000,000 editions ↗
+        </a><a href="/forma/" data-sveltekit-reload>Forma · 45,000,000 editions ↗</a><a
+          href="/pulse/"
           data-sveltekit-reload
         >
-          Vista · 98,000 editions ↗
-        </a><a href="/dispatch/" data-sveltekit-reload>Dispatch · 1,800 sites ↗</a><a
-          href="/atlas/"
+          Pulse · 4,900,000 editions ↗
+        </a><a href="/vista/" data-sveltekit-reload>Vista · 98,000 editions ↗</a><a
+          href="/dispatch/"
+          data-sveltekit-reload
         >
-          4,000 Atlas editions ↗
-        </a>
+          Dispatch · 1,800 sites ↗
+        </a><a href="/atlas/">4,000 Atlas editions ↗</a>
         <a href="/cinema/">40,000 cinema editions ↗</a>
         <a href="/relief/">180,000 Relief editions ↗</a><a href="/pleat/">Pleat ↗</a><a
           href="/sections/"

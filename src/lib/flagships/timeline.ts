@@ -34,6 +34,7 @@ export function follow(
   solo: number,
   change: (p: number) => void,
   reduced: () => boolean,
+  replaceUrl: (url: URL) => void = (url) => history.replaceState(history.state, "", url),
 ) {
   const limit = s.chapters.length - 1;
   let direction = 0;
@@ -55,7 +56,7 @@ export function follow(
     const url = new URL(location.href);
     if (n) url.searchParams.set("chapter", String(n + 1));
     else url.searchParams.delete("chapter");
-    if (location.href !== url.href) history.replaceState(history.state, "", url);
+    if (location.href !== url.href) replaceUrl(url);
   }
   function seek(index: number, instant = false) {
     if (solo >= 0) return;

@@ -1,5 +1,13 @@
 # Sakae motion editions
 
+## Meridian
+
+[Browse 120,000 editions](http://127.0.0.1:4512/meridian/) · [Scene directories](http://127.0.0.1:4512/directories/) · [Download ZIP](http://127.0.0.1:4512/meridian.zip) · [Theme guide and evidence](MERIDIAN.md)
+
+[![Meridian gallery](evidence/meridian-index.jpg)](http://127.0.0.1:4512/meridian/)
+
+Meridian combines 300 subjects across 60 themes with 20 programmes and 20 visual systems. Each generated website has 48 chapters, including 18 interactive SVG studies.
+
 ## Overture
 
 [Browse the exhibitions](http://127.0.0.1:4511/overture/) · [12,000 sites](http://127.0.0.1:4511/sites.csv) · [360,000 scene links](http://127.0.0.1:4511/scenes.csv) · [Download ZIP](http://127.0.0.1:4511/overture.zip) · [Design and verification](OVERTURE.md)

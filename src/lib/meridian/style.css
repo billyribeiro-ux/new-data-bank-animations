@@ -1,0 +1,145 @@
+.ov.md-gallery {
+  --bg: #141514;
+  --ink: #f4f3e9;
+  --color: #c5fa60;
+  color-scheme: dark;
+}
+.md-gallery .ov-lead h1 {
+  font-style: italic;
+  font-size: min(16vw, 202px);
+}
+.md-gallery .ov-lead i {
+  font-style: normal;
+}
+.md-gallery .ov-tools input {
+  width: 80px;
+  padding: 7px 11px;
+  text-align: center;
+}
+.md-gallery .ov-tile {
+  border-radius: 6px;
+  outline: 1px solid #8884;
+}
+.md-gallery .ov-tile small {
+  color: var(--ink);
+}
+.md-art {
+  width: 100%;
+  max-height: 28svh;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+}
+.meridian:has(.md-art) .sf-scroll {
+  gap: 10px;
+}
+.meridian:has(.md-art) article h2 {
+  font-size: clamp(36px, 4.3vw, 76px);
+}
+.ov:is(.ov-style10, .ov-style15, .ov-style19),
+.ov-tile:is(.ov-style10, .ov-style15, .ov-style19) {
+  --font: "Barlow Condensed", sans-serif;
+  text-transform: uppercase;
+}
+.ov:is(.ov-style11, .ov-style12, .ov-style14, .ov-style16, .ov-style18),
+.ov-tile:is(.ov-style11, .ov-style12, .ov-style14, .ov-style16, .ov-style18) {
+  --font: "Instrument Serif", serif;
+}
+.meridian .ov-head h1 {
+  font-size: min(18vw, calc(131vw / var(--size)), 29svh);
+  text-shadow: 0 2px 24px color-mix(in srgb, var(--bg) 45%, transparent);
+}
+.meridian:is(.ov-style12, .ov-style16, .ov-style18) .ov-head h1 {
+  font-style: italic;
+}
+.meridian:is(.ov-style10, .ov-style11) .ov-body {
+  transform: perspective(900px) rotateX(calc(var(--cut) * 90deg));
+  transform-origin: bottom;
+}
+.meridian:is(.ov-style12, .ov-style15, .ov-style18) .ov-body {
+  transform: rotate(calc(var(--cut) * 38deg)) scale(calc(1 - abs(var(--cut)) * 0.45));
+}
+.meridian:is(.ov-style13, .ov-style14) .ov-body {
+  clip-path: circle(calc(90% - abs(var(--cut)) * 180%) at 50% 50%);
+}
+.meridian:is(.ov-style16, .ov-style17, .ov-style19) .ov-body {
+  transform: skewY(calc(var(--cut) * 24deg)) translateX(calc(var(--cut) * -42%));
+}
+@media (min-width: 801px) {
+  .meridian:is(.ov-form10, .ov-form13, .ov-form16, .ov-form19) .ov-cover .ov-art {
+    left: 31%;
+    width: min(64vw, 88svh);
+  }
+  .meridian:is(.ov-form10, .ov-form13, .ov-form16, .ov-form19) .ov-head {
+    justify-content: end;
+    text-align: right;
+    align-content: center;
+  }
+  .meridian:is(.ov-form10, .ov-form13, .ov-form16, .ov-form19) .ov-head h1 {
+    font-size: min(14vw, calc(105vw / var(--size)));
+  }
+  .meridian:is(.ov-form11, .ov-form15, .ov-form17) .ov-head {
+    align-content: start;
+    top: 5%;
+    transform: rotate(-5deg);
+  }
+  .meridian:is(.ov-form12, .ov-form14, .ov-form18) .ov-head {
+    align-content: end;
+    bottom: 13%;
+  }
+  .meridian:is(.ov-form12, .ov-form14, .ov-form18) .ov-cover .ov-art {
+    top: 35%;
+    width: min(65vw, 76svh);
+  }
+}
+@media (max-width: 800px) {
+  .md-gallery .ov-lead h1 {
+    font-size: 25vw;
+  }
+  .md-gallery .ov-tools {
+    gap: 6px;
+  }
+  .md-gallery .ov-tools button {
+    padding: 8px 11px;
+  }
+  .meridian .ov-head h1 {
+    font-size: min(24vw, calc(134vw / var(--size)), 26svh);
+  }
+  .meridian .md-art {
+    max-height: 20svh;
+  }
+  .meridian:has(.md-art) .sf-scroll {
+    max-height: 70%;
+    padding: 10px;
+  }
+  .meridian .ov-brand {
+    font-size: min(4.6vw, calc(75vw / var(--size)));
+  }
+}
+
+.meridian:is(.ov-style1, .ov-style5, .ov-style7, .ov-style10, .ov-style15, .ov-style19) :is(h1, h2),
+.md-gallery .ov-tile strong {
+  letter-spacing: -0.024em;
+}
+.meridian .ov-head small {
+  justify-self: center;
+  background: var(--bg);
+  padding: 3px 8px;
+}
+.meridian .ov-head h1 {
+  max-width: 92vw;
+}
+.meridian .ov-head h1,
+.md-gallery .ov-tile strong {
+  text-shadow: 0 1px 14px color-mix(in srgb, var(--bg) 65%, transparent);
+}
+@media (max-width: 520px) {
+  .meridian .ov-bottom strong {
+    font-size: 14px;
+  }
+  .meridian .ov-bottom > div {
+    min-width: 0;
+  }
+  .md-gallery .ov-tools input {
+    width: 65px;
+  }
+}

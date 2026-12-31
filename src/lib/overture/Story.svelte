@@ -1,8 +1,9 @@
 <script lang="ts">
+  import { goto } from "$app/navigation";
   import { onMount, untrack } from "svelte";
   import { follow } from "../flagships/timeline";
   import {
-    type Edition,
+    type Exhibition as Edition,
     brief,
     initial,
     restore,
@@ -18,7 +19,21 @@
   import Artwork from "./Artwork.svelte";
   import Sketch from "./Sketch.svelte";
   import "./style.css";
-  let { s }: { s: Edition } = $props();
+  import type { Snippet } from "svelte";
+  let {
+    s,
+    extra,
+    nextSite,
+    librarySize = total,
+  }: {
+    s: Edition;
+    extra?: Snippet<[string, number, boolean]>;
+    nextSite?: { slug: string; collection?: string };
+    librarySize?: number;
+  } = $props();
+  const collection = $derived(s.collection ?? "overture"),
+    home = $derived("/" + collection + "/"),
+    length = $derived(s.chapters.length);
   let rail: HTMLDivElement, menu: HTMLDialogElement;
   let progress = $state(0),
     solo = $state(-1),
@@ -35,7 +50,7 @@
     c = $derived(s.chapters[ix]),
     key = $derived(c.key);
   const info = $derived(brief(s, plan)),
-    store = untrack(() => "overture:1:" + s.slug);
+    store = untrack(() => (s.collection ?? "overture") + ":1:" + s.slug);
   const a = $derived(s.look),
     topic = $derived(s.topic),
     program = $derived(s.program);
@@ -68,7 +83,7 @@
   onMount(() => {
     const arg = new URL(location.href).searchParams.get("solo");
     if (arg !== null) {
-      if (!/^([01][0-9]|2[0-9]|30)$/.test(arg) || Number(arg) < 1) {
+      if (!/^\d{2}$/.test(arg) || Number(arg) < 1 || Number(arg) > length) {
         invalid = true;
         return;
       }
@@ -96,6 +111,7 @@
         progress = reduced ? Math.round(n) : n;
       },
       () => quiet,
+      s.collection ? (url) => void goto(url, { shallow: true, replace: true }) : undefined,
     );
     seek = track.seek;
     ready = true;
@@ -110,7 +126,7 @@
   const side = $derived((ix + s.format + s.style) % 2);
   const cut = $derived(quiet ? 0 : progress - ix);
   const effect = $derived(c.effect);
-  const next = $derived(intro((s.id + 137) % total));
+  const next = $derived(nextSite ?? intro((s.id + 137) % total));
 </script>
 
 {#snippet pills()}
@@ -129,9 +145,10 @@
   <button class="ov-cta" onclick={() => go(dest)}>{label} <span>↗</span></button>
 {/snippet}
 <div
-  class={"ov ov-story ov-style" + s.style + " ov-form" + s.format}
-  class:ov-solo={solo >= 0 || invalid}
-  class:ov-quiet={quiet}
+  class={[
+    "ov ov-story ov-style" + s.style + " ov-form" + s.format,
+    { meridian: !!s.collection, "ov-solo": solo >= 0 || invalid, "ov-quiet": quiet },
+  ]}
   style:--bg={a.bg}
   style:--ink={a.fg}
   style:--color={a.accent}
@@ -147,7 +164,7 @@
 >
   <div class="ov-pin">
     <header>
-      <a href="/overture/" class="ov-brand" data-sveltekit-reload><b>◒</b> {topic.title}</a><small
+      <a href={home} class="ov-brand" data-sveltekit-reload><b>◒</b> {topic.title}</a><small
         class="ov-wide"
       >
         {program.name}　/　{a.name}
@@ -166,8 +183,10 @@
       </main>
     {:else}
       <main
-        class:ov-cover={key === "start" || key === "end" || key === "type"}
-        class:ov-flip={side === 1}
+        class={{
+          "ov-cover": key === "start" || key === "end" || key === "type",
+          "ov-flip": side === 1,
+        }}
       >
         <div class="ov-mark" aria-hidden="true"></div>
         <div class="ov-art" style:--offset={quiet ? 0 : Math.cos(progress * Math.PI)}>
@@ -205,12 +224,12 @@
                     My brief
                   </button><a data-sveltekit-reload href={path(next)}>Next exhibition ↗</a><a
                     data-sveltekit-reload
-                    href="/overture/"
+                    href={home}
                   >
-                    All 12,000 ↗
+                    All {librarySize.toLocaleString("en-US")} ↗
                   </a>
                 </div>
-                <small>Overture　/　Sakae　·　Concept series</small>
+                <small>{s.collection ? "Meridian" : "Overture"}　/　Sakae　·　Concept series</small>
               </footer>
             {:else}
               <article class="sf-scroll">
@@ -251,6 +270,8 @@
                       Reset
                     </button><button onclick={() => poster(s, plan)}>Print ↓</button>
                   </div>
+                {:else if extra && key.startsWith("lab-")}
+                  {@render extra(key, progress, quiet)}
                 {:else if key === "draw"}
                   <Sketch bind:plan slug={s.slug} />
                 {:else if key === "poster"}
@@ -334,20 +355,22 @@
       <nav aria-label="Chapter navigation">
         <button aria-label="Previous chapter" disabled={!ix} onclick={() => go(ix - 1)}>←</button>
         <small aria-live="polite">
-          {pad(ix + 1)} / 30 <span class="ov-wide">　{c.title}</span>
+          {pad(ix + 1)} / {length} <span class="ov-wide">　{c.title}</span>
         </small>
-        <div class="ov-meter"><i style:width={((progress + 1) / 30) * 100 + "%"}></i></div>
+        <div class="ov-meter"><i style:width={((progress + 1) / length) * 100 + "%"}></i></div>
         {#if solo >= 0}
           <a href={to(ix)} data-sveltekit-reload>Full site ↗</a>
         {:else}
           <a data-sveltekit-reload href={path(s, ix)}>Solo ↗</a>
         {/if}
-        <button aria-label="Next chapter" disabled={ix === 29} onclick={() => go(ix + 1)}>→</button>
+        <button aria-label="Next chapter" disabled={ix === length - 1} onclick={() => go(ix + 1)}>
+          →
+        </button>
       </nav>
     {/if}
     <dialog bind:this={menu} aria-label="Exhibition index">
       <div class="ov-tools">
-        <a href="/overture/" data-sveltekit-reload>Gallery ↗</a><button onclick={() => sheet(s)}>
+        <a href={home} data-sveltekit-reload>Gallery ↗</a><button onclick={() => sheet(s)}>
           CSV ↓
         </button><button onclick={() => menu.close()}>Close ×</button>
       </div>

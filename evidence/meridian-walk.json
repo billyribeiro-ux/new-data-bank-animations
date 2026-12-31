@@ -1,0 +1,370 @@
+{
+  "method": "Chrome reduced motion. One edition per theme, alternating desktop and phone widths. Dispatch ArrowDown events, check chapter keys and horizontal widths, change all eighteen SVG studies, twelve artwork controls, route selection, visitor count and pass.",
+  "sites": 60,
+  "chapters": 2880,
+  "controls": 1980,
+  "errors": [],
+  "issues": [],
+  "rows": [
+    {
+      "slug": "sleeper-open-copper",
+      "width": 390,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "airfoil-press-glacier",
+      "width": 1280,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "payload-move-orchid",
+      "width": 360,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "braze-hue-soda",
+      "width": 1440,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "pointbreak-tell-solar",
+      "width": 390,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "traverse-late-onyx",
+      "width": 1280,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "slalom-ink-dune",
+      "width": 360,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "baton-build-plasma",
+      "width": 1440,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "pivoting-edit-peach",
+      "width": 390,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "badge-matter-ink",
+      "width": 1280,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "grass-matter-lagoon",
+      "width": 360,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "ollie-tape-ember",
+      "width": 1440,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "blooming-tour-ivory",
+      "width": 390,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "steam-film-iris",
+      "width": 1280,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "flour-echo-moss",
+      "width": 360,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "cacao-form-volt",
+      "width": 1440,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "blossom-frame-rouge",
+      "width": 390,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "pepper-play-cobalt",
+      "width": 1280,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "accord-studio-carbon",
+      "width": 360,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "wreath-sketch-pool",
+      "width": 1440,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "trestle-night-copper",
+      "width": 390,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "welt-open-glacier",
+      "width": 1280,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "temple-press-orchid",
+      "width": 360,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "filigree-move-soda",
+      "width": 1440,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "awl-hue-solar",
+      "width": 390,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "quire-tell-onyx",
+      "width": 1280,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "margin-late-dune",
+      "width": 360,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "inbetween-ink-plasma",
+      "width": 1440,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "wing-build-peach",
+      "width": 390,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "rod-edit-ink",
+      "width": 1280,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "sequin-edit-lagoon",
+      "width": 360,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "ribbon-matter-ember",
+      "width": 1440,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "reedwork-tape-ivory",
+      "width": 390,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "static-tour-iris",
+      "width": 1280,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "edition-film-moss",
+      "width": 360,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "junction-echo-volt",
+      "width": 1440,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "span-form-rouge",
+      "width": 390,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "fresnel-frame-cobalt",
+      "width": 1280,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "towline-play-carbon",
+      "width": 360,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "rill-studio-pool",
+      "width": 1440,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "playa-sketch-copper",
+      "width": 390,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "echoes-night-glacier",
+      "width": 1280,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "pumice-open-orchid",
+      "width": 360,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "meander-press-soda",
+      "width": 1440,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "bark-move-solar",
+      "width": 390,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "lagooner-hue-onyx",
+      "width": 1280,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "metallic-tell-dune",
+      "width": 360,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "waggle-late-plasma",
+      "width": 1440,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "ammonite-ink-peach",
+      "width": 390,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "sherd-build-ink",
+      "width": 1280,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "patch-build-lagoon",
+      "width": 360,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "reflection-edit-ember",
+      "width": 1440,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "fluxlines-matter-ivory",
+      "width": 390,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "vortex-tape-iris",
+      "width": 1280,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "solar-tour-moss",
+      "width": 360,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "pulse-film-volt",
+      "width": 1440,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "quest-echo-rouge",
+      "width": 390,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "prompt-form-cobalt",
+      "width": 1280,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "outlier-frame-carbon",
+      "width": 360,
+      "controls": 33,
+      "chapters": 48
+    },
+    {
+      "slug": "atrium-play-pool",
+      "width": 1440,
+      "controls": 33,
+      "chapters": 48
+    }
+  ]
+}

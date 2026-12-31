@@ -1,4 +1,4 @@
-import { type Edition, type Plan, path } from "./catalog.ts";
+import { type Exhibition as Edition, type Plan, path } from "./catalog.ts";
 import { paint } from "./art.ts";
 export function download(name: string, data: Blob | string, type = "application/json") {
   const a = document.createElement("a");
@@ -38,7 +38,13 @@ export function poster(s: Edition, p: Plan) {
   const c = canvas.getContext("2d")!;
   c.fillStyle = s.look.bg;
   c.fillRect(0, 0, 1500, 1900);
-  paint(art, s, 20, 0, p.dials);
+  paint(
+    art,
+    s,
+    s.chapters.findIndex((c) => c.key === "poster"),
+    0,
+    p.dials,
+  );
   c.drawImage(art, 0, 160);
   c.fillStyle = s.look.fg;
   c.font = "40px monospace";
@@ -47,7 +53,11 @@ export function poster(s: Edition, p: Plan) {
   c.fillText(s.topic.title, 75, 1750, 1330);
   c.font = "36px monospace";
   c.fillText(
-    s.look.motion.toUpperCase() + "   /   OVERTURE " + String(s.id + 1).padStart(5, "0"),
+    s.look.motion.toUpperCase() +
+      "   /   " +
+      (s.collection ?? "overture").toUpperCase() +
+      " " +
+      String(s.id + 1).padStart(5, "0"),
     86,
     1845,
   );

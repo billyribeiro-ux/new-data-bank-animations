@@ -1,0 +1,566 @@
+{
+  "method": "For each motion family compare live canvas samples in Chrome, WebKit and Firefox. Apply a wheel delta then reverse it. Navigate to chapter 2 and check the canvas after the transition.",
+  "results": [
+    {
+      "engine": "chromium",
+      "version": "159.0.8154.113",
+      "rows": [
+        {
+          "slug": "sleeper-open-copper",
+          "width": 1260,
+          "first": [1599198034, 3192],
+          "last": [-539889679, 3187],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [1154095580, 3189]
+        },
+        {
+          "slug": "freehub-night-glacier",
+          "width": 390,
+          "first": [-495917574, 2196],
+          "last": [2024316142, 2148],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [36188528, 2059]
+        },
+        {
+          "slug": "slalom-sketch-orchid",
+          "width": 1260,
+          "first": [1953473610, 3674],
+          "last": [-239438025, 3633],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [1548744485, 3400]
+        },
+        {
+          "slug": "scarf-studio-soda",
+          "width": 390,
+          "first": [-1588559423, 1983],
+          "last": [1276104390, 1994],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [-1757019383, 2008]
+        },
+        {
+          "slug": "crema-play-solar",
+          "width": 1260,
+          "first": [-730640056, 2124],
+          "last": [24457938, 2079],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [-1190121415, 1943]
+        },
+        {
+          "slug": "nibs-frame-onyx",
+          "width": 390,
+          "first": [1988226722, 936],
+          "last": [1540140305, 933],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [-298775991, 917]
+        },
+        {
+          "slug": "vetiver-form-dune",
+          "width": 1260,
+          "first": [773563535, 6617],
+          "last": [-2062547374, 6645],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [-1541658204, 6529]
+        },
+        {
+          "slug": "welt-echo-plasma",
+          "width": 390,
+          "first": [357432452, 1245],
+          "last": [-1065856246, 1224],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [544814146, 1223]
+        },
+        {
+          "slug": "patina-film-peach",
+          "width": 1260,
+          "first": [2083208413, 2933],
+          "last": [719740560, 2918],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [350849864, 2878]
+        },
+        {
+          "slug": "inbetween-tour-ink",
+          "width": 390,
+          "first": [-666069743, 478],
+          "last": [-548342925, 481],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [-2061795388, 473]
+        },
+        {
+          "slug": "cape-matter-lagoon",
+          "width": 1260,
+          "first": [-1128224097, 1565],
+          "last": [130651995, 1553],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [-800775853, 1544]
+        },
+        {
+          "slug": "carrier-edit-ember",
+          "width": 390,
+          "first": [998228147, 2269],
+          "last": [1764439625, 2251],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [-1743882883, 2324]
+        },
+        {
+          "slug": "arch-build-ivory",
+          "width": 1260,
+          "first": [-1076359309, 2718],
+          "last": [876864898, 2648],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [-1646110299, 2666]
+        },
+        {
+          "slug": "pergola-ink-iris",
+          "width": 390,
+          "first": [-1956935967, 1084],
+          "last": [-2061724393, 1104],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [-1240382923, 1139]
+        },
+        {
+          "slug": "pumice-late-moss",
+          "width": 1260,
+          "first": [399404733, 3030],
+          "last": [1576632689, 3037],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [-108136250, 3060]
+        },
+        {
+          "slug": "jetty-tell-volt",
+          "width": 390,
+          "first": [2675915, 1148],
+          "last": [-1401470412, 1121],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [59566718, 1185]
+        },
+        {
+          "slug": "ammonite-hue-rouge",
+          "width": 1260,
+          "first": [183415874, 3801],
+          "last": [1452288353, 3651],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [-742723270, 3962]
+        },
+        {
+          "slug": "prism-move-cobalt",
+          "width": 390,
+          "first": [373632974, 1700],
+          "last": [-1057049175, 1740],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [1652114028, 1667]
+        },
+        {
+          "slug": "turbine-press-carbon",
+          "width": 1260,
+          "first": [1350944660, 1736],
+          "last": [117927967, 1747],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [398595962, 1724]
+        },
+        {
+          "slug": "swipe-open-pool",
+          "width": 390,
+          "first": [2103475682, 1382],
+          "last": [655118321, 1369],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [-1657275039, 1235]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "version": "162.0.1",
+      "rows": [
+        {
+          "slug": "sleeper-open-copper",
+          "width": 1260,
+          "first": [749391908, 3210],
+          "last": [-806239644, 3194],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [-997257969, 3215]
+        },
+        {
+          "slug": "freehub-night-glacier",
+          "width": 390,
+          "first": [-251349820, 2195],
+          "last": [-1094032841, 2138],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [-562179091, 2055]
+        },
+        {
+          "slug": "slalom-sketch-orchid",
+          "width": 1260,
+          "first": [-858185712, 3664],
+          "last": [359682043, 3642],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [-1258976886, 3396]
+        },
+        {
+          "slug": "scarf-studio-soda",
+          "width": 390,
+          "first": [-1920908970, 1963],
+          "last": [-1653357550, 1982],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [-2083428774, 1992]
+        },
+        {
+          "slug": "crema-play-solar",
+          "width": 1260,
+          "first": [-2043839383, 2101],
+          "last": [1604959812, 2074],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [-921163307, 1946]
+        },
+        {
+          "slug": "nibs-frame-onyx",
+          "width": 390,
+          "first": [-1143174560, 909],
+          "last": [1565754105, 922],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [1967854382, 914]
+        },
+        {
+          "slug": "vetiver-form-dune",
+          "width": 1260,
+          "first": [551046673, 6624],
+          "last": [-1491083250, 6645],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [1192768060, 6539]
+        },
+        {
+          "slug": "welt-echo-plasma",
+          "width": 390,
+          "first": [-846196657, 1238],
+          "last": [-1765640839, 1220],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [2116548036, 1232]
+        },
+        {
+          "slug": "patina-film-peach",
+          "width": 1260,
+          "first": [424042432, 2920],
+          "last": [230512303, 2912],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [-1733498596, 2878]
+        },
+        {
+          "slug": "inbetween-tour-ink",
+          "width": 390,
+          "first": [2094703101, 441],
+          "last": [-1666690657, 440],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [1406857410, 444]
+        },
+        {
+          "slug": "cape-matter-lagoon",
+          "width": 1260,
+          "first": [-1556298359, 1631],
+          "last": [-1728649663, 1580],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [1631069474, 1586]
+        },
+        {
+          "slug": "carrier-edit-ember",
+          "width": 390,
+          "first": [-951205874, 2233],
+          "last": [79759653, 2211],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [873984075, 2346]
+        },
+        {
+          "slug": "arch-build-ivory",
+          "width": 1260,
+          "first": [-1242492150, 2700],
+          "last": [305324888, 2616],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [-757876774, 2655]
+        },
+        {
+          "slug": "pergola-ink-iris",
+          "width": 390,
+          "first": [-2124957516, 1084],
+          "last": [776394444, 1108],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [349213542, 1159]
+        },
+        {
+          "slug": "pumice-late-moss",
+          "width": 1260,
+          "first": [576512793, 3019],
+          "last": [-1443289387, 3019],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [1493822498, 3068]
+        },
+        {
+          "slug": "jetty-tell-volt",
+          "width": 390,
+          "first": [-570672108, 1142],
+          "last": [-343927216, 1155],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [8093580, 1222]
+        },
+        {
+          "slug": "ammonite-hue-rouge",
+          "width": 1260,
+          "first": [1371445099, 3622],
+          "last": [127515896, 3391],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [1079299666, 3838]
+        },
+        {
+          "slug": "prism-move-cobalt",
+          "width": 390,
+          "first": [1539335675, 1646],
+          "last": [1870289347, 1679],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [390539557, 1650]
+        },
+        {
+          "slug": "turbine-press-carbon",
+          "width": 1260,
+          "first": [463841970, 1675],
+          "last": [-506051560, 1747],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [1517765477, 1739]
+        },
+        {
+          "slug": "swipe-open-pool",
+          "width": 390,
+          "first": [-492780980, 1444],
+          "last": [1331734597, 1416],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [-1208952546, 1302]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "version": "27.2",
+      "rows": [
+        {
+          "slug": "sleeper-open-copper",
+          "width": 1260,
+          "first": [-1608035839, 3198],
+          "last": [-1263391764, 3188],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [1045662054, 3207]
+        },
+        {
+          "slug": "freehub-night-glacier",
+          "width": 390,
+          "first": [-1694383529, 2201],
+          "last": [-680693049, 2142],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [-552258519, 2071]
+        },
+        {
+          "slug": "slalom-sketch-orchid",
+          "width": 1260,
+          "first": [1856962996, 3665],
+          "last": [-910569065, 3641],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [-601797859, 3398]
+        },
+        {
+          "slug": "scarf-studio-soda",
+          "width": 390,
+          "first": [1839838130, 1983],
+          "last": [-162075065, 1982],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [-397603826, 2004]
+        },
+        {
+          "slug": "crema-play-solar",
+          "width": 1260,
+          "first": [379785109, 2118],
+          "last": [-1797243234, 2090],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [-785053606, 1966]
+        },
+        {
+          "slug": "nibs-frame-onyx",
+          "width": 390,
+          "first": [29866471, 932],
+          "last": [-99609999, 933],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [1487537816, 951]
+        },
+        {
+          "slug": "vetiver-form-dune",
+          "width": 1260,
+          "first": [393583053, 6624],
+          "last": [1450773478, 6646],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [502519498, 6528]
+        },
+        {
+          "slug": "welt-echo-plasma",
+          "width": 390,
+          "first": [931620196, 1260],
+          "last": [-322446034, 1247],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [-488353442, 1234]
+        },
+        {
+          "slug": "patina-film-peach",
+          "width": 1260,
+          "first": [490876274, 2943],
+          "last": [518839789, 2918],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [-640832104, 2900]
+        },
+        {
+          "slug": "inbetween-tour-ink",
+          "width": 390,
+          "first": [215289070, 447],
+          "last": [-1181127147, 443],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [-1910602003, 461]
+        },
+        {
+          "slug": "cape-matter-lagoon",
+          "width": 1260,
+          "first": [-530609971, 1612],
+          "last": [292449362, 1553],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [-1543876042, 1551]
+        },
+        {
+          "slug": "carrier-edit-ember",
+          "width": 390,
+          "first": [-1622190555, 2252],
+          "last": [-1348011710, 2272],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [-1518594296, 2326]
+        },
+        {
+          "slug": "arch-build-ivory",
+          "width": 1260,
+          "first": [-476584969, 2732],
+          "last": [-1235593144, 2665],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [1326984173, 2694]
+        },
+        {
+          "slug": "pergola-ink-iris",
+          "width": 390,
+          "first": [100599117, 1111],
+          "last": [-375530122, 1126],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [491975453, 1149]
+        },
+        {
+          "slug": "pumice-late-moss",
+          "width": 1260,
+          "first": [-1990106491, 3022],
+          "last": [543438827, 3036],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [1573273591, 3070]
+        },
+        {
+          "slug": "jetty-tell-volt",
+          "width": 390,
+          "first": [-1966524239, 1135],
+          "last": [207559004, 1171],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [-668032340, 1155]
+        },
+        {
+          "slug": "ammonite-hue-rouge",
+          "width": 1260,
+          "first": [-1278242736, 3815],
+          "last": [-2132699303, 3643],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [-639580308, 3951]
+        },
+        {
+          "slug": "prism-move-cobalt",
+          "width": 390,
+          "first": [-263622915, 1702],
+          "last": [480816493, 1754],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [-1941926579, 1697]
+        },
+        {
+          "slug": "turbine-press-carbon",
+          "width": 1260,
+          "first": [1913900055, 1764],
+          "last": [-1279206777, 1814],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [1625960506, 1781]
+        },
+        {
+          "slug": "swipe-open-pool",
+          "width": 390,
+          "first": [519802939, 1490],
+          "last": [1115810317, 1478],
+          "forward": 180,
+          "reverse": 0,
+          "entered": [408486989, 1300]
+        }
+      ],
+      "errors": []
+    }
+  ]
+}

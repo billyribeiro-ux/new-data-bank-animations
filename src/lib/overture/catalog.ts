@@ -54,8 +54,13 @@ export const intro = (id: number) => {
 const keys = new Map<string, number>();
 for (let i = 0; i < total; i++) keys.set(intro(i).slug, i);
 export const lookup = (slug: string) => keys.get(slug);
-export const path = (s: { slug: string }, solo = -1) =>
-  "/overture/" + s.slug + "/" + (solo < 0 ? "" : "?solo=" + pad(solo + 1));
+export const path = (s: { slug: string; collection?: string }, solo = -1) =>
+  "/" +
+  (s.collection ?? "overture") +
+  "/" +
+  s.slug +
+  "/" +
+  (solo < 0 ? "" : "?solo=" + pad(solo + 1));
 export const roles = {
   start: "Opening",
   intro: "Field note",
@@ -121,8 +126,11 @@ export const effectsCopy = [
 ];
 export function edition(id: number) {
   if (!Number.isInteger(id) || id < 0 || id >= total) throw new RangeError("Unknown edition");
-  const s = intro(id),
-    { topic, program, look } = s;
+  const s = intro(id);
+  return compose(s, id);
+}
+export function compose(s: ReturnType<typeof intro>, id: number) {
+  const { topic, program, look } = s;
   // Mixed-radix unranking yields a different permutation of the twelve studies per site.
   let code = ((id + 13) * 31847) % 479001600;
   const pool = [...effects];
@@ -180,6 +188,10 @@ export function edition(id: number) {
   };
 }
 export type Edition = ReturnType<typeof edition>;
+export type Exhibition = Omit<Edition, "chapters"> & {
+  collection?: string;
+  chapters: (Omit<Edition["chapters"][number], "key"> & { key: string })[];
+};
 export function initial() {
   return {
     party: 2,
@@ -230,7 +242,7 @@ export function restore(raw: string | null) {
   }
   return a;
 }
-export function brief(s: Edition, p: Plan) {
+export function brief(s: Exhibition, p: Plan) {
   const stops = s.order.filter((i) => p.picks[i]);
   const minutes = s.program.minutes / stops.length;
   return {

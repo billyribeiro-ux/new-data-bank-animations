@@ -1,4 +1,5 @@
-import { type Edition, defaultDials } from "./catalog.ts";
+import { relief } from "../meridian/motion.ts";
+import { type Exhibition as Edition, defaultDials } from "./catalog.ts";
 const { cos, sin, PI, floor, sqrt } = Math,
   tau = 2 * PI;
 export function paint(
@@ -181,12 +182,15 @@ export function paint(
       else ctx.stroke();
     }
   }
-  ctx.save();
-  ctx.scale(-1, 1);
-  ctx.rotate(0.8 + mirror);
-  render(true);
-  ctx.restore();
-  render(false);
+  if (k >= 10) relief(ctx, s, t, d, small);
+  else {
+    ctx.save();
+    ctx.scale(-1, 1);
+    ctx.rotate(0.8 + mirror);
+    render(true);
+    ctx.restore();
+    render(false);
+  }
   ctx.globalAlpha = 0.53;
   ctx.strokeStyle = look.fg;
   ctx.lineWidth = 1;

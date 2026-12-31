@@ -1,0 +1,6 @@
+{
+  "files": 120095,
+  "bytes": 383675782,
+  "sha256": "cc63292af680ff840849346cd24d367b3b1f72ca293a6fde0d4f2da701ab47bf",
+  "method": "Every extracted ZIP64 member compared byte for byte against the build."
+}

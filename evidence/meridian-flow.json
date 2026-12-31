@@ -1,0 +1,115 @@
+{
+  "method": "Mobile Chrome emulation. Filter, save, export CSV, draw and return from solo, verify all 18 plate exports, SVG, PNG and itinerary downloads and swipe each way.",
+  "slug": "haven-press-ink",
+  "csvRows": 48,
+  "plates": [
+    {
+      "key": "lab-vanish",
+      "bytes": 4368
+    },
+    {
+      "key": "lab-crop",
+      "bytes": 2876
+    },
+    {
+      "key": "lab-horizon",
+      "bytes": 7288
+    },
+    {
+      "key": "lab-letter",
+      "bytes": 853
+    },
+    {
+      "key": "lab-pace",
+      "bytes": 1675
+    },
+    {
+      "key": "lab-route",
+      "bytes": 773
+    },
+    {
+      "key": "lab-weave",
+      "bytes": 18379
+    },
+    {
+      "key": "lab-stamp",
+      "bytes": 4465
+    },
+    {
+      "key": "lab-light",
+      "bytes": 727
+    },
+    {
+      "key": "lab-balance",
+      "bytes": 505
+    },
+    {
+      "key": "lab-wheel",
+      "bytes": 1728
+    },
+    {
+      "key": "lab-duo",
+      "bytes": 2787
+    },
+    {
+      "key": "lab-fold",
+      "bytes": 916
+    },
+    {
+      "key": "lab-frames",
+      "bytes": 1198
+    },
+    {
+      "key": "lab-proof",
+      "bytes": 915
+    },
+    {
+      "key": "lab-cards",
+      "bytes": 6375
+    },
+    {
+      "key": "lab-echo",
+      "bytes": 2235
+    },
+    {
+      "key": "lab-path",
+      "bytes": 6179
+    }
+  ],
+  "svgBytes": 449,
+  "pngBytes": 1944207,
+  "brief": {
+    "edition": "Haven / Press / Ink",
+    "program": "Print exchange",
+    "day": "2027-04-07",
+    "people": 12,
+    "pass": "Collector print",
+    "estimateUSD": 888,
+    "route": [
+      {
+        "at": "16:00",
+        "room": "Night shelter",
+        "prompt": "Sign the final print"
+      }
+    ],
+    "note": "Keep the final study",
+    "art": {
+      "depth": 45,
+      "phase": 36,
+      "layers": 65,
+      "tone": 40,
+      "tempo": 42,
+      "trail": 48,
+      "grid": 54,
+      "mirror": 60,
+      "scatter": 25,
+      "focus": 78,
+      "orbit": 50,
+      "line": 56
+    },
+    "notice": "Fictional programme. No reservation or payment."
+  },
+  "second": 844,
+  "back": 0,
+  "errors": []
+}

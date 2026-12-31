@@ -1,6 +1,6 @@
 <script lang="ts">
   import { onMount } from "svelte";
-  import { type Edition, defaultDials } from "./catalog";
+  import { type Exhibition as Edition, defaultDials } from "./catalog";
   import { paint } from "./art";
   let {
     s,
