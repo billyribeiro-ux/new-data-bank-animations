@@ -1,5 +1,6 @@
+import { writeLensReport } from "./write-lens-report.mjs";
 import { chromium, firefox, webkit } from "playwright-core";
-import { writeFileSync, readFileSync, mkdirSync } from "node:fs";
+import { readFileSync, mkdirSync } from "node:fs";
 import assert from "node:assert/strict";
 import { features } from "./lens-features-data.mjs";
 const host = process.env.LENS_HOST ?? "http://127.0.0.1:4520",
@@ -169,15 +170,8 @@ for (const engine of covers ? [chromium] : [chromium, firefox, webkit]) {
   }
 }
 if (!covers)
-  writeFileSync(
-    "evidence/lens-features.json",
-    JSON.stringify(
-      {
-        method:
-          "Desktop 1280×800 interactions and 390×844 reduced-motion section links in three engines. Chrome verifies both downloaded files. Mobile sizes are emulated.",
-        reports,
-      },
-      null,
-      2,
-    ) + "\n",
-  );
+  await writeLensReport("evidence/lens-features.json", {
+    method:
+      "Desktop 1280×800 interactions and 390×844 reduced-motion section links in three engines. Chrome verifies both downloaded files. Mobile sizes are emulated.",
+    reports,
+  });

@@ -1,3 +1,4 @@
+import { writeLensReport } from "./write-lens-report.mjs";
 import fs from "node:fs";
 import { features as premieres } from "./lens-features-data.mjs";
 import { join, resolve } from "node:path";
@@ -189,7 +190,7 @@ with zipfile.ZipFile("lens.zip") as z:
     throw err;
   }
   console.log(report);
-  fs.writeFileSync("evidence/lens-build.json", JSON.stringify(report, null, 2) + "\n");
+  await writeLensReport("evidence/lens-build.json", report);
 } finally {
   fs.rmSync(tmp, { recursive: true, force: true });
 }
