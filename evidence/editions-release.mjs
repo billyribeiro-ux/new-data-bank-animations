@@ -4,7 +4,44 @@ import { readFileSync, writeFileSync } from "node:fs";
 import { createInterface } from "node:readline";
 import { Readable } from "node:stream";
 import { decode, entry, link, perLead, total, sections, pad } from "../src/lib/editions/catalog.ts";
-const docs = readFileSync("EDITIONS.md", "utf8");
+const guidePaths = {
+  paper: [
+    "/directories/",
+    "/paper/",
+    "/paper/?section=3",
+    "/paper/drift-1111/?solo=03",
+    "/paper/dune-3333/?solo=03",
+    "/paper/falls-7777/?solo=03",
+    "/paper/grove-9999/?solo=03",
+    "/paper/halo-8888/?solo=03",
+    "/paper/jetty-4444/?solo=03",
+    "/paper/neon-6666/?solo=03",
+    "/paper/orbit-1111/?solo=03",
+    "/paper/peak-5555/?solo=03",
+    "/paper/pines-2222/?solo=03",
+    "/paper/reed-0000/?solo=03",
+    "/paper/tide-0000/",
+    "/paper/tide-0000/?solo=03",
+  ],
+  volume: [
+    "/directories/",
+    "/volume/",
+    "/volume/?section=48",
+    "/volume/coil-6666/?solo=03",
+    "/volume/cradle-3333/?solo=03",
+    "/volume/gyro-0000/?solo=03",
+    "/volume/iris-2222/?solo=03",
+    "/volume/iris-3642/?chapter=3",
+    "/volume/loom-8888/?solo=03",
+    "/volume/orrery-0000/?solo=03",
+    "/volume/petal-4444/?solo=03",
+    "/volume/prism-7777/?solo=03",
+    "/volume/relay-1111/?solo=03",
+    "/volume/rotor-5555/?solo=03",
+    "/volume/spire-1111/?solo=03",
+    "/volume/vault-9999/?solo=03",
+  ],
+};
 const reports = [];
 async function get(url) {
   const response = await fetch(url);
@@ -14,11 +51,7 @@ async function get(url) {
 for (const batch of ["paper", "volume"]) {
   const { collection: c } = await import("../src/lib/editions/" + batch + ".ts");
   const host = "http://127.0.0.1:" + (batch === "paper" ? 4514 : 4515);
-  const addresses = new Set(
-    Array.from(docs.matchAll(/\((http:\/\/127\.0\.0\.1:\d+\/[^)]+)\)/g), (m) => m[1]).filter(
-      (url) => url.startsWith(host) && !url.endsWith(".zip") && !url.endsWith(".csv"),
-    ),
-  );
+  const addresses = new Set(guidePaths[batch].map((path) => host + path));
   for (const url of addresses) {
     const page = await (await get(url)).text();
     const slug = new URL(url).pathname.split("/")[2];

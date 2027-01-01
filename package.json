@@ -13,16 +13,16 @@
   },
   "dependencies": {
     "@dimforge/rapier3d-compat": "0.21.0",
-    "@fontsource-variable/roboto-flex": "5.3.2",
-    "@fontsource/archivo-black": "5.3.1",
-    "@fontsource/barlow-condensed": "5.3.1",
-    "@fontsource/bodoni-moda": "5.3.1",
-    "@fontsource/instrument-serif": "5.3.1",
-    "@fontsource/manrope": "5.3.2",
-    "@fontsource/space-grotesk": "5.3.1",
-    "@fontsource/space-mono": "5.3.1",
+    "@fontsource-variable/roboto-flex": "6.0.2",
+    "@fontsource/archivo-black": "6.0.1",
+    "@fontsource/barlow-condensed": "6.0.3",
+    "@fontsource/bodoni-moda": "6.0.2",
+    "@fontsource/instrument-serif": "6.0.1",
+    "@fontsource/manrope": "6.0.1",
+    "@fontsource/space-grotesk": "6.0.2",
+    "@fontsource/space-mono": "6.0.2",
     "animejs": "5.1.0",
-    "chroma-js": "3.3.0",
+    "chroma-js": "3.3.2",
     "d3-chord": "3.0.2",
     "d3-contour": "4.0.3",
     "d3-delaunay": "6.0.6",
@@ -39,7 +39,7 @@
     "gsap": "3.15.1",
     "lenis": "1.3.32",
     "matter-js": "0.20.0",
-    "motion": "15.0.3",
+    "motion": "15.1.0",
     "ogl": "1.0.11",
     "opentype.js": "2.0.2",
     "perfect-freehand": "1.2.3",
@@ -53,8 +53,8 @@
     "world-atlas": "2.0.2"
   },
   "devDependencies": {
-    "@sveltejs/adapter-static": "4.0.2",
-    "@sveltejs/kit": "3.7.0",
+    "@sveltejs/adapter-static": "4.0.3",
+    "@sveltejs/kit": "3.7.1",
     "@sveltejs/vite-plugin-svelte": "7.4.0",
     "@types/chroma-js": "3.1.3",
     "@types/d3-chord": "3.0.6",
@@ -76,10 +76,13 @@
     "@types/topojson-specification": "1.0.5",
     "fflate": "0.8.4",
     "playwright-core": "1.66.1",
-    "svelte": "5.63.0",
+    "svelte": "5.64.0",
     "typescript": "7.1.2",
     "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000",
     "vite-plus": "1.12.0"
   },
-  "packageManager": "pnpm@12.18.0"
+  "engines": {
+    "node": "26.15.1"
+  },
+  "packageManager": "pnpm@12.31.0"
 }
