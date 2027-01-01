@@ -176,7 +176,8 @@
         ✧ Nocturne
       </a><a href="/playbill/">✳ Playbill</a><a href="/afterlight/">◒ Afterlight</a><small>
         {fmt(total)} section instances
-      </small><a href="/duet/" data-sveltekit-reload>Duet · 1,280,000 scene links ↗</a>
+      </small><a href="/lens/" data-sveltekit-reload>Lens · 12,000 chapter links ↗</a>
+      <a href="/duet/" data-sveltekit-reload>Duet · 1,280,000 scene links ↗</a>
       <a href="/festival/" data-sveltekit-reload>Festival · 12,800 scenes ↗</a><a
         href="/paper/"
         data-sveltekit-reload

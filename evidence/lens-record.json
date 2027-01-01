@@ -1,0 +1,511 @@
+{
+  "chrome": "159.0.8154.113",
+  "viewport": {
+    "width": 960,
+    "height": 540
+  },
+  "totalBytes": 135756429,
+  "method": "Chrome compositor capture with normal motion, trusted Playwright wheel events and Lenis. One accelerated traversal per discipline. H.264 at 24 fps resamples compositor timestamps. The output frame rate is not a performance measurement. Animation frame intervals were observed during capture with two workers.",
+  "results": [
+    {
+      "group": 0,
+      "url": "http://127.0.0.1:4520/lens/night-ferry/",
+      "path": "build/offline/lens-recordings/night-ferry.mp4",
+      "chapters": [
+        1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24
+      ],
+      "trustedWheelEvents": 206,
+      "animationFrameIntervals": 765,
+      "p95IntervalMs": 16.7,
+      "intervalsOver50ms": 2,
+      "lastPosition": 23,
+      "probe": {
+        "codec_name": "h264",
+        "width": 960,
+        "height": 540,
+        "avg_frame_rate": "24/1",
+        "duration": "13.000000",
+        "nb_frames": "312"
+      },
+      "sourceFrames": 764,
+      "usedFrames": 307,
+      "bytes": 7251749,
+      "sha256": "4ca174dc810ea060e7aae801c0678cff2362614bf2fe454ddb94f333459968f9"
+    },
+    {
+      "group": 1,
+      "url": "http://127.0.0.1:4520/lens/salt-door/",
+      "path": "build/offline/lens-recordings/salt-door.mp4",
+      "chapters": [
+        1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24
+      ],
+      "trustedWheelEvents": 206,
+      "animationFrameIntervals": 765,
+      "p95IntervalMs": 16.7,
+      "intervalsOver50ms": 1,
+      "lastPosition": 23,
+      "probe": {
+        "codec_name": "h264",
+        "width": 960,
+        "height": 540,
+        "avg_frame_rate": "24/1",
+        "duration": "13.000000",
+        "nb_frames": "312"
+      },
+      "sourceFrames": 764,
+      "usedFrames": 307,
+      "bytes": 7330602,
+      "sha256": "f4919ea4af70adcf50a72f0641a0e2ea3e9940d9a9db7713598b2d3533926f83"
+    },
+    {
+      "group": 2,
+      "url": "http://127.0.0.1:4520/lens/splice-house/",
+      "path": "build/offline/lens-recordings/splice-house.mp4",
+      "chapters": [
+        1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24
+      ],
+      "trustedWheelEvents": 202,
+      "animationFrameIntervals": 754,
+      "p95IntervalMs": 16.7,
+      "intervalsOver50ms": 3,
+      "lastPosition": 23,
+      "probe": {
+        "codec_name": "h264",
+        "width": 960,
+        "height": 540,
+        "avg_frame_rate": "24/1",
+        "duration": "13.000000",
+        "nb_frames": "312"
+      },
+      "sourceFrames": 752,
+      "usedFrames": 302,
+      "bytes": 6094352,
+      "sha256": "19efdca81c16cbe739372c7865d899375960d51a8d5e4520dffef77c310fe642"
+    },
+    {
+      "group": 3,
+      "url": "http://127.0.0.1:4520/lens/prism-works/",
+      "path": "build/offline/lens-recordings/prism-works.mp4",
+      "chapters": [
+        1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24
+      ],
+      "trustedWheelEvents": 202,
+      "animationFrameIntervals": 755,
+      "p95IntervalMs": 16.8,
+      "intervalsOver50ms": 3,
+      "lastPosition": 23,
+      "probe": {
+        "codec_name": "h264",
+        "width": 960,
+        "height": 540,
+        "avg_frame_rate": "24/1",
+        "duration": "13.000000",
+        "nb_frames": "312"
+      },
+      "sourceFrames": 754,
+      "usedFrames": 304,
+      "bytes": 6507897,
+      "sha256": "57c558274fd359462fc1c27f2fef739ff0f5824ad22e601632cf25be58f35685"
+    },
+    {
+      "group": 4,
+      "url": "http://127.0.0.1:4520/lens/split-apex/",
+      "path": "build/offline/lens-recordings/split-apex.mp4",
+      "chapters": [
+        1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24
+      ],
+      "trustedWheelEvents": 210,
+      "animationFrameIntervals": 780,
+      "p95IntervalMs": 16.8,
+      "intervalsOver50ms": 0,
+      "lastPosition": 23,
+      "probe": {
+        "codec_name": "h264",
+        "width": 960,
+        "height": 540,
+        "avg_frame_rate": "24/1",
+        "duration": "13.000000",
+        "nb_frames": "312"
+      },
+      "sourceFrames": 779,
+      "usedFrames": 312,
+      "bytes": 7413850,
+      "sha256": "10a497eafd1dd85dceb10d8804a403ddaf93f4ac1d567dd4f9c188ffacf1ab9d"
+    },
+    {
+      "group": 5,
+      "url": "http://127.0.0.1:4520/lens/cast-shadow/",
+      "path": "build/offline/lens-recordings/cast-shadow.mp4",
+      "chapters": [
+        1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24
+      ],
+      "trustedWheelEvents": 210,
+      "animationFrameIntervals": 779,
+      "p95IntervalMs": 16.8,
+      "intervalsOver50ms": 0,
+      "lastPosition": 23,
+      "probe": {
+        "codec_name": "h264",
+        "width": 960,
+        "height": 540,
+        "avg_frame_rate": "24/1",
+        "duration": "13.000000",
+        "nb_frames": "312"
+      },
+      "sourceFrames": 779,
+      "usedFrames": 312,
+      "bytes": 7366996,
+      "sha256": "edb409e066af05af0030aef657f8e27790b7de9659ea34e146c22c35e2698bd2"
+    },
+    {
+      "group": 6,
+      "url": "http://127.0.0.1:4520/lens/tiny-atlas/",
+      "path": "build/offline/lens-recordings/tiny-atlas.mp4",
+      "chapters": [
+        1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24
+      ],
+      "trustedWheelEvents": 210,
+      "animationFrameIntervals": 778,
+      "p95IntervalMs": 16.7,
+      "intervalsOver50ms": 1,
+      "lastPosition": 23,
+      "probe": {
+        "codec_name": "h264",
+        "width": 960,
+        "height": 540,
+        "avg_frame_rate": "24/1",
+        "duration": "13.000000",
+        "nb_frames": "312"
+      },
+      "sourceFrames": 778,
+      "usedFrames": 311,
+      "bytes": 7483333,
+      "sha256": "f434abc41e1ac2645802d62adb8a91effb58b42404c199a065eb5acced7ed926"
+    },
+    {
+      "group": 7,
+      "url": "http://127.0.0.1:4520/lens/liquid-house/",
+      "path": "build/offline/lens-recordings/liquid-house.mp4",
+      "chapters": [
+        1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24
+      ],
+      "trustedWheelEvents": 313,
+      "animationFrameIntervals": 777,
+      "p95IntervalMs": 16.7,
+      "intervalsOver50ms": 0,
+      "lastPosition": 23,
+      "probe": {
+        "codec_name": "h264",
+        "width": 960,
+        "height": 540,
+        "avg_frame_rate": "24/1",
+        "duration": "13.000000",
+        "nb_frames": "312"
+      },
+      "sourceFrames": 777,
+      "usedFrames": 311,
+      "bytes": 7072442,
+      "sha256": "4587dacfff314ef8f63246f6f9822b7c8a7f15301d14be86a1657dd6fca7475a"
+    },
+    {
+      "group": 8,
+      "url": "http://127.0.0.1:4520/lens/fog-almanac/",
+      "path": "build/offline/lens-recordings/fog-almanac.mp4",
+      "chapters": [
+        1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24
+      ],
+      "trustedWheelEvents": 211,
+      "animationFrameIntervals": 780,
+      "p95IntervalMs": 16.8,
+      "intervalsOver50ms": 0,
+      "lastPosition": 23,
+      "probe": {
+        "codec_name": "h264",
+        "width": 960,
+        "height": 540,
+        "avg_frame_rate": "24/1",
+        "duration": "13.000000",
+        "nb_frames": "312"
+      },
+      "sourceFrames": 779,
+      "usedFrames": 312,
+      "bytes": 4626409,
+      "sha256": "3a43699b6a93f91173845150e4bb6d681f908003995b54928c899616ae213df8"
+    },
+    {
+      "group": 9,
+      "url": "http://127.0.0.1:4520/lens/star-scatter/",
+      "path": "build/offline/lens-recordings/star-scatter.mp4",
+      "chapters": [
+        1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24
+      ],
+      "trustedWheelEvents": 211,
+      "animationFrameIntervals": 779,
+      "p95IntervalMs": 16.8,
+      "intervalsOver50ms": 0,
+      "lastPosition": 23,
+      "probe": {
+        "codec_name": "h264",
+        "width": 960,
+        "height": 540,
+        "avg_frame_rate": "24/1",
+        "duration": "13.000000",
+        "nb_frames": "312"
+      },
+      "sourceFrames": 779,
+      "usedFrames": 312,
+      "bytes": 7874086,
+      "sha256": "bedc0828a603440eaad110721a0e3ecaf9b6853e208ed0fdd0d13fdcc81f626f"
+    },
+    {
+      "group": 10,
+      "url": "http://127.0.0.1:4520/lens/alphabet-office/",
+      "path": "build/offline/lens-recordings/alphabet-office.mp4",
+      "chapters": [
+        1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24
+      ],
+      "trustedWheelEvents": 208,
+      "animationFrameIntervals": 767,
+      "p95IntervalMs": 16.7,
+      "intervalsOver50ms": 1,
+      "lastPosition": 23,
+      "probe": {
+        "codec_name": "h264",
+        "width": 960,
+        "height": 540,
+        "avg_frame_rate": "24/1",
+        "duration": "12.916667",
+        "nb_frames": "310"
+      },
+      "sourceFrames": 765,
+      "usedFrames": 306,
+      "bytes": 5842791,
+      "sha256": "d9d611ecc21199454f25a1722c910736de4ff56c2963e22ea666176d7914b339"
+    },
+    {
+      "group": 11,
+      "url": "http://127.0.0.1:4520/lens/deep-sleeve/",
+      "path": "build/offline/lens-recordings/deep-sleeve.mp4",
+      "chapters": [
+        1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24
+      ],
+      "trustedWheelEvents": 208,
+      "animationFrameIntervals": 771,
+      "p95IntervalMs": 16.8,
+      "intervalsOver50ms": 1,
+      "lastPosition": 23,
+      "probe": {
+        "codec_name": "h264",
+        "width": 960,
+        "height": 540,
+        "avg_frame_rate": "24/1",
+        "duration": "13.000000",
+        "nb_frames": "312"
+      },
+      "sourceFrames": 770,
+      "usedFrames": 309,
+      "bytes": 6867590,
+      "sha256": "3557276e99a1eb86183e9211f90b66f9f730ac93771795a4bd2de63f37964341"
+    },
+    {
+      "group": 12,
+      "url": "http://127.0.0.1:4520/lens/fern-press/",
+      "path": "build/offline/lens-recordings/fern-press.mp4",
+      "chapters": [
+        1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24
+      ],
+      "trustedWheelEvents": 211,
+      "animationFrameIntervals": 781,
+      "p95IntervalMs": 16.7,
+      "intervalsOver50ms": 0,
+      "lastPosition": 23,
+      "probe": {
+        "codec_name": "h264",
+        "width": 960,
+        "height": 540,
+        "avg_frame_rate": "24/1",
+        "duration": "13.000000",
+        "nb_frames": "312"
+      },
+      "sourceFrames": 780,
+      "usedFrames": 312,
+      "bytes": 7268758,
+      "sha256": "c2e1a56f85d349b35920467b8a312f17355811f57d301299e52929c78ac26cb4"
+    },
+    {
+      "group": 13,
+      "url": "http://127.0.0.1:4520/lens/aerie/",
+      "path": "build/offline/lens-recordings/aerie.mp4",
+      "chapters": [
+        1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24
+      ],
+      "trustedWheelEvents": 211,
+      "animationFrameIntervals": 780,
+      "p95IntervalMs": 16.8,
+      "intervalsOver50ms": 0,
+      "lastPosition": 23,
+      "probe": {
+        "codec_name": "h264",
+        "width": 960,
+        "height": 540,
+        "avg_frame_rate": "24/1",
+        "duration": "13.000000",
+        "nb_frames": "312"
+      },
+      "sourceFrames": 780,
+      "usedFrames": 312,
+      "bytes": 4882677,
+      "sha256": "8276153bea545b6e58a94b0d48e1c424fef1d57d9b929ea336151eeab578a616"
+    },
+    {
+      "group": 14,
+      "url": "http://127.0.0.1:4520/lens/tin-friend/",
+      "path": "build/offline/lens-recordings/tin-friend.mp4",
+      "chapters": [
+        1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24
+      ],
+      "trustedWheelEvents": 211,
+      "animationFrameIntervals": 779,
+      "p95IntervalMs": 16.7,
+      "intervalsOver50ms": 0,
+      "lastPosition": 23,
+      "probe": {
+        "codec_name": "h264",
+        "width": 960,
+        "height": 540,
+        "avg_frame_rate": "24/1",
+        "duration": "13.000000",
+        "nb_frames": "312"
+      },
+      "sourceFrames": 779,
+      "usedFrames": 312,
+      "bytes": 5928485,
+      "sha256": "f716434f87099735954f5f10cb856daa4adfa39c041fdb4acf5ced7eb57b3c92"
+    },
+    {
+      "group": 15,
+      "url": "http://127.0.0.1:4520/lens/contour-office/",
+      "path": "build/offline/lens-recordings/contour-office.mp4",
+      "chapters": [
+        1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24
+      ],
+      "trustedWheelEvents": 211,
+      "animationFrameIntervals": 780,
+      "p95IntervalMs": 16.8,
+      "intervalsOver50ms": 0,
+      "lastPosition": 23,
+      "probe": {
+        "codec_name": "h264",
+        "width": 960,
+        "height": 540,
+        "avg_frame_rate": "24/1",
+        "duration": "13.000000",
+        "nb_frames": "312"
+      },
+      "sourceFrames": 780,
+      "usedFrames": 312,
+      "bytes": 7427226,
+      "sha256": "ad4eae6bbdc6bb7222d6e05a4cec92448f0acc342f7929e6a39829bbfbe8a14a"
+    },
+    {
+      "group": 16,
+      "url": "http://127.0.0.1:4520/lens/impact-lab/",
+      "path": "build/offline/lens-recordings/impact-lab.mp4",
+      "chapters": [
+        1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24
+      ],
+      "trustedWheelEvents": 211,
+      "animationFrameIntervals": 781,
+      "p95IntervalMs": 16.7,
+      "intervalsOver50ms": 0,
+      "lastPosition": 23,
+      "probe": {
+        "codec_name": "h264",
+        "width": 960,
+        "height": 540,
+        "avg_frame_rate": "24/1",
+        "duration": "13.000000",
+        "nb_frames": "312"
+      },
+      "sourceFrames": 780,
+      "usedFrames": 312,
+      "bytes": 6885867,
+      "sha256": "f1ae52db7c4ca4f512bc8065a389da9eab9b5345b5c0cad2fe9e1f1f260754d8"
+    },
+    {
+      "group": 17,
+      "url": "http://127.0.0.1:4520/lens/starless-road/",
+      "path": "build/offline/lens-recordings/starless-road.mp4",
+      "chapters": [
+        1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24
+      ],
+      "trustedWheelEvents": 211,
+      "animationFrameIntervals": 780,
+      "p95IntervalMs": 16.7,
+      "intervalsOver50ms": 0,
+      "lastPosition": 23,
+      "probe": {
+        "codec_name": "h264",
+        "width": 960,
+        "height": 540,
+        "avg_frame_rate": "24/1",
+        "duration": "13.000000",
+        "nb_frames": "312"
+      },
+      "sourceFrames": 780,
+      "usedFrames": 312,
+      "bytes": 7174430,
+      "sha256": "b7f16b7a0c8c04c67a3772b07f832d721ddf9364280f2601cbb32ea230aead72"
+    },
+    {
+      "group": 18,
+      "url": "http://127.0.0.1:4520/lens/maison-nacre/",
+      "path": "build/offline/lens-recordings/maison-nacre.mp4",
+      "chapters": [
+        1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24
+      ],
+      "trustedWheelEvents": 315,
+      "animationFrameIntervals": 778,
+      "p95IntervalMs": 16.8,
+      "intervalsOver50ms": 0,
+      "lastPosition": 23,
+      "probe": {
+        "codec_name": "h264",
+        "width": 960,
+        "height": 540,
+        "avg_frame_rate": "24/1",
+        "duration": "13.000000",
+        "nb_frames": "312"
+      },
+      "sourceFrames": 778,
+      "usedFrames": 312,
+      "bytes": 6899515,
+      "sha256": "520f04cd3469c1ca83b1c0d4987669bd6fbc6a87219eb7f1bb747a96ffb7dd42"
+    },
+    {
+      "group": 19,
+      "url": "http://127.0.0.1:4520/lens/radial-office/",
+      "path": "build/offline/lens-recordings/radial-office.mp4",
+      "chapters": [
+        1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24
+      ],
+      "trustedWheelEvents": 315,
+      "animationFrameIntervals": 777,
+      "p95IntervalMs": 16.7,
+      "intervalsOver50ms": 0,
+      "lastPosition": 23,
+      "probe": {
+        "codec_name": "h264",
+        "width": 960,
+        "height": 540,
+        "avg_frame_rate": "24/1",
+        "duration": "12.958333",
+        "nb_frames": "311"
+      },
+      "sourceFrames": 777,
+      "usedFrames": 311,
+      "bytes": 7557374,
+      "sha256": "0d26a37712c99316b9180b69cc063e862510ed56ac539aca13af15b9d2c4f14b"
+    }
+  ]
+}

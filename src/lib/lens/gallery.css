@@ -1,0 +1,345 @@
+.ln-gallery {
+  --matte: #f4f3ee;
+  --ink: #11110f;
+  --spot: #e53b20;
+  min-height: 100dvh;
+}
+.ln-gallery .lens-brand svg {
+  color: var(--spot);
+}
+.ln-gallery main {
+  padding: 0 var(--pad);
+}
+.ln-gallery button[aria-pressed="true"] {
+  color: var(--spot);
+}
+.ln-feature {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: clamp(428px, 54vh, 760px);
+  --ink: #fffefa;
+  color: var(--ink);
+  background: var(--matte);
+  display: flex;
+  align-items: center;
+  border-radius: 5px;
+}
+.ln-feature img,
+.ln-feature:after {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+}
+.ln-feature img {
+  animation: lens-in 0.56s ease-out;
+}
+@keyframes lens-in {
+  from {
+    opacity: 0.55;
+    transform: scale(1.04);
+  }
+}
+.ln-feature:after {
+  content: "";
+  background:
+    linear-gradient(90deg, #030405cd, transparent 75%),
+    linear-gradient(0deg, #0005, transparent 24%);
+  z-index: -1;
+}
+.ln-focus {
+  padding: 4.2vw;
+  width: 65%;
+}
+.ln-focus h1 {
+  font: 400 clamp(70px, 8.3vw, 200px)/0.9 "Instrument Serif";
+  letter-spacing: -0.05em;
+  margin-left: -0.025em;
+  text-wrap: balance;
+}
+.ln-focus .long {
+  font-size: clamp(58px, 6.8vw, 166px);
+}
+.ln-focus p {
+  font-size: clamp(16px, 1.33vw, 24px);
+  margin: 20px 0 28px;
+  line-height: 1.34;
+  max-width: 37ch;
+  letter-spacing: -0.026em;
+}
+.ln-focus a {
+  border-radius: 99px;
+  color: #111;
+  background: #fffefa;
+  padding: 0 24px;
+  min-height: 50px;
+  gap: 26px;
+  font-size: 14px;
+  font-weight: 800;
+}
+.ln-focus a:hover {
+  background: var(--spot);
+  color: var(--matte);
+}
+.ln-focus a span {
+  font-size: 20px;
+}
+.ln-cycle {
+  position: absolute;
+  right: 3vw;
+  bottom: 2.9vw;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.ln-cycle small {
+  margin-right: 15px;
+}
+.ln-head,
+.ln-controls,
+.ln-controls label {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+.ln-head {
+  padding: 3.5vw 0 1.5vw;
+}
+.ln-head h2 {
+  font: 700 clamp(32px, 3.7vw, 72px)/1.1 "Space Grotesk";
+  letter-spacing: -0.072em;
+  margin-right: auto;
+}
+.ln-head h2 span {
+  font: 400 13px "Space Mono";
+  vertical-align: top;
+  margin-left: 12px;
+  letter-spacing: 0;
+}
+.ln-head button {
+  font-weight: 800;
+  font-size: 14px;
+}
+.ln-controls {
+  border-block: 1px solid var(--line);
+  padding: 9px 0;
+  gap: 0;
+}
+.ln-controls label {
+  flex: 1;
+  gap: 12px;
+}
+.ln-controls input {
+  width: 100%;
+  cursor: text;
+  min-height: 44px;
+}
+.ln-controls select {
+  padding-inline: 24px;
+  border-left: 1px solid var(--line);
+  font-size: 14px;
+  font-weight: 800;
+  min-height: 36px;
+  margin-left: 20px;
+}
+.ln-library {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 2.6vw 1.35vw;
+  margin: 2.1vw auto 3vw;
+}
+.ln-library article {
+  position: relative;
+}
+.ln-library a {
+  display: block;
+}
+.ln-library a div {
+  aspect-ratio: 1.57;
+  position: relative;
+  overflow: hidden;
+  color: white;
+  background: #181817;
+  border-radius: 4px;
+}
+.ln-library img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s;
+}
+.ln-library a:hover img {
+  transform: scale(1.07);
+}
+.ln-library div small,
+.ln-library b {
+  position: absolute;
+  top: 13px;
+  left: 15px;
+  text-shadow: 0 1px 4px #111;
+}
+.ln-library b {
+  left: auto;
+  right: 14px;
+  font: 500 20px/1 Manrope;
+}
+.ln-library h2 {
+  font: 700 clamp(19px, 1.65vw, 32px)/1.12 "Space Grotesk";
+  letter-spacing: -0.054em;
+  margin: 15px 38px 4px 0;
+}
+.ln-library a > small {
+  font-size: 10px;
+  opacity: 0.7;
+  display: block;
+  padding-right: 32px;
+}
+.ln-library article button {
+  position: absolute;
+  right: -9px;
+  bottom: 7px;
+  width: 44px;
+}
+.ln-gallery footer {
+  padding: 22px 0 44px;
+  border-top: 1px solid var(--line);
+}
+.ln-gallery footer small:first-child {
+  margin-right: auto;
+}
+@media (max-width: 1040px) {
+  .ln-library {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .ln-controls select {
+    max-width: 28%;
+  }
+}
+@media (max-width: 740px) {
+  .ln-feature {
+    min-height: 495px;
+    align-items: end;
+  }
+  .ln-feature img {
+    height: 66%;
+    object-position: 67% center;
+  }
+  .ln-feature:after {
+    background: linear-gradient(transparent 24%, var(--matte) 67%);
+  }
+  .ln-focus {
+    width: 100%;
+    padding: 22px 20px 26px;
+  }
+  .ln-focus .long,
+  .ln-focus h1 {
+    font-size: clamp(43px, 13vw, 78px);
+  }
+  .ln-focus p {
+    margin: 14px 0 25px;
+  }
+  .ln-focus a {
+    min-height: 44px;
+    padding: 0 16px;
+    gap: 9px;
+    font-size: 13px;
+  }
+  .ln-cycle {
+    right: 16px;
+    bottom: 28px;
+    gap: 5px;
+  }
+  .ln-cycle small {
+    display: none;
+  }
+  .ln-head {
+    padding: 26px 0 14px;
+    gap: 12px;
+  }
+  .ln-head h2 {
+    font-size: 27px;
+  }
+  .ln-head h2 span {
+    font-size: 11px;
+    margin-left: 5px;
+  }
+  .ln-head button {
+    font-size: 12px;
+  }
+  .ln-controls {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .ln-controls label {
+    grid-column: span 2;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 6px;
+    margin-bottom: 6px;
+  }
+  .ln-controls select {
+    max-width: 100%;
+    margin: 0;
+    min-height: 44px;
+    padding-inline: 6px;
+    font-size: 12px;
+  }
+  .ln-controls select:first-of-type {
+    border: none;
+    padding-left: 0;
+  }
+  .ln-library {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 23px 13px;
+    margin-block: 22px;
+  }
+  .ln-library h2 {
+    margin-right: 20px;
+    font-size: 18px;
+  }
+  .ln-library a > small {
+    font-size: 9px;
+    padding: 0;
+  }
+  .ln-library a div {
+    aspect-ratio: 1;
+  }
+  .ln-library img {
+    object-position: 64%;
+  }
+  .ln-library article button {
+    bottom: auto;
+    top: calc((100vw - 11.2vw - 13px) / 2);
+    right: -12px;
+  }
+  .ln-library div small {
+    left: 9px;
+    top: 10px;
+  }
+  .ln-library b {
+    right: 9px;
+    top: 9px;
+  }
+}
+
+@media (max-width: 520px) {
+  .ln-gallery header {
+    gap: 11px;
+    font-size: 12px;
+  }
+  .ln-gallery header .ln-text {
+    padding-inline: 9px;
+  }
+  .ln-gallery header .ln-round {
+    min-width: 34px;
+    width: 34px;
+    min-height: 34px;
+  }
+}
+@media (max-width: 367px) {
+  .ln-gallery header .ln-round {
+    display: none;
+  }
+}

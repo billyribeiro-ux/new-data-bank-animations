@@ -1,0 +1,108 @@
+{
+  "stats": {
+    "groups": 20,
+    "names": 500,
+    "slugs": 500,
+    "intros": 500,
+    "palettes": 500,
+    "cameras": 50,
+    "components": 100,
+    "uniquePosters": 500,
+    "reels": 25,
+    "solo": 12000,
+    "chapters": 12000,
+    "uniqueTitleAndBodyPairs": 5568,
+    "distinctTitles": 921,
+    "distinctBodyText": 5568,
+    "trackCombinations": 100,
+    "typeCombinations": 100,
+    "transitionCombinations": 250
+  },
+  "distinctHTML": 500,
+  "distinctPosters": 500,
+  "reports": [
+    {
+      "group": "Camera journeys",
+      "sites": 25
+    },
+    {
+      "group": "World transitions",
+      "sites": 25
+    },
+    {
+      "group": "Frame sequences",
+      "sites": 25
+    },
+    {
+      "group": "Product assemblies",
+      "sites": 25
+    },
+    {
+      "group": "Motorsport",
+      "sites": 25
+    },
+    {
+      "group": "Architecture",
+      "sites": 25
+    },
+    {
+      "group": "Extreme scales",
+      "sites": 25
+    },
+    {
+      "group": "Glass and refraction",
+      "sites": 25
+    },
+    {
+      "group": "Light and atmosphere",
+      "sites": 25
+    },
+    {
+      "group": "Particles",
+      "sites": 25
+    },
+    {
+      "group": "Kinetic typography",
+      "sites": 25
+    },
+    {
+      "group": "Infinite galleries",
+      "sites": 25
+    },
+    {
+      "group": "Illustrated stories",
+      "sites": 25
+    },
+    {
+      "group": "Layered landscapes",
+      "sites": 25
+    },
+    {
+      "group": "Characters",
+      "sites": 25
+    },
+    {
+      "group": "Terrain",
+      "sites": 25
+    },
+    {
+      "group": "Physics",
+      "sites": 25
+    },
+    {
+      "group": "Film titles",
+      "sites": 25
+    },
+    {
+      "group": "Luxury collections",
+      "sites": 25
+    },
+    {
+      "group": "Spatial navigation",
+      "sites": 25
+    }
+  ],
+  "zipBytes": 30127180,
+  "sha256": "ce1025d2dc885b7e0a2f1f7486bd3ae85cb020f1723198028af9d4f5ed844e44",
+  "method": "Verified every page against its title and slug, each poster against its art hash, each section URL against the plan, and each ZIP member against the original bytes."
+}

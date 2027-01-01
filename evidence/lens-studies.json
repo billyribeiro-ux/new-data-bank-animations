@@ -1,0 +1,32 @@
+{
+  "browser": "159.0.8154.113",
+  "origin": "http://127.0.0.1:4520",
+  "results": [
+    {
+      "kind": "Transition",
+      "checked": 250,
+      "computedTransitions": 250
+    },
+    {
+      "kind": "Scroll",
+      "checked": 100,
+      "computedTransitions": 0
+    },
+    {
+      "kind": "Type",
+      "checked": 100,
+      "computedTransitions": 0
+    },
+    {
+      "kind": "Camera",
+      "checked": 50,
+      "computedTransitions": 0
+    },
+    {
+      "kind": "Shader",
+      "checked": 100,
+      "computedTransitions": 0
+    }
+  ],
+  "errors": []
+}

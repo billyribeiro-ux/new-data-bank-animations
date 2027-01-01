@@ -1,0 +1,83 @@
+{
+  "browser": "159.0.8154.113",
+  "pages": 500,
+  "videos": 500,
+  "decoded": 500,
+  "zip": "ce1025d2dc885b7e0a2f1f7486bd3ae85cb020f1723198028af9d4f5ed844e44",
+  "errors": [],
+  "method": "Loaded all project HTML, recording HEAD requests, downloaded ZIP digest, gallery pagination at 390x844. Twelve full-document Night Ferry / gallery round trips with BFCache disabled and forced GC on return. Counts are observations only.",
+  "heap": [
+    {
+      "documents": 2,
+      "nodes": 865,
+      "jsEventListeners": 47,
+      "bytes": 4602160
+    },
+    {
+      "documents": 2,
+      "nodes": 865,
+      "jsEventListeners": 47,
+      "bytes": 4395640
+    },
+    {
+      "documents": 2,
+      "nodes": 865,
+      "jsEventListeners": 47,
+      "bytes": 4387348
+    },
+    {
+      "documents": 2,
+      "nodes": 865,
+      "jsEventListeners": 47,
+      "bytes": 4388744
+    },
+    {
+      "documents": 2,
+      "nodes": 865,
+      "jsEventListeners": 47,
+      "bytes": 4385520
+    },
+    {
+      "documents": 2,
+      "nodes": 865,
+      "jsEventListeners": 47,
+      "bytes": 4392352
+    },
+    {
+      "documents": 2,
+      "nodes": 865,
+      "jsEventListeners": 47,
+      "bytes": 4385168
+    },
+    {
+      "documents": 2,
+      "nodes": 865,
+      "jsEventListeners": 47,
+      "bytes": 4392880
+    },
+    {
+      "documents": 2,
+      "nodes": 865,
+      "jsEventListeners": 47,
+      "bytes": 4392328
+    },
+    {
+      "documents": 2,
+      "nodes": 865,
+      "jsEventListeners": 47,
+      "bytes": 4390812
+    },
+    {
+      "documents": 2,
+      "nodes": 865,
+      "jsEventListeners": 47,
+      "bytes": 4387244
+    },
+    {
+      "documents": 2,
+      "nodes": 865,
+      "jsEventListeners": 47,
+      "bytes": 4392932
+    }
+  ]
+}

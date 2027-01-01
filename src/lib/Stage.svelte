@@ -445,6 +445,7 @@
             {group || "All"}
           </button>
         {/each}
+        <a href="/lens/" data-sveltekit-reload>Lens · 500 Lenis stories ↗</a>
         <a href="/duet/" data-sveltekit-reload>Duet · 2,000 paired projects ↗</a>
         <a href="/festival/" data-sveltekit-reload>Festival · 200 themed sites ↗</a><a
           href="/paper/"

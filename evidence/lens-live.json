@@ -1,0 +1,82 @@
+{
+  "host": "http://127.0.0.1:4520",
+  "reports": [
+    {
+      "engine": "chromium",
+      "version": "159.0.8154.113",
+      "results": [
+        {
+          "slug": "night-ferry",
+          "kind": "webgl",
+          "pause": true,
+          "wheelBothWays": true,
+          "chapterMenu": true,
+          "reducedMotion": true,
+          "exports": "CSV, PNG, JSON"
+        },
+        {
+          "slug": "splice-house",
+          "kind": "webgl",
+          "pause": true,
+          "wheelBothWays": true,
+          "chapterMenu": true,
+          "reducedMotion": true,
+          "exports": "CSV, PNG, JSON"
+        }
+      ],
+      "errors": [],
+      "gallery": "first 50, favourites, chapter selection, solo and full",
+      "webglDisabled": true
+    },
+    {
+      "engine": "webkit",
+      "version": "27.2",
+      "results": [
+        {
+          "slug": "night-ferry",
+          "kind": "webgl",
+          "pause": true,
+          "wheelBothWays": true,
+          "chapterMenu": true,
+          "reducedMotion": true,
+          "exports": "untested"
+        },
+        {
+          "slug": "splice-house",
+          "kind": "webgl",
+          "pause": true,
+          "wheelBothWays": true,
+          "chapterMenu": true,
+          "reducedMotion": true,
+          "exports": "untested"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "version": "162.0.1",
+      "results": [
+        {
+          "slug": "night-ferry",
+          "kind": "webgl",
+          "pause": true,
+          "wheelBothWays": true,
+          "chapterMenu": true,
+          "reducedMotion": true,
+          "exports": "untested"
+        },
+        {
+          "slug": "splice-house",
+          "kind": "webgl",
+          "pause": true,
+          "wheelBothWays": true,
+          "chapterMenu": true,
+          "reducedMotion": true,
+          "exports": "untested"
+        }
+      ],
+      "errors": []
+    }
+  ]
+}
