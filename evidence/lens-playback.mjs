@@ -1,5 +1,5 @@
+import { writeLensReport } from "./write-lens-report.mjs";
 import assert from "node:assert/strict";
-import { writeFileSync } from "node:fs";
 import { chromium } from "playwright-core";
 
 const host = process.env.LENS_ORIGIN || "http://127.0.0.1:4520";
@@ -221,7 +221,7 @@ try {
   report.reducedMedia.delayedSolo24 = await sought(24);
   assert.deepEqual(errors, []);
   console.log(JSON.stringify(report, null, 2));
-  writeFileSync("evidence/lens-playback.json", JSON.stringify(report, null, 2) + "\n");
+  await writeLensReport("evidence/lens-playback.json", report);
 } finally {
   await browser.close();
 }

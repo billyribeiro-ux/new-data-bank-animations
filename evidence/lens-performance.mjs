@@ -1,5 +1,6 @@
+import { writeLensReport } from "./write-lens-report.mjs";
 import { chromium } from "playwright-core";
-import { readFileSync, writeFileSync } from "node:fs";
+import { readFileSync } from "node:fs";
 import os from "node:os";
 import { sites } from "../src/lib/lens/editorial/index.ts";
 import { url } from "../src/lib/lens/score.ts";
@@ -97,9 +98,9 @@ try {
     errors,
     results,
   };
-  writeFileSync(
+  await writeLensReport(
     retest ? "evidence/lens-retest.json" : "evidence/lens-performance.json",
-    JSON.stringify(report, null, 2) + "\n",
+    report,
   );
   console.log(totals);
   assert.equal(results.length, check.length);

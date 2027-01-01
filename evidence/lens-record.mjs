@@ -1,7 +1,8 @@
+import { writeLensReport } from "./write-lens-report.mjs";
 import assert from "node:assert/strict";
 import { spawn, execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
-import { mkdirSync, writeFileSync, readFileSync, existsSync } from "node:fs";
+import { mkdirSync, readFileSync, existsSync } from "node:fs";
 import { once } from "node:events";
 import { chromium } from "playwright-core";
 import { sites } from "../src/lib/lens/editorial/index.ts";
@@ -216,7 +217,7 @@ async function worker() {
       row = await record(s);
     }
     results.push(row);
-    if (results.length % 10 === 0) checkpoint();
+    if (results.length % 10 === 0) await checkpoint();
     console.log(
       results.length,
       s.slug,
@@ -227,6 +228,8 @@ async function worker() {
     );
   }
 }
+// Serialize writes so a slower checkpoint cannot overwrite a newer one.
+let pending = Promise.resolve();
 function checkpoint() {
   const ordered = results.toSorted((a, b) => a.url.localeCompare(b.url));
   const totalBytes = ordered.reduce((n, s) => n + s.bytes, 0);
@@ -240,11 +243,12 @@ function checkpoint() {
       "Chrome compositor with normal motion. Trusted browser wheel input traverses all 24 stops in a fast continuous pass. H.264 at 24 fps resamples wall-clock compositor timestamps. Callback intervals include concurrent capture and encoding load.",
     results: ordered,
   };
-  writeFileSync(reportPath, JSON.stringify(report, null, 2) + "\n");
+  pending = pending.then(() => writeLensReport(reportPath, report));
+  return pending;
 }
 try {
   await Promise.all(Array.from({ length: workers }, worker));
-  checkpoint();
+  await checkpoint();
   assert.equal(results.length, 500);
   assert.equal(new Set(results.map((r) => r.sha256)).size, 500);
 } finally {
