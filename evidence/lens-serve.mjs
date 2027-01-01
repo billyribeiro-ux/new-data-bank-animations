@@ -9,6 +9,7 @@ const mime = {
   ".json": "application/json",
   ".html": "text/html; charset=utf-8",
   ".csv": "text/csv; charset=utf-8",
+  ".jpg": "image/jpeg",
   ".webp": "image/webp",
   ".woff2": "font/woff2",
   ".woff": "font/woff",

@@ -11,13 +11,14 @@
     "reels": 25,
     "solo": 12000,
     "chapters": 12000,
-    "uniqueTitleAndBodyPairs": 5568,
+    "uniqueTitleAndBodyPairs": 12000,
     "distinctTitles": 921,
-    "distinctBodyText": 5568,
+    "distinctBodyText": 12000,
     "trackCombinations": 100,
     "typeCombinations": 100,
     "transitionCombinations": 250
   },
+  "features": ["breakwater", "atlas", "axis"],
   "distinctHTML": 500,
   "distinctPosters": 500,
   "reports": [
@@ -102,7 +103,7 @@
       "sites": 25
     }
   ],
-  "zipBytes": 30127180,
-  "sha256": "ce1025d2dc885b7e0a2f1f7486bd3ae85cb020f1723198028af9d4f5ed844e44",
+  "zipBytes": 31429779,
+  "sha256": "9e119bbef65c4bd333d73494a7e3aa64dc842e41b38bff3a72625aeff5e2af62",
   "method": "Verified every page against its title and slug, each poster against its art hash, each section URL against the plan, and each ZIP member against the original bytes."
 }

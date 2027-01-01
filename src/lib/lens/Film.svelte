@@ -56,13 +56,25 @@
     h = $derived(plan(s, index)),
     skin = $derived((s.variant + 3 * s.group) % 10),
     style = $derived((s.variant + s.group + Math.floor(index / 4)) % 5);
+  function togglePause() {
+    paused = !paused;
+    player?.lock(paused);
+  }
+  // A seek can outlive the drawing pass that requested it, especially when
+  // reduced motion only paints one frame. Always drain the newest request.
+  let progress = 0;
+  function seek() {
+    if (!video || video.readyState < 1 || video.seeking || !Number.isFinite(video.duration)) return;
+    const time = progress * Math.max(0, video.duration - 0.04);
+    if (Math.abs(video.currentTime - time) > 0.019) video.currentTime = time;
+  }
   function go(n: number) {
     if (menu.open) {
       menu.close();
-      player?.lock(false);
+      player?.lock(paused);
     }
     if (solo) location.assign(url(s, n));
-    else player?.go(n);
+    else player?.go(n, paused);
   }
   function open(direct = false) {
     editing = direct;
@@ -164,10 +176,14 @@
       if (location.pathname + location.search !== addr)
         void goto(addr, { replace: true, shallow: true });
     }
-    function render(pos: number, velocity: number, now: number, reduced: boolean) {
+    function render(pos: number, velocity: number, now: number, reduced: boolean, jump?: number) {
       if (!art || disposed) return;
       reduce = reduced;
-      const quiet = paused || reduce;
+      if (reduce && paused) {
+        paused = false;
+        player?.lock(menu.open);
+      }
+      const quiet = reduced;
       const p = quiet ? Math.round(pos) : pos;
       const prev = Math.floor(p),
         shot = plan(s, prev),
@@ -186,7 +202,7 @@
       previous = key;
       const delta = Math.min(0.06, Math.max(0, now - last));
       last = now;
-      if (!quiet) {
+      if (!quiet && !paused) {
         t += (delta * rate) / 100;
         x += (tx - x) * 0.09;
         y += (ty - y) * 0.09;
@@ -206,8 +222,12 @@
         "deg)";
       layer.style.filter = path.blur > 0.05 ? "blur(" + path.blur + "px)" : "";
       const amount = clamp((Math.abs(diff) - 0.1) / 0.385);
+      // Cover the edit between distant chapters with a single continuous wipe.
+      layer.style.opacity =
+        jump === undefined ? "" : String(clamp((0.465 - Math.abs(diff)) / 0.22));
       if (amount > 0.002) {
-        const { clip, transform } = veil(override < 0 ? shot.form : override, shot.move, amount);
+        const mask = jump === undefined ? shot : plan(s, jump);
+        const { clip, transform } = veil(override < 0 ? mask.form : override, mask.move, amount);
         wipe.style.clipPath = clip;
         wipe.style.transform = transform;
         wipe.style.opacity = String(0.38 * amount);
@@ -238,10 +258,8 @@
         height,
         quiet,
       });
-      if (video && video.readyState >= 1 && !video.seeking) {
-        const seek = clamp(flow / (count - 1)) * Math.max(0, video.duration - 0.04);
-        if (Math.abs(video.currentTime - seek) > 0.019) video.currentTime = seek;
-      }
+      progress = clamp(flow / (count - 1));
+      seek();
       canvas.dataset.p = String(p);
       canvas.dataset.time = String(t);
       ready = true;
@@ -296,6 +314,9 @@
           preload="auto"
           aria-hidden="true"
           bind:this={video}
+          onloadedmetadata={seek}
+          onloadeddata={seek}
+          onseeked={seek}
           src={"/lens/reels/" + s.variant + ".mp4"}
         ></video>
       {/if}
@@ -309,8 +330,8 @@
       <button
         class="ln-round"
         aria-label={paused ? "Resume" : "Pause"}
-        disabled={reduce}
-        onclick={() => (paused = !paused)}
+        disabled={reduce || !ready}
+        onclick={togglePause}
       >
         {paused || reduce ? "▶" : "Ⅱ"}
       </button>
@@ -413,7 +434,7 @@
     <dialog
       aria-label="Story menu"
       bind:this={menu}
-      onclose={() => player?.lock(false)}
+      onclose={() => player?.lock(paused || menu.open)}
       data-lenis-prevent
     >
       <div class="ln-tabs">

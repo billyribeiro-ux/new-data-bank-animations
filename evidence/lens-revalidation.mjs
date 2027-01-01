@@ -46,58 +46,41 @@ function snapshot(id) {
       .update(readFileSync(join(folder, f)))
       .update("\n");
   const source = read(join(folder, files[0])),
-    previous = json(join(folder, "verdict.json"));
+    verdict = json(join(folder, "verdict.json"));
   return {
     id,
     currentSHA256: digest.digest("hex"),
-    previousSHA256: previous.source_sha256,
-    previousPass: previous.pass,
-    visualWorld: previous.visual_world,
+    verdictSHA256: verdict.source_sha256,
+    verdictPass: verdict.pass,
+    visualWorld: verdict.visual_world,
     ogl: source.includes("from 'ogl'"),
     velocity: source.includes(".velocity"),
-    previousWebGL: previous.requires_webgl,
+    verdictWebGL: verdict.requires_webgl,
   };
 }
 const artifacts = ids.map(snapshot);
 const pinned = {
-  "SFT-02-N001": "7d63dd28417fea7870ba83349e0c4c185de2d5d7d5bdbcca32eb15aad5ae20ed",
-  "SFT-02-N002": "2ab850890629099d2fa886595b00fb9a688dc19f971b658d67280b5d6a67391f",
-  "SFT-02-N003": "c5a8c77e5fd2be8bcb458eb81d83249dccab9402f28bc86a9b2cd2806b7617db",
-  "SFT-02-N004": "406d10a5070ff40d968cb668971b5a3493d37cc2c8174808ad0ca1b57cd17a11",
-  "SFT-02-N005": "9cc921e3e34d4d35beb813fede9b58a802587231b456bbed3b43c26ac111876b",
-  "SFT-02-N006": "c42ddd141a8bf01570e6f283972a920a6ffdbddde36f7bd060bc428801377ac4",
-  "SFT-02-N007": "cdea3ab959391dba4f636afa766384f17bb5c8a3e894b8147a518928a9e80349",
-  "SFT-02-N008": "2843f257458573bd7094570e4e8b79c9e6443768a694a78077410dd2a5729630",
-  "SFT-02-N009": "e8473a263b7a6e41efc8ab7700775d54488b6718f256d7e58d4a141d76db0603",
-  "SFT-02-N010": "c0b2bce7f8e40e76dae77985ee42747a0bc23d4befde9de91e4b6550a7e946ce",
-  "SFT-02-N011": "c480545128081b980218f53e73c9ecd9adc9d3cce97451c3ba44431ae7da6448",
-  "SFT-02-N012": "2177e67e70bde70d018e10036e7f31e91964778e8811bf982b17736eb742d515",
-  "SFT-02-N013": "741f135b3cd157bc91cc11dd88372839fab5201c7fabb9601de4e6f26d434f6a",
-  "SFT-02-N014": "75f484cd6eb881cfcc355a65248755b9cfff75c7ec4711581410fb005b708b4c",
-  "SFT-02-N015": "ba235a74073f1f1401d0df20d5c787f216540bd850dc89b736ad74dcc84c38c1",
-  "SFT-02-N016": "62e4453cca95d3c6d55dfab5bc4d28de10321fb638ce85eda8f9238480b5c389",
-  "SFT-02-N017": "c13f57293200b8b803a0a95f9c1244ffa3442f1bb80e00eeb09e0edc3865b0f5",
-  "SFT-02-N018": "051f6844244c6d9686ac7ae7e2e866c103cd6a7a2946c62830bc459c13055190",
-  "SFT-02-N019": "7606fb537cd458690874b470561b774ea15d44f669cf961d81d3d8fca1f84d65",
-  "SFT-02-N020": "ff57a7d3dbb63143b8b53bc8c97912a390676a2ebc9ca623783f0a38164f9425",
+  "SFT-02-N001": "f0dc4c546ea95a86fa6af700f283ccb009df8ea59efb03713b29b292b6925b68",
+  "SFT-02-N002": "36564525444dabe81379db830e6d7e769edd14f3d514f97e92e13279443278a2",
+  "SFT-02-N003": "1666cb1058d5f11714ef5d47d8011a4b06d835fef8c451e324045877b168d1cf",
+  "SFT-02-N004": "32671898615a46ddd115d3daf41b14e1cb65f846b3b97edb5828dc01f85dc2a9",
+  "SFT-02-N005": "be9610b91bacae5d1440ac2aa0509f737a790ca51207105aee9c1768827d6044",
+  "SFT-02-N006": "a26bbb3c41e03687e8c172d6ad4eed47ed758f1addfcdcfd7ed03fc87fadc95a",
+  "SFT-02-N007": "86e99880e6c28a90253b3c5b0a9ac03e133c310aa757b34ae64318b25ce2a29b",
+  "SFT-02-N008": "fc31deecffda7f86acf0030ef0733c0651fd216036151a99f850bfb0f3147990",
+  "SFT-02-N009": "2b2c61a442f9fe099be7f90066ea64362d3a184f2c772e1a53e9a8e8248b9ecc",
+  "SFT-02-N010": "6403658d8f3dbc76e2f5e08ac2e31c6641d70ce52ae7fc267b67e73e1839f756",
+  "SFT-02-N011": "93f1d75cdd4aeca9f4127c8e22c7ce364e1da4b360203e40629781bec75cec14",
+  "SFT-02-N012": "93f1258a212bd5b8d2a2a64187c3167f8d1b347ee73314b0059884f399a734ad",
+  "SFT-02-N013": "3fa7535e4d082994f62f834fb45753ffc91cf069d78e6dd32ff8f8e8b6e0870c",
+  "SFT-02-N014": "b5cce391598a7a9a4db963fd6ed9af7812267cadb04349f25339a3518dc0b955",
+  "SFT-02-N015": "61a588d07dec109f11385535cf274e8eb7e29d253ad897f90aee44b03f3c9194",
+  "SFT-02-N016": "abe4e34a609de2b070d237786431917ab589468553e7887ab33a86f010c4261b",
+  "SFT-02-N017": "053106345e78bdb16dd4fa366a48403e0296a91bbd989f830b141f85481ce2da",
+  "SFT-02-N018": "025435cdd77821b0ad1a35203e34db6469c028ae4c6ac35145f6ad076f99b880",
+  "SFT-02-N019": "451c20d95de2710725c3b684ad44c23bc4563555eb3648eeae86216ace92816a",
+  "SFT-02-N020": "0e6f8b4cea0c541f5b51d33f0b46c301e9cd33d4636ea900d2b48942a90c22c8",
 };
-const variants = new Map();
-// Each scene runs in a dedicated document. An application's shared ScrollTrigger
-// must never be disabled by a child component. Do not transplant this into one.
-function repair(raw, id) {
-  assert.equal(
-    sha("FILE:CandidateScene.svelte\n" + raw + "\n"),
-    pinned[id],
-    "Changed candidate " + id + " needs a new review",
-  );
-  const branch =
-    /(if \(reducedMotion\) \{)(?=[^{}]*return \(\) => \{\s*mq\.removeEventListener\('change', \w+\);\s*\};\s*\}\s*const lenis = new Lenis)/g;
-  assert.equal([...raw.matchAll(branch)].length, 1, id);
-  return raw.replace(
-    branch,
-    "$1\n\t\t\tif (!ScrollTrigger.getAll().length) ScrollTrigger.disable(false, true);",
-  );
-}
 const versions = {};
 function dep(name) {
   const local = join(repo, "node_modules", name);
@@ -120,11 +103,12 @@ function prepare() {
     const folder = join(stage, id);
     mkdirSync(folder);
     const raw = read(join(input, id, "CandidateScene.svelte"));
-    const patched = repair(raw, id);
+    assert.equal(
+      sha("FILE:CandidateScene.svelte\n" + raw + "\n"),
+      pinned[id],
+      "Changed candidate " + id + " needs a new review",
+    );
     writeFileSync(join(folder, "CandidateScene.svelte"), raw);
-    const variantPath = join(folder, "Preview.svelte");
-    writeFileSync(variantPath, "");
-    variants.set(variantPath, patched);
     for (const [, name] of raw.matchAll(/import ['"](@fontsource(?:-variable)?\/[^'"/]+)/g))
       aliases.set(name, dep(name));
   }
@@ -142,13 +126,32 @@ function prepare() {
  const sources=import.meta.glob('./SFT-*/*.svelte');
  const query=new URLSearchParams(location.search);
  const name=query.get('scene');
- const scenePath=query.has("original")?"CandidateScene":"Preview";
- const {default:Component}=await sources['./'+name+'/'+scenePath+'.svelte']();
- const {ScrollTrigger}=await import("gsap/ScrollTrigger");
- const component=mount(Component,{target:document.querySelector('#app')});
- await tick();
- window.triggerCount=()=>ScrollTrigger.getAll().length;
- window.teardown=()=>unmount(component);
+ const {default:Component}=await sources['./'+name+'/CandidateScene.svelte']();
+ let component;
+ window.mountScene=async()=>{
+   component=mount(Component,{target:document.querySelector('#app')});
+   await tick();
+ };
+ // Importing this module just to count triggers can itself start a permanent frame loop.
+ const { default: gsap } = await import("gsap");
+ window.plugin=()=>gsap.core.globals().ScrollTrigger;
+ window.triggerCount=()=>window.plugin()?.getAll().length ?? 0;
+ window.teardown=()=>{
+   const live=component;
+   component=null;
+   if (live) return unmount(live);
+ };
+ window.startHost=async()=>{
+   const {ScrollTrigger}=await import("gsap/ScrollTrigger");
+   gsap.registerPlugin(ScrollTrigger);
+   const hostTrigger=ScrollTrigger.create({start:0,end:100});
+   const tween=gsap.to({x:0},{x:100,duration:30});
+   window.hostStatus=()=>({
+     enabled:hostTrigger.enabled && ScrollTrigger.getAll().includes(hostTrigger),
+     time:tween.time(),
+   });
+ };
+ await window.mountScene();
  window.addEventListener('pagehide',e=>{if(!e.persisted) window.teardown()},{once:true});
  window.ready=true;
  `,
@@ -164,16 +167,6 @@ async function compile() {
     logLevel: "error",
     resolve: { alias },
     plugins: [
-      {
-        name: "single-document-reduced-motion",
-        enforce: "pre",
-        load(id) {
-          if (id.endsWith("/Preview.svelte")) {
-            assert(variants.has(id), id);
-            return variants.get(id);
-          }
-        },
-      },
       svelte(),
       {
         name: "resolve-project-dependencies",
@@ -261,6 +254,7 @@ function instrument() {
     range: document.documentElement.scrollHeight - innerHeight,
     overflow: Math.max(0, document.documentElement.scrollWidth - innerWidth),
     lenis: document.documentElement.classList.contains("lenis"),
+    pluginLoaded: !!window.plugin(),
     triggers: window.triggerCount(),
     pending: pending.size,
     contexts: gl.size,
@@ -273,7 +267,54 @@ function instrument() {
     layoutShift: +layoutShift.toFixed(5),
   });
 }
-async function run(browser, bundle, id, [width, height, reduced = false], original = false) {
+// After the isolated reduced-motion run, mount again alongside an existing
+// ScrollTrigger and tween. Both must survive preference changes and teardown.
+async function sharedPage(page, ogl) {
+  await page.evaluate(async () => {
+    await window.startHost();
+    await window.mountScene();
+  });
+  const initial = await page.evaluate(() => window.hostStatus());
+  const transitions = [];
+  for (const reducedMotion of ["no-preference", "reduce", "no-preference"]) {
+    await page.emulateMedia({ reducedMotion });
+    await page.waitForFunction((reduced) => {
+      const m = window.measure();
+      return reduced
+        ? !m.lenis && m.triggers === 1 && !m.activeContexts
+        : m.lenis && m.triggers > 1;
+    }, reducedMotion === "reduce");
+    const pose = await page.evaluate(() => {
+      const { lenis, triggers, activeContexts, errors } = window.measure();
+      return { lenis, triggers, activeContexts, errors };
+    });
+    transitions.push(pose);
+  }
+  await page.evaluate(() => window.teardown());
+  const closed = await page.evaluate(() => window.hostStatus());
+  await page.waitForTimeout(200);
+  const end = await page.evaluate(() => ({ ...window.hostStatus(), ...window.measure() }));
+  return {
+    initial,
+    transitions,
+    closed,
+    end,
+    pass:
+      transitions.every((m) => !m.errors.length) &&
+      transitions[0].activeContexts === Number(ogl) &&
+      transitions[2].activeContexts === Number(ogl) &&
+      initial.enabled &&
+      closed.enabled &&
+      end.enabled &&
+      end.time > closed.time &&
+      end.triggers === 1 &&
+      !end.lenis &&
+      !end.text &&
+      !end.activeContexts,
+  };
+}
+
+async function run(browser, bundle, { id, ogl }, [width, height, reduced = false], posters) {
   const page = await browser.newPage({
     viewport: { width, height },
     deviceScaleFactor: 1,
@@ -297,12 +338,14 @@ async function run(browser, bundle, id, [width, height, reduced = false], origin
   await page.addInitScript(instrument);
   const result = { width, height, reduced, errors };
   try {
-    await page.goto(origin + "/index.html?scene=" + id + (original ? "&original" : ""));
+    await page.goto(origin + "/index.html?scene=" + id);
     await page.waitForFunction(() => window.ready);
+    if (!reduced) await page.waitForFunction(() => window.measure().lenis);
     await page.evaluate(() => document.fonts.ready);
     await page.waitForTimeout(230);
     const before = await page.evaluate(() => window.measure());
     const first = await page.screenshot({ type: "jpeg", quality: 75 });
+    if (width === 1440 && !reduced) posters.set(id, first);
     await page.mouse.move(width * 0.5, height * 0.53);
     await page.evaluate(() => window.startProbe());
     await page.mouse.wheel(0, Math.min(height, 630));
@@ -354,7 +397,13 @@ async function run(browser, bundle, id, [width, height, reduced = false], origin
       pixelRatio,
       frames: [sha(first), sha(second)],
     });
+    if (reduced) result.shared = await sharedPage(page, ogl);
     result.checks = {
+      plugin: reduced
+        ? !before.pluginLoaded && !after.pluginLoaded && early.pending === 0
+        : before.pluginLoaded,
+      graphics: before.activeContexts === Number(ogl && !reduced),
+      sharedHost: !reduced || result.shared.pass,
       content: before.text > 0,
       expectedLenis: before.lenis !== reduced,
       forward: mid.scrollY > before.scrollY,
@@ -419,15 +468,14 @@ function preview(bundle) {
  a:is(:hover,:focus-visible) small{color:inherit}
  </style></head>
  <body><main><small>Scroll studies / 01–20</small><h1>Cinema tests</h1>
- <p>Explore 20 scenes with Lenis and GSAP. Each runs in its own document with the reduced-motion fix applied. Scroll to play in either direction. Use your browser’s Back button to return.</p>
+ <p>Explore 20 scenes with Lenis and GSAP. Each runs directly from its verified bank source. Scroll to play in either direction. Use your browser’s Back button to return.</p>
  <nav aria-label="Cinema tests">${cards}</nav></main></body></html>`;
   const server = createServer((request, response) => {
     const url = new URL(request.url, "http://127.0.0.1");
     const body = url.pathname === "/" ? front : bundle.get(url.pathname);
     if (
       body == null ||
-      (url.pathname === "/index.html" &&
-        (!ids.includes(url.searchParams.get("scene")) || url.searchParams.has("original")))
+      (url.pathname === "/index.html" && !ids.includes(url.searchParams.get("scene")))
     ) {
       response.writeHead(404);
       response.end("Unknown scene");
@@ -469,6 +517,7 @@ function summarize(cases) {
     cleanConsole: tests.filter((t) => t.checks?.clean).length,
     lenisRuns: tests.filter((t) => t.before?.lenis).length,
     reducedWithoutLenis: tests.filter((t) => t.reduced && t.before?.lenis === false).length,
+    sharedPagePass: tests.filter((t) => t.shared?.pass).length,
     reducedPendingRAF: tests.filter((t) => t.reduced && t.after?.pending > 0).length,
     webglScenes: new Set(cases.filter((c) => c.observation.before?.contexts).map((c) => c.id)).size,
     desktopWithScrollTriggers: tests.filter(
@@ -479,18 +528,16 @@ function summarize(cases) {
 async function audit(bundle) {
   const browser = await chromium.launch({ channel: "chrome" });
   try {
-    const cases = ids.flatMap((id) =>
-      [true, false].flatMap((original) => sizes.map((size) => ({ id, original, size }))),
-    );
+    const posters = new Map();
+    const cases = artifacts.flatMap(({ id, ogl }) => sizes.map((size) => ({ id, ogl, size })));
     const tasks = cases.slice();
     async function worker() {
       while (tasks.length) {
         const item = tasks.shift();
-        item.observation = await run(browser, bundle, item.id, item.size, item.original);
+        item.observation = await run(browser, bundle, item, item.size, posters);
         const { checks, errors } = item.observation;
         console.log(
           item.id,
-          item.original ? "original" : "preview",
           item.size,
           Object.keys(checks || {}).filter((k) => !checks[k]),
           errors,
@@ -498,25 +545,39 @@ async function audit(bundle) {
       }
     }
     await Promise.all(Array.from({ length: 4 }, worker));
+    if (posters.size === ids.length) {
+      const page = await browser.newPage({ viewport: { width: 1440, height: 1125 } });
+      const tiles = ids.map(
+        (id) =>
+          '<img width="360" height="225" src="data:image/jpeg;base64,' +
+          posters.get(id).toString("base64") +
+          '">',
+      );
+      await page.setContent(
+        "<style>body{margin:0;display:grid;grid-template-columns:repeat(4,1fr)}</style>" +
+          tiles.join(""),
+      );
+      await page.screenshot({
+        path: resolve("evidence/lens-revalidation.jpg"),
+        type: "jpeg",
+        quality: 90,
+      });
+      await page.close();
+    }
     const scenes = artifacts.map((artifact) => {
       const { id } = artifact;
-      const observations = (variant) =>
-        cases.filter((c) => c.id === id && c.original === variant).map((c) => c.observation);
       assert.deepEqual(snapshot(id), artifact);
       return {
         ...artifact,
-        previewSHA256: sha(
-          "FILE:CandidateScene.svelte\n" + variants.get(join(stage, id, "Preview.svelte")) + "\n",
-        ),
-        original: observations(true),
-        preview: observations(false),
+        original: cases.filter((c) => c.id === id).map((c) => c.observation),
       };
     });
     const summary = {
       testedScenes: scenes.length,
-      priorHashMismatch: scenes.filter((s) => s.currentSHA256 !== s.previousSHA256).length,
-      original: summarize(cases.filter((c) => c.original)),
-      preview: summarize(cases.filter((c) => !c.original)),
+      bankVerdictsMatched: scenes.filter(
+        (s) => s.currentSHA256 === s.verdictSHA256 && s.verdictPass,
+      ).length,
+      original: summarize(cases),
     };
     const report = {
       summary,
@@ -524,14 +585,18 @@ async function audit(bundle) {
       browser: browser.version(),
       date: new Date().toISOString(),
       scope:
-        "Independent Vite+ production component build of original sources in projects/sakae-anime/inbox/02_scroll_choreography_pinned_cinema compared with a hash-guarded, in-memory reduced-motion fix for isolated documents. The sorted FILE:path source digest follows the original verification format. No bank verdicts or sources are replaced.",
+        "Vite+ production build of the 20 hash-pinned bank sources, each checked against its canonical verdict. No in-memory scene edits.",
       method:
-        "Chrome in four concurrent workers on emulated viewports. Each page is fresh. The probes measure Lenis class, ScrollTrigger count, wheel forward/reverse travel, JPEG delta at 128x96, horizontal overflow, cumulative layout shifts without recent input through reversal, browser errors, active WebGL contexts and pending animation frame callbacks after unmount. If callbacks remain at 230ms, check again 2600ms later. The trace measures 900ms of animation frame intervals under concurrent load. It does not measure hardware FPS or physical devices.",
+        "Chrome in four concurrent workers on emulated viewports. Each page is fresh. The probes measure Lenis class, ScrollTrigger count, wheel forward/reverse travel, JPEG delta at 128x96, horizontal overflow, cumulative layout shifts without recent input through reversal, browser errors, active WebGL contexts and pending animation frame callbacks after unmount. If callbacks remain at 230ms, check again 2600ms later. On reduced-motion pages a second mount tests preference changes and teardown alongside an existing ScrollTrigger and GSAP tween. The trace measures 900ms of animation frame intervals under concurrent load. It does not measure hardware FPS or physical devices.",
       scenes,
     };
     writeFileSync(resultPath, JSON.stringify(report, null, 2) + "\n");
     console.log(summary);
-    if (summary.preview.allViewportsPass !== 20) process.exitCode = 1;
+    if (
+      summary.original.allViewportsPass !== ids.length ||
+      summary.bankVerdictsMatched !== ids.length
+    )
+      process.exitCode = 1;
   } finally {
     await browser.close();
   }

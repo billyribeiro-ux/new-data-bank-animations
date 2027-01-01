@@ -7,6 +7,9 @@
 @import "@fontsource/bodoni-moda/latin-700.css";
 @import "@fontsource/space-grotesk/latin-700.css";
 @import "@fontsource-variable/roboto-flex/standard.css";
+html.ln-held {
+  overflow: hidden;
+}
 body:has(.lens) {
   margin: 0;
   background: #111113;

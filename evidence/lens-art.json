@@ -50,7 +50,11 @@
       "camera": "Double pass",
       "shader": "Ripple / Hairline / Venetian / Triplet / Liquid silver",
       "components": [4, 8, 4, 12, 8],
-      "sha256": "38e5ec936c8f10f71ab553721596337bf65b790a27bd9847cd6c4d3258be6c9a"
+      "sha256": "bec3cbaed079424efed6bd4c4740614f7b4f65ad73fc10c1fccd2521357491cb",
+      "posterFrame": {
+        "chapter": 21,
+        "time": 40
+      }
     },
     {
       "slug": "kepler-yard",
@@ -86,7 +90,11 @@
       "camera": "Eight",
       "shader": "Equatorial / Conduit / Split box / Sundial / Anodized",
       "components": [8, 16, 8, 4, 17],
-      "sha256": "633b46ee0e1e4cd4e364ec35394242b7e07d4730c9e6e91bf43e5b8f65dfcea5"
+      "sha256": "ef32dbbf0be075ef746de6e1f7f7316fad5816b469864f490a9739de0d4aade8",
+      "posterFrame": {
+        "chapter": 15,
+        "time": 28
+      }
     },
     {
       "slug": "little-atlas",
@@ -149,7 +157,11 @@
       "camera": "Diver",
       "shader": "Vortex / Crosshatch / Tower / Caustic / Cobalt",
       "components": [15, 5, 5, 15, 18],
-      "sha256": "5b56da30d420eeeb24daa454c39f40dbb76be4412cf3233ae8829a06ffac4156"
+      "sha256": "50001858e19fa131f50d3b5de0a548d7e5e3aa913d28191569d8019831902b4a",
+      "posterFrame": {
+        "chapter": 19,
+        "time": 36
+      }
     },
     {
       "slug": "landing-party",
@@ -185,7 +197,11 @@
       "camera": "Glider",
       "shader": "Interference / Opal / Studio dome / Atmosphere / Ceramic",
       "components": [19, 13, 9, 7, 6],
-      "sha256": "c662302415b8e6ed07a43f513653a8b56c2effa7b4750135223cb8bb67b66fca"
+      "sha256": "1e000d1fa6879a76e387f7085a575227660e9413fea82cf71c4ea43c057d20fa",
+      "posterFrame": {
+        "chapter": 9,
+        "time": 16
+      }
     },
     {
       "slug": "gravity-well",
@@ -194,7 +210,11 @@
       "camera": "Runway",
       "shader": "Axial / Brushing / Vertical strip / Orbital flash / Gold leaf",
       "components": [0, 0, 0, 0, 4],
-      "sha256": "62e250a0ba34f96dcc9d1ef7a70e92e6ba97ce18a14bdc09f23a4de0cb18499e"
+      "sha256": "5b1a373eceb068c77c6aa450e264e8789ee266400ced8bd569cd3d380322e86e",
+      "posterFrame": {
+        "chapter": 13,
+        "time": 24
+      }
     },
     {
       "slug": "night-collector",
@@ -212,7 +232,11 @@
       "camera": "Dutch crane",
       "shader": "Azimuth / Chevron / Soft box / Tide / Cobalt",
       "components": [2, 14, 2, 6, 18],
-      "sha256": "30d0129f8d1cde6ff873e6fde9348063a1d433050f3016fc94c2214e3dc3dd73"
+      "sha256": "a53d660c7773e4a5c1880fe2f542508145c45fa61d6c9c08be64652ae5cfd5d8",
+      "posterFrame": {
+        "chapter": 13,
+        "time": 24
+      }
     },
     {
       "slug": "polar-exchange",
@@ -572,7 +596,11 @@
       "camera": "Drift",
       "shader": "Cross section / Marble / Parabolic strip / Tidal eclipse / Silk dye",
       "components": [14, 10, 6, 14, 12],
-      "sha256": "7f5d56704882b0a0c3bc302c8e77b658bccb17452adc4cb865fb6e9dc8efbf1a"
+      "sha256": "706fd3544b3df115323314d972826b5a429ae376602b057be08d57d9ba0f8b34",
+      "posterFrame": {
+        "chapter": 13,
+        "time": 24
+      }
     },
     {
       "slug": "rough-cut",
@@ -869,7 +897,11 @@
       "camera": "Inspection",
       "shader": "Spectral / Satin / Ceiling bounce / Atmosphere / Ultraviolet",
       "components": [3, 9, 1, 7, 3],
-      "sha256": "c6977307e9eceedc5b1403739675399eedc7b859bfeaa907a5518f51c9331de5"
+      "sha256": "456292d3b78c14051d92f7bd5ecfea1a45b8da1946ab21fd35594080b9159c85",
+      "posterFrame": {
+        "chapter": 23,
+        "time": 44
+      }
     },
     {
       "slug": "helix-glass",
@@ -959,7 +991,11 @@
       "camera": "Hero tilt",
       "shader": "Kaleidoscope / Carbon weave / Rim line / Flare chase / Cobalt",
       "components": [9, 7, 3, 1, 18],
-      "sha256": "b1fa3e1995f0d05e1bb5d0dece370cde07f4ba5380f0184521fa057a75ab96c6"
+      "sha256": "057a3ae0365ab71f705a5090aef7eb649876bdc89a6b7d91aa939adad74fc24d",
+      "posterFrame": {
+        "chapter": 15,
+        "time": 28
+      }
     },
     {
       "slug": "copper-circuit",
@@ -968,7 +1004,11 @@
       "camera": "Ribbon",
       "shader": "Cellular / Chevron / Horizon glow / Tidal eclipse / Brass",
       "components": [10, 14, 14, 14, 15],
-      "sha256": "9b9d4f9b7133312cd98d031eb6a77cfd8376f09d09b1b7344d9ad423bd997898"
+      "sha256": "6cd1a8ae11115f2b62d3082107dcf14e7b371fcf851255fffb2bfb504edfadf5",
+      "posterFrame": {
+        "chapter": 7,
+        "time": 15
+      }
     },
     {
       "slug": "alpine-sprint",
@@ -986,7 +1026,11 @@
       "camera": "Rebound",
       "shader": "Drape / Hairline / Wave box / Orbital flash / Rose quartz",
       "components": [12, 8, 16, 0, 9],
-      "sha256": "ae486125affbf895b5e2835985622079eba87fe5a7e73942d0d0219e61010319"
+      "sha256": "037bd7baa799c5a3999352526eba1beb307b387d577181b1fa914a28812c525b",
+      "posterFrame": {
+        "chapter": 24,
+        "time": 46
+      }
     },
     {
       "slug": "garage-zero",
@@ -1022,7 +1066,11 @@
       "camera": "Hover",
       "shader": "Crystal / Conduit / Vertical strip / Triplet / Cobalt",
       "components": [16, 16, 0, 12, 18],
-      "sha256": "6ae9ec74ecf4565cf5bea72b28cd1490668074d28e777c5b09cf5bec63224cff"
+      "sha256": "68256132732593fea61ca9bd6dc21292f845a236929e5fc1a986a267cf14539f",
+      "posterFrame": {
+        "chapter": 20,
+        "time": 47.5
+      }
     },
     {
       "slug": "quarter-light",
@@ -1031,7 +1079,11 @@
       "camera": "Winding stair",
       "shader": "Braid / Etched waves / Stagger / Pendulum beam / Brass",
       "components": [17, 3, 11, 5, 15],
-      "sha256": "9ab86f13e417aedc48f797246ef80f7ff39541be4c895f28df27c5a174d2ea52"
+      "sha256": "b8df059129c0d24c4aebfa5978dcc1f914771673726a17227d6a4fb225b6cba3",
+      "posterFrame": {
+        "chapter": 9,
+        "time": 16
+      }
     },
     {
       "slug": "silver-spoke",
@@ -1040,7 +1092,11 @@
       "camera": "Ramp",
       "shader": "Fisheye / Marble / Soft box / Lattice / Silk dye",
       "components": [18, 10, 2, 18, 12],
-      "sha256": "6f50d084521fb5f7033a3dbee391f970bc9585b3caa811e32143a761be3849ca"
+      "sha256": "de6291ccd93ab7752c85af2c124ddde1ebd843c821e4037133067f2f072867af",
+      "posterFrame": {
+        "chapter": 7,
+        "time": 15
+      }
     },
     {
       "slug": "city-stages",
@@ -1049,7 +1105,11 @@
       "camera": "Needle drop",
       "shader": "Interference / Linen / Circular lamp / Gliding lamp / Bismuth",
       "components": [19, 17, 13, 11, 10],
-      "sha256": "e62a2a824d117bbf78aaca86bed307670e21e84024ea77dd2917815c9d96d917"
+      "sha256": "3a12de1588f59a485f2a96e4ffde83ab656c31e3d1ca18a90b88024b6c59fadc",
+      "posterFrame": {
+        "chapter": 22,
+        "time": 52.5
+      }
     },
     {
       "slug": "late-brake",
@@ -1067,7 +1127,11 @@
       "camera": "Dolly out",
       "shader": "Latitude / Hammered / Compound line / Light trail / Gold leaf",
       "components": [1, 11, 15, 17, 4],
-      "sha256": "d06722ea5ff9a67c2b943ca32347f9b451d860103d43ba45b4a278a2de0e947c"
+      "sha256": "a4d66612d3bd222e5c2ff1c5466036b288c68bbb54e93b0bac78755ca2ab6e42",
+      "posterFrame": {
+        "chapter": 7,
+        "time": 12
+      }
     },
     {
       "slug": "sand-runner",
@@ -1076,7 +1140,11 @@
       "camera": "Hitchcock push",
       "shader": "Azimuth / Granite / Parabolic strip / Veil / Titanium",
       "components": [2, 18, 6, 10, 1],
-      "sha256": "41284a4d64231d22c9de151ef58ce87dc941a0ce3765e03c3dfd82ac365f72bd"
+      "sha256": "7e961a191b98a23217c965310e259d8bb8d6d1a3d1d35fd0295d6183d233f05a",
+      "posterFrame": {
+        "chapter": 13,
+        "time": 24
+      }
     },
     {
       "slug": "club-midnight",
@@ -1085,7 +1153,11 @@
       "camera": "Spiral advance",
       "shader": "Spectral / Crosshatch / Cinema screen / Noon / Cobalt",
       "components": [3, 5, 17, 3, 18],
-      "sha256": "c22d2a9ffa28f57a84f41548c089af6482b561aec0678e467b36b09c565ec5c0"
+      "sha256": "bcd9dad3097ef922624861b5dcbde633511166e2e1c553c17ce740bcd6dfea21",
+      "posterFrame": {
+        "chapter": 15,
+        "time": 35
+      }
     },
     {
       "slug": "slip-angle",
@@ -1094,7 +1166,11 @@
       "camera": "Orbit and hold",
       "shader": "Ripple / Fish scales / Split box / Firelight / Amethyst",
       "components": [4, 12, 8, 16, 16],
-      "sha256": "a4dfec67740c2b7373c2036f571da284938b4c4d52e13759baaf36c3224abb57"
+      "sha256": "5ea78b4cbb3e66b3477ed7b7d5225a905cadd5479d1b88a401b21952217d302b",
+      "posterFrame": {
+        "chapter": 19,
+        "time": 45
+      }
     },
     {
       "slug": "factory-seven",
@@ -1103,7 +1179,11 @@
       "camera": "Banking rise",
       "shader": "Isometric / Chain mail / Lens slit / Lantern / Prismatic",
       "components": [5, 19, 19, 9, 13],
-      "sha256": "1f4e6a4bbcfc6c2c00604dc4c3bb6e30ad028e2518cc1d03da7fd88219197a8c"
+      "sha256": "a19de9be472968482daf613c9c20b816b4b44ec60e5a5287c9a373f6dd9bb5b8",
+      "posterFrame": {
+        "chapter": 13,
+        "time": 24
+      }
     },
     {
       "slug": "green-flag",
@@ -1112,7 +1192,11 @@
       "camera": "Umbrella",
       "shader": "Lens plane / Dot matrix / Bounce card / Refraction / Bismuth",
       "components": [6, 6, 10, 2, 10],
-      "sha256": "a77e9fd9c252d7a251d53c78b671edac9f9f8ccc4accb55135715b135d0827db"
+      "sha256": "fff6c7019b0887282d95da50c7264e67767947ad9afa415e9da2eefbf27e2d93",
+      "posterFrame": {
+        "chapter": 13,
+        "time": 30
+      }
     },
     {
       "slug": "velodrome",
@@ -1121,7 +1205,11 @@
       "camera": "Helix",
       "shader": "Spiral / Opal / Ceiling bounce / Caustic / Pearl",
       "components": [7, 13, 1, 15, 7],
-      "sha256": "2f0761e149e123a3024575687abe3774395c88ca84bc43acd51b47b7b35c51b6"
+      "sha256": "9c1f0fcbab8d1bb033b201b71d2f35172d8dfa87865ac48f32ea2689376e0d8b",
+      "posterFrame": {
+        "chapter": 11,
+        "time": 20
+      }
     },
     {
       "slug": "torque-radio",
@@ -1130,7 +1218,11 @@
       "camera": "Dive and roll",
       "shader": "Equatorial / Brushing / Facet box / Power pulse / Gold leaf",
       "components": [8, 0, 12, 8, 4],
-      "sha256": "1009da577b0f40a1854cbc31806be9a4ef321cc635517b4990e41e8ba03dda02"
+      "sha256": "decad55772134e7010a521a6f5d76aaa77bd86a9e07ee7e3377f9a1db11a0742",
+      "posterFrame": {
+        "chapter": 21,
+        "time": 40
+      }
     },
     {
       "slug": "cast-shadow",
@@ -1544,7 +1636,11 @@
       "camera": "Dutch crane",
       "shader": "Lens plane / Granite / Soft box / Tidal eclipse / Oil film",
       "components": [6, 18, 2, 14, 2],
-      "sha256": "8a1bd38728eefd6a85e914de2111be333eec88ad0bcb247b53dc3a970e0634c7"
+      "sha256": "d0444ea791b2f7035a2baeb179eed82c6cb9103d166227bb6a9792748fbe6839",
+      "posterFrame": {
+        "chapter": 17,
+        "time": 32
+      }
     },
     {
       "slug": "ice-archive",
@@ -2048,7 +2144,11 @@
       "camera": "Double pass",
       "shader": "Particle morph",
       "components": [],
-      "sha256": "d869363f939adfdda5d51d10ef56ae321255c749bf7a8462ff42932e5fea259e"
+      "sha256": "366348c0be7656ede9fcd58b74675702a59add58b219d07e94ec44a08d06ea7c",
+      "posterFrame": {
+        "chapter": 24,
+        "time": 46
+      }
     },
     {
       "slug": "light-swarm",
@@ -2057,7 +2157,11 @@
       "camera": "Spring",
       "shader": "Particle morph",
       "components": [],
-      "sha256": "da76a5150ae6047691e0eb3ff25b206431f12f4e0756d70ee60b3392c2f7c003"
+      "sha256": "df3d2216288538ab7f61948d260242ce8698125db47e69bcdb88460d545b81ae",
+      "posterFrame": {
+        "chapter": 13,
+        "time": 24
+      }
     },
     {
       "slug": "confetti-theory",
@@ -2075,7 +2179,11 @@
       "camera": "Skater",
       "shader": "Particle morph",
       "components": [],
-      "sha256": "4e739498570a92c5d44977287a2b74acda66da71056deff2ab24612de181ac63"
+      "sha256": "bfec0508997fa281307eec19fb7a729322cbde6c60322228c64df054d9a5de62",
+      "posterFrame": {
+        "chapter": 19,
+        "time": 36
+      }
     },
     {
       "slug": "photon-choir",
@@ -2093,7 +2201,11 @@
       "camera": "Pendulum",
       "shader": "Particle morph",
       "components": [],
-      "sha256": "000bb65971f3dff0a2b52a200d4fe40f95996e02f681c31af0f624284789e512"
+      "sha256": "85af20338d67a2f6c0d5315fa2d25c510d195947bc76e0ee4fc4817780b48748",
+      "posterFrame": {
+        "chapter": 23,
+        "time": 44
+      }
     },
     {
       "slug": "ash-letters",
@@ -2111,7 +2223,11 @@
       "camera": "Wave",
       "shader": "Particle morph",
       "components": [],
-      "sha256": "fe1adab6c44f87a48eecd8c6e9e6be7e3cf5597b8a9db4fd58b900f84d38c21d"
+      "sha256": "3e304144e53c48dc2f72481c10e265aa905376946994c33692dac8d19443ae2b",
+      "posterFrame": {
+        "chapter": 7,
+        "time": 12
+      }
     },
     {
       "slug": "thousand-wings",
@@ -2138,7 +2254,11 @@
       "camera": "Boom",
       "shader": "Particle morph",
       "components": [],
-      "sha256": "b7fb9b78d3278825d0c5f23efad123171fafcdee9e91c430e17eca9a948d17d9"
+      "sha256": "b63b50b81d58b47424b90264a051bc56d1a72c90bb8efc4cc59f401eee7266d6",
+      "posterFrame": {
+        "chapter": 21,
+        "time": 40
+      }
     },
     {
       "slug": "glitter-index",
@@ -2147,7 +2267,11 @@
       "camera": "Diver",
       "shader": "Particle morph",
       "components": [],
-      "sha256": "d5264dc0e921681c68196a50175aa449f008ef3dd01619675539ae17b8770b66"
+      "sha256": "d05da4887ff74c7804ae62b0167a59112b4af6f4717564bac22113e5245bf911",
+      "posterFrame": {
+        "chapter": 13,
+        "time": 24
+      }
     },
     {
       "slug": "loose-thread",
@@ -2156,7 +2280,11 @@
       "camera": "Carousel",
       "shader": "Particle morph",
       "components": [],
-      "sha256": "3f9d14ae57847798dcdfb03129df5531dd52e1e9f42177d41eab83c10fbb1abd"
+      "sha256": "16baa2a047c9456884e72396863006f80e7f20da99fa05fde37216f72ec313f5",
+      "posterFrame": {
+        "chapter": 3,
+        "time": 4
+      }
     },
     {
       "slug": "snow-engine",
@@ -2165,7 +2293,11 @@
       "camera": "Overhead loop",
       "shader": "Particle morph",
       "components": [],
-      "sha256": "9754660b71cf2723875d9036cc2b2c670e73eea56cf9dce15d1bdfa99426455c"
+      "sha256": "99b4873a8007d788eee9a3d40e86ade7f7614a2a1810a5e707f799504808773b",
+      "posterFrame": {
+        "chapter": 24,
+        "time": 46
+      }
     },
     {
       "slug": "quiet-fire",
@@ -2183,7 +2315,11 @@
       "camera": "Glider",
       "shader": "Particle morph",
       "components": [],
-      "sha256": "45336465f546bba7861bf29112cb46a2aed5f65ab1bdf6acd5398c1375a40b54"
+      "sha256": "ab033fc68936887b483f14bc968acd88c06c54e382192f78098c34e08199a446",
+      "posterFrame": {
+        "chapter": 23,
+        "time": 44
+      }
     },
     {
       "slug": "powder-room",
@@ -2201,7 +2337,11 @@
       "camera": "Inspection",
       "shader": "Particle morph",
       "components": [],
-      "sha256": "680e57ed8cf66b37a8a20f2c0ce1df38875e4d9a097222453a55addbac3cd60e"
+      "sha256": "d88993527095031bfbba81c6b54f07d814f6e74babd47045cb683afe123fba01",
+      "posterFrame": {
+        "chapter": 15,
+        "time": 28
+      }
     },
     {
       "slug": "field-music",
@@ -2210,7 +2350,11 @@
       "camera": "Dutch crane",
       "shader": "Particle morph",
       "components": [],
-      "sha256": "aed72f9588ae9a59b3b30e02bb76214dac101052ff56df20583b5d158dfeeaeb"
+      "sha256": "0b5bd260246701b019b789105e1e9b61685ab2cb7d1dd24c8a5a5455b0a9716d",
+      "posterFrame": {
+        "chapter": 9,
+        "time": 16
+      }
     },
     {
       "slug": "blue-mass",
@@ -2228,7 +2372,11 @@
       "camera": "Ribbon",
       "shader": "Particle morph",
       "components": [],
-      "sha256": "df64f6d1ca5192002685893c7c56d04b97a9490e3fe72d94e5a094007a949481"
+      "sha256": "17f7f756447a573b1cfc64882e1393455bfda4f6d4a1b824ae9cffb6eb970a31",
+      "posterFrame": {
+        "chapter": 13,
+        "time": 24
+      }
     },
     {
       "slug": "bright-signal",
@@ -2237,7 +2385,11 @@
       "camera": "Slingshot",
       "shader": "Particle morph",
       "components": [],
-      "sha256": "35bfb94c8906e7dc6664f18f9c487541e190cc42563201746529e1a1a8b3149e"
+      "sha256": "cdca7884b43cd1e97af3e9525afed5e226554779c0842b2f6996f4b3c7a2fe32",
+      "posterFrame": {
+        "chapter": 13,
+        "time": 24
+      }
     },
     {
       "slug": "magnet-studio",
@@ -2255,7 +2407,11 @@
       "camera": "Valley lift",
       "shader": "Particle morph",
       "components": [],
-      "sha256": "f2f5ab9c28bc9cd6b39074bc731a44d08b7bd91315f5fcb2737a88f3f0ba8cd7"
+      "sha256": "fcb3d2670f7f01b0e362d08ad58daa4b98f762b91f49771a973611fd278da5ee",
+      "posterFrame": {
+        "chapter": 19,
+        "time": 36
+      }
     },
     {
       "slug": "alphabet-office",
@@ -3065,7 +3221,11 @@
       "camera": "Dolly out",
       "shader": "Spiral / Linen / Tower / Lighthouse / Rose quartz",
       "components": [7, 17, 5, 19, 9],
-      "sha256": "853c6164cfd41c89338756fddf7208f4f9683d3a61c0e8beec7bfbe1d762f2d0"
+      "sha256": "2a90d65bfdfb9140e972c5a092f6dd57e8bdc59034720909c6ed3ddce0e3cb55",
+      "posterFrame": {
+        "chapter": 17,
+        "time": 32
+      }
     },
     {
       "slug": "forest-watch",
@@ -3452,7 +3612,11 @@
       "camera": "Chase",
       "shader": "Azimuth / Chevron / Soft box / Tide / Brass",
       "components": [2, 14, 2, 6, 15],
-      "sha256": "9bde68ceb6e0f57c04d1602770b43cf734e2baf66bcbd31c611516efb9792c72"
+      "sha256": "76926e5d5abcc9700151d7bdc5c12d2c87dd4904e86ee24f96326de6375a039a",
+      "posterFrame": {
+        "chapter": 7,
+        "time": 15
+      }
     },
     {
       "slug": "crater-study",
@@ -3461,7 +3625,11 @@
       "camera": "Porthole",
       "shader": "Spectral / Lathe lines / Circular lamp / Lighthouse / Silk dye",
       "components": [3, 1, 13, 19, 12],
-      "sha256": "30677f0d4a8679c0e9816b773af035fb1ab9f520bc5ea220035e399996a8f2e0"
+      "sha256": "130fc4c38c5fccf340d9cee68e15747c896a579ae771ca43adc4f4dd6eb78e0a",
+      "posterFrame": {
+        "chapter": 16,
+        "time": 37.5
+      }
     },
     {
       "slug": "delta-works",
@@ -3497,7 +3665,11 @@
       "camera": "Overhead loop",
       "shader": "Spiral / Satin / Cinema screen / Gliding lamp / Titanium",
       "components": [7, 9, 17, 11, 1],
-      "sha256": "012d44d7b7b125e796fb9db19c4a578ba9a384401133065b01b97af1572e8488"
+      "sha256": "7b135b46749693d6775268b15daa1a86c4c5e7a041181d10ed68efcecc50a1ff",
+      "posterFrame": {
+        "chapter": 3,
+        "time": 5
+      }
     },
     {
       "slug": "lava-field",
@@ -3515,7 +3687,11 @@
       "camera": "Glider",
       "shader": "Kaleidoscope / Etched waves / Lens slit / Light trail / Brass",
       "components": [9, 3, 19, 17, 15],
-      "sha256": "f4fdf289e8da549ea32e0cd69f9cad54c16b35eb095e07a3138d4a7f1fee6f35"
+      "sha256": "d8a8e039478572628de99ae116311eadbbd70d14f202dfff1155a7d9e675d0da",
+      "posterFrame": {
+        "chapter": 24,
+        "time": 57.5
+      }
     },
     {
       "slug": "rock-layers",
@@ -3542,7 +3718,11 @@
       "camera": "Dutch crane",
       "shader": "Drape / Topography / Facet box / Firelight / Pearl",
       "components": [12, 4, 12, 16, 7],
-      "sha256": "6235edfbd5c0fa415c4b13d77b823f1d0b79ba19a837ad83a7d1e14dfbb354d3"
+      "sha256": "0597918bde563ec2fc839f5a69e44b4bd9bd5d078eca339911890beeaf9b43f5",
+      "posterFrame": {
+        "chapter": 8,
+        "time": 17.5
+      }
     },
     {
       "slug": "wind-map",
@@ -3560,7 +3740,11 @@
       "camera": "Ribbon",
       "shader": "Cross section / Granite / Horizon glow / Refraction / Titanium",
       "components": [14, 18, 14, 2, 1],
-      "sha256": "53142e1f97651bc662cba0eaae69c9151f4c041789fc06a2f5fc27771467315a"
+      "sha256": "e57785d1110987dd105dbe4377a4179006f47c08e05ce5e5587513c3687b0598",
+      "posterFrame": {
+        "chapter": 9,
+        "time": 20
+      }
     },
     {
       "slug": "lake-floor",
@@ -3569,7 +3753,11 @@
       "camera": "Slingshot",
       "shader": "Vortex / Crosshatch / Tower / Caustic / Mother of pearl",
       "components": [15, 5, 5, 15, 19],
-      "sha256": "e6ae093c02f2850342d8c80bef75ef4a6e1ed8e255c655a86a008c69908051b5"
+      "sha256": "62ae05d6d4a308ae1ab3bdf92d56d5fc7967e64c1fcc061285779ac3ccbd2270",
+      "posterFrame": {
+        "chapter": 23,
+        "time": 55
+      }
     },
     {
       "slug": "sandstone-city",
@@ -3578,7 +3766,11 @@
       "camera": "Rebound",
       "shader": "Crystal / Fish scales / Wave box / Power pulse / Amethyst",
       "components": [16, 12, 16, 8, 16],
-      "sha256": "94d721ae6fea2cb0baae1d7a4e67cad98e7535b1617f77154f647b3406351436"
+      "sha256": "64cfa48b9f0e983f50650b36a0d82ad4eec3e73471538a2c9a9d7ef718be73f3",
+      "posterFrame": {
+        "chapter": 15,
+        "time": 35
+      }
     },
     {
       "slug": "old-coast",
@@ -3587,7 +3779,11 @@
       "camera": "Valley lift",
       "shader": "Braid / Chain mail / Horst / Flare chase / Prismatic",
       "components": [17, 19, 7, 1, 13],
-      "sha256": "20341437e2cbce004759e0aab571c1ffc292f0d4072db245014c5fb7d8620f1c"
+      "sha256": "134c228cdba2daacb0dbe767e1f1f55f215932c5cd30ff033e85aa0488855a11",
+      "posterFrame": {
+        "chapter": 8,
+        "time": 17.5
+      }
     },
     {
       "slug": "lunar-relief",
@@ -3596,7 +3792,11 @@
       "camera": "Butterfly",
       "shader": "Fisheye / Dot matrix / Neon cross / Tidal eclipse / Bismuth",
       "components": [18, 6, 18, 14, 10],
-      "sha256": "7f6d378a97880e69a83c204c7f8d0b59f823ce26d18087d5d350fedf1c2737c8"
+      "sha256": "95b735b4cbfb86c3412b7dde3627617cc0ed19c2fda4877de68ed91611326794",
+      "posterFrame": {
+        "chapter": 11,
+        "time": 25
+      }
     },
     {
       "slug": "folded-earth",
@@ -3992,7 +4192,11 @@
       "camera": "Parabola",
       "shader": "Cross section / Marble / Parabolic strip / Tidal eclipse / Prismatic",
       "components": [14, 10, 6, 14, 13],
-      "sha256": "b45c879b1b993d49f464dddc3299d7c249436e71d800dcb4f91faea3692bd18e"
+      "sha256": "75edce43c8561ab2fb78c768ae85efc89a80b920961e9048cd3fe6dd2b05ee29",
+      "posterFrame": {
+        "chapter": 5,
+        "time": 8
+      }
     },
     {
       "slug": "lost-frequency",
@@ -4037,7 +4241,11 @@
       "camera": "Wave",
       "shader": "Interference / Crosshatch / Ceiling bounce / Lighthouse / Mother of pearl",
       "components": [19, 5, 1, 19, 19],
-      "sha256": "f950df472b4f20467cfa31721641b43b56eb19a9e8eb55e524a34e089c177705"
+      "sha256": "ff71e904225623125b9ae62237fd220f4cff6993dc78536cf2238706d96271a9",
+      "posterFrame": {
+        "chapter": 19,
+        "time": 36
+      }
     },
     {
       "slug": "twin-suns",
@@ -4109,7 +4317,11 @@
       "camera": "Wave",
       "shader": "Spectral / Satin / Ceiling bounce / Atmosphere / Copper",
       "components": [3, 9, 1, 7, 0],
-      "sha256": "a910de8a72f2b09768baf3adfbed83df06050e1788d8db55d2845f257ceadf4a"
+      "sha256": "b5be3f2c295f252f7907dba964b39188186d42b9949281ca90bb3cb4db9aa057",
+      "posterFrame": {
+        "chapter": 15,
+        "time": 28
+      }
     },
     {
       "slug": "rosa-tempo",
@@ -4280,7 +4492,11 @@
       "camera": "Hover",
       "shader": "Azimuth / Moire / Bounce card / Tidal eclipse / Ceramic",
       "components": [2, 2, 10, 14, 6],
-      "sha256": "ade4a718cb1abe74f89805587719c85c85d4589d8fd34f8b189c09a9bf93f3eb"
+      "sha256": "75a9b93c420f9924db5b064105474079de5cae118623a80e2687ae7b320d7ddd",
+      "posterFrame": {
+        "chapter": 11,
+        "time": 20
+      }
     },
     {
       "slug": "radial-office",
@@ -4397,7 +4613,11 @@
       "camera": "Dolly out",
       "shader": "Strata / Lathe lines / Tower / Atmosphere / Prismatic",
       "components": [11, 1, 5, 7, 13],
-      "sha256": "d68c089d53c74ad2ba3eb5c7fd23b5ed9bb64adfae52c5b42fe750448f939dc7"
+      "sha256": "d394dbca47d4da42594958ef6f4d4154eb2bc4d67a4d1c43d408d39f239ac5da",
+      "posterFrame": {
+        "chapter": 24,
+        "time": 46
+      }
     },
     {
       "slug": "memory-bank",
@@ -4415,7 +4635,11 @@
       "camera": "Spiral advance",
       "shader": "Helical / Tartan / Horst / Shimmer / Pearl",
       "components": [13, 15, 7, 13, 7],
-      "sha256": "afc5edf3629ee50f1ffaed6610fdf507bfbbba1ce3cc01bcbc03060b05d4a0d0"
+      "sha256": "6d7ce4bbe528457da5e7cc5604812f59d6ba527c5e3b5b8a58faed74fdf45272",
+      "posterFrame": {
+        "chapter": 5,
+        "time": 8
+      }
     },
     {
       "slug": "distance-dial",
@@ -4433,7 +4657,11 @@
       "camera": "Banking rise",
       "shader": "Vortex / Satin / Studio dome / Lighthouse / Oil film",
       "components": [15, 9, 9, 19, 2],
-      "sha256": "ceee86587c429d38f6bb89c9a0ee5197abcb659a3f7e3f345efc0ff9858df537"
+      "sha256": "1890bf6cef1cd738be8f1794300c824a10b34df2a87267f4670963265147b450",
+      "posterFrame": {
+        "chapter": 5,
+        "time": 8
+      }
     },
     {
       "slug": "channel-guide",
@@ -4469,7 +4697,11 @@
       "camera": "Ascending arc",
       "shader": "Interference / Linen / Circular lamp / Gliding lamp / Frost",
       "components": [19, 17, 13, 11, 11],
-      "sha256": "b2e3408d53737694a203ca06efbbe8d6e215a6a9a7324cf0c77076e012b77fbf"
+      "sha256": "4a056c022338a8a17736d75aff16114a156911a27350accc52b624479624d8a9",
+      "posterFrame": {
+        "chapter": 11,
+        "time": 20
+      }
     },
     {
       "slug": "circular-city",
@@ -4478,7 +4710,11 @@
       "camera": "Top reveal",
       "shader": "Axial / Topography / Venetian / Sundial / Liquid silver",
       "components": [0, 4, 4, 4, 8],
-      "sha256": "6dd3ebd5e049d0a6ce5301a84dbdd7f6dc942ded76e098b85ae2535ee8f7f808"
+      "sha256": "11b4d4df6dc74ea3ca77755be8c8491f51ae28fc82f93a2a0a805d2c0beff17b",
+      "posterFrame": {
+        "chapter": 15,
+        "time": 28
+      }
     },
     {
       "slug": "sonar-room",
@@ -4496,7 +4732,11 @@
       "camera": "Drift",
       "shader": "Azimuth / Granite / Parabolic strip / Veil / Oil film",
       "components": [2, 18, 6, 10, 2],
-      "sha256": "044a9b05ff04c65bf126b24d1ba44162f4660d7a2e2c2f2cd9e1fd58b5a0829e"
+      "sha256": "a7f087ab5f8fca68ec7bc2e8f027b360bed737fd3c1d4aa071e31c7356b5f351",
+      "posterFrame": {
+        "chapter": 13,
+        "time": 24
+      }
     },
     {
       "slug": "navigation-club",
@@ -4505,7 +4745,11 @@
       "camera": "Swing back",
       "shader": "Spectral / Crosshatch / Cinema screen / Noon / Mother of pearl",
       "components": [3, 5, 17, 3, 19],
-      "sha256": "3eaedfd44695476504bcde95944e215954f5b7208af6fed6d20f5c268e1b4f74"
+      "sha256": "cdb13d1bbe9d921430ff2037d6afa10168fc58cf80b95c029b432ba182a68b23",
+      "posterFrame": {
+        "chapter": 17,
+        "time": 32
+      }
     }
   ]
 }

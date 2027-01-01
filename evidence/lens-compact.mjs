@@ -7,7 +7,7 @@ import { promisify } from "node:util";
 import assert from "node:assert/strict";
 import { sites } from "../src/lib/lens/editorial/index.ts";
 
-const output = "build/offline/lens-recordings",
+const output = "build/offline/lens-compact",
   host = "http://127.0.0.1:4520",
   report = "evidence/lens-compact.json";
 const viewport = { width: 640, height: 360 };

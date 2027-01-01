@@ -1,19 +1,29 @@
 import assert from "node:assert/strict";
 import { spawn, execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
-import { mkdirSync, writeFileSync, readFileSync } from "node:fs";
+import { mkdirSync, writeFileSync, readFileSync, existsSync } from "node:fs";
 import { once } from "node:events";
 import { chromium } from "playwright-core";
 import { sites } from "../src/lib/lens/editorial/index.ts";
 
 const origin = "http://127.0.0.1:4520",
   out = "build/offline/lens-recordings";
-const viewport = { width: 960, height: 540 },
+const viewport = { width: 800, height: 450 },
   fps = 24;
 mkdirSync(out, { recursive: true });
-const queue = sites.filter((s) => s.variant === 0),
-  results = [];
-assert.equal(queue.length, 20);
+const workers = Number(process.env.LENS_WORKERS ?? 8);
+const reportPath = "evidence/lens-record.json";
+const results = process.argv.includes("--resume")
+  ? JSON.parse(readFileSync(reportPath, "utf8")).results.filter(
+      (r) =>
+        existsSync(r.path) &&
+        r.sha256 === createHash("sha256").update(readFileSync(r.path)).digest("hex"),
+    )
+  : [];
+const prior = new Set(results.map((s) => s.url));
+const queue = sites
+  .filter((s) => !prior.has(origin + "/lens/" + s.slug + "/"))
+  .sort((a, b) => a.variant - b.variant);
 
 // Sample the real browser compositor at wall-clock times. An output frame may
 // repeat when the tab paints slowly. Report source and encoded counts separately.
@@ -82,7 +92,7 @@ async function encode(frames, path) {
   assert.equal(probe.width, viewport.width);
   assert.equal(probe.height, viewport.height);
   assert.equal(probe.codec_name, "h264");
-  assert(+probe.duration >= 10 && +probe.duration < 18);
+  assert(+probe.duration >= 7 && +probe.duration < 18);
   const bytes = readFileSync(path);
   return {
     probe,
@@ -105,7 +115,7 @@ async function record(site) {
   const url = origin + "/lens/" + site.slug + "/";
   const frames = [];
   try {
-    await page.goto(url);
+    await page.goto(url.replace(origin, process.env.LENS_HOST ?? origin));
     await page.waitForSelector("[data-ready=true][data-engine=lenis][data-kind=webgl]");
     await page.mouse.move(712, 254);
     const distance = await page.evaluate(async () => {
@@ -139,12 +149,12 @@ async function record(site) {
       if (metadata.timestamp)
         frames.push({ time: metadata.timestamp, jpeg: Buffer.from(data, "base64") });
     });
-    await session.send("Page.startScreencast", { format: "jpeg", quality: 91, everyNthFrame: 1 });
+    await session.send("Page.startScreencast", { format: "jpeg", quality: 87, everyNthFrame: 1 });
     await page.waitForTimeout(480);
     const began = performance.now();
     let total = 0;
     for (;;) {
-      const u = Math.min(1, (performance.now() - began) / 10500);
+      const u = Math.min(1, (performance.now() - began) / 7400);
       const desired =
         ((u - (0.24 * Math.sin(2 * Math.PI * u)) / (2 * Math.PI)) * distance * 1.008) / 0.89;
       if (desired - total >= 1) {
@@ -155,10 +165,16 @@ async function record(site) {
       await page.waitForTimeout(11);
     }
     // Allow the natural Lenis easing and the final section snap to settle.
+    for (let k = 0; k < 15; k++) {
+      await page.waitForTimeout(180);
+      const pos = await page.evaluate(() => Number(document.querySelector("canvas").dataset.p));
+      if (pos >= 22.999) break;
+      if (k >= 3) await page.mouse.wheel(0, Math.min(410, (23 - pos) * viewport.height));
+    }
     await page.waitForFunction(
       () => Number(document.querySelector("canvas").dataset.p) >= 22.999,
       null,
-      { timeout: 3500 },
+      { timeout: 2200 },
     );
     await page.waitForTimeout(580);
     await session.send("Page.stopScreencast");
@@ -200,6 +216,7 @@ async function worker() {
       row = await record(s);
     }
     results.push(row);
+    if (results.length % 10 === 0) checkpoint();
     console.log(
       results.length,
       s.slug,
@@ -210,21 +227,26 @@ async function worker() {
     );
   }
 }
-try {
-  await Promise.all([worker(), worker()]);
-  results.sort((a, b) => a.group - b.group);
-  const totalBytes = results.reduce((n, s) => n + s.bytes, 0);
-  assert.equal(results.length, 20);
-  assert(totalBytes < 250000000);
+function checkpoint() {
+  const ordered = results.toSorted((a, b) => a.url.localeCompare(b.url));
+  const totalBytes = ordered.reduce((n, s) => n + s.bytes, 0);
+  assert(totalBytes < 4000000000);
   const report = {
     chrome: browser.version(),
     viewport,
+    workers,
     totalBytes,
     method:
-      "Chrome compositor capture with normal motion, trusted Playwright wheel events and Lenis. One accelerated traversal per discipline. H.264 at 24 fps resamples compositor timestamps. The output frame rate is not a performance measurement. Animation frame intervals were observed during capture with two workers.",
-    results,
+      "Chrome compositor with normal motion. Trusted browser wheel input traverses all 24 stops in a fast continuous pass. H.264 at 24 fps resamples wall-clock compositor timestamps. Callback intervals include concurrent capture and encoding load.",
+    results: ordered,
   };
-  writeFileSync("evidence/lens-record.json", JSON.stringify(report, null, 2) + "\n");
+  writeFileSync(reportPath, JSON.stringify(report, null, 2) + "\n");
+}
+try {
+  await Promise.all(Array.from({ length: workers }, worker));
+  checkpoint();
+  assert.equal(results.length, 500);
+  assert.equal(new Set(results.map((r) => r.sha256)).size, 500);
 } finally {
   await browser.close();
 }

@@ -1,0 +1,632 @@
+body:has(.solaria) {
+  margin: 0;
+  background: #040910;
+}
+html:has(.solaria) {
+  scroll-behavior: auto !important;
+  overscroll-behavior: none;
+}
+html:has(.solaria[data-paused="true"]),
+html:has(.solaria dialog[open]) {
+  overflow: hidden;
+}
+.solaria {
+  --ivory: #fff4df;
+  --gold: #ecc08c;
+  --line: #eed6b449;
+  --inset: 4.65vw;
+  height: 600vh;
+  height: 600dvh;
+  color: var(--ivory);
+  font:
+    500 16px/1.5 Manrope,
+    sans-serif;
+}
+.solaria * {
+  box-sizing: border-box;
+}
+.solaria :is(button, a) {
+  background: none;
+  border: 0;
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1em;
+  text-decoration: none;
+  padding: 0;
+  min-height: 42px;
+  transition:
+    color 0.2s,
+    background 0.2s;
+}
+.solaria button:focus-visible,
+.solaria a:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 4px;
+}
+.solaria svg {
+  width: 20px;
+  flex: none;
+}
+.solaria .observatory {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  background: #040910;
+}
+.solaria canvas,
+.solaria .scrim {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.solaria canvas {
+  cursor: grab;
+  touch-action: pan-y;
+}
+.solaria canvas:active {
+  cursor: grabbing;
+}
+.solaria .scrim {
+  pointer-events: none;
+  background:
+    linear-gradient(to top, #040910 0%, transparent 17%, transparent 78%, #040910dd),
+    linear-gradient(90deg, #040910 0%, #040910cd 31%, transparent 55%);
+}
+.solaria .reverse .scrim {
+  transform: scaleX(-1);
+}
+.solaria .ending .scrim {
+  background: linear-gradient(0deg, #040910 2%, #040910e0 31%, transparent 67%);
+}
+.solaria :is(header, .transport, aside, .actions, footer, nav, .track, .stat) {
+  display: flex;
+  align-items: center;
+}
+.solaria :is(header, .transport) {
+  position: absolute;
+  left: var(--inset);
+  right: var(--inset);
+  justify-content: space-between;
+}
+.solaria header {
+  top: 4.3vh;
+}
+.solaria .brand {
+  text-transform: uppercase;
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  gap: 12px;
+}
+.solaria .brand svg {
+  width: 42px;
+  color: var(--gold);
+}
+.solaria .actions {
+  gap: 14px;
+}
+.solaria :is(.actions, .explore, .eyebrow, .transport, aside, footer, .stat span) {
+  font:
+    700 11px/1.35 Manrope,
+    sans-serif;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+.solaria :is(button, a) {
+  text-transform: inherit;
+  letter-spacing: inherit;
+}
+.solaria .brand,
+.solaria .explore {
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+}
+.solaria .circle {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  display: grid;
+  place-items: center;
+  transition:
+    background 0.25s,
+    color 0.25s;
+}
+.solaria .actions button:not(:hover) {
+  background: #0409108c;
+}
+.solaria .actions .circle svg {
+  width: 16px;
+}
+.solaria .chapters {
+  border-radius: 32px;
+  padding: 0 22px;
+  height: 44px;
+  border: 1px solid var(--line);
+}
+.solaria .chapters span {
+  width: 21px;
+  height: 7px;
+  border-block: 1px solid;
+}
+.solaria button:hover,
+.solaria a:hover {
+  color: var(--gold);
+}
+.solaria .circle:hover,
+.solaria .chapters:hover,
+.solaria .explore:hover .circle {
+  color: #090b10;
+  background: var(--ivory);
+}
+.solaria section {
+  position: absolute;
+  left: 7.8%;
+  top: 49%;
+  width: 38vw;
+  transform: translateY(calc(-50% + var(--drift, 0px)));
+  opacity: var(--reveal, 1);
+  pointer-events: none;
+}
+.solaria section :is(button, a) {
+  pointer-events: auto;
+}
+.solaria .reverse section {
+  left: 59%;
+}
+.solaria .eyebrow {
+  color: var(--gold);
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  letter-spacing: 0.23em;
+}
+.solaria .eyebrow:before {
+  content: "";
+  width: 36px;
+  height: 1px;
+  background: currentColor;
+}
+.solaria :is(h1, h2, strong),
+.solaria dialog nav button {
+  font:
+    400 min(10vw, 17vh)/0.92 "Instrument Serif",
+    Georgia,
+    serif;
+  margin: 0.32em 0 0.3em;
+  letter-spacing: -0.033em;
+  word-spacing: 0.062em;
+}
+.solaria h1 {
+  font-size: min(11.9vw, 19.2vh);
+  margin: 0.21em 0 0.31em;
+  line-height: 0.86;
+  white-space: nowrap;
+}
+.solaria h1 em {
+  font-size: 0.77em;
+}
+.solaria em {
+  font-weight: 400;
+  color: var(--gold);
+}
+.solaria .explore {
+  gap: 17px;
+  display: inline-flex;
+}
+.solaria .explore .circle {
+  width: 54px;
+  height: 54px;
+  background: var(--gold);
+  color: #161512;
+}
+.solaria h2 {
+  font-size: min(8.4vw, 13vh);
+  max-width: 4.15em;
+}
+.solaria p {
+  max-width: 355px;
+  margin: 0;
+  font-size: clamp(15px, 1.22vw, 20px);
+  line-height: 1.7;
+  color: #f1e9df;
+}
+.solaria .stat {
+  gap: 1.5em;
+  margin-top: 4vh;
+  padding-top: 2vh;
+  border-top: 1px solid var(--line);
+  max-width: 340px;
+}
+.solaria strong {
+  font-size: min(4.7vw, 7vh);
+  color: var(--gold);
+  margin: 0;
+  white-space: nowrap;
+}
+.solaria .stat span {
+  max-width: 13em;
+}
+.solaria .ending section {
+  left: 0;
+  width: 100%;
+  top: auto;
+  bottom: 15%;
+  transform: translateY(var(--drift, 0px));
+  text-align: center;
+}
+.solaria .ending .eyebrow {
+  justify-content: center;
+}
+.solaria .ending .eyebrow:before {
+  display: none;
+}
+.solaria .ending h2 {
+  max-width: none;
+  font-size: min(8vw, 11vh);
+  margin: 0.26em 0;
+}
+.solaria .ending p {
+  margin: auto;
+  max-width: 460px;
+}
+.solaria footer {
+  justify-content: center;
+  gap: 3em;
+  margin-top: 3vh;
+}
+.solaria aside {
+  position: absolute;
+  right: 20%;
+  top: 80%;
+  gap: 16px;
+  color: #fde4c2;
+  transform: translateX(50%);
+  text-shadow: 0 1px 4px #000;
+  backdrop-filter: blur(6px);
+  background: #04091091;
+  border-radius: 28px;
+}
+.solaria .reverse aside {
+  left: 30%;
+  right: auto;
+  transform: translateX(-50%);
+}
+.solaria .ending aside {
+  display: none;
+}
+.solaria aside button {
+  pointer-events: auto;
+  background: #060a10bb;
+}
+.solaria .transport {
+  bottom: 2.6vh;
+  border-top: 1px solid var(--line);
+  padding-top: 1.4vh;
+}
+.solaria nav {
+  gap: 22px;
+}
+.solaria .track {
+  position: relative;
+  justify-content: space-between;
+  width: 18vw;
+}
+.solaria .track:before,
+.solaria .track:after {
+  content: "";
+  position: absolute;
+  left: 11px;
+  right: 11px;
+  height: 1px;
+  background: var(--line);
+}
+.solaria .track:after {
+  background: var(--gold);
+  transform: scaleX(var(--progress, 0));
+  transform-origin: left;
+}
+.solaria .track button {
+  width: 22px;
+  z-index: 1;
+}
+.solaria .track button:before {
+  content: "";
+  border-radius: 50%;
+  background: #988774;
+  width: 5px;
+  height: 5px;
+}
+.solaria .track button:is(:hover, [aria-current]):before {
+  background: var(--gold);
+  box-shadow:
+    0 0 0 4px #040910,
+    0 0 0 5px var(--gold);
+}
+.solaria .transport span:last-child {
+  color: var(--gold);
+}
+.solaria .rate {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  gap: 8px;
+}
+.solaria .rate b {
+  font-size: 14px;
+  color: var(--gold);
+}
+.solaria dialog {
+  color: var(--ivory);
+  background: #071018;
+  border: 1px solid var(--line);
+  width: min(92vw, 600px);
+  padding: 2vh 4vw 4vh;
+}
+.solaria dialog::backdrop {
+  background: #040910cb;
+  backdrop-filter: blur(9px);
+}
+.solaria dialog .actions {
+  justify-content: flex-end;
+}
+.solaria dialog nav {
+  display: block;
+}
+.solaria dialog nav button {
+  width: 100%;
+  font-size: min(6.2vh, 9vw);
+  margin: 0;
+  padding: 0.32em 0;
+  gap: 0.55em;
+  border-bottom: 1px solid var(--line);
+}
+.solaria dialog nav button span {
+  font:
+    500 13px Manrope,
+    sans-serif;
+  letter-spacing: 0.05em;
+  color: var(--gold);
+}
+.solaria dialog nav button svg {
+  margin-left: auto;
+}
+.solaria dialog [aria-current] {
+  color: var(--gold);
+}
+.solaria .solar-poster {
+  position: absolute;
+  top: 50%;
+  left: 69%;
+  width: 23vmin;
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%) rotate(var(--rotation, 0rad));
+  border-radius: 50%;
+  background: radial-gradient(circle at 62% 60%, #ec7823, #ffce62 56%, #fff6c0 70%);
+  box-shadow:
+    0 0 5vmin #ffaf36aa,
+    0 0 22vmin #ff7f2599;
+}
+.solaria .solar-poster i {
+  position: absolute;
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  inset: -90%;
+  transform: rotate(30deg) scaleY(0.56);
+}
+.solaria .solar-poster i:nth-child(2) {
+  inset: -140%;
+  transform: rotate(66deg) scaleY(0.6);
+}
+.solaria .solar-poster i:nth-child(3) {
+  inset: -170%;
+  transform: rotate(-24deg) scaleY(0.6);
+}
+.solaria .solar-poster i:nth-child(4) {
+  inset: -105%;
+  transform: none;
+  border-style: dotted;
+}
+.solaria .solar-poster i:before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 6vmin;
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  background: radial-gradient(circle at right, #fff7bc, #645e48 41%, #16121a);
+  border-radius: 50%;
+}
+.solaria .reverse .solar-poster {
+  left: 30%;
+}
+@media (max-aspect-ratio: 10/11) {
+  .solaria {
+    --inset: 6vw;
+  }
+  .solaria .scrim,
+  .solaria .reverse .scrim {
+    background: linear-gradient(
+      0deg,
+      #040910 8%,
+      #040910ce 35%,
+      transparent 60%,
+      transparent 82%,
+      #040910b0
+    );
+  }
+  .solaria header {
+    top: 3vh;
+  }
+  .solaria .brand {
+    font-size: 13px;
+    gap: 8px;
+  }
+  .solaria .brand svg {
+    width: 31px;
+  }
+  .solaria .actions {
+    gap: 8px;
+    font-size: 10px;
+  }
+  .solaria .chapters {
+    padding: 0 13px;
+  }
+  .solaria .chapters span {
+    width: 16px;
+  }
+  .solaria section,
+  .solaria .reverse section,
+  .solaria .ending section {
+    width: 88%;
+    left: 6%;
+    top: auto;
+    bottom: 13%;
+    transform: translateY(var(--drift));
+    text-align: left;
+  }
+  .solaria .eyebrow {
+    font-size: 10px;
+    gap: 9px;
+  }
+  .solaria h1 {
+    font-size: min(21.8vw, 11.2vh);
+    margin: 0.2em 0 0.24em;
+  }
+  .solaria h2,
+  .solaria .ending h2 {
+    font-size: min(15.4vw, 8.35vh);
+    max-width: none;
+    margin: 0.26em 0;
+  }
+  .solaria p,
+  .solaria .ending p {
+    font-size: clamp(14px, 1.88vh, 18px);
+    line-height: 1.5;
+    margin: 0;
+    max-width: 430px;
+  }
+  .solaria .stat {
+    margin-top: 2vh;
+    padding-top: 1.6vh;
+  }
+  .solaria strong {
+    font-size: 4.7vh;
+  }
+  .solaria .explore .circle {
+    height: 44px;
+    width: 44px;
+  }
+  .solaria .ending .eyebrow,
+  .solaria footer {
+    justify-content: flex-start;
+  }
+  .solaria aside,
+  .solaria .reverse aside {
+    top: auto;
+    bottom: 12.8%;
+    transform: none;
+    right: 6%;
+    left: auto;
+    gap: 6px;
+  }
+  .solaria .observatory:has(section:not(.cover)) aside {
+    bottom: auto;
+    top: 43%;
+    background: none;
+    backdrop-filter: none;
+    pointer-events: none;
+    gap: calc(88vw - 88px);
+  }
+  .solaria aside span {
+    display: none;
+  }
+  .solaria .transport {
+    bottom: 1.5vh;
+    padding-top: 0.7vh;
+    font-size: 10px;
+  }
+  .solaria .transport nav {
+    gap: 10px;
+  }
+  .solaria .track {
+    width: 34vw;
+  }
+  .solaria .rate {
+    display: none;
+  }
+  .solaria .solar-poster,
+  .solaria .reverse .solar-poster {
+    left: 50%;
+    top: 30%;
+  }
+}
+@media (max-width: 365px), (max-height: 690px) and (orientation: portrait) {
+  .solaria .actions,
+  .solaria .explore,
+  .solaria footer,
+  .solaria .transport {
+    font-size: 9px;
+    gap: 7px;
+  }
+  .solaria .brand {
+    font-size: 11px;
+  }
+  .solaria .circle,
+  .solaria .chapters {
+    width: auto;
+    min-width: 38px;
+    height: 38px;
+    min-height: 38px;
+  }
+  .solaria p,
+  .solaria .ending p {
+    font-size: 13px;
+  }
+  .solaria .track {
+    width: 30vw;
+  }
+  .solaria .observatory:has(section:not(.cover)) aside {
+    top: 39%;
+    gap: calc(88vw - 76px);
+  }
+}
+@media (max-height: 600px) and (orientation: landscape) {
+  .solaria .transport {
+    bottom: 0;
+    padding: 0;
+  }
+  .solaria .stat,
+  .solaria aside,
+  .solaria .eyebrow {
+    display: none;
+  }
+  .solaria header {
+    top: 1vh;
+  }
+  .solaria p,
+  .solaria .ending p {
+    font-size: 13px;
+    line-height: 1.45;
+  }
+  .solaria .ending section {
+    bottom: 17%;
+  }
+  .solaria .brand {
+    font-size: 13px;
+  }
+  .solaria .explore .circle {
+    height: 40px;
+    width: 40px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .solaria * {
+    transition: none !important;
+  }
+}

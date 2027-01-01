@@ -1,4 +1,5 @@
 import fs from "node:fs";
+import { features as premieres } from "./lens-features-data.mjs";
 import { join, resolve } from "node:path";
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
@@ -17,6 +18,7 @@ try {
     "tsconfig.json",
     "src/app.html",
     "src/lib/lens",
+    "src/lib/atlas",
     "src/routes/lens",
     "static/lens",
   ]) {
@@ -42,6 +44,8 @@ try {
     images = new Set();
   assert(fs.existsSync(join(dir, "lens/studio/index.html")));
   assert(fs.existsSync(join(dir, "lens/lab/index.html")));
+  const features = premieres.map((f) => f.slug);
+  for (const slug of features) assert(fs.existsSync(join(dir, "lens", slug, "index.html")));
   const art = JSON.parse(read("evidence/lens-art.json"));
   const stats = {
     groups: groups.length,
@@ -111,6 +115,8 @@ try {
   }
   for (const [set, total] of [
     [pages, 500],
+    [chapters, 12000],
+    [bodies, 12000],
     [images, 500],
     [solo, 12000],
     [full, 12000],
@@ -132,6 +138,11 @@ try {
   });
   for (const [i, group] of groups.entries())
     reports.push({ group, sites: sites.filter((s) => s.group === i).length });
+  const featureLinks = premieres.flatMap((f) =>
+    f.sections.map((r) => [f.name, r.position, r.name, host + r.url].join(",")),
+  );
+  assert.equal(featureLinks.length, 16);
+  write("features.csv", "Feature,Position,Section,URL\n" + featureLinks.join("\n") + "\n");
   write("films.csv", catalog);
   write("chapters.csv", csv);
   execFileSync(
@@ -153,6 +164,7 @@ with zipfile.ZipFile("lens.zip") as z:
   const zip = fs.readFileSync(join(dir, "lens.zip"));
   const report = {
     stats,
+    features,
     distinctHTML: pages.size,
     distinctPosters: images.size,
     reports,

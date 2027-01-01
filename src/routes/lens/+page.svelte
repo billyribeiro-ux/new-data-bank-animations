@@ -162,6 +162,20 @@
         </button>
       </div>
     </section>
+    <aside class="ln-premieres" aria-label="Independent features">
+      <a href="/lens/breakwater/" data-sveltekit-reload>
+        <img alt="" width="1280" height="800" src="/lens/features/breakwater.jpg" />
+        <small>01　/　Animated woodcut</small>Breakwater <span>↗</span>
+      </a>
+      <a href="/lens/atlas/" data-sveltekit-reload>
+        <img alt="" width="1280" height="800" src="/lens/features/atlas.jpg" />
+        <small>02　/　Mechanical astronomy</small>Atlas of the Sun <span>↗</span>
+      </a>
+      <a href="/lens/axis/" data-sveltekit-reload>
+        <img alt="" width="1280" height="800" src="/lens/features/axis.jpg" />
+        <small>03　/　Variable typography</small>Axis <span>↗</span>
+      </a>
+    </aside>
     <div class="ln-find">
       <div class="ln-head">
         <h2>Film library<span>{list.length}</span></h2>

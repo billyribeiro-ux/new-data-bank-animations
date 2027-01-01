@@ -1,0 +1,1168 @@
+{
+  "baseline": {
+    "threshold": 0.95,
+    "totals": {
+      "posters": 500,
+      "pairs": 124750,
+      "rawFiles": {
+        "total": 500,
+        "distinct": 500,
+        "repeatedValues": 0,
+        "sharedOccurrences": 0,
+        "excessOccurrences": 0,
+        "mostUses": 1
+      },
+      "flaggedPairs": 149,
+      "flaggedPosters": 109,
+      "crossGroupFlags": 1,
+      "sameGroupNearest": 428,
+      "meanNovelty": 0.1984027
+    },
+    "flags": [
+      {
+        "a": "copper-circuit",
+        "b": "tarmac-club",
+        "similarity": 0.98431832,
+        "sameGroup": true
+      },
+      {
+        "a": "copper-circuit",
+        "b": "pace-notes",
+        "similarity": 0.98360237,
+        "sameGroup": true
+      },
+      {
+        "a": "gravel-union",
+        "b": "city-stages",
+        "similarity": 0.9820046,
+        "sameGroup": true
+      },
+      {
+        "a": "helio-club",
+        "b": "giant-weather",
+        "similarity": 0.97680912,
+        "sameGroup": true
+      },
+      {
+        "a": "city-stages",
+        "b": "pace-notes",
+        "similarity": 0.97438561,
+        "sameGroup": true
+      },
+      {
+        "a": "split-apex",
+        "b": "torque-radio",
+        "similarity": 0.97403909,
+        "sameGroup": true
+      },
+      {
+        "a": "copper-circuit",
+        "b": "sand-runner",
+        "similarity": 0.97401423,
+        "sameGroup": true
+      },
+      {
+        "a": "contour-office",
+        "b": "earth-cut",
+        "similarity": 0.97349073,
+        "sameGroup": true
+      },
+      {
+        "a": "silver-spoke",
+        "b": "city-stages",
+        "similarity": 0.97329541,
+        "sameGroup": true
+      },
+      {
+        "a": "silver-spoke",
+        "b": "pace-notes",
+        "similarity": 0.97315681,
+        "sameGroup": true
+      },
+      {
+        "a": "dry-lake",
+        "b": "lake-floor",
+        "similarity": 0.97275098,
+        "sameGroup": true
+      },
+      {
+        "a": "iron-sand",
+        "b": "light-swarm",
+        "similarity": 0.97273631,
+        "sameGroup": true
+      },
+      {
+        "a": "city-stages",
+        "b": "slip-angle",
+        "similarity": 0.97056214,
+        "sameGroup": true
+      },
+      {
+        "a": "red-chicane",
+        "b": "gravel-union",
+        "similarity": 0.97033649,
+        "sameGroup": true
+      },
+      {
+        "a": "red-chicane",
+        "b": "city-stages",
+        "similarity": 0.97021867,
+        "sameGroup": true
+      },
+      {
+        "a": "confetti-theory",
+        "b": "dust-ballet",
+        "similarity": 0.97010711,
+        "sameGroup": true
+      },
+      {
+        "a": "soft-matter",
+        "b": "atomic-garden",
+        "similarity": 0.96970997,
+        "sameGroup": true
+      },
+      {
+        "a": "light-swarm",
+        "b": "snow-engine",
+        "similarity": 0.96960781,
+        "sameGroup": true
+      },
+      {
+        "a": "tarmac-club",
+        "b": "pace-notes",
+        "similarity": 0.96936946,
+        "sameGroup": true
+      },
+      {
+        "a": "pace-notes",
+        "b": "sand-runner",
+        "similarity": 0.96910438,
+        "sameGroup": true
+      },
+      {
+        "a": "seed-bank",
+        "b": "ash-letters",
+        "similarity": 0.96871307,
+        "sameGroup": true
+      },
+      {
+        "a": "glitter-index",
+        "b": "loose-thread",
+        "similarity": 0.96782075,
+        "sameGroup": true
+      },
+      {
+        "a": "sand-runner",
+        "b": "slip-angle",
+        "similarity": 0.96762782,
+        "sameGroup": true
+      },
+      {
+        "a": "copper-circuit",
+        "b": "silver-spoke",
+        "similarity": 0.96733615,
+        "sameGroup": true
+      },
+      {
+        "a": "copper-circuit",
+        "b": "slip-angle",
+        "similarity": 0.96717912,
+        "sameGroup": true
+      },
+      {
+        "a": "gradient",
+        "b": "lake-floor",
+        "similarity": 0.9669488,
+        "sameGroup": true
+      },
+      {
+        "a": "soft-collision",
+        "b": "thousand-wings",
+        "similarity": 0.96648143,
+        "sameGroup": true
+      },
+      {
+        "a": "split-apex",
+        "b": "slip-angle",
+        "similarity": 0.96634306,
+        "sameGroup": true
+      },
+      {
+        "a": "fountain-club",
+        "b": "orbit-noise",
+        "similarity": 0.96601966,
+        "sameGroup": true
+      },
+      {
+        "a": "search-beacon",
+        "b": "center-stage",
+        "similarity": 0.96599184,
+        "sameGroup": true
+      },
+      {
+        "a": "orbit-noise",
+        "b": "glitter-index",
+        "similarity": 0.96596247,
+        "sameGroup": true
+      },
+      {
+        "a": "pace-notes",
+        "b": "slip-angle",
+        "similarity": 0.96559008,
+        "sameGroup": true
+      },
+      {
+        "a": "copper-circuit",
+        "b": "city-stages",
+        "similarity": 0.96553001,
+        "sameGroup": true
+      },
+      {
+        "a": "station-index",
+        "b": "circular-city",
+        "similarity": 0.96453908,
+        "sameGroup": true
+      },
+      {
+        "a": "signal-map",
+        "b": "polar-menu",
+        "similarity": 0.96432655,
+        "sameGroup": true
+      },
+      {
+        "a": "photon-choir",
+        "b": "seed-bank",
+        "similarity": 0.96431189,
+        "sameGroup": true
+      },
+      {
+        "a": "copper-circuit",
+        "b": "velodrome",
+        "similarity": 0.96385619,
+        "sameGroup": true
+      },
+      {
+        "a": "iron-sand",
+        "b": "snow-engine",
+        "similarity": 0.96384087,
+        "sameGroup": true
+      },
+      {
+        "a": "blue-mass",
+        "b": "night-flight",
+        "similarity": 0.96372622,
+        "sameGroup": true
+      },
+      {
+        "a": "bright-signal",
+        "b": "static-coast",
+        "similarity": 0.96355815,
+        "sameGroup": false
+      },
+      {
+        "a": "split-apex",
+        "b": "green-flag",
+        "similarity": 0.9631741,
+        "sameGroup": true
+      },
+      {
+        "a": "ice-courier",
+        "b": "wake-line",
+        "similarity": 0.9628245,
+        "sameGroup": true
+      },
+      {
+        "a": "star-scatter",
+        "b": "iron-sand",
+        "similarity": 0.96270628,
+        "sameGroup": true
+      },
+      {
+        "a": "ash-letters",
+        "b": "soft-collision",
+        "similarity": 0.96256509,
+        "sameGroup": true
+      },
+      {
+        "a": "circle-sound",
+        "b": "navigation-club",
+        "similarity": 0.96235865,
+        "sameGroup": true
+      },
+      {
+        "a": "beacon-nine",
+        "b": "polar-exchange",
+        "similarity": 0.96172304,
+        "sameGroup": true
+      },
+      {
+        "a": "quiet-fire",
+        "b": "shape-memory",
+        "similarity": 0.96165128,
+        "sameGroup": true
+      },
+      {
+        "a": "city-stages",
+        "b": "club-midnight",
+        "similarity": 0.96157901,
+        "sameGroup": true
+      },
+      {
+        "a": "helio-club",
+        "b": "gravity-well",
+        "similarity": 0.96150949,
+        "sameGroup": true
+      },
+      {
+        "a": "dry-lake",
+        "b": "gradient",
+        "similarity": 0.96137483,
+        "sameGroup": true
+      },
+      {
+        "a": "lake-floor",
+        "b": "sandstone-city",
+        "similarity": 0.96127284,
+        "sameGroup": true
+      },
+      {
+        "a": "dry-lake",
+        "b": "sandstone-city",
+        "similarity": 0.96123018,
+        "sameGroup": true
+      },
+      {
+        "a": "green-flag",
+        "b": "torque-radio",
+        "similarity": 0.96122412,
+        "sameGroup": true
+      },
+      {
+        "a": "third-dawn",
+        "b": "beacon-nine",
+        "similarity": 0.96113227,
+        "sameGroup": true
+      },
+      {
+        "a": "field-music",
+        "b": "blue-mass",
+        "similarity": 0.96084787,
+        "sameGroup": true
+      },
+      {
+        "a": "star-scatter",
+        "b": "snow-engine",
+        "similarity": 0.9608069,
+        "sameGroup": true
+      },
+      {
+        "a": "pace-notes",
+        "b": "factory-seven",
+        "similarity": 0.96072404,
+        "sameGroup": true
+      },
+      {
+        "a": "fault-lines",
+        "b": "old-coast",
+        "similarity": 0.9606469,
+        "sameGroup": true
+      },
+      {
+        "a": "far-harbor",
+        "b": "transit-choir",
+        "similarity": 0.96063936,
+        "sameGroup": true
+      },
+      {
+        "a": "search-beacon",
+        "b": "open-channel",
+        "similarity": 0.96036067,
+        "sameGroup": true
+      },
+      {
+        "a": "city-stages",
+        "b": "torque-radio",
+        "similarity": 0.96032332,
+        "sameGroup": true
+      },
+      {
+        "a": "flood-map",
+        "b": "basin-survey",
+        "similarity": 0.96002217,
+        "sameGroup": true
+      },
+      {
+        "a": "silver-city",
+        "b": "quiet-orbit",
+        "similarity": 0.95991421,
+        "sameGroup": true
+      },
+      {
+        "a": "copper-circuit",
+        "b": "factory-seven",
+        "similarity": 0.95988055,
+        "sameGroup": true
+      },
+      {
+        "a": "long-run",
+        "b": "pace-notes",
+        "similarity": 0.95967608,
+        "sameGroup": true
+      },
+      {
+        "a": "minute-hand",
+        "b": "marine-hours",
+        "similarity": 0.95955251,
+        "sameGroup": true
+      },
+      {
+        "a": "long-run",
+        "b": "copper-circuit",
+        "similarity": 0.95950859,
+        "sameGroup": true
+      },
+      {
+        "a": "dust-ballet",
+        "b": "bright-signal",
+        "similarity": 0.95946747,
+        "sameGroup": true
+      },
+      {
+        "a": "radial-office",
+        "b": "orbit-supply",
+        "similarity": 0.95936351,
+        "sameGroup": true
+      },
+      {
+        "a": "red-chicane",
+        "b": "silver-spoke",
+        "similarity": 0.95920697,
+        "sameGroup": true
+      },
+      {
+        "a": "giant-weather",
+        "b": "third-dawn",
+        "similarity": 0.95919413,
+        "sameGroup": true
+      },
+      {
+        "a": "tarmac-club",
+        "b": "silver-spoke",
+        "similarity": 0.95901022,
+        "sameGroup": true
+      },
+      {
+        "a": "light-swarm",
+        "b": "quiet-fire",
+        "similarity": 0.9588628,
+        "sameGroup": true
+      },
+      {
+        "a": "powder-room",
+        "b": "whirl-pool",
+        "similarity": 0.95880224,
+        "sameGroup": true
+      },
+      {
+        "a": "field-notes",
+        "b": "terra-index",
+        "similarity": 0.95851825,
+        "sameGroup": true
+      },
+      {
+        "a": "shelf-atlas",
+        "b": "lunar-relief",
+        "similarity": 0.95841964,
+        "sameGroup": true
+      },
+      {
+        "a": "north-dial",
+        "b": "station-index",
+        "similarity": 0.95832999,
+        "sameGroup": true
+      },
+      {
+        "a": "ice-courier",
+        "b": "vacuum-bloom",
+        "similarity": 0.95828848,
+        "sameGroup": true
+      },
+      {
+        "a": "giant-weather",
+        "b": "gravity-well",
+        "similarity": 0.95818643,
+        "sameGroup": true
+      },
+      {
+        "a": "sand-table",
+        "b": "ice-tongue",
+        "similarity": 0.95814209,
+        "sameGroup": true
+      },
+      {
+        "a": "slip-angle",
+        "b": "torque-radio",
+        "similarity": 0.95799772,
+        "sameGroup": true
+      },
+      {
+        "a": "splice-house",
+        "b": "lemon-negative",
+        "similarity": 0.95751808,
+        "sameGroup": true
+      },
+      {
+        "a": "fault-lines",
+        "b": "field-notes",
+        "similarity": 0.95746844,
+        "sameGroup": true
+      },
+      {
+        "a": "velodrome",
+        "b": "torque-radio",
+        "similarity": 0.95736485,
+        "sameGroup": true
+      },
+      {
+        "a": "club-midnight",
+        "b": "green-flag",
+        "similarity": 0.95734385,
+        "sameGroup": true
+      },
+      {
+        "a": "sand-runner",
+        "b": "velodrome",
+        "similarity": 0.95728502,
+        "sameGroup": true
+      },
+      {
+        "a": "long-run",
+        "b": "factory-seven",
+        "similarity": 0.95721268,
+        "sameGroup": true
+      },
+      {
+        "a": "long-run",
+        "b": "slip-angle",
+        "similarity": 0.95697104,
+        "sameGroup": true
+      },
+      {
+        "a": "heavy-rain",
+        "b": "city-stages",
+        "similarity": 0.95694506,
+        "sameGroup": true
+      },
+      {
+        "a": "silver-spoke",
+        "b": "velodrome",
+        "similarity": 0.95688327,
+        "sameGroup": true
+      },
+      {
+        "a": "green-flag",
+        "b": "velodrome",
+        "similarity": 0.95678283,
+        "sameGroup": true
+      },
+      {
+        "a": "fire-season",
+        "b": "day-zero",
+        "similarity": 0.95649156,
+        "sameGroup": true
+      },
+      {
+        "a": "magnet-studio",
+        "b": "mirror-dust",
+        "similarity": 0.95634172,
+        "sameGroup": true
+      },
+      {
+        "a": "gradient",
+        "b": "sandstone-city",
+        "similarity": 0.95620137,
+        "sameGroup": true
+      },
+      {
+        "a": "vacuum-bloom",
+        "b": "beacon-nine",
+        "similarity": 0.95585932,
+        "sameGroup": true
+      },
+      {
+        "a": "star-scatter",
+        "b": "bright-signal",
+        "similarity": 0.95584929,
+        "sameGroup": true
+      },
+      {
+        "a": "powder-room",
+        "b": "field-music",
+        "similarity": 0.95576067,
+        "sameGroup": true
+      },
+      {
+        "a": "snow-engine",
+        "b": "quiet-fire",
+        "similarity": 0.9556583,
+        "sameGroup": true
+      },
+      {
+        "a": "garage-zero",
+        "b": "tarmac-club",
+        "similarity": 0.9556417,
+        "sameGroup": true
+      },
+      {
+        "a": "sea-foam",
+        "b": "atomic-garden",
+        "similarity": 0.95562852,
+        "sameGroup": true
+      },
+      {
+        "a": "north-dial",
+        "b": "circular-city",
+        "similarity": 0.95534955,
+        "sameGroup": true
+      },
+      {
+        "a": "light-swarm",
+        "b": "confetti-theory",
+        "similarity": 0.95518183,
+        "sameGroup": true
+      },
+      {
+        "a": "ash-letters",
+        "b": "glitter-index",
+        "similarity": 0.95510341,
+        "sameGroup": true
+      },
+      {
+        "a": "shore-glass",
+        "b": "field-kit",
+        "similarity": 0.95499904,
+        "sameGroup": true
+      },
+      {
+        "a": "shelf-atlas",
+        "b": "crater-study",
+        "similarity": 0.95478131,
+        "sameGroup": true
+      },
+      {
+        "a": "long-run",
+        "b": "city-stages",
+        "similarity": 0.95471592,
+        "sameGroup": true
+      },
+      {
+        "a": "pace-notes",
+        "b": "torque-radio",
+        "similarity": 0.95455606,
+        "sameGroup": true
+      },
+      {
+        "a": "split-apex",
+        "b": "club-midnight",
+        "similarity": 0.9545326,
+        "sameGroup": true
+      },
+      {
+        "a": "far-harbor",
+        "b": "ice-courier",
+        "similarity": 0.95445083,
+        "sameGroup": true
+      },
+      {
+        "a": "silver-spoke",
+        "b": "slip-angle",
+        "similarity": 0.95407342,
+        "sameGroup": true
+      },
+      {
+        "a": "split-apex",
+        "b": "sand-runner",
+        "similarity": 0.9539739,
+        "sameGroup": true
+      },
+      {
+        "a": "westward",
+        "b": "rock-garden",
+        "similarity": 0.9539344,
+        "sameGroup": true
+      },
+      {
+        "a": "tarmac-club",
+        "b": "sand-runner",
+        "similarity": 0.95388844,
+        "sameGroup": true
+      },
+      {
+        "a": "city-stages",
+        "b": "sand-runner",
+        "similarity": 0.95373202,
+        "sameGroup": true
+      },
+      {
+        "a": "projector-supply",
+        "b": "field-kit",
+        "similarity": 0.95344655,
+        "sameGroup": true
+      },
+      {
+        "a": "tarmac-club",
+        "b": "city-stages",
+        "similarity": 0.95344015,
+        "sameGroup": true
+      },
+      {
+        "a": "vacuum-bloom",
+        "b": "landing-party",
+        "similarity": 0.95338996,
+        "sameGroup": true
+      },
+      {
+        "a": "pace-notes",
+        "b": "velodrome",
+        "similarity": 0.95330976,
+        "sameGroup": true
+      },
+      {
+        "a": "club-midnight",
+        "b": "slip-angle",
+        "similarity": 0.95330356,
+        "sameGroup": true
+      },
+      {
+        "a": "giant-weather",
+        "b": "beacon-nine",
+        "similarity": 0.95321816,
+        "sameGroup": true
+      },
+      {
+        "a": "gravel-union",
+        "b": "club-midnight",
+        "similarity": 0.95257717,
+        "sameGroup": true
+      },
+      {
+        "a": "open-meridian",
+        "b": "giant-weather",
+        "similarity": 0.95253206,
+        "sameGroup": true
+      },
+      {
+        "a": "split-apex",
+        "b": "city-stages",
+        "similarity": 0.95250008,
+        "sameGroup": true
+      },
+      {
+        "a": "split-apex",
+        "b": "pace-notes",
+        "similarity": 0.95239549,
+        "sameGroup": true
+      },
+      {
+        "a": "radial-office",
+        "b": "open-channel",
+        "similarity": 0.9523413,
+        "sameGroup": true
+      },
+      {
+        "a": "ash-letters",
+        "b": "orbit-noise",
+        "similarity": 0.95209653,
+        "sameGroup": true
+      },
+      {
+        "a": "red-chicane",
+        "b": "club-midnight",
+        "similarity": 0.9520863,
+        "sameGroup": true
+      },
+      {
+        "a": "drift-school",
+        "b": "silver-spoke",
+        "similarity": 0.95195705,
+        "sameGroup": true
+      },
+      {
+        "a": "gravel-union",
+        "b": "heavy-rain",
+        "similarity": 0.95195129,
+        "sameGroup": true
+      },
+      {
+        "a": "tarmac-club",
+        "b": "slip-angle",
+        "similarity": 0.9518771,
+        "sameGroup": true
+      },
+      {
+        "a": "gravity-well",
+        "b": "polar-exchange",
+        "similarity": 0.95185427,
+        "sameGroup": true
+      },
+      {
+        "a": "gravel-union",
+        "b": "slip-angle",
+        "similarity": 0.95171682,
+        "sameGroup": true
+      },
+      {
+        "a": "third-dawn",
+        "b": "vacuum-bloom",
+        "similarity": 0.95142587,
+        "sameGroup": true
+      },
+      {
+        "a": "silver-spoke",
+        "b": "sand-runner",
+        "similarity": 0.95139747,
+        "sameGroup": true
+      },
+      {
+        "a": "orphan-light",
+        "b": "day-zero",
+        "similarity": 0.9513097,
+        "sameGroup": true
+      },
+      {
+        "a": "final-call",
+        "b": "quiet-orbit",
+        "similarity": 0.95117829,
+        "sameGroup": true
+      },
+      {
+        "a": "terra-index",
+        "b": "earth-cut",
+        "similarity": 0.95114293,
+        "sameGroup": true
+      },
+      {
+        "a": "gravel-union",
+        "b": "pace-notes",
+        "similarity": 0.95110868,
+        "sameGroup": true
+      },
+      {
+        "a": "slip-angle",
+        "b": "velodrome",
+        "similarity": 0.95087634,
+        "sameGroup": true
+      },
+      {
+        "a": "split-apex",
+        "b": "velodrome",
+        "similarity": 0.95081912,
+        "sameGroup": true
+      },
+      {
+        "a": "twenty-four",
+        "b": "moon-phase",
+        "similarity": 0.9507739,
+        "sameGroup": true
+      },
+      {
+        "a": "sand-runner",
+        "b": "torque-radio",
+        "similarity": 0.95067149,
+        "sameGroup": true
+      },
+      {
+        "a": "split-apex",
+        "b": "quarter-light",
+        "similarity": 0.95057486,
+        "sameGroup": true
+      },
+      {
+        "a": "red-chicane",
+        "b": "heavy-rain",
+        "similarity": 0.95052658,
+        "sameGroup": true
+      },
+      {
+        "a": "wake-line",
+        "b": "vacuum-bloom",
+        "similarity": 0.95036251,
+        "sameGroup": true
+      },
+      {
+        "a": "quarter-light",
+        "b": "silver-spoke",
+        "similarity": 0.95033775,
+        "sameGroup": true
+      },
+      {
+        "a": "star-scatter",
+        "b": "loose-thread",
+        "similarity": 0.95011661,
+        "sameGroup": true
+      },
+      {
+        "a": "star-scatter",
+        "b": "light-swarm",
+        "similarity": 0.95008713,
+        "sameGroup": true
+      },
+      {
+        "a": "crater-study",
+        "b": "delta-works",
+        "similarity": 0.95007849,
+        "sameGroup": true
+      }
+    ]
+  },
+  "chapters": [3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 24],
+  "refinement": [
+    2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24
+  ],
+  "frames": {
+    "iron-sand": {
+      "chapter": 24,
+      "time": 46
+    },
+    "light-swarm": {
+      "chapter": 13,
+      "time": 24
+    },
+    "ice-courier": {
+      "chapter": 21,
+      "time": 40
+    },
+    "dust-ballet": {
+      "chapter": 19,
+      "time": 36
+    },
+    "gravel-union": {
+      "chapter": 15,
+      "time": 28
+    },
+    "marine-hours": {
+      "chapter": 15,
+      "time": 28
+    },
+    "copper-circuit": {
+      "chapter": 7,
+      "time": 15
+    },
+    "seed-bank": {
+      "chapter": 23,
+      "time": 44
+    },
+    "field-notes": {
+      "chapter": 7,
+      "time": 15
+    },
+    "giant-weather": {
+      "chapter": 15,
+      "time": 28
+    },
+    "heavy-rain": {
+      "chapter": 24,
+      "time": 46
+    },
+    "soft-collision": {
+      "chapter": 7,
+      "time": 12
+    },
+    "crater-study": {
+      "chapter": 16,
+      "time": 37.5
+    },
+    "orbit-noise": {
+      "chapter": 21,
+      "time": 40
+    },
+    "lemon-negative": {
+      "chapter": 13,
+      "time": 24
+    },
+    "tarmac-club": {
+      "chapter": 20,
+      "time": 47.5
+    },
+    "glitter-index": {
+      "chapter": 13,
+      "time": 24
+    },
+    "ice-tongue": {
+      "chapter": 3,
+      "time": 5
+    },
+    "station-index": {
+      "chapter": 24,
+      "time": 46
+    },
+    "quarter-light": {
+      "chapter": 9,
+      "time": 16
+    },
+    "loose-thread": {
+      "chapter": 3,
+      "time": 4
+    },
+    "silver-spoke": {
+      "chapter": 7,
+      "time": 15
+    },
+    "snow-engine": {
+      "chapter": 24,
+      "time": 46
+    },
+    "rock-garden": {
+      "chapter": 17,
+      "time": 32
+    },
+    "basin-survey": {
+      "chapter": 24,
+      "time": 57.5
+    },
+    "center-stage": {
+      "chapter": 5,
+      "time": 8
+    },
+    "vacuum-bloom": {
+      "chapter": 19,
+      "time": 36
+    },
+    "city-stages": {
+      "chapter": 22,
+      "time": 52.5
+    },
+    "shape-memory": {
+      "chapter": 23,
+      "time": 44
+    },
+    "polar-menu": {
+      "chapter": 5,
+      "time": 8
+    },
+    "pace-notes": {
+      "chapter": 7,
+      "time": 12
+    },
+    "earth-cut": {
+      "chapter": 8,
+      "time": 17.5
+    },
+    "day-zero": {
+      "chapter": 5,
+      "time": 8
+    },
+    "sand-runner": {
+      "chapter": 13,
+      "time": 24
+    },
+    "whirl-pool": {
+      "chapter": 15,
+      "time": 28
+    },
+    "transit-choir": {
+      "chapter": 9,
+      "time": 16
+    },
+    "club-midnight": {
+      "chapter": 15,
+      "time": 35
+    },
+    "field-music": {
+      "chapter": 9,
+      "time": 16
+    },
+    "gradient": {
+      "chapter": 9,
+      "time": 20
+    },
+    "gravity-well": {
+      "chapter": 13,
+      "time": 24
+    },
+    "field-kit": {
+      "chapter": 23,
+      "time": 44
+    },
+    "slip-angle": {
+      "chapter": 19,
+      "time": 45
+    },
+    "atomic-garden": {
+      "chapter": 17,
+      "time": 32
+    },
+    "lake-floor": {
+      "chapter": 23,
+      "time": 55
+    },
+    "orbit-supply": {
+      "chapter": 11,
+      "time": 20
+    },
+    "factory-seven": {
+      "chapter": 13,
+      "time": 24
+    },
+    "night-flight": {
+      "chapter": 13,
+      "time": 24
+    },
+    "sandstone-city": {
+      "chapter": 15,
+      "time": 35
+    },
+    "circular-city": {
+      "chapter": 15,
+      "time": 28
+    },
+    "beacon-nine": {
+      "chapter": 13,
+      "time": 24
+    },
+    "green-flag": {
+      "chapter": 13,
+      "time": 30
+    },
+    "bright-signal": {
+      "chapter": 13,
+      "time": 24
+    },
+    "old-coast": {
+      "chapter": 8,
+      "time": 17.5
+    },
+    "quiet-orbit": {
+      "chapter": 19,
+      "time": 36
+    },
+    "velodrome": {
+      "chapter": 11,
+      "time": 20
+    },
+    "lunar-relief": {
+      "chapter": 11,
+      "time": 25
+    },
+    "open-channel": {
+      "chapter": 13,
+      "time": 24
+    },
+    "torque-radio": {
+      "chapter": 21,
+      "time": 40
+    },
+    "mirror-dust": {
+      "chapter": 19,
+      "time": 36
+    },
+    "moon-phase": {
+      "chapter": 11,
+      "time": 20
+    },
+    "navigation-club": {
+      "chapter": 17,
+      "time": 32
+    }
+  }
+}

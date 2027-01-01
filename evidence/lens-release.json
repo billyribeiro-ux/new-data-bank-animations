@@ -1,83 +1,88 @@
 {
   "browser": "159.0.8154.113",
+  "covers": [
+    ["/lens/breakwater/", 1280, 800],
+    ["/lens/atlas/", 1280, 800],
+    ["/lens/axis/", 1280, 800]
+  ],
   "pages": 500,
   "videos": 500,
   "decoded": 500,
-  "zip": "ce1025d2dc885b7e0a2f1f7486bd3ae85cb020f1723198028af9d4f5ed844e44",
+  "zip": "9e119bbef65c4bd333d73494a7e3aa64dc842e41b38bff3a72625aeff5e2af62",
   "errors": [],
   "method": "Loaded all project HTML, recording HEAD requests, downloaded ZIP digest, gallery pagination at 390x844. Twelve full-document Night Ferry / gallery round trips with BFCache disabled and forced GC on return. Counts are observations only.",
   "heap": [
     {
       "documents": 2,
-      "nodes": 865,
+      "nodes": 895,
       "jsEventListeners": 47,
-      "bytes": 4602160
+      "bytes": 5036808
     },
     {
       "documents": 2,
-      "nodes": 865,
+      "nodes": 895,
       "jsEventListeners": 47,
-      "bytes": 4395640
+      "bytes": 4816780
     },
     {
       "documents": 2,
-      "nodes": 865,
+      "nodes": 895,
       "jsEventListeners": 47,
-      "bytes": 4387348
+      "bytes": 4831024
     },
     {
       "documents": 2,
-      "nodes": 865,
+      "nodes": 895,
       "jsEventListeners": 47,
-      "bytes": 4388744
+      "bytes": 4818796
     },
     {
       "documents": 2,
-      "nodes": 865,
+      "nodes": 895,
       "jsEventListeners": 47,
-      "bytes": 4385520
+      "bytes": 4826004
     },
     {
       "documents": 2,
-      "nodes": 865,
+      "nodes": 895,
       "jsEventListeners": 47,
-      "bytes": 4392352
+      "bytes": 4822244
     },
     {
       "documents": 2,
-      "nodes": 865,
+      "nodes": 895,
       "jsEventListeners": 47,
-      "bytes": 4385168
+      "bytes": 4837888
     },
     {
       "documents": 2,
-      "nodes": 865,
+      "nodes": 895,
       "jsEventListeners": 47,
-      "bytes": 4392880
+      "bytes": 4834424
     },
     {
       "documents": 2,
-      "nodes": 865,
+      "nodes": 895,
       "jsEventListeners": 47,
-      "bytes": 4392328
+      "bytes": 4824064
     },
     {
       "documents": 2,
-      "nodes": 865,
+      "nodes": 895,
       "jsEventListeners": 47,
-      "bytes": 4390812
+      "bytes": 4829980
     },
     {
       "documents": 2,
-      "nodes": 865,
+      "nodes": 895,
       "jsEventListeners": 47,
-      "bytes": 4387244
+      "bytes": 4823300
     },
     {
       "documents": 2,
-      "nodes": 865,
+      "nodes": 895,
       "jsEventListeners": 47,
-      "bytes": 4392932
+      "bytes": 4836612
     }
   ]
 }

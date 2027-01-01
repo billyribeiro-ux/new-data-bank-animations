@@ -55,6 +55,19 @@ try {
   });
   await p.goto(base + "/lens/");
   await p.waitForSelector("[data-ready=true]");
+  const covers = await p.locator(".ln-premieres a").evaluateAll(async (nodes) =>
+    Promise.all(
+      nodes.map(async (a) => {
+        const img = a.querySelector("img");
+        await img.decode();
+        return [a.pathname, img.naturalWidth, img.naturalHeight];
+      }),
+    ),
+  );
+  assert.deepEqual(
+    covers,
+    report.features.map((f) => ["/lens/" + f + "/", 1280, 800]),
+  );
   const found = new Set();
   for (let i = 0; i < 25; i++) {
     if (i) {
@@ -107,6 +120,7 @@ try {
   }
   const result = {
     browser: b.version(),
+    covers,
     pages: checks.length,
     videos: checks.length,
     decoded: found.size,

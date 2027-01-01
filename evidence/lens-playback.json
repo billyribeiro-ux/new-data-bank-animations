@@ -1,0 +1,50 @@
+{
+  "host": "http://127.0.0.1:4520",
+  "chrome": "159.0.8154.113",
+  "errors": [],
+  "pause": {
+    "frozen": {
+      "scrollY": 188,
+      "p": 0.23475595263946794,
+      "time": 0.555,
+      "url": "http://127.0.0.1:4520/lens/night-ferry/",
+      "layer": "transform: translate(4.03467%, 0%) scale(1.1616) rotate(0deg);",
+      "wipe": "opacity: 0.133006; clip-path: circle(25.5511%); transform: scale(0.772505);",
+      "copy": "opacity: 0.676388;"
+    },
+    "resumed": {
+      "scrollY": 200,
+      "p": 0.25029236439144037,
+      "time": 0.572,
+      "url": "http://127.0.0.1:4520/lens/night-ferry/",
+      "layer": "transform: translate(4.24654%, 0%) scale(1.17433) rotate(0deg);",
+      "wipe": "opacity: 0.148341; clip-path: circle(28.497%); transform: scale(0.786629);",
+      "copy": "opacity: 0.632576;"
+    }
+  },
+  "keyboard": ["ArrowRight", "PageUp", "Shift+Space"],
+  "jumps": [
+    {
+      "chapters": [1, 24],
+      "frames": 95,
+      "covered": true
+    },
+    {
+      "chapters": [24, 1],
+      "frames": 95,
+      "covered": true
+    }
+  ],
+  "wheel": ["inertial reversal", "advance", "return"],
+  "jumpReversal": "End interrupted by Home",
+  "touch": ["advance", "return"],
+  "reducedMedia": {
+    "chapter8": 2.422608,
+    "chapter23": 7.613913,
+    "delayedSolo24": 7.96
+  },
+  "pausedMedia": {
+    "chapter7": 2.076521,
+    "elapsed": 0
+  }
+}

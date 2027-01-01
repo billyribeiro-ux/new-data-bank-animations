@@ -1,0 +1,139 @@
+{
+  "method": "Desktop 1280×800 interactions and 390×844 reduced-motion section links in three engines. Chrome verifies both downloaded files. Mobile sizes are emulated.",
+  "reports": [
+    {
+      "engine": "chromium",
+      "version": "159.0.8154.113",
+      "tests": [
+        {
+          "slug": "breakwater",
+          "sections": ["The shore", "Editions", "The cut", "Print room"],
+          "checks": [
+            "PNG 1800×1350",
+            "frozen pixels",
+            "resume",
+            "navigate",
+            "ink choice",
+            "sunset",
+            "three print layers"
+          ]
+        },
+        {
+          "slug": "atlas",
+          "sections": ["The instrument", "The Sun", "Mercury", "Earth", "Saturn", "Colophon"],
+          "checks": [
+            "End",
+            "Home",
+            "pause during movement",
+            "wheel while paused",
+            "resume",
+            "chapter menu",
+            "speed control",
+            "rotation input"
+          ],
+          "renderer": "webgl",
+          "jump": [1, 6]
+        },
+        {
+          "slug": "axis",
+          "sections": ["Cover", "Weight", "Slant", "Glyphs", "Designer", "Credits"],
+          "checks": [
+            "End",
+            "Home",
+            "pause during movement",
+            "wheel while paused",
+            "resume",
+            "CSS with embedded WOFF2"
+          ],
+          "renderer": null,
+          "jump": [1, 6]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "version": "162.0.1",
+      "tests": [
+        {
+          "slug": "breakwater",
+          "sections": ["The shore", "Editions", "The cut", "Print room"],
+          "checks": [
+            "frozen pixels",
+            "resume",
+            "navigate",
+            "ink choice",
+            "sunset",
+            "three print layers"
+          ]
+        },
+        {
+          "slug": "atlas",
+          "sections": ["The instrument", "The Sun", "Mercury", "Earth", "Saturn", "Colophon"],
+          "checks": [
+            "End",
+            "Home",
+            "pause during movement",
+            "wheel while paused",
+            "resume",
+            "chapter menu",
+            "speed control",
+            "rotation input"
+          ],
+          "renderer": "webgl",
+          "jump": [1, 6]
+        },
+        {
+          "slug": "axis",
+          "sections": ["Cover", "Weight", "Slant", "Glyphs", "Designer", "Credits"],
+          "checks": ["End", "Home", "pause during movement", "wheel while paused", "resume"],
+          "renderer": null,
+          "jump": [1, 6]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "version": "27.2",
+      "tests": [
+        {
+          "slug": "breakwater",
+          "sections": ["The shore", "Editions", "The cut", "Print room"],
+          "checks": [
+            "frozen pixels",
+            "resume",
+            "navigate",
+            "ink choice",
+            "sunset",
+            "three print layers"
+          ]
+        },
+        {
+          "slug": "atlas",
+          "sections": ["The instrument", "The Sun", "Mercury", "Earth", "Saturn", "Colophon"],
+          "checks": [
+            "End",
+            "Home",
+            "pause during movement",
+            "wheel while paused",
+            "resume",
+            "chapter menu",
+            "speed control",
+            "rotation input"
+          ],
+          "renderer": "webgl",
+          "jump": [1, 6]
+        },
+        {
+          "slug": "axis",
+          "sections": ["Cover", "Weight", "Slant", "Glyphs", "Designer", "Credits"],
+          "checks": ["End", "Home", "pause during movement", "wheel while paused", "resume"],
+          "renderer": null,
+          "jump": [1, 6]
+        }
+      ],
+      "errors": []
+    }
+  ]
+}

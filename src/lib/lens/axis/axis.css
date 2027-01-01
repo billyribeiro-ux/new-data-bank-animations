@@ -1,0 +1,409 @@
+html:has(.axis-foundry[data-paused="true"]) {
+  overflow: hidden;
+}
+@font-face {
+  font-family: AxisFlex;
+  src: url("@fontsource-variable/roboto-flex/files/roboto-flex-latin-full-normal.woff2")
+    format("woff2");
+  font-weight: 100 1000;
+  font-display: swap;
+}
+body:has(.axis-foundry) {
+  margin: 0;
+  background: #ff4926;
+}
+.axis-foundry {
+  height: 600dvh;
+  font:
+    500 16px/1 AxisFlex,
+    sans-serif;
+  --ink: #14131b;
+  --accent: #ff4926;
+  --paper: #fff9e9;
+}
+.axis-foundry * {
+  box-sizing: border-box;
+}
+.axis-foundry .spread {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  padding: 0 3.6vw;
+  overflow: hidden;
+  background: var(--accent);
+  color: var(--ink);
+}
+.axis-foundry .s1,
+.axis-foundry .s5 {
+  background: var(--ink);
+  color: var(--paper);
+}
+.axis-foundry .s2 {
+  background: #c6a8ff;
+}
+.axis-foundry .s3 {
+  background: var(--paper);
+}
+.axis-foundry .s4 {
+  background: #ddfe69;
+}
+.axis-foundry :is(a, button, input) {
+  color: inherit;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  text-decoration: none;
+  padding: 0;
+  font: inherit;
+  letter-spacing: inherit;
+}
+.axis-foundry button,
+.axis-foundry a {
+  min-height: 42px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.axis-foundry :is(button, a):hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.axis-foundry :focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 2px;
+}
+.axis-foundry :is(header, nav, .legend, .deck, footer, .buttons) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+}
+.axis-foundry header {
+  height: clamp(69px, 11vh, 115px);
+  border-bottom: 2px solid;
+}
+.axis-foundry .signature {
+  gap: 9px;
+  font-weight: 1000;
+  font-size: clamp(27px, 3.1vw, 53px);
+  letter-spacing: -0.034em;
+}
+.axis-foundry .signature svg {
+  width: 1.23em;
+}
+.axis-foundry :is(header span, .legend, nav, small, code) {
+  font:
+    400 clamp(10px, 0.9vw, 14px)/1.3 "Space Mono",
+    monospace;
+  text-transform: uppercase;
+}
+.axis-foundry header span {
+  margin-right: auto;
+  margin-left: 3vw;
+}
+.axis-foundry .designer {
+  background: var(--ink);
+  color: var(--paper);
+  border-radius: 40px;
+  padding: 0 23px;
+  font-weight: 700;
+}
+.axis-foundry :is(.s1, .s5) .designer {
+  background: var(--paper);
+  color: var(--ink);
+}
+.axis-foundry .motion {
+  width: 42px;
+  font-weight: 900;
+  border: 1px solid;
+  border-radius: 50%;
+}
+.axis-foundry .stage {
+  min-height: 0;
+  min-width: 0;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  padding: 2vh 0 3vh;
+}
+.axis-foundry .poster {
+  margin: 0;
+  min-height: 0;
+  min-width: 0;
+  align-self: center;
+  justify-self: center;
+  height: min(91%, 47vw);
+  width: min(94%, 142vh);
+  font-family: AxisFlex, sans-serif;
+  letter-spacing: -0.056em;
+}
+.axis-foundry .poster svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.axis-foundry .s5 .poster {
+  --accent: #c6a8ff;
+}
+.axis-foundry h2 {
+  font-size: clamp(29px, 5.2vw, 9vh);
+  letter-spacing: -0.033em;
+  margin: 0;
+  font-variation-settings:
+    "wght" 795,
+    "wdth" 111;
+}
+.axis-foundry p {
+  margin: 0;
+  line-height: 1.24;
+}
+.axis-foundry :is(.deck, footer) {
+  font-weight: 600;
+  font-size: clamp(15px, 1.5vw, 24px);
+  letter-spacing: -0.03em;
+}
+.axis-foundry footer p {
+  font-size: 0.85em;
+  margin-right: auto;
+}
+.axis-foundry nav {
+  border-top: 2px solid;
+  min-height: 8vh;
+}
+.axis-foundry nav button {
+  display: flex;
+  gap: 10px;
+  text-transform: uppercase;
+  position: relative;
+}
+.axis-foundry nav [aria-current]:before {
+  content: "";
+  width: 0.8em;
+  height: 0.8em;
+  background: currentColor;
+  border-radius: 50%;
+}
+.axis-foundry .shutter {
+  position: absolute;
+  inset: 0;
+  background: #18151f;
+  pointer-events: none;
+}
+.axis-foundry article {
+  align-self: center;
+}
+.axis-foundry .mass {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--accent);
+}
+.axis-foundry .mass div {
+  display: grid;
+  justify-items: center;
+  flex: 1;
+  min-width: 0;
+}
+.axis-foundry .mass span {
+  font-size: min(18.5vw, 36vh);
+  line-height: 1.3;
+}
+.axis-foundry .mass small {
+  color: var(--paper);
+}
+.axis-foundry .slip {
+  position: relative;
+  perspective: 620px;
+  transform-style: preserve-3d;
+  align-self: stretch;
+  display: grid;
+  place-items: center;
+}
+.axis-foundry .slip b {
+  position: absolute;
+  font-size: min(26vw, 42vh);
+  letter-spacing: -0.035em;
+  color: #c6a8ff;
+  -webkit-text-stroke: 2px var(--ink);
+}
+.axis-foundry .slip b:last-child {
+  color: var(--ink);
+}
+.axis-foundry :is(.glyphs, .bench) {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  align-items: center;
+  gap: 6vw;
+  min-height: 0;
+}
+.axis-foundry .glyph {
+  position: relative;
+  text-align: center;
+  border-block: 1px dashed;
+}
+.axis-foundry .glyph span {
+  font-size: min(39vw, 49vh);
+  line-height: 1.07;
+}
+.axis-foundry .glyph small {
+  position: absolute;
+  bottom: 4px;
+  left: 0;
+}
+.axis-foundry .grid {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  border-top: 1px solid;
+  border-left: 1px solid;
+}
+.axis-foundry .grid button {
+  border-bottom: 1px solid;
+  border-right: 1px solid;
+  min-height: 0;
+  height: min(7vh, 5vw);
+  font-size: min(4vh, 3vw);
+}
+.axis-foundry .grid button:is(:hover, [aria-pressed="true"]) {
+  background: var(--accent);
+  text-decoration: none;
+}
+.axis-foundry .preview {
+  container-type: inline-size;
+  min-width: 0;
+  text-align: center;
+}
+.axis-foundry output {
+  display: block;
+  letter-spacing: -0.055em;
+  line-height: 1.3;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.axis-foundry .preview input {
+  border-bottom: 2px solid;
+  width: 100%;
+  cursor: text;
+  font-size: 22px;
+  padding: 10px;
+  text-align: center;
+}
+.axis-foundry .sliders label {
+  display: grid;
+  grid-template-columns: 6em 1fr 3em;
+  gap: 1em;
+  align-items: center;
+  border-top: 1px solid;
+  padding: 2vh 0;
+  font-size: clamp(15px, 1.4vw, 22px);
+}
+.axis-foundry .sliders strong {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.axis-foundry input[type="range"] {
+  width: 100%;
+  accent-color: var(--ink);
+  margin: 0;
+}
+.axis-foundry code {
+  display: block;
+  padding-top: 2vh;
+  text-transform: none;
+}
+@media (max-aspect-ratio: 1/1) {
+  .axis-foundry .spread {
+    padding: 0 5vw;
+  }
+  .axis-foundry header span {
+    display: none;
+  }
+  .axis-foundry .buttons {
+    gap: 7px;
+  }
+  .axis-foundry .designer {
+    font-size: 14px;
+    padding: 0 15px;
+  }
+  .axis-foundry .poster {
+    height: min(100%, 77vw);
+  }
+  .axis-foundry .deck {
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+  .axis-foundry .s0 .deck {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .axis-foundry .s0 h2 {
+    font-size: min(12vw, 7vh);
+  }
+  .axis-foundry nav span {
+    display: none;
+  }
+  .axis-foundry nav button {
+    width: 12vw;
+    gap: 5px;
+    font-size: 13px;
+  }
+  .axis-foundry :is(.glyphs, .bench) {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto;
+    gap: 1.5vh;
+    align-content: center;
+  }
+  .axis-foundry .glyph span {
+    font-size: min(32vw, 18vh);
+  }
+  .axis-foundry .grid button {
+    height: 4.8vh;
+    font-size: 2.3vh;
+  }
+  .axis-foundry .sliders label {
+    padding: 1.15vh 0;
+  }
+  .axis-foundry .preview output {
+    max-height: 22vh;
+  }
+  .axis-foundry .preview input {
+    font-size: 16px;
+    padding: 6px;
+  }
+  .axis-foundry .slip b {
+    font-size: 34vw;
+  }
+  .axis-foundry footer {
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+  .axis-foundry footer p {
+    width: 100%;
+  }
+  .axis-foundry .deck p {
+    max-width: 52%;
+  }
+  .axis-foundry .mass {
+    margin-top: 5vh;
+  }
+}
+@media (max-height: 560px) and (orientation: landscape) {
+  .axis-foundry .sliders label {
+    padding: 0.85vh 0;
+    font-size: 13px;
+  }
+  .axis-foundry code {
+    display: none;
+  }
+  .axis-foundry header {
+    height: 52px;
+  }
+  .axis-foundry .deck h2 {
+    font-size: 26px;
+  }
+  .axis-foundry .stage {
+    padding: 4px 0;
+  }
+  .axis-foundry .grid button {
+    height: 6vh;
+  }
+}

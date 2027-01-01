@@ -1,0 +1,52 @@
+{
+  "release": "9e119bbef65c4bd333d73494a7e3aa64dc842e41b38bff3a72625aeff5e2af62",
+  "configurationRevision": "4967e8052fb0a9657c85c286d0481ca8dd512f10",
+  "inputs": {
+    "package.json": "b7b0f152a893ad7383df5f095fe9db0043e220e2d01fe40027ddf8b84e1af286",
+    "pnpm-lock.yaml": "f3f93ced0180e77e38e2babfa0d9d76bbf07791ea65c3864e3852b20981f9972",
+    "pnpm-workspace.yaml": "e46109b8595b2cf98df937db385c7a7e18e437a9974b6fe7f93022cfda5b946d",
+    "tsconfig.json": "4b759271b3f2da3646066bfd638e436dfb412544a0b4997dd97134374cfc420e",
+    "src/app.html": "6d1a24621c3e82455988f001450b6f7b8aa85e6e940dd07acd4ad3588f7ae65f"
+  },
+  "versions": {
+    "svelte": "5.63.0",
+    "@sveltejs/kit": "3.7.0",
+    "typescript": "7.1.2",
+    "vite-plus": "1.12.0",
+    "lenis": "1.3.32",
+    "gsap": "3.15.1",
+    "three": "0.188.0"
+  },
+  "scope": "This release uses a clean installation of the committed lockfile. Source, routes and artwork were copied from the working Lens changes. Other concurrent package updates were excluded.",
+  "catalog": "500 player-based stories share 20 narrative arcs. The three standalone sites have their own layouts and 16 entry points. The 600 studies are reusable components and combinations.",
+  "recordings": "Wheel captures ran against the story rehearsal build after the copy and transition updates. They predate the cached media-query preference fix and the public Lenis scrolling-state getter. They demonstrate rapid continuous traversal and are excluded from the ZIP and Git.",
+  "comparison": "The poster scan compares low-resolution luminance. It cannot rank story quality, originality or motion.",
+  "timing": "The first-50 callback run overlapped other browser activity and video capture. The reversal sweep is a parallel stress test. Both use emulated viewports. No physical phone or 120 Hz presentation claims.",
+  "bank": "The earlier snapshot is historical. Load only the revision matching this release. The legacy scene sources are in billyribeiro-ux/sakae-anime at 4d8e09619ab3aec9557ccd77d78979e02c969eeb. Review the GSAP registry and ticker ownership checks when upgrading GSAP.",
+  "reproduction": [
+    "pnpm install --frozen-lockfile",
+    "node evidence/lens-build.mjs",
+    "node evidence/lens-serve.mjs"
+  ],
+  "verification": [
+    "node evidence/lens-playback.mjs",
+    "node evidence/lens-features.mjs",
+    "node evidence/lens-live.mjs",
+    "node evidence/lens-audit.mjs",
+    "node evidence/lens-sweep.mjs",
+    "node evidence/lens-performance.mjs",
+    "node evidence/lens-performance.mjs --retest",
+    "node evidence/lens-studies.mjs",
+    "node evidence/lens-lab.mjs",
+    "node evidence/lens-similarity.mjs",
+    "node evidence/lens-revalidation.mjs",
+    "node evidence/lens-record.mjs",
+    "node evidence/lens-bank.mjs",
+    "node evidence/lens-release.mjs"
+  ],
+  "localServers": [
+    "node evidence/lens-serve.mjs",
+    "node evidence/lens-revalidation.mjs --preview",
+    "python3 -m http.server 4522 --bind 127.0.0.1 --directory build/offline/lens-recordings"
+  ]
+}
