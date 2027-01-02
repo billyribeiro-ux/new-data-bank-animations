@@ -1,0 +1,23 @@
+{
+  "chrome": "159.0.8154.113",
+  "errors": [],
+  "tasks": [
+    "Camera, tag, typing, pressure, reload and three reactive copies",
+    "Wrong owner, locked route, wrong platform, release, single-page print and reset",
+    "WebGL context loss restores readable DOM copies",
+    "Interrupted playback, keyboard, history traversal, phone resize and touch selection",
+    "Reduced motion, blocked grip and successful photo retry",
+    "Scroll reversal keeps all three grip captions on the matching row"
+  ],
+  "roundTrip": {
+    "samples": 240,
+    "p50": 16.699999999999818,
+    "p95": 16.799999999999955,
+    "max": 16.800000000000182,
+    "matches": [
+      "Reach=0",
+      "Contact=1",
+      "Release=2"
+    ]
+  }
+}

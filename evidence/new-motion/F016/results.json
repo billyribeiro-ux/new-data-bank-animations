@@ -1,0 +1,193 @@
+{
+  "browser": "159.0.8154.113",
+  "errors": [],
+  "warnings": [],
+  "views": [
+    {
+      "width": 320,
+      "height": 568,
+      "overflow": 0,
+      "enter": 554,
+      "chart": 512
+    },
+    {
+      "width": 375,
+      "height": 667,
+      "overflow": 0,
+      "enter": 636,
+      "chart": 579
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "enter": 826,
+      "chart": 708
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "overflow": 0,
+      "enter": 908,
+      "chart": 780
+    },
+    {
+      "width": 568,
+      "height": 320,
+      "overflow": 0,
+      "enter": 283,
+      "chart": 316
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "enter": 352,
+      "chart": 378
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "enter": 1001,
+      "chart": 875
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "overflow": 0,
+      "enter": 675,
+      "chart": 715
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "overflow": 0,
+      "enter": 647,
+      "chart": 685
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "overflow": 0,
+      "enter": 797,
+      "chart": 855
+    }
+  ],
+  "anchors": [
+    {
+      "n": 1,
+      "active": "Programme, scene 1 of 20"
+    },
+    {
+      "n": 2,
+      "active": "Programme, scene 2 of 20"
+    },
+    {
+      "n": 3,
+      "active": "Programme, scene 3 of 20"
+    },
+    {
+      "n": 4,
+      "active": "Programme, scene 4 of 20"
+    },
+    {
+      "n": 5,
+      "active": "Programme, scene 5 of 20"
+    },
+    {
+      "n": 6,
+      "active": "Programme, scene 6 of 20"
+    },
+    {
+      "n": 7,
+      "active": "Programme, scene 7 of 20"
+    },
+    {
+      "n": 8,
+      "active": "Programme, scene 8 of 20"
+    },
+    {
+      "n": 9,
+      "active": "Programme, scene 9 of 20"
+    },
+    {
+      "n": 10,
+      "active": "Programme, scene 10 of 20"
+    },
+    {
+      "n": 11,
+      "active": "Programme, scene 11 of 20"
+    },
+    {
+      "n": 12,
+      "active": "Programme, scene 12 of 20"
+    },
+    {
+      "n": 13,
+      "active": "Programme, scene 13 of 20"
+    },
+    {
+      "n": 14,
+      "active": "Programme, scene 14 of 20"
+    },
+    {
+      "n": 15,
+      "active": "Programme, scene 15 of 20"
+    },
+    {
+      "n": 16,
+      "active": "Programme, scene 16 of 20"
+    },
+    {
+      "n": 17,
+      "active": "Programme, scene 17 of 20"
+    },
+    {
+      "n": 18,
+      "active": "Programme, scene 18 of 20"
+    },
+    {
+      "n": 19,
+      "active": "Programme, scene 19 of 20"
+    },
+    {
+      "n": 20,
+      "active": "Programme, scene 20 of 20"
+    }
+  ],
+  "solos": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "interactions": [
+    "No horizontal overflow, entry and chart visible at 10 sizes.",
+    "20 aligned scene anchors and programme counter.",
+    "Keyboard selection, click and seat restoration after reload.",
+    "The chair plane tips and the stage expands. Reversing to 39% restores the same transform and mask.",
+    "Enter rehearsal, change seat, restore focus, programme dialog and floor path.",
+    "Company, fabric and partner details change text and photograph.",
+    "Lantern, cue, canon, curtain, local note reload and clear, SVG seat ticket.",
+    "390 × 844 touch, direct #s1 and native scene return, all three views.",
+    "Reduced motion leaves chart static. 20 phone solo views render one section apiece, without horizontal overflow.",
+    "Blocking photography and storage preserves chair selection, title and descriptive fallback."
+  ]
+}

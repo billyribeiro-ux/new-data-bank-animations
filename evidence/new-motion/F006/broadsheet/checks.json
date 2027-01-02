@@ -1,0 +1,109 @@
+{
+  "url": "http://127.0.0.1:4519/broadsheet/",
+  "browser": "159.0.8154.113",
+  "viewports": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "overflow": 0,
+      "sections": 16,
+      "controls": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "overflow": 0,
+      "sections": 16,
+      "controls": []
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "overflow": 0,
+      "sections": 16,
+      "controls": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "overflow": 0,
+      "sections": 16,
+      "controls": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "sections": 16,
+      "controls": []
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "overflow": 0,
+      "sections": 16,
+      "controls": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "sections": 16,
+      "controls": []
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "overflow": 0,
+      "sections": 16,
+      "controls": []
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "overflow": 0,
+      "sections": 16,
+      "controls": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "overflow": 0,
+      "sections": 16,
+      "controls": []
+    }
+  ],
+  "solo": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "errors": [],
+  "timing": {
+    "sampleCount": 100,
+    "p95ms": 16.7,
+    "maxms": 33.5
+  },
+  "liveAfterReload": true,
+  "png": [
+    2400,
+    3360
+  ],
+  "pdfPages": 1,
+  "history": true,
+  "touchAndReduced": true,
+  "plateFallback": true
+}

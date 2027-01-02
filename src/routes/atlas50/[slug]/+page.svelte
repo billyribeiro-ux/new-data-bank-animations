@@ -1,4 +1,6 @@
 <script lang="ts">
+  import DressCircle from "#lib/atlas50/theatre/DressCircle.svelte";
+  import ReturnAddress from "#lib/atlas50/post/ReturnAddress.svelte";
   import Relay from "#lib/atlas50/Relay.svelte";
   import { onMount, tick } from "svelte";
   import { sites, pad } from "#lib/atlas50/book";
@@ -73,7 +75,7 @@
   ];
   const design = $derived(designs[s.id - 13]);
   onMount(() => {
-    if (s.id === 13) return;
+    if ([13, 15, 16].includes(s.id)) return;
     let clean: (() => void) | undefined,
       alive = true;
     const m = Number(new URL(location.href).searchParams.get("solo"));
@@ -96,6 +98,10 @@
 </svelte:head>
 {#if s.id === 13}
   <Relay site={s} />
+{:else if s.id === 15}
+  <ReturnAddress />
+{:else if s.id === 16}
+  <DressCircle />
 {:else}
   <div
     bind:this={root}

@@ -1,8 +1,24 @@
 # Creative Stack production tracker
 
-1 January 2027 · 62 pilots · 1,245 addressable sections · 12 approved stacks · 50 awaiting review · 438 unbuilt candidates
+2 January 2027 · 63 stacks with pilots · 64 sites · 1,276 section addresses · 12 approved stacks · 437 unbuilt candidates
 
-The [register](docs/motion/FAMILIES.md) holds 500 candidates. F001 corresponds to STACK-001. Build one pilot per stack before expanding toward the proposed 20 sites per stack. Legacy work and section previews are excluded from the website count.
+The [register](docs/motion/FAMILIES.md) holds 500 candidates. F001 corresponds to STACK-001. The long-term target is 20 distinct sites per stack. The approved work remains unchanged. Legacy work, isolated previews and the Backstretch six-frame study are excluded from the counts. Addressability alone says nothing about quality.
+
+## 2 January · Individual builds
+
+[Open the study desk](http://127.0.0.1:4526/motion-desk/) · [Production checks and recordings](evidence/new-motion/desk/README.md) · [Prior audit](evidence/new-motion/backstretch-review/README.md)
+
+The owner asked for recovery, a new stack and a second site in an approved family. Carbon Copies adds one stack and 15 addresses. Broadsheet adds a site and 16 addresses within F006. The two rebuilds retain 40 existing addresses. Each is pending review. The previous Backstretch was rejected. Its exchange proof tests an edit using generated stills. No decision on that proof applies to the full site.
+
+| Site | Review | Purpose |
+| --- | --- | --- |
+| [006 / 02 · Broadsheet](http://127.0.0.1:4526/broadsheet/) | [16 sections](docs/motion/families/F006/README.md) | Set a gig poster and export a print |
+| [013 · First exchange](http://127.0.0.1:4526/backstretch-pass/) | [Study only](docs/motion/backstretch/PASS.md) | Check the grip, release and phone framing |
+| [015 · Return Address](http://127.0.0.1:4526/atlas50/return-address/) | [20 sections](docs/motion/families/F015/README.md) | Choose a forwarding route through the sorting plant |
+| [016 · Dress Circle](http://127.0.0.1:4526/atlas50/dress-circle/) | [20 sections](docs/motion/families/F016/README.md) | Pick a seat, follow its rehearsal and take home a ticket |
+| [063 · Carbon Copies](http://127.0.0.1:4526/carbon/) | [15 sections](docs/motion/families/F063/README.md) | Prepare a lost property report and release the parcel |
+
+## First site by stack
 
 | Order | Stack | Site | Sections | Status | Owner decision |
 | --- | --- | --- | ---: | --- | --- |
@@ -18,10 +34,10 @@ The [register](docs/motion/FAMILIES.md) holds 500 candidates. F001 corresponds t
 | 10 | STACK-010 · Cold Glass | [SITE-001](http://127.0.0.1:4524/proofs/glass/) | 20 | Accepted | Approved 1 January 2027 |
 | 11 | STACK-011 · Quarry Cut | [SITE-001](http://127.0.0.1:4524/proofs/quarry/) | 20 | Accepted | Approved 1 January 2027 |
 | 12 | STACK-012 · Errata | [SITE-001](http://127.0.0.1:4524/proofs/errata/) | 20 | Accepted | Approved 1 January 2027 |
-| 13 | STACK-013 · Backstretch | [SITE-001](http://127.0.0.1:4524/atlas50/backstretch/) | 20 | Ready for review | Pending |
+| 13 | STACK-013 · Backstretch | [Prior site](http://127.0.0.1:4524/atlas50/backstretch/) | 20 | Recovery in progress | Prior site rejected |
 | 14 | STACK-014 · Switchyard | [SITE-001](http://127.0.0.1:4524/atlas50/switchyard/) | 20 | Ready for review | Pending |
-| 15 | STACK-015 · Return Address | [SITE-001](http://127.0.0.1:4524/atlas50/return-address/) | 20 | Ready for review | Pending |
-| 16 | STACK-016 · Dress Circle | [SITE-001](http://127.0.0.1:4524/atlas50/dress-circle/) | 20 | Ready for review | Pending |
+| 15 | STACK-015 · Return Address | [SITE-001](http://127.0.0.1:4526/atlas50/return-address/) | 20 | Rebuilt | Pending |
+| 16 | STACK-016 · Dress Circle | [SITE-001](http://127.0.0.1:4526/atlas50/dress-circle/) | 20 | Rebuilt | Pending |
 | 17 | STACK-017 · Snow Blind | [SITE-001](http://127.0.0.1:4524/atlas50/snow-blind/) | 20 | Ready for review | Pending |
 | 18 | STACK-018 · Jam Session | [SITE-001](http://127.0.0.1:4524/atlas50/jam-session/) | 20 | Ready for review | Pending |
 | 19 | STACK-019 · Low Battery | [SITE-001](http://127.0.0.1:4524/atlas50/low-battery/) | 20 | Ready for review | Pending |
@@ -68,8 +84,9 @@ The [register](docs/motion/FAMILIES.md) holds 500 candidates. F001 corresponds t
 | 60 | STACK-060 · Beacon Choir | [SITE-001](http://127.0.0.1:4524/atlas50/beacon-choir/) | 20 | Ready for review | Pending |
 | 61 | STACK-061 · Linocut Tide | [SITE-001](http://127.0.0.1:4524/atlas50/linocut-tide/) | 20 | Ready for review | Pending |
 | 62 | STACK-062 · Charcoal Witness | [SITE-001](http://127.0.0.1:4524/atlas50/charcoal-witness/) | 20 | Ready for review | Pending |
+| 63 | STACK-063 · Carbon Copies | [SITE-001](http://127.0.0.1:4526/carbon/) | 15 | New pilot | Pending |
 
-## Batch 02 · Awaiting owner review
+## Batch 02 · Historical review notes
 
 [Review desk](http://127.0.0.1:4524/atlas50/) · [Source](src/lib/atlas50/) · [Browser checks](evidence/new-motion/batch-02/check.mjs) · [Results and section titles](evidence/new-motion/batch-02/result.json)
 

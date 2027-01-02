@@ -55,8 +55,8 @@
     {stored
       ? "Notes stay in this browser. Export to share them."
       : "Storage unavailable. Export before leaving."}
-    Use Index for solo views. Each chapter ends with a slider. Drag on the artwork to explore.
-    <a href="/atlas50/backstretch/?solo=4">Try the first control ↗</a>
+    Use the site index or programme for solo views.
+    <a href="/motion-desk/">Open the new builds and Backstretch exchange study ↗</a>
   </p>
   <main>
     {#each sites as s, i}

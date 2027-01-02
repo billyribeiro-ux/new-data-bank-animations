@@ -1,3 +1,9 @@
+import { chapters } from "./post/route";
+import { titles as rehearsals } from "./theatre/programme";
+
+// The original Atlas desk groups the twenty scene titles into rows of four.
+const rows = (titles: string[]) =>
+  Array.from({ length: 5 }, (_, i) => titles.slice(i * 4, i * 4 + 4));
 export const sites = [
   {
     id: 13,
@@ -34,14 +40,8 @@ export const sites = [
     name: "Return Address",
     slug: "return-address",
     palette: ["#172337", "#fff0db", "#ff7642"],
-    action: "Sorting depth",
-    acts: [
-      ["Number six", "Nobody lives here now", "The brass flap still swings", "Slot"],
-      ["Landing", "Blue ink stains the tiles", "One envelope escaped the bag", "Stamp"],
-      ["Post room", "The pigeonholes carry surnames", "A key turns behind us", "Rack"],
-      ["Exchange", "Letters fall like playing cards", "The chute runs three floors", "Chute"],
-      ["Airfield", "A sack swings under the lamps", "The address faces home", "Dispatch"],
-    ],
+    action: "Choose a forwarding address",
+    acts: rows(chapters(0).map((scene) => scene.title)),
     image: 15,
   },
   {
@@ -50,13 +50,7 @@ export const sites = [
     slug: "dress-circle",
     palette: ["#400e20", "#ffcfa6", "#f6a039"],
     action: "Pick a seat",
-    acts: [
-      ["House lights", "The usher folds our stubs", "Red velvet hides the orchestra", "Stalls"],
-      ["Warmup", "The dancers mark the floor", "A heel tests the sprung boards", "Wings"],
-      ["First cue", "Follow the white glove", "The chorus turns as one", "Spot"],
-      ["Interval", "A ladder crosses the moon", "The painted sea rolls in", "Flies"],
-      ["Curtain", "Only the pianist remains", "The empty seats glow again", "Bow"],
-    ],
+    acts: rows(rehearsals),
     image: 16,
   },
   {

@@ -1,0 +1,692 @@
+body:has(.postal) {
+  margin: 0;
+  background: #200d0a;
+}
+body:has(.postal dialog[open]) {
+  overflow: hidden;
+}
+.postal {
+  --paper: #fff3d8;
+  --ink: #14333a;
+  --hot: #d8432b;
+  --margin: clamp(20px, 4.4vw, 88px);
+  --serif: 500 1rem/0.98 "Bodoni Moda", Georgia, serif;
+  --italic: italic 400 1em/1 "Instrument Serif", Georgia, serif;
+  --label: 400 clamp(11px, 0.87vw, 14px)/1.2 "Space Mono", monospace;
+  color: var(--paper);
+  font:
+    500 clamp(15px, 1.21vw, 20px)/1.53 Manrope,
+    sans-serif;
+  background: #47110d;
+}
+.postal *,
+.postal *::before,
+.postal *::after {
+  box-sizing: border-box;
+}
+.postal a,
+.postal button {
+  cursor: pointer;
+  font: inherit;
+  text-decoration: none;
+  color: inherit;
+  background: none;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  transition:
+    color 0.18s,
+    background-color 0.18s;
+}
+.postal a:focus-visible,
+.postal button:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 4px;
+}
+.postal button:disabled {
+  cursor: default;
+  opacity: 0.38;
+}
+.postal header,
+.postal nav,
+.postal .head,
+.postal footer,
+.postal .row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.postal header,
+.postal nav,
+.postal small,
+.postal .head,
+.postal .folio {
+  font: var(--label);
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+.postal header,
+.postal nav {
+  position: absolute;
+  left: var(--margin);
+  right: var(--margin);
+  z-index: 2;
+}
+.postal header {
+  position: fixed;
+  top: 0;
+  padding: clamp(9px, 2.6svh, 28px) 0;
+  border-bottom: 1px solid #ffefd863;
+  filter: drop-shadow(0 1px 5px #120a0844);
+}
+.postal header::before {
+  content: "";
+  position: absolute;
+  inset: 0 calc(-1 * var(--margin)) -50%;
+  background: linear-gradient(#18080ac7 10%, transparent);
+  pointer-events: none;
+  z-index: -1;
+}
+.postal header a,
+.postal .index {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 38px;
+}
+.postal header .logo {
+  font:
+    italic 400 clamp(26px, 2.25vw, 42px)/1 "Instrument Serif",
+    serif;
+  text-transform: none;
+  letter-spacing: -0.025em;
+}
+.postal .dispatch {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+.postal .dispatch span {
+  font-size: 1.45em;
+  line-height: 1;
+  vertical-align: -0.08em;
+  margin: 0 0.52em;
+}
+.postal .index {
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.postal .index span {
+  opacity: 0.85;
+}
+.postal .deck {
+  height: 100svh;
+  position: sticky;
+  top: 0;
+  isolation: isolate;
+  overflow: hidden;
+  background: radial-gradient(circle at 65% 34%, #b93521, #3c0c0a);
+}
+.postal canvas,
+.postal .print {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  inset: 0;
+  display: block;
+  z-index: -2;
+  pointer-events: none;
+}
+.postal .print {
+  z-index: -1;
+  background:
+    linear-gradient(0deg, #090b10e6, transparent 20%),
+    linear-gradient(90deg, #071316ec 0%, #081412ab 22%, #11171020 45%, transparent 55%),
+    radial-gradient(
+      ellipse closest-side at 65% 45%,
+      transparent 75%,
+      #140b081a 134%,
+      #160b0855 210%
+    );
+}
+.postal .opening .print {
+  background:
+    linear-gradient(0deg, #22020099, transparent 20%),
+    linear-gradient(90deg, #220202b8, transparent 52%),
+    radial-gradient(ellipse at 56% 45%, transparent 36%, #31050274 77%, #160100be);
+}
+.postal .copy {
+  position: absolute;
+  left: calc(var(--margin) + 1.25vw);
+  top: 51%;
+  transform: translateY(-50%);
+  width: 34%;
+  padding-bottom: 2svh;
+}
+.postal .folio {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  letter-spacing: 0.13em;
+}
+.postal .folio i {
+  display: block;
+  width: 46px;
+  height: 7px;
+  background: repeating-linear-gradient(-60deg, currentColor 0 4px, transparent 4px 9px);
+}
+.postal h1,
+.postal h2 {
+  font: var(--serif);
+  letter-spacing: -0.06em;
+  margin: 0.32em 0;
+  line-height: 0.98;
+  text-wrap: balance;
+}
+.postal h1 {
+  font-size: min(10vw, 16svh);
+  line-height: 0.86;
+  margin: 0.28em 0 0.28em -0.045em;
+}
+.postal h1 em {
+  font: var(--italic);
+  font-size: 1.22em;
+  letter-spacing: -0.04em;
+  display: inline-block;
+  line-height: 0.83;
+  margin-left: 0.24em;
+}
+.postal h2 {
+  font-size: min(5.4vw, 8.25svh);
+  letter-spacing: -0.05em;
+}
+.postal p {
+  margin: 0;
+  text-wrap: pretty;
+  max-width: 30ch;
+}
+.postal .opening p {
+  max-width: 28ch;
+}
+.postal nav {
+  bottom: clamp(10px, 3svh, 50px);
+  height: 48px;
+  gap: 2.5vw;
+}
+.postal .prev,
+.postal .next {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #ffefd889;
+  min-width: 44px;
+  height: 44px;
+  font:
+    normal 22px/1 Georgia,
+    serif;
+}
+.postal .prev {
+  border-radius: 100%;
+}
+.postal .next {
+  padding: 0 16px;
+  gap: 18px;
+  background: var(--paper);
+  color: var(--ink);
+}
+.postal .next span {
+  font: var(--label);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.postal .stations {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  gap: 1.2vw;
+}
+.postal .stations button {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  padding: 12px 0;
+  gap: 10px;
+  font: var(--label);
+  text-transform: uppercase;
+  white-space: nowrap;
+  min-height: 44px;
+}
+.postal .stations b {
+  display: block;
+  width: 8px;
+  height: 8px;
+  border-radius: 100%;
+  border: 1px solid;
+  flex: none;
+}
+.postal .stations span {
+  opacity: 0.73;
+}
+.postal .stations button::after {
+  content: "";
+  width: 100%;
+  border-bottom: 1px dashed #ffefd869;
+}
+.postal .stations button[aria-current] b {
+  background: currentColor;
+  outline: 1px solid currentColor;
+  outline-offset: 3px;
+}
+.postal .stations button[aria-current] span {
+  opacity: 1;
+}
+.postal .choice {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin: 1.4em 0 0;
+}
+.postal .choice button,
+.postal .ticket {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font: var(--label);
+  border: 1px solid currentColor;
+  padding: 0 16px;
+  min-height: 44px;
+  text-transform: uppercase;
+}
+.postal .ticket {
+  margin-top: 1.4em;
+}
+.postal .choice [aria-pressed="true"],
+.postal .ticket,
+.postal .next:hover,
+.postal .prev:enabled:hover,
+.postal .choice button:hover {
+  background: var(--paper);
+  color: var(--ink);
+  border-color: var(--paper);
+}
+.postal .ticket:hover,
+.postal .next:hover {
+  background: var(--hot);
+  color: var(--paper);
+  border-color: var(--hot);
+}
+.postal .rail {
+  margin-top: -100svh;
+  pointer-events: none;
+}
+.postal section {
+  height: var(--travel);
+}
+.postal section:last-child {
+  height: 100svh;
+}
+.postal section > span {
+  position: absolute;
+  clip-path: inset(50%);
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.postal footer {
+  padding: calc(var(--margin) + 4svh) var(--margin) var(--margin);
+  background: var(--paper);
+  color: var(--ink);
+  position: relative;
+  min-height: 32svh;
+}
+.postal footer::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 12px;
+  background: repeating-linear-gradient(
+    -50deg,
+    var(--hot) 0 19px,
+    transparent 19px 28px,
+    var(--ink) 28px 47px,
+    transparent 47px 56px
+  );
+}
+.postal footer h2 {
+  font: var(--italic);
+  font-size: clamp(40px, 6vw, 100px);
+  margin: 0.15em 0;
+}
+.postal .exit {
+  display: flex;
+  gap: 2em;
+  align-items: center;
+}
+.postal .exit > * {
+  border-bottom: 1px solid;
+  padding: 12px 0;
+  font: var(--label);
+  text-transform: uppercase;
+}
+.postal .exit > *:hover,
+.postal .row a:hover,
+.postal .row [aria-current],
+.postal .head button:hover {
+  color: var(--hot);
+}
+.postal .stations button:hover,
+.postal .index:hover,
+.postal .logo:hover {
+  color: #ffcb82;
+}
+.postal dialog {
+  padding: 0 clamp(15px, 3vw, 50px) 30px;
+  border: 0;
+  max-height: 84svh;
+  width: min(92vw, 680px);
+  background: var(--paper);
+  color: var(--ink);
+}
+.postal dialog::backdrop {
+  background: #120c0bd4;
+}
+.postal dialog .head {
+  position: sticky;
+  top: 0;
+  background: var(--paper);
+  border-bottom: 2px solid;
+}
+.postal dialog .head button {
+  padding: 20px 0;
+}
+.postal .row {
+  border-bottom: 1px solid #14333a40;
+}
+.postal .row a {
+  padding: 10px 0;
+  min-height: 44px;
+  align-content: center;
+}
+.postal .row a + a {
+  font: var(--label);
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.postal.reading {
+  background: var(--paper);
+  color: var(--ink);
+}
+.postal.reading .deck {
+  display: none;
+}
+.postal.reading header {
+  position: sticky;
+  left: 0;
+  right: 0;
+  padding-inline: var(--margin);
+  background: var(--ink);
+  color: var(--paper);
+}
+.postal.reading header::before {
+  display: none;
+}
+.postal.reading .rail {
+  margin: 0;
+  pointer-events: auto;
+}
+.postal.reading section {
+  position: relative;
+  border-bottom: 1px solid;
+  padding: clamp(36px, 6vw, 80px) var(--margin);
+  height: auto;
+  scroll-margin-top: 12svh;
+}
+.postal.reading h2 {
+  font-size: clamp(36px, 5vw, 72px);
+}
+.postal.reading h1 {
+  font-size: clamp(64px, 8vw, 110px);
+}
+.postal.reading h1 em {
+  margin: 0;
+}
+.postal.reading p {
+  max-width: 44ch;
+  font-size: 1.12em;
+}
+.postal.reading .choice [aria-pressed="true"],
+.postal.reading .ticket {
+  background: var(--ink);
+  color: var(--paper);
+}
+.postal .airmail {
+  background: #fff7e6;
+  border: 10px solid;
+  border-image: repeating-linear-gradient(
+      130deg,
+      var(--hot) 0 18px,
+      #fff7e6 18px 26px,
+      var(--ink) 26px 44px,
+      #fff7e6 44px 52px
+    )
+    12;
+  box-shadow: 0 10px 20px #3f170d22;
+  padding: 2em;
+  width: min(430px, 94%);
+  font: var(--label);
+  margin: 3em 1em;
+  transform: rotate(-4deg);
+}
+.postal .airmail em {
+  display: block;
+  font: var(--italic);
+  font-size: 3.4em;
+  margin: 0.5em 0 0.15em;
+}
+@media (min-width: 1100px) {
+  .postal.reading section:has(.airmail) {
+    min-height: 65svh;
+  }
+  .postal .airmail {
+    position: absolute;
+    right: 6%;
+    top: 18%;
+    width: 34%;
+    padding: 4em;
+  }
+}
+@media (max-width: 1050px) {
+  .postal .stations span {
+    display: none;
+  }
+  .postal .stations [aria-current] span {
+    display: block;
+  }
+  .postal .choice button {
+    padding: 0 10px;
+  }
+}
+@media (max-aspect-ratio: 1/1) {
+  .postal .copy {
+    width: auto;
+    right: var(--margin);
+    left: var(--margin);
+    top: auto;
+    bottom: 12svh;
+    transform: none;
+    padding-bottom: 0;
+  }
+  .postal h1 {
+    font-size: min(16vw, 10svh);
+    margin: 0.26em 0;
+  }
+  .postal h2 {
+    font-size: min(11vw, 6.4svh);
+    margin: 0.3em 0;
+  }
+  .postal p,
+  .postal .opening p {
+    max-width: 42ch;
+    font-size: clamp(14px, 2svh, 19px);
+  }
+  .postal .print,
+  .postal .opening .print {
+    background: linear-gradient(
+      #13090430 0,
+      transparent 18%,
+      transparent 38%,
+      #0f0e1399 56%,
+      #100807eb 83%,
+      #0d0807f7
+    );
+  }
+  .postal .dispatch {
+    display: none;
+  }
+  .postal nav {
+    bottom: 2svh;
+    gap: 15px;
+  }
+  .postal .next {
+    padding: 0;
+  }
+  .postal .next span {
+    display: none;
+  }
+  .postal .stations button {
+    gap: 6px;
+  }
+  .postal .stations [aria-current] span {
+    padding: 0 4px;
+  }
+  .postal .stations button:last-child {
+    flex: 0;
+  }
+  .postal .stations button:last-child::after {
+    display: none;
+  }
+  .postal .choice,
+  .postal .ticket {
+    margin-top: 0.85em;
+  }
+}
+@media (max-width: 450px) {
+  .postal .logo svg {
+    width: 38px;
+  }
+  .postal header .logo {
+    gap: 6px;
+  }
+  .postal .index {
+    gap: 8px;
+  }
+  .postal header {
+    padding: 10px 0;
+  }
+  .postal .row {
+    font-size: 14px;
+  }
+  .postal .stations [aria-current] span {
+    display: none;
+  }
+}
+@media (max-width: 870px) {
+  .postal footer {
+    align-items: start;
+    flex-direction: column;
+  }
+  .postal .exit {
+    gap: 1em;
+    flex-wrap: wrap;
+  }
+  .postal .dispatch {
+    display: none;
+  }
+}
+@media (max-height: 650px) {
+  .postal .copy {
+    font-size: 14px;
+  }
+  .postal .opening p,
+  .postal p {
+    font-size: 14px;
+    line-height: 1.4;
+  }
+  .postal .choice {
+    gap: 5px;
+  }
+  .postal .choice button {
+    padding: 0 9px;
+  }
+}
+@media (max-height: 550px) and (min-aspect-ratio: 1/1) {
+  .postal .copy {
+    width: 46%;
+    padding: 0;
+    top: 49%;
+  }
+  .postal .copy .folio,
+  .postal .next span {
+    display: none;
+  }
+  .postal header {
+    padding: 3px 0;
+  }
+  .postal h2 {
+    font-size: 8svh;
+    margin: 0.2em 0;
+  }
+  .postal .opening p,
+  .postal p {
+    font-size: 13px;
+    max-width: 39ch;
+  }
+  .postal .choice,
+  .postal .ticket {
+    margin-top: 8px;
+  }
+  .postal .next {
+    padding: 0;
+  }
+  .postal nav {
+    bottom: 4px;
+  }
+  .postal .choice button,
+  .postal .ticket {
+    min-height: 35px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .postal button,
+  .postal a {
+    transition: none;
+  }
+}
+@media (scripting: none) {
+  .postal .deck,
+  .postal header .index,
+  .postal footer button {
+    display: none;
+  }
+  .postal header {
+    position: static;
+    margin-inline: var(--margin);
+  }
+  .postal .rail {
+    margin: 0;
+    pointer-events: auto;
+  }
+  .postal .rail section {
+    height: auto;
+    padding: 2em var(--margin);
+    border-bottom: 1px solid;
+  }
+  .postal section > span {
+    position: static;
+    clip-path: none;
+  }
+}

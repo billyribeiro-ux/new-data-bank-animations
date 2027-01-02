@@ -1,0 +1,93 @@
+{
+  "browser": "159.0.8154.113",
+  "url": "http://127.0.0.1:4519/atlas50/return-address/",
+  "errors": [],
+  "notes": [],
+  "views": [
+    {
+      "width": 1440,
+      "height": 900,
+      "issues": []
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "issues": []
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "issues": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "issues": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "issues": []
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "issues": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "issues": []
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "issues": []
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "issues": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "issues": []
+    }
+  ],
+  "solo": [
+    "Return Address",
+    "Number six",
+    "Back through the brass",
+    "The narrowest point",
+    "The night clerk",
+    "Two addresses",
+    "Return to sender",
+    "The register",
+    "Box A",
+    "The exchange",
+    "Against the grain",
+    "The junction",
+    "Up to the gallery",
+    "The iron bridge",
+    "Before first light",
+    "Bay A",
+    "First light",
+    "By air",
+    "The takeoff run",
+    "Homeward bound"
+  ],
+  "checks": [
+    "wheel, arrow navigation, route, index, reload, back/forward, receipt, replay",
+    "accelerated reverse journey",
+    "all solo links in reduced motion",
+    "touch emulation, solo to story, WebGL context loss, retained choice"
+  ],
+  "pacing": {
+    "frames": 144,
+    "p50Ms": 16.7,
+    "p95Ms": 16.7,
+    "slowestMs": 16.8,
+    "layoutShiftSum": 0.024362931966781617
+  }
+}

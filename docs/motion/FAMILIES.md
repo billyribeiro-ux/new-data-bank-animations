@@ -45,17 +45,17 @@ To advance a row, change its stage and link its site brief, review and evidence 
 | F003 | [Borrowed Wings](PILOTS.md#f003) | SVG | An etching draws a migratory bird whose wingbeats turn the pages of a field guide. | [Accepted · 1 Jan 2027](../../PRODUCTION-TRACKER.md) |
 | F004 | [Hour House](PILOTS.md#f004) | Three.js | Follow a blade of sunlight through a cutaway hotel to choose a room by time of day. | [Accepted · 1 Jan 2027](../../PRODUCTION-TRACKER.md) |
 | F005 | [Clay Weather](PILOTS.md#f005) | PixiJS | Fingerprinted clouds shuffle in stop motion while a tiny forecaster physically changes the set. | [Accepted · 1 Jan 2027](../../PRODUCTION-TRACKER.md) |
-| F006 | [Narrow Measure](PILOTS.md#f006) | DOM | Variable letters squeeze into a type specimen ruler that visitors use to set a poem. | [Accepted · 1 Jan 2027](../../PRODUCTION-TRACKER.md) |
+| F006 | [Narrow Measure](PILOTS.md#f006) | DOM | Variable letters squeeze into a type specimen ruler that visitors use to set a poem. | [S01 accepted · 1 Jan 2027](../../PRODUCTION-TRACKER.md) · [S02 Broadsheet in review](families/F006/README.md) |
 | F007 | [Deadweight](PILOTS.md#f007) | Physics | Balance brass counterweights to lift the walls of a theatre and reveal its season. | [Accepted · 1 Jan 2027](../../PRODUCTION-TRACKER.md) |
 | F008 | [Last Crossing](PILOTS.md#f008) | Film | Match cuts across ferry windows connect three passengers through one continuous evening. | [Accepted · 1 Jan 2027](../../PRODUCTION-TRACKER.md) |
 | F009 | [Moss Radio](PILOTS.md#f009) | Canvas | A listening map grows hand-painted foliage from the rhythms of a chosen soundscape. | [Accepted · 1 Jan 2027](../../PRODUCTION-TRACKER.md) |
 | F010 | [Cold Glass](PILOTS.md#f010) | GLSL | Rotate a fluted decanter to focus hidden tasting notes through its ribs. | [Accepted · 1 Jan 2027](../../PRODUCTION-TRACKER.md) |
 | F011 | Quarry Cut | GSAP | Each downward drag shears rock sideways to expose the buildings made from it. | [Accepted · 1 Jan 2027](../../PRODUCTION-TRACKER.md) |
 | F012 | Errata | DOM | Footnotes overtake the main column until a dissenting narrator controls the page. | [Accepted · 1 Jan 2027](../../PRODUCTION-TRACKER.md) |
-| F013 | Backstretch | Film | Follow a baton between runners through occlusions across five separate locations. | [2D pilot](http://127.0.0.1:4524/atlas50/backstretch/) · [Review](../../PRODUCTION-TRACKER.md) |
+| F013 | Backstretch | Film | Follow a baton between runners through occlusions across five separate locations. | [Prior pilot rejected](../../evidence/new-motion/backstretch-review/README.md) · [Exchange study](backstretch/PASS.md) |
 | F014 | Switchyard | SVG | Pull a rail switch to route an illustrated travelogue onto another scrolling line. | [2D pilot](http://127.0.0.1:4524/atlas50/switchyard/) · [Review](../../PRODUCTION-TRACKER.md) |
-| F015 | Return Address | Three.js | Reverse through a mail slot into progressively larger sorting halls. | [2D pilot](http://127.0.0.1:4524/atlas50/return-address/) · [Review](../../PRODUCTION-TRACKER.md) |
-| F016 | Dress Circle | GSAP | A cinema seating chart tips toward the stage and expands a selected rehearsal. | [2D pilot](http://127.0.0.1:4524/atlas50/dress-circle/) · [Review](../../PRODUCTION-TRACKER.md) |
+| F015 | Return Address | Three.js | Reverse through a mail slot into progressively larger sorting halls. | [Rebuild](http://127.0.0.1:4526/atlas50/return-address/) · [Review pending](families/F015/README.md) |
+| F016 | Dress Circle | GSAP | A cinema seating chart tips toward the stage and expands a selected rehearsal. | [Rebuild](http://127.0.0.1:4526/atlas50/dress-circle/) · [Review pending](families/F016/README.md) |
 | F017 | Snow Blind | GLSL | Steer by a compass until whiteout parts around an expedition log. | [2D pilot](http://127.0.0.1:4524/atlas50/snow-blind/) · [Review](../../PRODUCTION-TRACKER.md) |
 | F018 | Jam Session | PixiJS | Vertical travel compresses a fruit harvest into labelled jars on a lateral shelf. | [2D pilot](http://127.0.0.1:4524/atlas50/jam-session/) · [Review](../../PRODUCTION-TRACKER.md) |
 | F019 | Low Battery | Canvas | Scrubbing an illustrated blackout erases blocks of city light until only handwritten directions remain. | [2D pilot](http://127.0.0.1:4524/atlas50/low-battery/) · [Review](../../PRODUCTION-TRACKER.md) |
@@ -123,7 +123,7 @@ To advance a row, change its stage and link its site brief, review and evidence 
 | --- | --- | --- | --- | --- |
 | F061 | Linocut Tide | SVG | Carve white channels from a black fishing village before rolling the print. | [2D pilot](http://127.0.0.1:4524/atlas50/linocut-tide/) · [Review](../../PRODUCTION-TRACKER.md) |
 | F062 | Charcoal Witness | Canvas | A kneaded eraser picks faces out of a courtroom drawing. | [2D pilot](http://127.0.0.1:4524/atlas50/charcoal-witness/) · [Review](../../PRODUCTION-TRACKER.md) |
-| F063 | Carbon Copies | PixiJS | Typewriter blows lose pigment through a stack of coloured office sheets. | Idea |
+| F063 | Carbon Copies | PixiJS | Typewriter blows lose pigment through a stack of coloured office sheets. | [Site 01](http://127.0.0.1:4526/carbon/) · [Review pending](families/F063/README.md) |
 | F064 | Copperplate | SVG | Nested hatch marks orient themselves to the slope of a mountain engraving. | Idea |
 | F065 | Chalk League | Canvas | Erased football tactics leave ghosts beneath the next play. | Idea |
 | F066 | Screen Run | Film | A squeegee drags misregistered inks across a gig poster in four passes. | Idea |
