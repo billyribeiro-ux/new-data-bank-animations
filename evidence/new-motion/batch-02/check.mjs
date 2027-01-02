@@ -18,7 +18,9 @@ async function worker(index) {
     const s = sites[j],
       url = base + s.slug + "/";
     await p.goto(url);
-    await p.waitForSelector('[data-ready] canvas[width="720"]');
+    await p.waitForSelector(
+      s.id === 13 ? "[data-ready] .track canvas" : '[data-ready] canvas[width="720"]',
+    );
     await p.evaluate(() => document.fonts.ready);
     if (capture) {
       await p.waitForTimeout(230);
@@ -38,16 +40,24 @@ async function worker(index) {
     await p.getByRole("button", { name: /Index/ }).click();
     assert.equal(await p.locator("dialog a").count(), 40);
     await p.locator("dialog a").nth(6).click();
-    await p.waitForFunction(() => document.querySelector("#s4 canvas").width === 720);
-    const input = p.locator("#s4 input");
-    await input.focus();
-    await input.press("End");
-    await p.waitForTimeout(175);
-    const snapshot = () => p.locator("#s4 canvas").evaluate((c) => c.toDataURL());
-    const one = await snapshot();
-    await input.press("Home");
-    await p.waitForTimeout(175);
-    assert.notEqual((await snapshot()) === one, true, s.name);
+    if (s.id === 13) {
+      await p.waitForSelector("#s4");
+      assert.match(await p.locator(".caption h2").textContent(), /First exchange/);
+      await p.locator(".play").click();
+      await p.waitForFunction(() => scrollY > innerHeight * 2.6);
+      await p.locator(".play").click();
+    } else {
+      await p.waitForFunction(() => document.querySelector("#s4 canvas").width === 720);
+      const input = p.locator("#s4 input");
+      await input.focus();
+      await input.press("End");
+      await p.waitForTimeout(175);
+      const snapshot = () => p.locator("#s4 canvas").evaluate((c) => c.toDataURL());
+      const one = await snapshot();
+      await input.press("Home");
+      await p.waitForTimeout(175);
+      assert.notEqual((await snapshot()) === one, true, s.name);
+    }
     await p.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight));
     await p.waitForTimeout(100);
     assert.ok(
@@ -67,13 +77,16 @@ async function worker(index) {
       result = results.find((z) => z.id === s.id);
     for (let n = 1; n <= 20; n++) {
       await p.goto(url + "?solo=" + n, { waitUntil: "domcontentloaded" });
-      await p.waitForSelector("[data-ready] #s" + n + ' canvas[width="720"]');
+      await p.waitForSelector(
+        s.id === 13 ? "[data-ready] #s" + n : "[data-ready] #s" + n + ' canvas[width="720"]',
+      );
       assert.equal(await p.locator("section").count(), 1);
       const issue = await p.evaluate(async () => {
         await document.fonts.ready;
         let el = document.querySelector(".copy"),
           r = el.getBoundingClientRect(),
           a = document.querySelector("canvas").getBoundingClientRect();
+        if (document.querySelector(".relay")) return r.bottom > a.top || r.top < 0;
         return (
           r.bottom > innerHeight + 1 || r.top < a.bottom - 2 || el.scrollWidth > el.clientWidth + 8
         );

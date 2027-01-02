@@ -104,14 +104,6 @@ export function draw(
   photo();
   c.globalAlpha = 0.97;
   switch (s.id) {
-    case 13:
-      loop(7, (i) => line("#fff7", 2, 0, 470 + 40 * i, W, 260 + 40 * i));
-      turn(X, 490 - 210 * x + 24 * sin(a * 4), -0.8, () => {
-        rect(-18, -120, 36, 240, ink);
-        rect(-18, -80, 36, 155, bg);
-      });
-      loop(4, (i) => rect(((i * 240 + W - 490 * x) % 960) - 82, 0, 36 + i * 10, W, "#100f0e"));
-      break;
     case 14:
       for (const d of [-1, 1]) {
         const path = (u: number) => h + d * pow(u / W, 2) * 275;
