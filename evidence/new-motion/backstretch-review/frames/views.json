@@ -1,0 +1,143 @@
+{
+  "url": "http://127.0.0.1:4524/atlas50/backstretch/",
+  "browser": "159.0.8154.113",
+  "samples": [
+    0,
+    0.3,
+    0.5,
+    0.55,
+    0.61,
+    1,
+    1.5,
+    2,
+    2.5,
+    3,
+    3.38,
+    3.5,
+    3.62,
+    4,
+    4.27,
+    4.29,
+    4.5,
+    5,
+    5.5,
+    6,
+    6.5,
+    7,
+    7.38,
+    7.5,
+    7.62,
+    8,
+    8.5,
+    9,
+    9.5,
+    10,
+    10.5,
+    11,
+    11.38,
+    11.5,
+    11.62,
+    12,
+    12.5,
+    13,
+    13.5,
+    14,
+    14.5,
+    15,
+    15.38,
+    15.5,
+    15.62,
+    16,
+    16.5,
+    17,
+    17.5,
+    18,
+    18.5,
+    18.86,
+    19,
+    "footer"
+  ],
+  "views": {
+    "1280x800": {
+      "width": 1280,
+      "height": 800,
+      "step": 528,
+      "documentHeight": 10992,
+      "overflow": 0,
+      "collisions": []
+    },
+    "390x844": {
+      "width": 390,
+      "height": 844,
+      "step": 557.03125,
+      "documentHeight": 11596,
+      "overflow": 0,
+      "collisions": []
+    },
+    "1920x1080": {
+      "width": 1920,
+      "height": 1080,
+      "step": 712.796875,
+      "documentHeight": 14839,
+      "overflow": 0,
+      "collisions": []
+    },
+    "1440x900": {
+      "width": 1440,
+      "height": 900,
+      "step": 594,
+      "documentHeight": 12366,
+      "overflow": 0,
+      "collisions": []
+    },
+    "1024x768": {
+      "width": 1024,
+      "height": 768,
+      "step": 506.875,
+      "documentHeight": 10552,
+      "overflow": 0,
+      "collisions": []
+    },
+    "768x1024": {
+      "width": 768,
+      "height": 1024,
+      "step": 675.828125,
+      "documentHeight": 14070,
+      "overflow": 0,
+      "collisions": []
+    },
+    "430x932": {
+      "width": 430,
+      "height": 932,
+      "step": 615.109375,
+      "documentHeight": 12805,
+      "overflow": 0,
+      "collisions": []
+    },
+    "375x812": {
+      "width": 375,
+      "height": 812,
+      "step": 535.90625,
+      "documentHeight": 11157,
+      "overflow": 0,
+      "collisions": []
+    },
+    "320x568": {
+      "width": 320,
+      "height": 568,
+      "step": 374.875,
+      "documentHeight": 7804,
+      "overflow": 0,
+      "collisions": []
+    },
+    "844x390": {
+      "width": 844,
+      "height": 390,
+      "step": 257.390625,
+      "documentHeight": 5358,
+      "overflow": 0,
+      "collisions": []
+    }
+  },
+  "errors": []
+}

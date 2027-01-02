@@ -1,0 +1,226 @@
+{
+  "commit": "a431fa93f39e474abbbe67b99fdaed5d400281d2",
+  "base": "http://127.0.0.1:4524/atlas50/",
+  "node": "v26.15.1",
+  "browser": "159.0.8154.113",
+  "auditMatchesFile": true,
+  "layout": [
+    {
+      "width": 1280,
+      "height": 800,
+      "checked": 49,
+      "documentPx": [
+        36184
+      ],
+      "scrollPx": [
+        35384
+      ],
+      "beatPx": [
+        1800
+      ],
+      "designs": [
+        "ticket",
+        "tunnel",
+        "arch",
+        "polar",
+        "pantry",
+        "night",
+        "news",
+        "sea",
+        "isle",
+        "studio",
+        "ink",
+        "orb",
+        "track"
+      ],
+      "wipeClasses": [
+        "route0",
+        "route1",
+        "route2",
+        "route3",
+        "route4",
+        "route5",
+        "route6"
+      ],
+      "singleImage": 44,
+      "distinctImages": 44,
+      "proceduralIds": [
+        49,
+        52,
+        54,
+        57,
+        58
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "checked": 49,
+      "documentPx": [
+        38174
+      ],
+      "scrollPx": [
+        37330
+      ],
+      "beatPx": [
+        1899
+      ],
+      "designs": [
+        "ticket",
+        "tunnel",
+        "arch",
+        "polar",
+        "pantry",
+        "night",
+        "news",
+        "sea",
+        "isle",
+        "studio",
+        "ink",
+        "orb",
+        "track"
+      ],
+      "wipeClasses": [
+        "route0",
+        "route1",
+        "route2",
+        "route3",
+        "route4",
+        "route5",
+        "route6"
+      ],
+      "singleImage": 44,
+      "distinctImages": 44,
+      "proceduralIds": [
+        49,
+        52,
+        54,
+        57,
+        58
+      ]
+    }
+  ],
+  "slider": {
+    "total": 245,
+    "changedFromZeroAt37": 245,
+    "noChangeAt100": 26,
+    "noChangeAt100Rounded": 29,
+    "almostEqualEndpointsById": {
+      "17": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "33": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "37": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "42": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "47": [
+        3,
+        0,
+        1,
+        1,
+        1
+      ],
+      "60": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "nonemptyHashAfterNativeScrolling": []
+  },
+  "drawing": {
+    "inputs": [
+      0.31,
+      0.73,
+      0.5
+    ],
+    "y": 0.46,
+    "t": 1.25,
+    "trail": [],
+    "groupsByUniqueCountWithTextThenWithout": {
+      "1/1/1 → 1/1/1": [
+        14,
+        15,
+        16,
+        17,
+        22,
+        30,
+        34,
+        35,
+        37,
+        40,
+        41,
+        43,
+        45,
+        46,
+        47,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        57,
+        58,
+        59,
+        60,
+        62
+      ],
+      "5/5/5 → 5/5/5": [
+        18,
+        19,
+        20,
+        24,
+        25,
+        27,
+        28,
+        29,
+        33,
+        36,
+        38,
+        39,
+        44,
+        49,
+        56,
+        61
+      ],
+      "5/5/5 → 1/1/1": [
+        21,
+        23,
+        26,
+        31,
+        32,
+        42
+      ],
+      "2/2/2 → 1/1/1": [
+        48
+      ]
+    },
+    "allFiveIdenticalAtBothHistoricalInputs": 26,
+    "allFiveIdenticalAtAllInputsWithTextSuppressed": 33
+  },
+  "errors": []
+}

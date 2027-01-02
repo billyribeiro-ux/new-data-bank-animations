@@ -1,0 +1,1177 @@
+{
+  "url": "http://127.0.0.1:4524/atlas50/backstretch/",
+  "version": "159.0.8154.113",
+  "runtime": "v26.15.1",
+  "errors": [
+    [
+      "http://127.0.0.1:4524/_app/immutable/entry/start.Bwe0wEIG.js",
+      "csp"
+    ],
+    [
+      "http://127.0.0.1:4524/_app/immutable/entry/payload.DSmR2FwN.js",
+      "csp"
+    ],
+    [
+      "http://127.0.0.1:4524/_app/immutable/chunks/R788qrqa.js",
+      "csp"
+    ],
+    [
+      "http://127.0.0.1:4524/_app/immutable/chunks/CLEnAEWI.js",
+      "csp"
+    ],
+    [
+      "http://127.0.0.1:4524/_app/immutable/chunks/BxGe-3m-.js",
+      "csp"
+    ],
+    [
+      "http://127.0.0.1:4524/_app/immutable/chunks/CIOB9mRn.js",
+      "csp"
+    ],
+    [
+      "http://127.0.0.1:4524/_app/immutable/entry/app.BrkkI2Hc.js",
+      "csp"
+    ],
+    [
+      "http://127.0.0.1:4524/_app/immutable/nodes/0._LrRKcVo.js",
+      "csp"
+    ],
+    [
+      "http://127.0.0.1:4524/_app/immutable/nodes/3.CG5axseq.js",
+      "csp"
+    ],
+    [
+      "http://127.0.0.1:4524/_app/immutable/chunks/P3Pd_6ND.js",
+      "csp"
+    ],
+    [
+      "http://127.0.0.1:4524/_app/immutable/chunks/Bx4ncoOg.js",
+      "csp"
+    ],
+    [
+      "http://127.0.0.1:4524/_app/immutable/chunks/BevmlnwR.js",
+      "csp"
+    ]
+  ],
+  "timing": {
+    "1280x800": {
+      "initial": {
+        "bytes": [
+          [
+            "",
+            13581
+          ],
+          [
+            "start.Bwe0wEIG.js",
+            822
+          ],
+          [
+            "payload.DSmR2FwN.js",
+            365
+          ],
+          [
+            "R788qrqa.js",
+            2015
+          ],
+          [
+            "CLEnAEWI.js",
+            41027
+          ],
+          [
+            "CIOB9mRn.js",
+            5254
+          ],
+          [
+            "BxGe-3m-.js",
+            53716
+          ],
+          [
+            "app.BrkkI2Hc.js",
+            4293
+          ],
+          [
+            "3.CG5axseq.js",
+            31083
+          ],
+          [
+            "0._LrRKcVo.js",
+            446
+          ],
+          [
+            "P3Pd_6ND.js",
+            520
+          ],
+          [
+            "Bx4ncoOg.js",
+            25550
+          ],
+          [
+            "BevmlnwR.js",
+            24765
+          ],
+          [
+            "latin-400-italic.BEmLqy09.css",
+            1184
+          ],
+          [
+            "latin-400.C2ZCFqXm.css",
+            1026
+          ],
+          [
+            "3.BY3nye24.css",
+            16496
+          ],
+          [
+            "latin-400.X9zdUTv4.css",
+            769
+          ],
+          [
+            "latin-900.CSZF7Jnv.css",
+            764
+          ],
+          [
+            "1.webp",
+            300636
+          ],
+          [
+            "manrope-latin-500-normal.Bumettap.woff2",
+            13680
+          ],
+          [
+            "space-mono-latin-400-normal.DbPo8vEW.woff2",
+            17204
+          ],
+          [
+            "barlow-condensed-latin-900-normal.CwaPOcv-.woff2",
+            22208
+          ],
+          [
+            "1.CpJ0tkkI.js",
+            624
+          ],
+          [
+            "5.webp",
+            102132
+          ]
+        ],
+        "paint": [
+          [
+            "first-paint",
+            64
+          ],
+          [
+            "first-contentful-paint",
+            64
+          ]
+        ],
+        "dpr": 1
+      },
+      "elapsedMs": 53261,
+      "samples": 3193,
+      "p50": 16.7,
+      "p95": 16.7,
+      "p99": 16.8,
+      "max": 16.8,
+      "over25": 0,
+      "shifts": [
+        [
+          50.20000000298023,
+          0.027573986614309254,
+          false
+        ],
+        [
+          934,
+          0.00011911239624023438,
+          true
+        ],
+        [
+          1393.0999999940395,
+          0.000019577479362487793,
+          true
+        ],
+        [
+          2328.2000000029802,
+          0.019954944372177125,
+          false
+        ],
+        [
+          5144.70000000298,
+          0.00935459427833557,
+          false
+        ],
+        [
+          5809.899999991059,
+          0.00002052617073059082,
+          false
+        ],
+        [
+          7943.5,
+          0.00935459427833557,
+          false
+        ],
+        [
+          10745.09999999404,
+          0.00935459427833557,
+          false
+        ],
+        [
+          13542.79999999702,
+          0.00935459427833557,
+          false
+        ],
+        [
+          16343.29999999702,
+          0.00935459427833557,
+          false
+        ],
+        [
+          19143.89999999106,
+          0.00935459427833557,
+          false
+        ],
+        [
+          21943.79999999702,
+          0.00935459427833557,
+          false
+        ],
+        [
+          27542.29999999702,
+          0.00935459427833557,
+          false
+        ],
+        [
+          33142.20000000298,
+          0.00935459427833557,
+          false
+        ],
+        [
+          38741.70000000298,
+          0.00935459427833557,
+          false
+        ],
+        [
+          44341.20000000298,
+          0.00935459427833557,
+          false
+        ],
+        [
+          49941.39999999106,
+          0.00935459427833557,
+          false
+        ],
+        [
+          54108.20000000298,
+          0.000021279609203338624,
+          false
+        ],
+        [
+          54124.79999999702,
+          0.004560529947280884,
+          false
+        ],
+        [
+          54147.70000000298,
+          0.000014966583251953123,
+          false
+        ]
+      ]
+    },
+    "390x844": {
+      "initial": {
+        "bytes": [
+          [
+            "",
+            13581
+          ],
+          [
+            "start.Bwe0wEIG.js",
+            822
+          ],
+          [
+            "payload.DSmR2FwN.js",
+            365
+          ],
+          [
+            "R788qrqa.js",
+            2015
+          ],
+          [
+            "CIOB9mRn.js",
+            5254
+          ],
+          [
+            "CLEnAEWI.js",
+            41027
+          ],
+          [
+            "BxGe-3m-.js",
+            53716
+          ],
+          [
+            "app.BrkkI2Hc.js",
+            4293
+          ],
+          [
+            "0._LrRKcVo.js",
+            446
+          ],
+          [
+            "3.CG5axseq.js",
+            31083
+          ],
+          [
+            "P3Pd_6ND.js",
+            520
+          ],
+          [
+            "Bx4ncoOg.js",
+            25550
+          ],
+          [
+            "latin-400-italic.BEmLqy09.css",
+            1184
+          ],
+          [
+            "3.BY3nye24.css",
+            16496
+          ],
+          [
+            "latin-400.X9zdUTv4.css",
+            769
+          ],
+          [
+            "latin-400.C2ZCFqXm.css",
+            1026
+          ],
+          [
+            "latin-900.CSZF7Jnv.css",
+            764
+          ],
+          [
+            "BevmlnwR.js",
+            24765
+          ],
+          [
+            "1.webp",
+            300636
+          ],
+          [
+            "manrope-latin-500-normal.Bumettap.woff2",
+            13680
+          ],
+          [
+            "space-mono-latin-400-normal.DbPo8vEW.woff2",
+            17204
+          ],
+          [
+            "barlow-condensed-latin-900-normal.CwaPOcv-.woff2",
+            22208
+          ],
+          [
+            "1.CpJ0tkkI.js",
+            624
+          ],
+          [
+            "5.webp",
+            102132
+          ]
+        ],
+        "paint": [
+          [
+            "first-paint",
+            56
+          ],
+          [
+            "first-contentful-paint",
+            56
+          ]
+        ],
+        "dpr": 3
+      },
+      "elapsedMs": 13071,
+      "samples": 782,
+      "p50": 16.7,
+      "p95": 16.8,
+      "p99": 16.8,
+      "max": 16.8,
+      "over25": 0,
+      "shifts": [
+        [
+          59.5,
+          0.01619816448002961,
+          true
+        ],
+        [
+          906.2999999970198,
+          0.0003826417746933311,
+          true
+        ],
+        [
+          1369.5999999940395,
+          0.00006379898545428576,
+          true
+        ],
+        [
+          2304.2999999970198,
+          0.057535243199838285,
+          false
+        ],
+        [
+          5785.5999999940395,
+          0.0000666623300859462,
+          false
+        ],
+        [
+          10718.5,
+          0.0008506265175782791,
+          false
+        ]
+      ]
+    }
+  },
+  "events": {
+    "1280x800 play end": {
+      "y": 10032,
+      "id": "#s20",
+      "history": 2,
+      "caption": "Finish.",
+      "metres": "1000\n            m / 1,000 m",
+      "button": "↺　REPLAY",
+      "active": "BUTTON.play svelte-17ia5pb"
+    },
+    "390x844 play end": {
+      "y": 2596,
+      "id": "#s6",
+      "history": 2,
+      "caption": "Into shadow.",
+      "metres": "258\n            m / 1,000 m",
+      "button": "Ⅱ　PAUSE",
+      "active": "BUTTON.play svelte-17ia5pb"
+    },
+    "space-start": {
+      "y": 101,
+      "id": "",
+      "history": 2,
+      "caption": "Backstretch.",
+      "metres": "11\n            m / 1,000 m",
+      "button": "Ⅱ　PAUSE",
+      "active": "BUTTON.play svelte-17ia5pb"
+    },
+    "space-pause": {
+      "y": 202,
+      "id": "",
+      "history": 2,
+      "caption": "Backstretch.",
+      "metres": "22\n            m / 1,000 m",
+      "button": "Ⅱ　PAUSE",
+      "active": "BUTTON.play svelte-17ia5pb"
+    },
+    "enter": {
+      "y": 202,
+      "id": "",
+      "history": 2,
+      "caption": "Backstretch.",
+      "metres": "22\n            m / 1,000 m",
+      "button": "▶　PLAY RELAY",
+      "active": "BUTTON.play svelte-17ia5pb"
+    },
+    "escape": {
+      "y": 202,
+      "id": "",
+      "history": 2,
+      "caption": "Backstretch.",
+      "metres": "22\n            m / 1,000 m",
+      "button": "▶　PLAY RELAY",
+      "active": "BUTTON.svelte-17ia5pb"
+    },
+    "index-4": {
+      "y": 1584,
+      "id": "#s4",
+      "history": 2,
+      "caption": "First exchange.",
+      "metres": "171\n            m / 1,000 m",
+      "button": "▶　PLAY RELAY",
+      "active": "BUTTON.svelte-17ia5pb"
+    },
+    "right": {
+      "y": 2112,
+      "id": "#s5",
+      "history": 2,
+      "caption": "Underpass.",
+      "metres": "225\n            m / 1,000 m",
+      "button": "▶　PLAY RELAY",
+      "active": "BUTTON.svelte-17ia5pb"
+    },
+    "left": {
+      "y": 1584,
+      "id": "#s4",
+      "history": 2,
+      "caption": "First exchange.",
+      "metres": "171\n            m / 1,000 m",
+      "button": "▶　PLAY RELAY",
+      "active": "BUTTON.svelte-17ia5pb"
+    },
+    "reload": {
+      "y": 1584,
+      "id": "#s4",
+      "history": 2,
+      "caption": "First exchange.",
+      "metres": "171\n            m / 1,000 m",
+      "button": "▶　PLAY RELAY",
+      "active": "BODY."
+    },
+    "market": {
+      "y": 4224,
+      "id": "#s9",
+      "history": 2,
+      "caption": "Market.",
+      "metres": "425\n            m / 1,000 m",
+      "button": "▶　PLAY RELAY",
+      "active": "BUTTON.svelte-17ia5pb"
+    },
+    "resize": {
+      "y": 4224,
+      "id": "#s17",
+      "history": 2,
+      "caption": "Cinder oval.",
+      "metres": "852\n            m / 1,000 m",
+      "button": "▶　PLAY RELAY",
+      "active": "BUTTON.svelte-17ia5pb"
+    },
+    "restored": {
+      "y": 4224,
+      "id": "#s9",
+      "history": 2,
+      "caption": "Market.",
+      "metres": "425\n            m / 1,000 m",
+      "button": "▶　PLAY RELAY",
+      "active": "BUTTON.svelte-17ia5pb"
+    },
+    "speed0": {
+      "y": 0,
+      "id": "#s1",
+      "history": 2,
+      "caption": "Backstretch.",
+      "metres": "0\n            m / 1,000 m",
+      "button": "▶　PLAY RELAY",
+      "active": "BUTTON.speed svelte-17ia5pb",
+      "speed": "1.5×"
+    },
+    "speed1": {
+      "y": 0,
+      "id": "#s1",
+      "history": 2,
+      "caption": "Backstretch.",
+      "metres": "0\n            m / 1,000 m",
+      "button": "▶　PLAY RELAY",
+      "active": "BUTTON.speed svelte-17ia5pb",
+      "speed": "2×"
+    },
+    "speed2": {
+      "y": 0,
+      "id": "#s1",
+      "history": 2,
+      "caption": "Backstretch.",
+      "metres": "0\n            m / 1,000 m",
+      "button": "▶　PLAY RELAY",
+      "active": "BUTTON.speed svelte-17ia5pb",
+      "speed": "0.5×"
+    },
+    "speed3": {
+      "y": 0,
+      "id": "#s1",
+      "history": 2,
+      "caption": "Backstretch.",
+      "metres": "0\n            m / 1,000 m",
+      "button": "▶　PLAY RELAY",
+      "active": "BUTTON.speed svelte-17ia5pb",
+      "speed": "1×"
+    },
+    "play": {
+      "y": 94,
+      "id": "#s1",
+      "history": 2,
+      "caption": "Backstretch.",
+      "metres": "10\n            m / 1,000 m",
+      "button": "Ⅱ　PAUSE",
+      "active": "BUTTON.play svelte-17ia5pb"
+    },
+    "interrupt-wheel": {
+      "y": 200,
+      "id": "#s1",
+      "history": 2,
+      "caption": "Backstretch.",
+      "metres": "22\n            m / 1,000 m",
+      "button": "▶　PLAY RELAY",
+      "active": "BUTTON.play svelte-17ia5pb"
+    },
+    "small-deltas": {
+      "y": 326,
+      "id": "#s2",
+      "history": 2,
+      "caption": "Out of the blocks.",
+      "metres": "35\n            m / 1,000 m",
+      "button": "▶　PLAY RELAY",
+      "active": "BUTTON.play svelte-17ia5pb"
+    },
+    "fling": {
+      "y": 6090,
+      "id": "#s13",
+      "history": 2,
+      "caption": "Viaduct.",
+      "metres": "602\n            m / 1,000 m",
+      "button": "▶　PLAY RELAY",
+      "active": "BUTTON.play svelte-17ia5pb"
+    },
+    "reverse": {
+      "y": 2074,
+      "id": "#s5",
+      "history": 2,
+      "caption": "Underpass.",
+      "metres": "221\n            m / 1,000 m",
+      "button": "▶　PLAY RELAY",
+      "active": "BUTTON.play svelte-17ia5pb"
+    },
+    "end": {
+      "y": 2067,
+      "id": "#s5",
+      "history": 2,
+      "caption": "Underpass.",
+      "metres": "221\n            m / 1,000 m",
+      "button": "▶　PLAY RELAY",
+      "active": "BUTTON.play svelte-17ia5pb"
+    },
+    "footer-replay": {
+      "y": 0,
+      "id": "#s1",
+      "history": 2,
+      "caption": "Backstretch.",
+      "metres": "0\n            m / 1,000 m",
+      "button": "▶　PLAY RELAY",
+      "active": "A.svelte-17ia5pb"
+    },
+    "phone-market": {
+      "y": 4456,
+      "id": "#s9",
+      "history": 2,
+      "caption": "Market.",
+      "metres": "425\n            m / 1,000 m",
+      "button": "▶　PLAY RELAY",
+      "active": "BODY."
+    },
+    "phone-rotation": {
+      "y": 4456,
+      "id": "#s18",
+      "history": 2,
+      "caption": "The bend.",
+      "metres": "904\n            m / 1,000 m",
+      "button": "▶　PLAY RELAY",
+      "active": "BODY."
+    },
+    "touch-play": {
+      "y": 80,
+      "id": "#s1",
+      "history": 3,
+      "caption": "Backstretch.",
+      "metres": "8\n            m / 1,000 m",
+      "button": "Ⅱ　PAUSE",
+      "active": "BUTTON.play svelte-17ia5pb"
+    },
+    "swipe": {
+      "y": 290,
+      "id": "#s2",
+      "history": 3,
+      "caption": "Out of the blocks.",
+      "metres": "30\n            m / 1,000 m",
+      "button": "▶　PLAY RELAY",
+      "active": "BUTTON.play svelte-17ia5pb"
+    },
+    "open-in-story": {
+      "y": 10584,
+      "id": "#s20",
+      "history": 44,
+      "caption": "Finish.",
+      "metres": "1000\n            m / 1,000 m",
+      "button": "↺　REPLAY",
+      "active": "BODY."
+    },
+    "noJS": {
+      "y": 5013,
+      "id": "#s10",
+      "history": 2,
+      "caption": "Backstretch.",
+      "metres": "0\n            m / 1,000 m",
+      "button": "▶　PLAY RELAY",
+      "active": "BODY."
+    }
+  },
+  "failures": [
+    [
+      "http://127.0.0.1:4524/atlas50/relay/1.webp",
+      "net::ERR_FAILED"
+    ],
+    "Failed to load resource: net::ERR_FAILED",
+    [
+      "http://127.0.0.1:4524/atlas50/relay/5.webp",
+      "net::ERR_FAILED"
+    ],
+    "Failed to load resource: net::ERR_FAILED"
+  ],
+  "traceEvents": 58375,
+  "links": [
+    [
+      1,
+      true,
+      "0 M / 1,000 M"
+    ],
+    [
+      2,
+      true,
+      "57 M / 1,000 M"
+    ],
+    [
+      3,
+      true,
+      "114 M / 1,000 M"
+    ],
+    [
+      4,
+      true,
+      "171 M / 1,000 M"
+    ],
+    [
+      5,
+      true,
+      "225 M / 1,000 M"
+    ],
+    [
+      6,
+      true,
+      "275 M / 1,000 M"
+    ],
+    [
+      7,
+      true,
+      "325 M / 1,000 M"
+    ],
+    [
+      8,
+      true,
+      "375 M / 1,000 M"
+    ],
+    [
+      9,
+      true,
+      "425 M / 1,000 M"
+    ],
+    [
+      10,
+      true,
+      "475 M / 1,000 M"
+    ],
+    [
+      11,
+      true,
+      "525 M / 1,000 M"
+    ],
+    [
+      12,
+      true,
+      "575 M / 1,000 M"
+    ],
+    [
+      13,
+      true,
+      "625 M / 1,000 M"
+    ],
+    [
+      14,
+      true,
+      "675 M / 1,000 M"
+    ],
+    [
+      15,
+      true,
+      "725 M / 1,000 M"
+    ],
+    [
+      16,
+      true,
+      "775 M / 1,000 M"
+    ],
+    [
+      17,
+      true,
+      "829 M / 1,000 M"
+    ],
+    [
+      18,
+      true,
+      "886 M / 1,000 M"
+    ],
+    [
+      19,
+      true,
+      "943 M / 1,000 M"
+    ],
+    [
+      20,
+      true,
+      "1000 M / 1,000 M"
+    ]
+  ],
+  "heap": [
+    {
+      "usedSize": 3537108,
+      "documents": 2,
+      "nodes": 435,
+      "jsEventListeners": 43
+    },
+    {
+      "usedSize": 3488432,
+      "documents": 2,
+      "nodes": 435,
+      "jsEventListeners": 43
+    },
+    {
+      "usedSize": 3494964,
+      "documents": 2,
+      "nodes": 435,
+      "jsEventListeners": 43
+    },
+    {
+      "usedSize": 3495984,
+      "documents": 2,
+      "nodes": 435,
+      "jsEventListeners": 43
+    },
+    {
+      "usedSize": 3493196,
+      "documents": 2,
+      "nodes": 435,
+      "jsEventListeners": 43
+    },
+    {
+      "usedSize": 3493428,
+      "documents": 2,
+      "nodes": 435,
+      "jsEventListeners": 43
+    }
+  ],
+  "buttons": [
+    [
+      "Stadium",
+      13,
+      35
+    ],
+    [
+      "Underpass",
+      13,
+      35
+    ],
+    [
+      "Market",
+      61,
+      35
+    ],
+    [
+      "Viaduct",
+      13,
+      35
+    ],
+    [
+      "Cinder oval",
+      13,
+      35
+    ]
+  ],
+  "solo": {
+    "no-preference": [
+      [
+        1,
+        1,
+        true,
+        "1.webp",
+        "./#s1"
+      ],
+      [
+        2,
+        1,
+        true,
+        "canvas",
+        "./#s2"
+      ],
+      [
+        3,
+        1,
+        true,
+        "canvas",
+        "./#s3"
+      ],
+      [
+        4,
+        1,
+        true,
+        "canvas",
+        "./#s4"
+      ],
+      [
+        5,
+        1,
+        true,
+        "canvas",
+        "./#s5"
+      ],
+      [
+        6,
+        1,
+        true,
+        "canvas",
+        "./#s6"
+      ],
+      [
+        7,
+        1,
+        true,
+        "canvas",
+        "./#s7"
+      ],
+      [
+        8,
+        1,
+        true,
+        "canvas",
+        "./#s8"
+      ],
+      [
+        9,
+        1,
+        true,
+        "canvas",
+        "./#s9"
+      ],
+      [
+        10,
+        1,
+        true,
+        "canvas",
+        "./#s10"
+      ],
+      [
+        11,
+        1,
+        true,
+        "canvas",
+        "./#s11"
+      ],
+      [
+        12,
+        1,
+        true,
+        "canvas",
+        "./#s12"
+      ],
+      [
+        13,
+        1,
+        true,
+        "canvas",
+        "./#s13"
+      ],
+      [
+        14,
+        1,
+        true,
+        "canvas",
+        "./#s14"
+      ],
+      [
+        15,
+        1,
+        true,
+        "canvas",
+        "./#s15"
+      ],
+      [
+        16,
+        1,
+        true,
+        "canvas",
+        "./#s16"
+      ],
+      [
+        17,
+        1,
+        true,
+        "canvas",
+        "./#s17"
+      ],
+      [
+        18,
+        1,
+        true,
+        "canvas",
+        "./#s18"
+      ],
+      [
+        19,
+        1,
+        true,
+        "canvas",
+        "./#s19"
+      ],
+      [
+        20,
+        1,
+        true,
+        "5.webp",
+        "./#s20"
+      ]
+    ],
+    "reduce": [
+      [
+        1,
+        1,
+        true,
+        "1.webp",
+        "./#s1"
+      ],
+      [
+        2,
+        1,
+        true,
+        "1.webp",
+        "./#s2"
+      ],
+      [
+        3,
+        1,
+        true,
+        "1.webp",
+        "./#s3"
+      ],
+      [
+        4,
+        1,
+        true,
+        "1.webp",
+        "./#s4"
+      ],
+      [
+        5,
+        1,
+        true,
+        "2.webp",
+        "./#s5"
+      ],
+      [
+        6,
+        1,
+        true,
+        "2.webp",
+        "./#s6"
+      ],
+      [
+        7,
+        1,
+        true,
+        "2.webp",
+        "./#s7"
+      ],
+      [
+        8,
+        1,
+        true,
+        "2.webp",
+        "./#s8"
+      ],
+      [
+        9,
+        1,
+        true,
+        "3.webp",
+        "./#s9"
+      ],
+      [
+        10,
+        1,
+        true,
+        "3.webp",
+        "./#s10"
+      ],
+      [
+        11,
+        1,
+        true,
+        "3.webp",
+        "./#s11"
+      ],
+      [
+        12,
+        1,
+        true,
+        "3.webp",
+        "./#s12"
+      ],
+      [
+        13,
+        1,
+        true,
+        "4.webp",
+        "./#s13"
+      ],
+      [
+        14,
+        1,
+        true,
+        "4.webp",
+        "./#s14"
+      ],
+      [
+        15,
+        1,
+        true,
+        "4.webp",
+        "./#s15"
+      ],
+      [
+        16,
+        1,
+        true,
+        "4.webp",
+        "./#s16"
+      ],
+      [
+        17,
+        1,
+        true,
+        "5.webp",
+        "./#s17"
+      ],
+      [
+        18,
+        1,
+        true,
+        "5.webp",
+        "./#s18"
+      ],
+      [
+        19,
+        1,
+        true,
+        "5.webp",
+        "./#s19"
+      ],
+      [
+        20,
+        1,
+        true,
+        "5.webp",
+        "./#s20"
+      ]
+    ]
+  },
+  "blocked": [
+    0,
+    "Stadium · Eli carries the orange baton"
+  ]
+}

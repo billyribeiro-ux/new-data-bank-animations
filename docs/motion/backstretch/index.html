@@ -1,0 +1,902 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Backstretch — STACK-013 / Direction review</title>
+    <style>
+      @font-face {
+        font-family: Display;
+        src: url(../../../node_modules/@fontsource/barlow-condensed/files/barlow-condensed-latin-900-normal.woff2)
+          format("woff2");
+        font-weight: 900;
+        font-display: swap;
+      }
+      @font-face {
+        font-family: Body;
+        src: url(../../../node_modules/@fontsource/manrope/files/manrope-latin-500-normal.woff2)
+          format("woff2");
+        font-weight: 500;
+        font-display: swap;
+      }
+      :root {
+        --ink: #151513;
+        --paper: #f4f3ec;
+        --accent: #ff5a25;
+        --muted: #bbbcb4;
+        --rule: #ffffff36;
+        --edge: clamp(18px, 4.4vw, 88px);
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body,
+      h1,
+      h2,
+      h3,
+      p,
+      figure {
+        margin: 0;
+      }
+      body {
+        background: var(--ink);
+        color: var(--paper);
+        font:
+          500 clamp(16px, 1.18vw, 21px)/1.55 Body,
+          Arial,
+          sans-serif;
+      }
+      button,
+      a {
+        color: inherit;
+        cursor: pointer;
+        font: inherit;
+        text-underline-offset: 4px;
+      }
+      button {
+        border: 0;
+        background: none;
+        text-align: left;
+        padding: 0;
+      }
+      button:hover,
+      a:hover {
+        color: var(--accent);
+      }
+      a:focus-visible,
+      button:focus-visible,
+      summary:focus-visible {
+        outline: 3px solid currentColor;
+        outline-offset: 4px;
+      }
+      small,
+      nav,
+      .meta,
+      summary,
+      .switch button,
+      .file {
+        font:
+          500 clamp(11px, 0.85vw, 14px)/1.45 "SFMono-Regular",
+          Consolas,
+          monospace;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+      }
+      .wrap {
+        max-width: 2000px;
+        margin: auto;
+        padding: 0 var(--edge);
+      }
+      header,
+      footer,
+      .row,
+      .switch,
+      .shuttle {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+      }
+      header {
+        min-height: 78px;
+        border-bottom: 1px solid var(--rule);
+      }
+      nav {
+        display: flex;
+        gap: 2.3vw;
+      }
+      nav a,
+      .file {
+        text-decoration: none;
+      }
+      .logo {
+        font:
+          900 24px/1 Arial,
+          sans-serif;
+        letter-spacing: -0.07em;
+      }
+      .logo i {
+        font-style: normal;
+        color: var(--accent);
+      }
+      .logo small {
+        padding-left: 20px;
+        color: var(--muted);
+      }
+      .title {
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-between;
+        gap: 16px;
+        margin: clamp(32px, 4vw, 72px) 0 clamp(28px, 3vw, 60px);
+      }
+      h1,
+      h2 {
+        font:
+          900 13.1vw/0.81 Display,
+          "Arial Narrow",
+          Arial,
+          sans-serif;
+        letter-spacing: -0.012em;
+        text-transform: uppercase;
+      }
+      h1 {
+        font-size: min(12.35vw, 248px);
+      }
+      .title p {
+        max-width: 28ch;
+        color: var(--muted);
+        font-size: clamp(15px, 1.2vw, 22px);
+      }
+      h1 span,
+      .signal {
+        color: var(--accent);
+      }
+      .study,
+      .proof,
+      .compare {
+        display: grid;
+        grid-template-columns: minmax(0, 2.18fr) minmax(270px, 1fr);
+        gap: 3.5vw;
+      }
+      .study {
+        align-items: stretch;
+      }
+      .frame {
+        aspect-ratio: 1122/465;
+        overflow: hidden;
+        background: black;
+      }
+      .frame img {
+        width: 100%;
+        height: 100%;
+        display: block;
+        object-fit: cover;
+        object-position: center top;
+      }
+      figcaption {
+        padding-top: 13px;
+        display: flex;
+        justify-content: space-between;
+        gap: 14px;
+        color: var(--muted);
+      }
+      aside {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: stretch;
+      }
+      aside button {
+        border-top: 1px solid var(--rule);
+        padding: clamp(13px, 1.55vw, 30px) 0;
+        display: grid;
+        grid-template-columns: 2.3em 1fr;
+        line-height: 1.2;
+        align-items: start;
+      }
+      aside button small {
+        margin-top: 4px;
+      }
+      aside button:last-child {
+        border-bottom: 1px solid var(--rule);
+      }
+      aside button strong {
+        font:
+          500 clamp(19px, 1.82vw, 36px)/1.1 Body,
+          Arial,
+          sans-serif;
+        letter-spacing: -0.035em;
+      }
+      aside button em {
+        font-style: normal;
+        color: var(--muted);
+        font-size: 0.81em;
+        margin-top: 6px;
+        grid-column: 2;
+      }
+      aside button[aria-pressed="true"] {
+        color: var(--accent);
+        border-color: var(--accent);
+      }
+      aside button[aria-pressed="true"] small:after {
+        content: " ↗";
+      }
+      .pitch {
+        margin: clamp(30px, 3.4vw, 74px) 0 clamp(64px, 7vw, 134px);
+        display: grid;
+        grid-template-columns: 1fr 2.2fr 1.15fr;
+        gap: 3.5vw;
+      }
+      .pitch h3,
+      .proof h3 {
+        font:
+          normal clamp(28px, 2.32vw, 46px)/1.12 Georgia,
+          serif;
+        letter-spacing: -0.04em;
+      }
+      .pitch p {
+        max-width: 56ch;
+      }
+      .pitch p:last-child {
+        color: var(--muted);
+        font-size: 0.92em;
+      }
+      .light {
+        background: var(--paper);
+        color: var(--ink);
+        --rule: #18191540;
+      }
+      section {
+        padding: clamp(55px, 6vw, 120px) 0;
+      }
+      .light a:hover,
+      .light button:hover,
+      .light .signal {
+        color: #b73809;
+      }
+      h2 {
+        font-size: min(8vw, 156px);
+        line-height: 0.9;
+      }
+      .row {
+        border-bottom: 1px solid var(--rule);
+        padding-bottom: 14px;
+        margin-bottom: 32px;
+      }
+      .proof {
+        grid-template-columns: 1fr 1.35fr;
+        align-items: start;
+        gap: 7vw;
+      }
+      .proof h2 {
+        margin-bottom: 24px;
+      }
+      .proof p {
+        max-width: 42ch;
+        margin: 18px 0;
+      }
+      .proof ol {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        counter-reset: shots;
+      }
+      .proof li {
+        counter-increment: shots;
+        padding: 16px 0 19px 3.4em;
+        position: relative;
+        border-top: 1px solid var(--rule);
+      }
+      .proof li:before {
+        content: "0" counter(shots);
+        position: absolute;
+        left: 0;
+        top: 18px;
+        font: 14px monospace;
+      }
+      .proof b {
+        display: block;
+        letter-spacing: -0.03em;
+        font-size: 1.15em;
+        margin-bottom: 3px;
+      }
+      .proof .file {
+        display: inline-block;
+        margin: 10px 0 0;
+        border-bottom: 1px solid;
+        padding-bottom: 4px;
+      }
+      .compare {
+        margin: 2.8vw 0 3vw;
+        align-items: center;
+      }
+      .compare h3 {
+        font:
+          normal clamp(28px, 2.75vw, 52px)/1.08 Georgia,
+          serif;
+        letter-spacing: -0.04em;
+        margin: 12px 0 20px;
+      }
+      .compare p {
+        max-width: 46ch;
+        color: var(--muted);
+      }
+      video {
+        display: block;
+        width: 100%;
+        background: black;
+        aspect-ratio: 1.6;
+      }
+      .switch {
+        border-bottom: 1px solid var(--rule);
+        margin: 26px 0 20px;
+        gap: 6px;
+        flex-wrap: wrap;
+      }
+      .switch button {
+        padding: 11px 0;
+        border-bottom: 2px solid transparent;
+      }
+      .switch button[aria-pressed="true"] {
+        color: var(--accent);
+        border-color: currentColor;
+      }
+      .shuttle {
+        justify-content: flex-start;
+        gap: 10px;
+        margin-top: 24px;
+      }
+      .shuttle button {
+        display: inline-grid;
+        place-items: center;
+        border: 1px solid var(--rule);
+        width: 48px;
+        height: 48px;
+        font-size: 24px;
+      }
+      .shuttle small {
+        margin-left: auto;
+      }
+      .stills {
+        display: grid;
+        grid-template-columns: 1fr 0.288fr;
+        gap: 1.2vw;
+        align-items: center;
+      }
+      .crop {
+        width: 100%;
+        overflow: hidden;
+        position: relative;
+        aspect-ratio: 610/381;
+      }
+      .crop img {
+        position: absolute;
+        width: 301.96721%;
+        height: auto;
+        max-width: none;
+      }
+      .crop.phone {
+        aspect-ratio: 390/844;
+      }
+      .crop.phone img {
+        width: 303.076923%;
+      }
+      details {
+        border-top: 1px solid var(--rule);
+        border-bottom: 1px solid var(--rule);
+        padding: 15px 0;
+      }
+      summary {
+        cursor: pointer;
+      }
+      .links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 14px 26px;
+        margin: 25px 0 10px;
+      }
+      .links a {
+        font-size: 0.92em;
+      }
+      footer {
+        padding: 34px 0;
+        border-top: 1px solid var(--rule);
+        flex-wrap: wrap;
+      }
+      [hidden] {
+        display: none !important;
+      }
+      @media (max-width: 920px) {
+        .study,
+        .compare {
+          grid-template-columns: 1fr;
+        }
+        aside {
+          display: grid;
+          grid-template-columns: repeat(3, 1fr);
+          gap: 14px;
+        }
+        aside button {
+          display: flex;
+          flex-direction: column;
+          gap: 6px;
+          justify-content: flex-start;
+        }
+        aside button:last-child {
+          border-bottom: none;
+        }
+        aside button em {
+          display: none;
+        }
+        .pitch {
+          grid-template-columns: 1fr 2fr;
+          row-gap: 15px;
+          margin-top: 20px;
+        }
+        .pitch p:last-child {
+          grid-column: 2;
+        }
+        .title {
+          display: block;
+        }
+        .title p {
+          max-width: 54ch;
+          margin-top: 16px;
+        }
+        h1 {
+          font-size: 16.7vw;
+        }
+        h2 {
+          font-size: 10vw;
+        }
+        .proof {
+          gap: 4vw;
+        }
+        .compare p {
+          max-width: 60ch;
+        }
+      }
+      @media (max-width: 640px) {
+        header {
+          min-height: 62px;
+        }
+        .logo {
+          font-size: 19px;
+        }
+        .logo small {
+          padding-left: 10px;
+        }
+        nav a:first-child {
+          display: none;
+        }
+        nav {
+          gap: 14px;
+        }
+        .study {
+          gap: 26px;
+        }
+        aside {
+          gap: 9px;
+        }
+        aside button strong {
+          font-size: clamp(15px, 4.3vw, 20px);
+        }
+        .pitch,
+        .proof {
+          display: block;
+        }
+        .pitch h3,
+        .pitch p {
+          margin-bottom: 14px;
+        }
+        h1 {
+          font-size: 16.55vw;
+        }
+        h2 {
+          font-size: 13vw;
+        }
+        .proof ol {
+          margin-top: 36px;
+        }
+        .compare {
+          gap: 24px;
+          margin: 28px 0;
+        }
+        .row {
+          gap: 12px;
+        }
+        figcaption,
+        .row {
+          align-items: start;
+        }
+        .row small:last-child,
+        figcaption small:last-child {
+          text-align: right;
+        }
+        small,
+        nav,
+        .meta,
+        summary,
+        .switch button,
+        .file {
+          font-size: 10px;
+          letter-spacing: 0.03em;
+        }
+      }
+      @media (max-width: 380px) {
+        .logo small {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body id="start">
+    <div class="wrap">
+      <header>
+        <div class="logo">SAKAE<i>.</i><small>Stack 013</small></div>
+        <nav aria-label="Review">
+          <a href="#directions">Directions</a><a href="#proof">First shoot</a
+          ><a href="#audit">Audit</a>
+        </nav>
+      </header>
+      <main>
+        <div class="title" id="directions">
+          <h1>Backstretch<span>.</span></h1>
+          <p>
+            Five runners carry one baton across the city. Who gets the camera when it changes hands?
+          </p>
+        </div>
+        <div class="study">
+          <figure>
+            <div class="frame">
+              <img
+                id="photo"
+                src="studies.png"
+                alt="Two runners reach for a single orange baton at the mouth of a tunnel, just before contact."
+              />
+            </div>
+            <figcaption>
+              <small id="shot">A / Before contact · Recommended</small
+              ><small><a href="studies.png">AI concept sheet ↗</a></small>
+            </figcaption>
+          </figure>
+          <aside aria-label="Compare three directions">
+            <button type="button" aria-pressed="true">
+              <small>A</small><strong>The Camera Changes Hands</strong
+              ><em>Follow the baton · Recommended</em>
+            </button>
+            <button type="button" aria-pressed="false">
+              <small>B</small><strong>Blind Side</strong><em>Choose whose cue to follow</em>
+            </button>
+            <button type="button" aria-pressed="false">
+              <small>C</small><strong>The City Watches</strong><em>Choose where to stand</em>
+            </button>
+          </aside>
+        </div>
+        <div aria-live="polite">
+          <div class="pitch">
+            <h3>Stay with the grip.</h3>
+            <p>
+              Eli reaches forward. Mara’s fingers close around the metal. Only when he lets go does
+              the camera accelerate with her. Scroll back and you can find the last instant they
+              both held it.
+            </p>
+            <p>
+              One filmed pass tests the idea. At the finish, the camera stops for the first time and
+              the team runs back into frame.
+            </p>
+          </div>
+          <div class="pitch" hidden>
+            <h3>Listen for the call.</h3>
+            <p>
+              One runner is out of breath. The other is still, listening. Choose Give or Receive to
+              follow either athlete’s cue, with sound or text. Two portraits yield to one shared
+              shot before the hands meet.
+            </p>
+            <p>
+              Parallel cameras and a shared timecode make the comparison possible. The split risks
+              pulling attention away from the pass.
+            </p>
+          </div>
+          <div class="pitch" hidden>
+            <h3>Wait for the runner.</h3>
+            <p>
+              Stand with a vendor as an awning snaps. Follow a spectator’s eyeline across the river.
+              The runner cuts through a succession of still vantage points, passing close enough at
+              each exchange to see the grip.
+            </p>
+            <p>
+              Five locations, five witnesses. This gives the city the largest role. A distant runner
+              can easily vanish in a phone crop.
+            </p>
+          </div>
+        </div>
+      </main>
+    </div>
+    <section class="light" id="proof">
+      <div class="wrap">
+        <div class="row">
+          <small>01 / Recommended test</small><small>Proposed · Awaiting owner review</small>
+        </div>
+        <div class="proof">
+          <div>
+            <h2>
+              One pass<span class="signal">.</span><br />One take<span class="signal">.</span>
+            </h2>
+            <p>
+              Film two adult runners on the edge of the stadium. First prove that a viewer can tell
+              who has the baton with the labels hidden and sound off.
+            </p>
+            <p>
+              Compose a portrait shot that keeps both wrists visible. A centre crop of study A would
+              lose the grip. None of the existing five stills shows a complete transfer.
+            </p>
+            <a class="file" href="DIRECTION.md">Read the shooting brief ↗</a>
+          </div>
+          <ol>
+            <li>
+              <b>Find the gap.</b>Track Eli at shoulder height. Let the near rail fly past and the
+              stands drift. Mara enters just ahead.
+            </li>
+            <li>
+              <b>Give the transfer room.</b>Slow the passage of time without freezing the ground.
+              Keep the open palm and the free end in the same shot.
+            </li>
+            <li>
+              <b>Land the link on contact.</b>The exchange link opens the exact frame both hands
+              hold the baton. Step forward to see the giver’s fingers lift.
+            </li>
+            <li>
+              <b>Leave with Mara.</b>Stay for a full stride. A concrete pier crosses the lens later.
+              She emerges in tunnel light with the baton in the same hand.
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+    <section id="audit">
+      <div class="wrap">
+        <div class="row">
+          <small>02 / Rejected pilot · a431fa93</small><small>Actual Chrome captures</small>
+        </div>
+        <h2>Where the cut breaks<span class="signal">.</span></h2>
+        <div class="compare">
+          <div>
+            <div class="stills">
+              <div class="crop">
+                <img
+                  id="wide"
+                  src="../../../evidence/new-motion/backstretch-review/frames/cuts-1280.jpg"
+                  alt="Desktop capture at selected position"
+                />
+              </div>
+              <div class="crop phone">
+                <img
+                  id="tall"
+                  src="../../../evidence/new-motion/backstretch-review/frames/cuts-390.jpg"
+                  alt="Phone capture at selected position"
+                />
+              </div>
+            </div>
+            <figcaption><small>1280 × 800</small><small>390 × 844</small></figcaption>
+          </div>
+          <div>
+            <div class="switch" aria-label="Jump to an audit frame">
+              <button>Wipe</button><button>Grip</button><button>Exit</button><button>Finish</button>
+            </div>
+            <div aria-live="polite">
+              <small class="signal" id="counter"></small>
+              <h3 id="fault"></h3>
+              <p id="why"></p>
+            </div>
+            <div class="shuttle">
+              <button aria-label="Previous capture" id="prev">←</button
+              ><button aria-label="Next capture" id="next">→</button><small id="index"></small>
+            </div>
+          </div>
+        </div>
+        <div class="compare">
+          <video
+            preload="auto"
+            controls
+            playsinline
+            muted
+            aria-label="Silent capture of the rejected relay at twice normal speed, followed by wheel reversal"
+            src="../../../evidence/new-motion/backstretch-review/tests/walkthrough.mp4"
+          ></video>
+          <div>
+            <small>Screen recording / 41 seconds</small>
+            <h3>Steady frames, lost continuity.</h3>
+            <p>
+              The old pilot plays at 2× here, then reverses by wheel. In a separate 1× run the
+              desktop p95 frame interval was 16.7 ms. The photograph was completely outside the
+              frame for about 95% of the race.
+            </p>
+            <div class="links">
+              <a href="../../../evidence/new-motion/backstretch-review/tests/walkthrough.mp4">Open MP4 ↗</a>
+              <a href="../../../evidence/new-motion/backstretch-review/README.md">Full audit ↗</a
+              ><a href="http://127.0.0.1:4524/atlas50/backstretch/">Current pilot ↗</a>
+            </div>
+          </div>
+        </div>
+        <details>
+          <summary>All ten viewport studies and reduced motion</summary>
+          <div id="sheets" class="links"></div>
+        </details>
+      </div>
+    </section>
+    <section class="light">
+      <div class="wrap">
+        <div class="row">
+          <small>03 / Production decision</small><small>Film brief · F013</small>
+        </div>
+        <div class="proof">
+          <div>
+            <h2>Before<br />the build<span class="signal">.</span></h2>
+          </div>
+          <div>
+            <h3>Can you see the last instant both runners hold it?</h3>
+            <p>
+              On the <a href="https://landonorris.com/">Norris site</a> a face remains legible while
+              the page changes around it. Here the baton should carry that continuity through a
+              change of athlete, scale and light.
+            </p>
+            <p>
+              Test the same instant in forward travel, reverse, a direct link, a phone frame and a
+              reduced-motion still. If the transfer needs an explanation, change the shot.
+            </p>
+            <div class="links">
+              <a href="DIRECTION.md">All three treatments</a
+              ><a href="REFERENCES.md">Reference visits</a
+              ><a href="PRODUCTION.md">Tools &amp; media</a><a href="STUDY.md">Image prompt</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="wrap">
+      <footer>
+        <small>SAKAE / Creative Motion Bank · 013</small
+        ><a class="file" href="#start">Back to directions ↑</a>
+      </footer>
+    </div>
+    <script>
+      const $ = (id) => document.getElementById(id);
+      const choices = [...document.querySelectorAll("aside button")];
+      const modes = [
+        [
+          "A / Before contact · Recommended",
+          "Two runners reach for a single orange baton at the mouth of a tunnel, just before contact.",
+        ],
+        [
+          "B / Paired portraits",
+          "A pair of monochrome faces against a bright sky, both turned toward the right.",
+        ],
+        [
+          "C / Viaduct at dawn",
+          "A runner and a long shadow cross a wide riverside walkway in low sun.",
+        ],
+      ];
+      choices.forEach(
+        (el, i) =>
+          (el.onclick = () => {
+            choices.forEach((btn, j) => btn.setAttribute("aria-pressed", String(i === j)));
+            document.querySelectorAll(".pitch").forEach((item, j) => (item.hidden = i !== j));
+            $("photo").style.objectPosition = "center " + i * 50 + "%";
+            $("photo").alt = modes[i][1];
+            $("shot").textContent = modes[i][0];
+          }),
+      );
+      const frames = [
+        [
+          0,
+          "A clear promise.",
+          "Sweat, a white singlet and a streaked background pull the eye to one orange cylinder.",
+        ],
+        [
+          158,
+          "One body, two worlds.",
+          "A diagonal edge cuts through the first photograph. The track behind the figure has already turned into a drawing.",
+        ],
+        [
+          290,
+          "Two batons.",
+          "Look at the right edge. The photographic tip is still visible while the drawn runner carries another baton.",
+        ],
+        [
+          1785,
+          "Almost there.",
+          "The link called First exchange lands even earlier at 171 m. Here the runners have reached 193 m.",
+        ],
+        [
+          1848,
+          "Contact loses its place.",
+          "At 200 m the entire background disappears. The caption already names the underpass. All four passes use this same blank field.",
+        ],
+        [
+          1911,
+          "A new location appears.",
+          "Concrete and beams materialize behind the same two bodies. No physical object passed between the lens and the athletes.",
+        ],
+        [
+          2255,
+          "Watch the left runner.",
+          "Eli is still in the centre of the desktop shot. Step forward just ten desktop pixels.",
+        ],
+        [
+          2265,
+          "Eli vanishes.",
+          "The main drawing drops Eli while the course diagram still shows two figures.",
+        ],
+        [
+          4752,
+          "The missing obstacle.",
+          "The copy describes a crate and a sidestep. The stalls repeat and Teo keeps running in profile.",
+        ],
+        [
+          9768,
+          "A stripe meets the runner.",
+          "Nia approaches the end in an orange vest. There is no filmed tape impact.",
+        ],
+        [
+          9958,
+          "The result arrives early.",
+          "Home straight is still active. The photograph already shows a celebration and the runner is in white.",
+        ],
+        [
+          10032,
+          "A different finish.",
+          "The camera has jumped from side-on to frontal. The final image is a 760-pixel-wide still.",
+        ],
+      ];
+      let current = 0;
+      const jumps = [...document.querySelectorAll(".switch button")];
+      function select(n) {
+        current = (n + frames.length) % frames.length;
+        const [y, title, description] = frames[current];
+        for (const [id, w, h] of [
+          ["wide", 610, 381],
+          ["tall", 390, 844],
+        ]) {
+          $(id).style.transform =
+            "translate(" +
+            (-(2 + (current % 3) * (w + 4)) * 100) / ((w + 4) * 3) +
+            "%," +
+            (-(2 + Math.floor(current / 3) * (h + 24)) * 100) / ((h + 24) * 4) +
+            "%)";
+        }
+        $("fault").textContent = title;
+        $("counter").textContent = "Desktop / " + y.toLocaleString("en-US") + " px";
+        $("why").textContent = description;
+        $("index").textContent = String(current + 1).padStart(2, "0") + " / 12";
+        jumps.forEach((btn, i) =>
+          btn.setAttribute("aria-pressed", String([2, 4, 7, 10][i] === current)),
+        );
+      }
+      jumps.forEach((el, i) => (el.onclick = () => select([2, 4, 7, 10][i])));
+      $("prev").onclick = () => select(current - 1);
+      $("next").onclick = () => select(current + 1);
+      select(2);
+      for (const key of [
+        "1920x1080",
+        "1440x900",
+        "1280x800",
+        "1024x768",
+        "768x1024",
+        "430x932",
+        "390x844",
+        "375x812",
+        "320x568",
+        "844x390",
+        "quiet-1280",
+        "quiet-390",
+      ]) {
+        let a = document.createElement("a");
+        a.textContent = key.replace("x", " × ").replace("quiet-", "Reduced · ");
+        a.href = "../../../evidence/new-motion/backstretch-review/frames/" + key + ".jpg";
+        $("sheets").append(a);
+      }
+    </script>
+  </body>
+</html>

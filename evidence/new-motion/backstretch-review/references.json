@@ -1,0 +1,832 @@
+{
+  "method": "Headless Chrome 159.0.8154.113, 1 CSS pixel per device pixel. Fresh pages. Desktop 1440x900, emulated touch 390x844. Initial screenshot ~7.5 s after DOMContentLoaded. Further scrollTo samples at 1.15 s intervals. Leclerc wheel retest described in notes. Counts are DOM/performance entries, not file sizes or proof of a specific technique.",
+  "sites": [
+    {
+      "url": "https://www.contentarchitecture.dev/",
+      "landed": "https://www.contentarchitecture.dev/",
+      "width": 390,
+      "status": 200,
+      "errors": [],
+      "positions": [
+        0,
+        0.08,
+        0.29,
+        0.55,
+        0.82,
+        0.99
+      ],
+      "scrollY": [
+        0,
+        1324,
+        4798,
+        9099,
+        13566,
+        16379
+      ],
+      "pageHeights": [
+        17388
+      ],
+      "initialCanvas": 27,
+      "initialVideo": 0,
+      "images": [
+        21,
+        21
+      ],
+      "resources": [
+        43,
+        73
+      ]
+    },
+    {
+      "url": "https://www.contentarchitecture.dev/",
+      "landed": "https://www.contentarchitecture.dev/",
+      "width": 1440,
+      "status": 200,
+      "errors": [],
+      "positions": [
+        0,
+        0.08,
+        0.29,
+        0.55,
+        0.82,
+        0.99
+      ],
+      "scrollY": [
+        0,
+        1665,
+        6035,
+        11446,
+        17065,
+        20603
+      ],
+      "pageHeights": [
+        21711
+      ],
+      "initialCanvas": 27,
+      "initialVideo": 0,
+      "images": [
+        21,
+        21
+      ],
+      "resources": [
+        47,
+        71
+      ]
+    },
+    {
+      "url": "https://www.joinautopilot.com/landing",
+      "landed": "https://www.joinautopilot.com/landing",
+      "width": 390,
+      "status": 200,
+      "errors": [],
+      "positions": [
+        0,
+        0.08,
+        0.29,
+        0.55,
+        0.82,
+        0.99
+      ],
+      "scrollY": [
+        0,
+        300,
+        1086,
+        2060,
+        3071,
+        3708
+      ],
+      "pageHeights": [
+        4589
+      ],
+      "initialCanvas": 0,
+      "initialVideo": 0,
+      "images": [
+        112,
+        112
+      ],
+      "resources": [
+        90,
+        115
+      ]
+    },
+    {
+      "url": "https://www.joinautopilot.com/landing",
+      "landed": "https://www.joinautopilot.com/landing",
+      "width": 1440,
+      "status": 200,
+      "errors": [],
+      "positions": [
+        0,
+        0.08,
+        0.29,
+        0.55,
+        0.82,
+        0.99
+      ],
+      "scrollY": [
+        0,
+        299,
+        1085,
+        2057,
+        3067,
+        3703
+      ],
+      "pageHeights": [
+        4640
+      ],
+      "initialCanvas": 0,
+      "initialVideo": 0,
+      "images": [
+        112,
+        112
+      ],
+      "resources": [
+        83,
+        119
+      ]
+    },
+    {
+      "url": "https://charlesleclerc.com/en/",
+      "landed": "https://charlesleclerc.com/en/",
+      "width": 390,
+      "status": 200,
+      "errors": [],
+      "positions": [
+        0,
+        0.08,
+        0.29,
+        0.55,
+        0.82,
+        0.99
+      ],
+      "scrollY": [
+        0,
+        2318,
+        8403,
+        15937,
+        23761,
+        28687
+      ],
+      "pageHeights": [
+        29821
+      ],
+      "initialCanvas": 0,
+      "initialVideo": 4,
+      "images": [
+        151,
+        151
+      ],
+      "resources": [
+        157,
+        158
+      ]
+    },
+    {
+      "url": "https://charlesleclerc.com/en/",
+      "landed": "https://charlesleclerc.com/en/",
+      "width": 1440,
+      "status": 200,
+      "errors": [],
+      "positions": [
+        0,
+        0.08,
+        0.29,
+        0.55,
+        0.82,
+        0.99
+      ],
+      "scrollY": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pageHeights": [
+        900
+      ],
+      "initialCanvas": 0,
+      "initialVideo": 4,
+      "images": [
+        151,
+        151
+      ],
+      "resources": [
+        158,
+        158
+      ]
+    },
+    {
+      "url": "https://thefwa.com/w/la-nieve",
+      "landed": "https://thefwa.com/w/la-nieve",
+      "width": 390,
+      "status": 200,
+      "errors": [],
+      "positions": [
+        0,
+        0.08,
+        0.29,
+        0.55,
+        0.82,
+        0.99
+      ],
+      "scrollY": [
+        0,
+        29,
+        105,
+        199,
+        296,
+        357
+      ],
+      "pageHeights": [
+        1205
+      ],
+      "initialCanvas": 1,
+      "initialVideo": 0,
+      "images": [
+        122,
+        122
+      ],
+      "resources": [
+        60,
+        60
+      ]
+    },
+    {
+      "url": "https://thefwa.com/w/la-nieve",
+      "landed": "https://thefwa.com/w/la-nieve",
+      "width": 1440,
+      "status": 200,
+      "errors": [],
+      "positions": [
+        0,
+        0.08,
+        0.29,
+        0.55,
+        0.82,
+        0.99
+      ],
+      "scrollY": [
+        0,
+        34,
+        123,
+        233,
+        348,
+        420
+      ],
+      "pageHeights": [
+        1324
+      ],
+      "initialCanvas": 1,
+      "initialVideo": 0,
+      "images": [
+        103,
+        103
+      ],
+      "resources": [
+        68,
+        68
+      ]
+    },
+    {
+      "url": "https://noomoagency.com/",
+      "landed": "https://noomoagency.com/",
+      "width": 390,
+      "status": 200,
+      "errors": [],
+      "positions": [
+        0,
+        0.08,
+        0.29,
+        0.55,
+        0.82,
+        0.99
+      ],
+      "scrollY": [
+        1,
+        587,
+        2127,
+        4035,
+        6016,
+        7263
+      ],
+      "pageHeights": [
+        8180
+      ],
+      "initialCanvas": 1,
+      "initialVideo": 1,
+      "images": [
+        81,
+        81
+      ],
+      "resources": [
+        137,
+        137
+      ]
+    },
+    {
+      "url": "https://noomoagency.com/",
+      "landed": "https://noomoagency.com/",
+      "width": 1440,
+      "status": 200,
+      "errors": [],
+      "positions": [
+        0,
+        0.08,
+        0.29,
+        0.55,
+        0.82,
+        0.99
+      ],
+      "scrollY": [
+        0,
+        1861,
+        6745,
+        12793,
+        19073,
+        23027
+      ],
+      "pageHeights": [
+        24160
+      ],
+      "initialCanvas": 1,
+      "initialVideo": 1,
+      "images": [
+        81,
+        81
+      ],
+      "resources": [
+        137,
+        164
+      ]
+    },
+    {
+      "url": "https://landonorris.com/",
+      "landed": "https://landonorris.com/",
+      "width": 390,
+      "status": 200,
+      "errors": [],
+      "positions": [
+        0,
+        0.02,
+        0.04,
+        0.09,
+        0.17,
+        0.27,
+        0.4,
+        0.49,
+        0.58,
+        0.72,
+        0.88,
+        0.99,
+        0.09
+      ],
+      "scrollY": [
+        0,
+        185,
+        369,
+        831,
+        1570,
+        2494,
+        3695,
+        4526,
+        5357,
+        6651,
+        8129,
+        9145,
+        831
+      ],
+      "pageHeights": [
+        10081
+      ],
+      "initialCanvas": 21,
+      "initialVideo": 0,
+      "images": [
+        133,
+        198
+      ],
+      "resources": [
+        62,
+        122
+      ]
+    },
+    {
+      "url": "https://landonorris.com/",
+      "landed": "https://landonorris.com/",
+      "width": 1440,
+      "status": 200,
+      "errors": [],
+      "positions": [
+        0,
+        0.02,
+        0.04,
+        0.09,
+        0.17,
+        0.27,
+        0.4,
+        0.49,
+        0.58,
+        0.72,
+        0.88,
+        0.99,
+        0.09
+      ],
+      "scrollY": [
+        0,
+        254,
+        507,
+        1141,
+        2156,
+        3424,
+        5073,
+        6215,
+        7356,
+        9132,
+        11161,
+        12556,
+        1141
+      ],
+      "pageHeights": [
+        13583
+      ],
+      "initialCanvas": 21,
+      "initialVideo": 0,
+      "images": [
+        133,
+        198
+      ],
+      "resources": [
+        59,
+        122
+      ]
+    },
+    {
+      "url": "https://www.itsoffbrand.com/",
+      "landed": "https://www.itsoffbrand.com/",
+      "width": 390,
+      "status": 200,
+      "errors": [],
+      "positions": [
+        0,
+        0.08,
+        0.29,
+        0.55,
+        0.82,
+        0.99
+      ],
+      "scrollY": [
+        0,
+        649,
+        2352,
+        4462,
+        6652,
+        8031
+      ],
+      "pageHeights": [
+        8956
+      ],
+      "initialCanvas": 1,
+      "initialVideo": 14,
+      "images": [
+        71,
+        71
+      ],
+      "resources": [
+        67,
+        82
+      ]
+    },
+    {
+      "url": "https://www.itsoffbrand.com/",
+      "landed": "https://www.itsoffbrand.com/",
+      "width": 1440,
+      "status": 200,
+      "errors": [],
+      "positions": [
+        0,
+        0.08,
+        0.29,
+        0.55,
+        0.82,
+        0.99
+      ],
+      "scrollY": [
+        0,
+        822,
+        2981,
+        5653,
+        8428,
+        10175
+      ],
+      "pageHeights": [
+        11178
+      ],
+      "initialCanvas": 1,
+      "initialVideo": 14,
+      "images": [
+        71,
+        71
+      ],
+      "resources": [
+        67,
+        191
+      ]
+    },
+    {
+      "url": "https://podium.global/",
+      "landed": "https://podium.global/",
+      "width": 390,
+      "status": 200,
+      "errors": [],
+      "positions": [
+        0,
+        0.08,
+        0.29,
+        0.55,
+        0.82,
+        0.99
+      ],
+      "scrollY": [
+        0,
+        705,
+        2557,
+        4849,
+        7230,
+        8729
+      ],
+      "pageHeights": [
+        9661
+      ],
+      "initialCanvas": 1,
+      "initialVideo": 30,
+      "images": [
+        19,
+        19
+      ],
+      "resources": [
+        106,
+        107
+      ]
+    },
+    {
+      "url": "https://podium.global/",
+      "landed": "https://podium.global/",
+      "width": 1440,
+      "status": 200,
+      "errors": [],
+      "positions": [
+        0,
+        0.08,
+        0.29,
+        0.55,
+        0.82,
+        0.99
+      ],
+      "scrollY": [
+        0,
+        501,
+        1815,
+        3442,
+        5132,
+        6196
+      ],
+      "pageHeights": [
+        7159
+      ],
+      "initialCanvas": 1,
+      "initialVideo": 30,
+      "images": [
+        19,
+        19
+      ],
+      "resources": [
+        106,
+        110
+      ]
+    },
+    {
+      "url": "https://mouthwash.studio/project/nike-after-dark/",
+      "landed": "https://mouthwash.studio/project/nike-after-dark/",
+      "width": 390,
+      "status": 200,
+      "errors": [],
+      "positions": [
+        0,
+        0.08,
+        0.29,
+        0.55,
+        0.82,
+        0.99
+      ],
+      "scrollY": [
+        0,
+        861,
+        3120,
+        6075,
+        9057,
+        10935
+      ],
+      "pageHeights": [
+        11602,
+        11890,
+        11889
+      ],
+      "initialCanvas": 3,
+      "initialVideo": 6,
+      "images": [
+        18,
+        18
+      ],
+      "resources": [
+        52,
+        72
+      ]
+    },
+    {
+      "url": "https://mouthwash.studio/project/nike-after-dark/",
+      "landed": "https://mouthwash.studio/project/nike-after-dark/",
+      "width": 1440,
+      "status": 200,
+      "errors": [],
+      "positions": [
+        0,
+        0.08,
+        0.29,
+        0.55,
+        0.82,
+        0.99
+      ],
+      "scrollY": [
+        0,
+        1277,
+        4630,
+        8883,
+        13244,
+        15990
+      ],
+      "pageHeights": [
+        16865,
+        17051,
+        17052
+      ],
+      "initialCanvas": 3,
+      "initialVideo": 8,
+      "images": [
+        37,
+        37
+      ],
+      "resources": [
+        116,
+        136
+      ]
+    },
+    {
+      "url": "https://storytelling.noomoagency.com/",
+      "landed": "https://storytelling.noomoagency.com/",
+      "width": 390,
+      "status": 200,
+      "errors": [
+        "Failed to construct 'ImageData': The source height is zero or not a number.",
+        "Failed to construct 'ImageData': The source height is zero or not a number."
+      ],
+      "positions": [
+        0,
+        0.08,
+        0.29,
+        0.55,
+        0.82,
+        0.99
+      ],
+      "scrollY": [
+        1,
+        2856,
+        10353,
+        19636,
+        29275,
+        35344
+      ],
+      "pageHeights": [
+        36545
+      ],
+      "initialCanvas": 1,
+      "initialVideo": 0,
+      "images": [
+        9,
+        9
+      ],
+      "resources": [
+        65,
+        65
+      ]
+    },
+    {
+      "url": "https://storytelling.noomoagency.com/",
+      "landed": "https://storytelling.noomoagency.com/",
+      "width": 1440,
+      "status": 200,
+      "errors": [],
+      "positions": [
+        0,
+        0.08,
+        0.29,
+        0.55,
+        0.82,
+        0.99
+      ],
+      "scrollY": [
+        0,
+        3046,
+        11040,
+        20939,
+        31217,
+        37689
+      ],
+      "pageHeights": [
+        38970
+      ],
+      "initialCanvas": 1,
+      "initialVideo": 0,
+      "images": [
+        9,
+        9
+      ],
+      "resources": [
+        67,
+        67
+      ]
+    },
+    {
+      "url": "https://www.itsoffbrand.com/our-work",
+      "landed": "https://www.itsoffbrand.com/our-work",
+      "width": 390,
+      "status": 200,
+      "errors": [],
+      "positions": [
+        0,
+        0.08,
+        0.29,
+        0.55,
+        0.82,
+        0.99
+      ],
+      "scrollY": [
+        0,
+        615,
+        2229,
+        4228,
+        6303,
+        7610
+      ],
+      "pageHeights": [
+        8531
+      ],
+      "initialCanvas": 1,
+      "initialVideo": 0,
+      "images": [
+        13,
+        13
+      ],
+      "resources": [
+        37,
+        44
+      ]
+    },
+    {
+      "url": "https://www.itsoffbrand.com/our-work",
+      "landed": "https://www.itsoffbrand.com/our-work",
+      "width": 1440,
+      "status": 200,
+      "errors": [],
+      "positions": [
+        0,
+        0.08,
+        0.29,
+        0.55,
+        0.82,
+        0.99
+      ],
+      "scrollY": [
+        0,
+        503,
+        1825,
+        3461,
+        5159,
+        6229
+      ],
+      "pageHeights": [
+        7192
+      ],
+      "initialCanvas": 1,
+      "initialVideo": 0,
+      "images": [
+        13,
+        13
+      ],
+      "resources": [
+        38,
+        44
+      ]
+    }
+  ]
+}
