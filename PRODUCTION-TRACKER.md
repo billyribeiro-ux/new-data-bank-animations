@@ -1,6 +1,6 @@
 # Creative Stack production tracker
 
-1 January 2027 · 12 pilots · 245 addressable sections · 2 approved stacks · 10 awaiting review · 488 unbuilt candidates
+1 January 2027 · 62 pilots · 1,245 addressable sections · 12 approved stacks · 50 awaiting review · 438 unbuilt candidates
 
 The [register](docs/motion/FAMILIES.md) holds 500 candidates. F001 corresponds to STACK-001. Build one pilot per stack before expanding toward the proposed 20 sites per stack. Legacy work and section previews are excluded from the website count.
 
@@ -8,18 +8,76 @@ The [register](docs/motion/FAMILIES.md) holds 500 candidates. F001 corresponds t
 | --- | --- | --- | ---: | --- | --- |
 | 01 | STACK-001 · Slipstream Press | [SITE-001 · Velodrome](http://127.0.0.1:4524/velodrome/) | 20 | Accepted | Approved 1 January 2027 |
 | 02 | STACK-002 · Blackwater Editions | [SITE-001 · The Tidal Field](http://127.0.0.1:4524/blackwater/) | 25 | Accepted | Approved 1 January 2027 |
-| 03 | STACK-003 · Borrowed Wings | [SITE-001](http://127.0.0.1:4524/proofs/wings/) | 20 | Ready for review | Pending |
-| 04 | STACK-004 · Hour House | [SITE-001](http://127.0.0.1:4524/proofs/hour/) | 20 | Ready for review | Pending |
-| 05 | STACK-005 · Clay Weather | [SITE-001](http://127.0.0.1:4524/proofs/clay/) | 20 | Ready for review | Pending |
-| 06 | STACK-006 · Narrow Measure | [SITE-001](http://127.0.0.1:4524/proofs/measure/) | 20 | Ready for review | Pending |
-| 07 | STACK-007 · Deadweight | [SITE-001](http://127.0.0.1:4524/proofs/weight/) | 20 | Ready for review | Pending |
-| 08 | STACK-008 · Last Crossing | [SITE-001](http://127.0.0.1:4524/proofs/crossing/) | 20 | Ready for review | Pending |
-| 09 | STACK-009 · Moss Radio | [SITE-001](http://127.0.0.1:4524/proofs/moss/) | 20 | Ready for review | Pending |
-| 10 | STACK-010 · Cold Glass | [SITE-001](http://127.0.0.1:4524/proofs/glass/) | 20 | Ready for review | Pending |
-| 11 | STACK-011 · Quarry Cut | [SITE-001](http://127.0.0.1:4524/proofs/quarry/) | 20 | Ready for review | Pending |
-| 12 | STACK-012 · Errata | [SITE-001](http://127.0.0.1:4524/proofs/errata/) | 20 | Ready for review | Pending |
+| 03 | STACK-003 · Borrowed Wings | [SITE-001](http://127.0.0.1:4524/proofs/wings/) | 20 | Accepted | Approved 1 January 2027 |
+| 04 | STACK-004 · Hour House | [SITE-001](http://127.0.0.1:4524/proofs/hour/) | 20 | Accepted | Approved 1 January 2027 |
+| 05 | STACK-005 · Clay Weather | [SITE-001](http://127.0.0.1:4524/proofs/clay/) | 20 | Accepted | Approved 1 January 2027 |
+| 06 | STACK-006 · Narrow Measure | [SITE-001](http://127.0.0.1:4524/proofs/measure/) | 20 | Accepted | Approved 1 January 2027 |
+| 07 | STACK-007 · Deadweight | [SITE-001](http://127.0.0.1:4524/proofs/weight/) | 20 | Accepted | Approved 1 January 2027 |
+| 08 | STACK-008 · Last Crossing | [SITE-001](http://127.0.0.1:4524/proofs/crossing/) | 20 | Accepted | Approved 1 January 2027 |
+| 09 | STACK-009 · Moss Radio | [SITE-001](http://127.0.0.1:4524/proofs/moss/) | 20 | Accepted | Approved 1 January 2027 |
+| 10 | STACK-010 · Cold Glass | [SITE-001](http://127.0.0.1:4524/proofs/glass/) | 20 | Accepted | Approved 1 January 2027 |
+| 11 | STACK-011 · Quarry Cut | [SITE-001](http://127.0.0.1:4524/proofs/quarry/) | 20 | Accepted | Approved 1 January 2027 |
+| 12 | STACK-012 · Errata | [SITE-001](http://127.0.0.1:4524/proofs/errata/) | 20 | Accepted | Approved 1 January 2027 |
+| 13 | STACK-013 · Backstretch | [SITE-001](http://127.0.0.1:4524/atlas50/backstretch/) | 20 | Ready for review | Pending |
+| 14 | STACK-014 · Switchyard | [SITE-001](http://127.0.0.1:4524/atlas50/switchyard/) | 20 | Ready for review | Pending |
+| 15 | STACK-015 · Return Address | [SITE-001](http://127.0.0.1:4524/atlas50/return-address/) | 20 | Ready for review | Pending |
+| 16 | STACK-016 · Dress Circle | [SITE-001](http://127.0.0.1:4524/atlas50/dress-circle/) | 20 | Ready for review | Pending |
+| 17 | STACK-017 · Snow Blind | [SITE-001](http://127.0.0.1:4524/atlas50/snow-blind/) | 20 | Ready for review | Pending |
+| 18 | STACK-018 · Jam Session | [SITE-001](http://127.0.0.1:4524/atlas50/jam-session/) | 20 | Ready for review | Pending |
+| 19 | STACK-019 · Low Battery | [SITE-001](http://127.0.0.1:4524/atlas50/low-battery/) | 20 | Ready for review | Pending |
+| 20 | STACK-020 · Paper Parliament | [SITE-001](http://127.0.0.1:4524/atlas50/paper-parliament/) | 20 | Ready for review | Pending |
+| 21 | STACK-021 · Meniscus | [SITE-001](http://127.0.0.1:4524/atlas50/meniscus/) | 20 | Ready for review | Pending |
+| 22 | STACK-022 · Estuary | [SITE-001](http://127.0.0.1:4524/atlas50/estuary/) | 20 | Ready for review | Pending |
+| 23 | STACK-023 · Still Life | [SITE-001](http://127.0.0.1:4524/atlas50/still-life/) | 20 | Ready for review | Pending |
+| 24 | STACK-024 · Bloom Test | [SITE-001](http://127.0.0.1:4524/atlas50/bloom-test/) | 20 | Ready for review | Pending |
+| 25 | STACK-025 · Mercury Garden | [SITE-001](http://127.0.0.1:4524/atlas50/mercury-garden/) | 20 | Ready for review | Pending |
+| 26 | STACK-026 · Wake Reader | [SITE-001](http://127.0.0.1:4524/atlas50/wake-reader/) | 20 | Ready for review | Pending |
+| 27 | STACK-027 · Bubble Census | [SITE-001](http://127.0.0.1:4524/atlas50/bubble-census/) | 20 | Ready for review | Pending |
+| 28 | STACK-028 · Deep Plume | [SITE-001](http://127.0.0.1:4524/atlas50/deep-plume/) | 20 | Ready for review | Pending |
+| 29 | STACK-029 · Rain Ledger | [SITE-001](http://127.0.0.1:4524/atlas50/rain-ledger/) | 20 | Ready for review | Pending |
+| 30 | STACK-030 · Tidal Lens | [SITE-001](http://127.0.0.1:4524/atlas50/tidal-lens/) | 20 | Ready for review | Pending |
+| 31 | STACK-031 · Wax Seal | [SITE-001](http://127.0.0.1:4524/atlas50/wax-seal/) | 20 | Ready for review | Pending |
+| 32 | STACK-032 · Raft | [SITE-001](http://127.0.0.1:4524/atlas50/raft/) | 20 | Ready for review | Pending |
+| 33 | STACK-033 · Perfumer | [SITE-001](http://127.0.0.1:4524/atlas50/perfumer/) | 20 | Ready for review | Pending |
+| 34 | STACK-034 · Pool Floor | [SITE-001](http://127.0.0.1:4524/atlas50/pool-floor/) | 20 | Ready for review | Pending |
+| 35 | STACK-035 · Milk Marble | [SITE-001](http://127.0.0.1:4524/atlas50/milk-marble/) | 20 | Ready for review | Pending |
+| 36 | STACK-036 · Sandbar | [SITE-001](http://127.0.0.1:4524/atlas50/sandbar/) | 20 | Ready for review | Pending |
+| 37 | STACK-037 · Water Clock | [SITE-001](http://127.0.0.1:4524/atlas50/water-clock/) | 20 | Ready for review | Pending |
+| 38 | STACK-038 · Capillary | [SITE-001](http://127.0.0.1:4524/atlas50/capillary/) | 20 | Ready for review | Pending |
+| 39 | STACK-039 · Lemon Fizz | [SITE-001](http://127.0.0.1:4524/atlas50/lemon-fizz/) | 20 | Ready for review | Pending |
+| 40 | STACK-040 · Squall Table | [SITE-001](http://127.0.0.1:4524/atlas50/squall-table/) | 20 | Ready for review | Pending |
+| 41 | STACK-041 · Dichroic Index | [SITE-001](http://127.0.0.1:4524/atlas50/dichroic-index/) | 20 | Ready for review | Pending |
+| 42 | STACK-042 · Lacquer Room | [SITE-001](http://127.0.0.1:4524/atlas50/lacquer-room/) | 20 | Ready for review | Pending |
+| 43 | STACK-043 · Frost Line | [SITE-001](http://127.0.0.1:4524/atlas50/frost-line/) | 20 | Ready for review | Pending |
+| 44 | STACK-044 · Projector Dust | [SITE-001](http://127.0.0.1:4524/atlas50/projector-dust/) | 20 | Ready for review | Pending |
+| 45 | STACK-045 · Blind Print | [SITE-001](http://127.0.0.1:4524/atlas50/blind-print/) | 20 | Ready for review | Pending |
+| 46 | STACK-046 · Sun Paper | [SITE-001](http://127.0.0.1:4524/atlas50/sun-paper/) | 20 | Ready for review | Pending |
+| 47 | STACK-047 · Moon Cabinet | [SITE-001](http://127.0.0.1:4524/atlas50/moon-cabinet/) | 20 | Ready for review | Pending |
+| 48 | STACK-048 · Heat Map | [SITE-001](http://127.0.0.1:4524/atlas50/heat-map/) | 20 | Ready for review | Pending |
+| 49 | STACK-049 · Fiber Exchange | [SITE-001](http://127.0.0.1:4524/atlas50/fiber-exchange/) | 20 | Ready for review | Pending |
+| 50 | STACK-050 · Pearl Diver | [SITE-001](http://127.0.0.1:4524/atlas50/pearl-diver/) | 20 | Ready for review | Pending |
+| 51 | STACK-051 · Anamorph | [SITE-001](http://127.0.0.1:4524/atlas50/anamorph/) | 20 | Ready for review | Pending |
+| 52 | STACK-052 · Cut Foil | [SITE-001](http://127.0.0.1:4524/atlas50/cut-foil/) | 20 | Ready for review | Pending |
+| 53 | STACK-053 · Dark Tent | [SITE-001](http://127.0.0.1:4524/atlas50/dark-tent/) | 20 | Ready for review | Pending |
+| 54 | STACK-054 · Eclipse Bureau | [SITE-001](http://127.0.0.1:4524/atlas50/eclipse-bureau/) | 20 | Ready for review | Pending |
+| 55 | STACK-055 · Stained Margin | [SITE-001](http://127.0.0.1:4524/atlas50/stained-margin/) | 20 | Ready for review | Pending |
+| 56 | STACK-056 · Photon Orchard | [SITE-001](http://127.0.0.1:4524/atlas50/photon-orchard/) | 20 | Ready for review | Pending |
+| 57 | STACK-057 · Lucite Stack | [SITE-001](http://127.0.0.1:4524/atlas50/lucite-stack/) | 20 | Ready for review | Pending |
+| 58 | STACK-058 · Cross Polar | [SITE-001](http://127.0.0.1:4524/atlas50/cross-polar/) | 20 | Ready for review | Pending |
+| 59 | STACK-059 · Silver Bathhouse | [SITE-001](http://127.0.0.1:4524/atlas50/silver-bathhouse/) | 20 | Ready for review | Pending |
+| 60 | STACK-060 · Beacon Choir | [SITE-001](http://127.0.0.1:4524/atlas50/beacon-choir/) | 20 | Ready for review | Pending |
+| 61 | STACK-061 · Linocut Tide | [SITE-001](http://127.0.0.1:4524/atlas50/linocut-tide/) | 20 | Ready for review | Pending |
+| 62 | STACK-062 · Charcoal Witness | [SITE-001](http://127.0.0.1:4524/atlas50/charcoal-witness/) | 20 | Ready for review | Pending |
 
-## Batch 01 · Awaiting owner review
+## Batch 02 · Awaiting owner review
+
+[Review desk](http://127.0.0.1:4524/atlas50/) · [Source](src/lib/atlas50/) · [Browser checks](evidence/new-motion/batch-02/check.mjs) · [Results and section titles](evidence/new-motion/batch-02/result.json)
+
+These 50 interactive studies share a SvelteKit route, Lenis, Canvas 2D, 13 opening layouts, seven scroll transitions and a five-chapter editorial structure. Each has a dedicated drawing routine. The 1,000 individually linked beats comprise 250 chapter openings, 500 short text passages and 250 interactive plates. A pilot revisits its main effect across chapters. Count distinct visual families after review. The planned media and interactions in the register remain creative targets. Film, WebGPU, shader and 3D briefs use 2D approximations here. The 45 square illustrations and photographic studies came from five original generated contact sheets. Five pilots use procedural graphics alone. Review cards are browser captures.
+
+Chrome checks cover one transition, a slider, index links and footer access per desktop site, plus 1,000 reduced-motion isolated views at 390 × 844. Check the individual gestures, pacing, visual overlap, physical touch devices, frame times and other engines manually. The combined pilot build retains the existing large chunk warning.
+
+## Batch 01 · Approved 1 January 2027
 
 [Review desk](http://127.0.0.1:4524/proofs/) · [Source](src/routes/proofs/) · [Checks](evidence/new-motion/batch-01/check.mjs) · [Results and section titles](evidence/new-motion/batch-01/result.json)
 

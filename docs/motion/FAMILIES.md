@@ -42,24 +42,24 @@ To advance a row, change its stage and link its site brief, review and evidence 
 | --- | --- | --- | --- | --- |
 | F001 | [Slipstream Press](PILOTS.md#f001) | GSAP | A velodrome wheel contracts into a photographic proof, then pulls a sideways race chronicle. | [Accepted · 1 Jan 2027](../../PRODUCTION-TRACKER.md) |
 | F002 | [Blackwater Editions](PILOTS.md#f002) | WGSL | Copper pigment convects through midnight water and settles into a readable bookplate. | [Accepted · 1 Jan 2027](../../PRODUCTION-TRACKER.md) |
-| F003 | [Borrowed Wings](PILOTS.md#f003) | SVG | An etching draws a migratory bird whose wingbeats turn the pages of a field guide. | [Ready for review](../../PRODUCTION-TRACKER.md) |
-| F004 | [Hour House](PILOTS.md#f004) | Three.js | Follow a blade of sunlight through a cutaway hotel to choose a room by time of day. | [Ready for review](../../PRODUCTION-TRACKER.md) |
-| F005 | [Clay Weather](PILOTS.md#f005) | PixiJS | Fingerprinted clouds shuffle in stop motion while a tiny forecaster physically changes the set. | [Ready for review](../../PRODUCTION-TRACKER.md) |
-| F006 | [Narrow Measure](PILOTS.md#f006) | DOM | Variable letters squeeze into a type specimen ruler that visitors use to set a poem. | [Ready for review](../../PRODUCTION-TRACKER.md) |
-| F007 | [Deadweight](PILOTS.md#f007) | Physics | Balance brass counterweights to lift the walls of a theatre and reveal its season. | [Ready for review](../../PRODUCTION-TRACKER.md) |
-| F008 | [Last Crossing](PILOTS.md#f008) | Film | Match cuts across ferry windows connect three passengers through one continuous evening. | [Ready for review](../../PRODUCTION-TRACKER.md) |
-| F009 | [Moss Radio](PILOTS.md#f009) | Canvas | A listening map grows hand-painted foliage from the rhythms of a chosen soundscape. | [Ready for review](../../PRODUCTION-TRACKER.md) |
-| F010 | [Cold Glass](PILOTS.md#f010) | GLSL | Rotate a fluted decanter to focus hidden tasting notes through its ribs. | [Ready for review](../../PRODUCTION-TRACKER.md) |
-| F011 | Quarry Cut | GSAP | Each downward drag shears rock sideways to expose the buildings made from it. | [Ready for review](../../PRODUCTION-TRACKER.md) |
-| F012 | Errata | DOM | Footnotes overtake the main column until a dissenting narrator controls the page. | [Ready for review](../../PRODUCTION-TRACKER.md) |
-| F013 | Backstretch | Film | Follow a baton between runners through occlusions across five separate locations. | Idea |
-| F014 | Switchyard | SVG | Pull a rail switch to route an illustrated travelogue onto another scrolling line. | Idea |
-| F015 | Return Address | Three.js | Reverse through a mail slot into progressively larger sorting halls. | Idea |
-| F016 | Dress Circle | GSAP | A cinema seating chart tips toward the stage and expands a selected rehearsal. | Idea |
-| F017 | Snow Blind | GLSL | Steer by a compass until whiteout parts around an expedition log. | Idea |
-| F018 | Jam Session | PixiJS | Vertical travel compresses a fruit harvest into labelled jars on a lateral shelf. | Idea |
-| F019 | Low Battery | Canvas | Scrubbing an illustrated blackout erases blocks of city light until only handwritten directions remain. | Idea |
-| F020 | Paper Parliament | DOM | Two opposing columns trade space as amendments accumulate between them. | Idea |
+| F003 | [Borrowed Wings](PILOTS.md#f003) | SVG | An etching draws a migratory bird whose wingbeats turn the pages of a field guide. | [Accepted · 1 Jan 2027](../../PRODUCTION-TRACKER.md) |
+| F004 | [Hour House](PILOTS.md#f004) | Three.js | Follow a blade of sunlight through a cutaway hotel to choose a room by time of day. | [Accepted · 1 Jan 2027](../../PRODUCTION-TRACKER.md) |
+| F005 | [Clay Weather](PILOTS.md#f005) | PixiJS | Fingerprinted clouds shuffle in stop motion while a tiny forecaster physically changes the set. | [Accepted · 1 Jan 2027](../../PRODUCTION-TRACKER.md) |
+| F006 | [Narrow Measure](PILOTS.md#f006) | DOM | Variable letters squeeze into a type specimen ruler that visitors use to set a poem. | [Accepted · 1 Jan 2027](../../PRODUCTION-TRACKER.md) |
+| F007 | [Deadweight](PILOTS.md#f007) | Physics | Balance brass counterweights to lift the walls of a theatre and reveal its season. | [Accepted · 1 Jan 2027](../../PRODUCTION-TRACKER.md) |
+| F008 | [Last Crossing](PILOTS.md#f008) | Film | Match cuts across ferry windows connect three passengers through one continuous evening. | [Accepted · 1 Jan 2027](../../PRODUCTION-TRACKER.md) |
+| F009 | [Moss Radio](PILOTS.md#f009) | Canvas | A listening map grows hand-painted foliage from the rhythms of a chosen soundscape. | [Accepted · 1 Jan 2027](../../PRODUCTION-TRACKER.md) |
+| F010 | [Cold Glass](PILOTS.md#f010) | GLSL | Rotate a fluted decanter to focus hidden tasting notes through its ribs. | [Accepted · 1 Jan 2027](../../PRODUCTION-TRACKER.md) |
+| F011 | Quarry Cut | GSAP | Each downward drag shears rock sideways to expose the buildings made from it. | [Accepted · 1 Jan 2027](../../PRODUCTION-TRACKER.md) |
+| F012 | Errata | DOM | Footnotes overtake the main column until a dissenting narrator controls the page. | [Accepted · 1 Jan 2027](../../PRODUCTION-TRACKER.md) |
+| F013 | Backstretch | Film | Follow a baton between runners through occlusions across five separate locations. | [2D pilot](http://127.0.0.1:4524/atlas50/backstretch/) · [Review](../../PRODUCTION-TRACKER.md) |
+| F014 | Switchyard | SVG | Pull a rail switch to route an illustrated travelogue onto another scrolling line. | [2D pilot](http://127.0.0.1:4524/atlas50/switchyard/) · [Review](../../PRODUCTION-TRACKER.md) |
+| F015 | Return Address | Three.js | Reverse through a mail slot into progressively larger sorting halls. | [2D pilot](http://127.0.0.1:4524/atlas50/return-address/) · [Review](../../PRODUCTION-TRACKER.md) |
+| F016 | Dress Circle | GSAP | A cinema seating chart tips toward the stage and expands a selected rehearsal. | [2D pilot](http://127.0.0.1:4524/atlas50/dress-circle/) · [Review](../../PRODUCTION-TRACKER.md) |
+| F017 | Snow Blind | GLSL | Steer by a compass until whiteout parts around an expedition log. | [2D pilot](http://127.0.0.1:4524/atlas50/snow-blind/) · [Review](../../PRODUCTION-TRACKER.md) |
+| F018 | Jam Session | PixiJS | Vertical travel compresses a fruit harvest into labelled jars on a lateral shelf. | [2D pilot](http://127.0.0.1:4524/atlas50/jam-session/) · [Review](../../PRODUCTION-TRACKER.md) |
+| F019 | Low Battery | Canvas | Scrubbing an illustrated blackout erases blocks of city light until only handwritten directions remain. | [2D pilot](http://127.0.0.1:4524/atlas50/low-battery/) · [Review](../../PRODUCTION-TRACKER.md) |
+| F020 | Paper Parliament | DOM | Two opposing columns trade space as amendments accumulate between them. | [2D pilot](http://127.0.0.1:4524/atlas50/paper-parliament/) · [Review](../../PRODUCTION-TRACKER.md) |
 
 <a id="f021"></a>
 
@@ -67,26 +67,26 @@ To advance a row, change its stage and link its site brief, review and evidence 
 
 | ID | Working title | Medium | Signature action | Stage and evidence |
 | --- | --- | --- | --- | --- |
-| F021 | Meniscus | GLSL | A horizon of water climbs individual glyph stems and pins briefly at their corners. | Idea |
-| F022 | Estuary | WGSL | Salt and fresh currents trace opposing braided paths around draggable islands. | Idea |
-| F023 | Still Life | Three.js | A tilted pitcher pours a ribbon into a shallow bowl whose reflection becomes navigation. | Idea |
-| F024 | Bloom Test | Canvas | Watercolor wicks outward faster along visible cotton fibres than across them. | Idea |
-| F025 | Mercury Garden | WGSL | Metallic beads coalesce along a moving magnetic stencil and break into satellites. | Idea |
-| F026 | Wake Reader | GLSL | A skiff parts mirrored headlines into diverging wave fronts. | Idea |
-| F027 | Bubble Census | PixiJS | Foam cells rearrange their neighbours as visitors pop them to uncover tiny portraits. | Idea |
-| F028 | Deep Plume | WGSL | Hot dye mushrooms upward through stratified densities in a tall laboratory column. | Idea |
-| F029 | Rain Ledger | Three.js | Droplets race and merge on the inside of a steamed carriage window. | Idea |
-| F030 | Tidal Lens | GLSL | Drag a circular swell across a reef chart to lift submerged detail. | Idea |
-| F031 | Wax Seal | Canvas | Molten wax slowly floods a crest and cools into a clickable relief. | Idea |
-| F032 | Raft | WGSL | Floating letterpress scraps collide and collect along the margins of a whirlpool. | Idea |
-| F033 | Perfumer | Three.js | Oil globules suspended in a cut crystal vial magnify ingredient sketches as it rolls. | Idea |
-| F034 | Pool Floor | GLSL | Moving caustics converge on numbered tiles to reveal a swimmer’s route. | Idea |
-| F035 | Milk Marble | Film | Needle strokes comb macro footage of swirling cream into a patterned recipe index. | Idea |
-| F036 | Sandbar | WGSL | Each receding wave deposits grains that permanently redraw a beach map during the visit. | Idea |
-| F037 | Water Clock | Three.js | A siphon periodically empties a glass chamber to advance a civic history. | Idea |
-| F038 | Capillary | GLSL | Branching veins draw coloured liquid between two facing paper advertisements. | Idea |
-| F039 | Lemon Fizz | PixiJS | Streams of bubbles lift collectible peel shapes from engraved bottle labels. | Idea |
-| F040 | Squall Table | WGSL | Visitors tilt a shallow wave tank and inspect delayed interference at the sea wall. | Idea |
+| F021 | Meniscus | GLSL | A horizon of water climbs individual glyph stems and pins briefly at their corners. | [2D pilot](http://127.0.0.1:4524/atlas50/meniscus/) · [Review](../../PRODUCTION-TRACKER.md) |
+| F022 | Estuary | WGSL | Salt and fresh currents trace opposing braided paths around draggable islands. | [2D pilot](http://127.0.0.1:4524/atlas50/estuary/) · [Review](../../PRODUCTION-TRACKER.md) |
+| F023 | Still Life | Three.js | A tilted pitcher pours a ribbon into a shallow bowl whose reflection becomes navigation. | [2D pilot](http://127.0.0.1:4524/atlas50/still-life/) · [Review](../../PRODUCTION-TRACKER.md) |
+| F024 | Bloom Test | Canvas | Watercolor wicks outward faster along visible cotton fibres than across them. | [2D pilot](http://127.0.0.1:4524/atlas50/bloom-test/) · [Review](../../PRODUCTION-TRACKER.md) |
+| F025 | Mercury Garden | WGSL | Metallic beads coalesce along a moving magnetic stencil and break into satellites. | [2D pilot](http://127.0.0.1:4524/atlas50/mercury-garden/) · [Review](../../PRODUCTION-TRACKER.md) |
+| F026 | Wake Reader | GLSL | A skiff parts mirrored headlines into diverging wave fronts. | [2D pilot](http://127.0.0.1:4524/atlas50/wake-reader/) · [Review](../../PRODUCTION-TRACKER.md) |
+| F027 | Bubble Census | PixiJS | Foam cells rearrange their neighbours as visitors pop them to uncover tiny portraits. | [2D pilot](http://127.0.0.1:4524/atlas50/bubble-census/) · [Review](../../PRODUCTION-TRACKER.md) |
+| F028 | Deep Plume | WGSL | Hot dye mushrooms upward through stratified densities in a tall laboratory column. | [2D pilot](http://127.0.0.1:4524/atlas50/deep-plume/) · [Review](../../PRODUCTION-TRACKER.md) |
+| F029 | Rain Ledger | Three.js | Droplets race and merge on the inside of a steamed carriage window. | [2D pilot](http://127.0.0.1:4524/atlas50/rain-ledger/) · [Review](../../PRODUCTION-TRACKER.md) |
+| F030 | Tidal Lens | GLSL | Drag a circular swell across a reef chart to lift submerged detail. | [2D pilot](http://127.0.0.1:4524/atlas50/tidal-lens/) · [Review](../../PRODUCTION-TRACKER.md) |
+| F031 | Wax Seal | Canvas | Molten wax slowly floods a crest and cools into a clickable relief. | [2D pilot](http://127.0.0.1:4524/atlas50/wax-seal/) · [Review](../../PRODUCTION-TRACKER.md) |
+| F032 | Raft | WGSL | Floating letterpress scraps collide and collect along the margins of a whirlpool. | [2D pilot](http://127.0.0.1:4524/atlas50/raft/) · [Review](../../PRODUCTION-TRACKER.md) |
+| F033 | Perfumer | Three.js | Oil globules suspended in a cut crystal vial magnify ingredient sketches as it rolls. | [2D pilot](http://127.0.0.1:4524/atlas50/perfumer/) · [Review](../../PRODUCTION-TRACKER.md) |
+| F034 | Pool Floor | GLSL | Moving caustics converge on numbered tiles to reveal a swimmer’s route. | [2D pilot](http://127.0.0.1:4524/atlas50/pool-floor/) · [Review](../../PRODUCTION-TRACKER.md) |
+| F035 | Milk Marble | Film | Needle strokes comb macro footage of swirling cream into a patterned recipe index. | [2D pilot](http://127.0.0.1:4524/atlas50/milk-marble/) · [Review](../../PRODUCTION-TRACKER.md) |
+| F036 | Sandbar | WGSL | Each receding wave deposits grains that permanently redraw a beach map during the visit. | [2D pilot](http://127.0.0.1:4524/atlas50/sandbar/) · [Review](../../PRODUCTION-TRACKER.md) |
+| F037 | Water Clock | Three.js | A siphon periodically empties a glass chamber to advance a civic history. | [2D pilot](http://127.0.0.1:4524/atlas50/water-clock/) · [Review](../../PRODUCTION-TRACKER.md) |
+| F038 | Capillary | GLSL | Branching veins draw coloured liquid between two facing paper advertisements. | [2D pilot](http://127.0.0.1:4524/atlas50/capillary/) · [Review](../../PRODUCTION-TRACKER.md) |
+| F039 | Lemon Fizz | PixiJS | Streams of bubbles lift collectible peel shapes from engraved bottle labels. | [2D pilot](http://127.0.0.1:4524/atlas50/lemon-fizz/) · [Review](../../PRODUCTION-TRACKER.md) |
+| F040 | Squall Table | WGSL | Visitors tilt a shallow wave tank and inspect delayed interference at the sea wall. | [2D pilot](http://127.0.0.1:4524/atlas50/squall-table/) · [Review](../../PRODUCTION-TRACKER.md) |
 
 <a id="f041"></a>
 
@@ -94,26 +94,26 @@ To advance a row, change its stage and link its site brief, review and evidence 
 
 | ID | Working title | Medium | Signature action | Stage and evidence |
 | --- | --- | --- | --- | --- |
-| F041 | Dichroic Index | Three.js | Rotate stacked filters to separate exhibits by the wavelengths they transmit. | Idea |
-| F042 | Lacquer Room | GLSL | Grazing highlights crawl over embossed record sleeves to uncover hidden credits. | Idea |
-| F043 | Frost Line | WGSL | Dendritic crystals branch across a pane from cold spots brushed by hand. | Idea |
-| F044 | Projector Dust | Three.js | Shape a volumetric cone with barn doors to reveal suspended archival fragments. | Idea |
-| F045 | Blind Print | GLSL | Sliding a lenticular sheet changes one portrait into four sequential poses. | Idea |
-| F046 | Sun Paper | Canvas | Pin found silhouettes onto cyanotype paper and wash out their shadows. | Idea |
-| F047 | Moon Cabinet | Three.js | Align tiny mirrors to light the recesses of a specimen case. | Idea |
-| F048 | Heat Map | GLSL | Heat shimmer bends the distant edges of roadside lettering above asphalt. | Idea |
-| F049 | Fiber Exchange | WGSL | Thousands of fine light pulses refract around snapped fibre ends. | Idea |
-| F050 | Pearl Diver | Three.js | A nacre shell turns inside out as layers catch differently tinted light. | Idea |
-| F051 | Anamorph | GLSL | Slide a virtual cylinder over distorted engravings to read their reflections. | Idea |
-| F052 | Cut Foil | PixiJS | Crumpling a metallic label scatters tight bands of animated halftone glints. | Idea |
-| F053 | Dark Tent | Three.js | A sliding pinhole projects an inverted street scene onto fabric. | Idea |
-| F054 | Eclipse Bureau | GLSL | Stacked occulting discs extinguish individual layers of an observatory calendar. | Idea |
-| F055 | Stained Margin | Canvas | Drag loose panes onto a ruled manuscript to recolour its illuminations. | Idea |
-| F056 | Photon Orchard | WGSL | Leaf shadows trade speckled sunlight as a grove grows denser. | Idea |
-| F057 | Lucite Stack | Three.js | Polished slabs pull apart to separate reflected product elevations. | Idea |
-| F058 | Cross Polar | GLSL | Stress colours flare around the bends of flexing plastic packaging. | Idea |
-| F059 | Silver Bathhouse | Film | A darkroom test strip steps through successive exposure times under a red lamp. | Idea |
-| F060 | Beacon Choir | Three.js | Rotating lighthouse beams exchange wayfinding duties through coastal fog. | Idea |
+| F041 | Dichroic Index | Three.js | Rotate stacked filters to separate exhibits by the wavelengths they transmit. | [2D pilot](http://127.0.0.1:4524/atlas50/dichroic-index/) · [Review](../../PRODUCTION-TRACKER.md) |
+| F042 | Lacquer Room | GLSL | Grazing highlights crawl over embossed record sleeves to uncover hidden credits. | [2D pilot](http://127.0.0.1:4524/atlas50/lacquer-room/) · [Review](../../PRODUCTION-TRACKER.md) |
+| F043 | Frost Line | WGSL | Dendritic crystals branch across a pane from cold spots brushed by hand. | [2D pilot](http://127.0.0.1:4524/atlas50/frost-line/) · [Review](../../PRODUCTION-TRACKER.md) |
+| F044 | Projector Dust | Three.js | Shape a volumetric cone with barn doors to reveal suspended archival fragments. | [2D pilot](http://127.0.0.1:4524/atlas50/projector-dust/) · [Review](../../PRODUCTION-TRACKER.md) |
+| F045 | Blind Print | GLSL | Sliding a lenticular sheet changes one portrait into four sequential poses. | [2D pilot](http://127.0.0.1:4524/atlas50/blind-print/) · [Review](../../PRODUCTION-TRACKER.md) |
+| F046 | Sun Paper | Canvas | Pin found silhouettes onto cyanotype paper and wash out their shadows. | [2D pilot](http://127.0.0.1:4524/atlas50/sun-paper/) · [Review](../../PRODUCTION-TRACKER.md) |
+| F047 | Moon Cabinet | Three.js | Align tiny mirrors to light the recesses of a specimen case. | [2D pilot](http://127.0.0.1:4524/atlas50/moon-cabinet/) · [Review](../../PRODUCTION-TRACKER.md) |
+| F048 | Heat Map | GLSL | Heat shimmer bends the distant edges of roadside lettering above asphalt. | [2D pilot](http://127.0.0.1:4524/atlas50/heat-map/) · [Review](../../PRODUCTION-TRACKER.md) |
+| F049 | Fiber Exchange | WGSL | Thousands of fine light pulses refract around snapped fibre ends. | [2D pilot](http://127.0.0.1:4524/atlas50/fiber-exchange/) · [Review](../../PRODUCTION-TRACKER.md) |
+| F050 | Pearl Diver | Three.js | A nacre shell turns inside out as layers catch differently tinted light. | [2D pilot](http://127.0.0.1:4524/atlas50/pearl-diver/) · [Review](../../PRODUCTION-TRACKER.md) |
+| F051 | Anamorph | GLSL | Slide a virtual cylinder over distorted engravings to read their reflections. | [2D pilot](http://127.0.0.1:4524/atlas50/anamorph/) · [Review](../../PRODUCTION-TRACKER.md) |
+| F052 | Cut Foil | PixiJS | Crumpling a metallic label scatters tight bands of animated halftone glints. | [2D pilot](http://127.0.0.1:4524/atlas50/cut-foil/) · [Review](../../PRODUCTION-TRACKER.md) |
+| F053 | Dark Tent | Three.js | A sliding pinhole projects an inverted street scene onto fabric. | [2D pilot](http://127.0.0.1:4524/atlas50/dark-tent/) · [Review](../../PRODUCTION-TRACKER.md) |
+| F054 | Eclipse Bureau | GLSL | Stacked occulting discs extinguish individual layers of an observatory calendar. | [2D pilot](http://127.0.0.1:4524/atlas50/eclipse-bureau/) · [Review](../../PRODUCTION-TRACKER.md) |
+| F055 | Stained Margin | Canvas | Drag loose panes onto a ruled manuscript to recolour its illuminations. | [2D pilot](http://127.0.0.1:4524/atlas50/stained-margin/) · [Review](../../PRODUCTION-TRACKER.md) |
+| F056 | Photon Orchard | WGSL | Leaf shadows trade speckled sunlight as a grove grows denser. | [2D pilot](http://127.0.0.1:4524/atlas50/photon-orchard/) · [Review](../../PRODUCTION-TRACKER.md) |
+| F057 | Lucite Stack | Three.js | Polished slabs pull apart to separate reflected product elevations. | [2D pilot](http://127.0.0.1:4524/atlas50/lucite-stack/) · [Review](../../PRODUCTION-TRACKER.md) |
+| F058 | Cross Polar | GLSL | Stress colours flare around the bends of flexing plastic packaging. | [2D pilot](http://127.0.0.1:4524/atlas50/cross-polar/) · [Review](../../PRODUCTION-TRACKER.md) |
+| F059 | Silver Bathhouse | Film | A darkroom test strip steps through successive exposure times under a red lamp. | [2D pilot](http://127.0.0.1:4524/atlas50/silver-bathhouse/) · [Review](../../PRODUCTION-TRACKER.md) |
+| F060 | Beacon Choir | Three.js | Rotating lighthouse beams exchange wayfinding duties through coastal fog. | [2D pilot](http://127.0.0.1:4524/atlas50/beacon-choir/) · [Review](../../PRODUCTION-TRACKER.md) |
 
 <a id="f061"></a>
 
@@ -121,8 +121,8 @@ To advance a row, change its stage and link its site brief, review and evidence 
 
 | ID | Working title | Medium | Signature action | Stage and evidence |
 | --- | --- | --- | --- | --- |
-| F061 | Linocut Tide | SVG | Carve white channels from a black fishing village before rolling the print. | Idea |
-| F062 | Charcoal Witness | Canvas | A kneaded eraser picks faces out of a courtroom drawing. | Idea |
+| F061 | Linocut Tide | SVG | Carve white channels from a black fishing village before rolling the print. | [2D pilot](http://127.0.0.1:4524/atlas50/linocut-tide/) · [Review](../../PRODUCTION-TRACKER.md) |
+| F062 | Charcoal Witness | Canvas | A kneaded eraser picks faces out of a courtroom drawing. | [2D pilot](http://127.0.0.1:4524/atlas50/charcoal-witness/) · [Review](../../PRODUCTION-TRACKER.md) |
 | F063 | Carbon Copies | PixiJS | Typewriter blows lose pigment through a stack of coloured office sheets. | Idea |
 | F064 | Copperplate | SVG | Nested hatch marks orient themselves to the slope of a mountain engraving. | Idea |
 | F065 | Chalk League | Canvas | Erased football tactics leave ghosts beneath the next play. | Idea |

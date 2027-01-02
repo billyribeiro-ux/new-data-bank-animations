@@ -1,0 +1,597 @@
+body:has(.atlas) {
+  margin: 0;
+}
+body:has(.atlas dialog[open]) {
+  overflow: hidden;
+}
+.atlas {
+  background: var(--bg);
+  color: var(--ink);
+  font:
+    500 16px Manrope,
+    sans-serif;
+  --ser: "Instrument Serif", serif;
+  --fat: "Barlow Condensed", sans-serif;
+  --font: var(--ser);
+  --w: 400;
+  --sl: normal;
+  --turn: 0deg;
+  --shape: 0%;
+  --size: 48vw;
+}
+.atlas * {
+  box-sizing: border-box;
+  margin: 0;
+}
+.atlas a,
+.atlas button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  padding: 10px 0;
+}
+.atlas a:hover,
+.atlas button:hover {
+  text-decoration: underline;
+}
+.atlas header,
+.atlas footer,
+.atlas small,
+.atlas dialog,
+.atlas label,
+.atlas p {
+  font:
+    400 clamp(11px, 1vw, 16px)/1.45 "Space Mono",
+    monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.atlas header,
+.atlas footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1vh 3vw;
+  background: var(--bg);
+  color: var(--ink);
+}
+.atlas header {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 4;
+}
+.atlas footer {
+  min-height: 23svh;
+  border-top: 1px solid;
+}
+.atlas dialog {
+  background: var(--bg);
+  color: var(--ink);
+  margin: auto;
+  width: min(96vw, 660px);
+  border: 1px solid;
+  padding: 24px;
+}
+.atlas dialog::backdrop {
+  background: #000b;
+}
+.atlas dialog div {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  border-top: 1px solid;
+}
+.atlas dialog div a:last-child {
+  flex: none;
+}
+.atlas .beat {
+  height: 225svh;
+  --p: 0;
+  --tx: 0%;
+  --ty: 0%;
+  --r: 0deg;
+  --z: 0.14;
+  --clip: 0%;
+  --s: var(--size);
+  --radius: var(--shape);
+}
+.atlas .stage {
+  height: 100svh;
+  position: sticky;
+  top: 0;
+  overflow: hidden;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  padding: 6vw;
+  background: var(--bg);
+  color: var(--ink);
+}
+.atlas .art {
+  position: absolute;
+  width: min(var(--s), 82svh);
+  aspect-ratio: 1;
+  left: 69%;
+  top: 52%;
+  border-radius: var(--radius);
+  overflow: hidden;
+  transform: translate(calc(-50% + var(--tx) * var(--p)), calc(-50% + var(--ty) * var(--p)))
+    rotate(calc(var(--turn) + var(--p) * var(--r))) scale(calc(1 + var(--p) * var(--z)));
+  clip-path: inset(calc(var(--clip) * var(--p)) 0%);
+  background: var(--bg);
+}
+.atlas canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+  cursor: crosshair;
+  touch-action: pan-y;
+}
+.atlas .copy {
+  z-index: 2;
+  position: relative;
+  width: 42%;
+  pointer-events: none;
+  transform: translateY(calc(var(--p) * -4vh));
+  overflow-wrap: anywhere;
+}
+.atlas h1,
+.atlas h2 {
+  font: var(--sl) var(--w) min(10vw, 15svh)/0.94 var(--font);
+  letter-spacing: -0.04em;
+  text-wrap: balance;
+  margin: 0.23em 0;
+}
+.atlas h1 {
+  font-size: min(calc(72vw / var(--len)), 18svh);
+}
+.atlas span {
+  display: block;
+  white-space: nowrap;
+}
+.atlas span + span {
+  font-style: italic;
+  transform: translateX(calc(var(--p) * 4vw));
+}
+.atlas label {
+  pointer-events: auto;
+  display: block;
+  margin-top: 3vh;
+}
+.atlas input {
+  display: block;
+  width: 100%;
+  accent-color: var(--hot);
+  height: 36px;
+  cursor: ew-resize;
+}
+.atlas .route0 {
+  --r: 23deg;
+  --tx: -6%;
+}
+.atlas .route1 {
+  --z: 0.52;
+  --ty: -7%;
+}
+.atlas .route2 {
+  --r: -18deg;
+  --z: -0.16;
+}
+.atlas .route3 {
+  --tx: 10%;
+  --clip: 17%;
+}
+.atlas .route4 {
+  --ty: 12%;
+  --r: 9deg;
+}
+.atlas .route5 {
+  --tx: -14%;
+  --z: 0.3;
+}
+.atlas .route6 {
+  --clip: 27%;
+  --z: 0.42;
+}
+.atlas.face0 {
+  --sl: italic;
+}
+.atlas.face1,
+.atlas.track,
+.atlas.news,
+.atlas.night {
+  --font: var(--fat);
+  --w: 900;
+  text-transform: uppercase;
+}
+.atlas.face3 {
+  --font: Manrope;
+  --w: 500;
+}
+.atlas.face3 h1 {
+  font-size: min(calc(59vw / var(--len)), 14svh);
+}
+.atlas.track {
+  --turn: -9deg;
+  --size: 52vw;
+}
+.track .b0 .art {
+  box-shadow:
+    0 0 0 9px var(--bg),
+    0 0 0 13px var(--ink),
+    0 0 0 24px var(--bg),
+    0 0 0 27px var(--ink);
+}
+.atlas.ticket {
+  --size: 39vw;
+}
+.ticket .b0 .stage {
+  border: 2.6vw solid var(--ink);
+  outline: 2px dashed var(--bg);
+  outline-offset: -1.3vw;
+}
+.atlas.arch {
+  --shape: 50% 50% 0 0;
+  --size: 40vw;
+}
+.arch .b0 .art {
+  box-shadow:
+    0 0 0 12px var(--bg),
+    0 0 0 14px var(--ink);
+}
+.atlas.polar,
+.atlas.orb {
+  --shape: 50%;
+  --size: 45vw;
+}
+.polar .b0 .art {
+  outline: 2px dashed var(--ink);
+  outline-offset: 12px;
+}
+.atlas.pantry {
+  --turn: 7deg;
+  --shape: 23%;
+  --size: 39vw;
+}
+.pantry .art {
+  box-shadow: 1vw 1vw var(--ink);
+}
+.atlas.ink {
+  --turn: -5deg;
+  --size: 42vw;
+}
+.ink .b0 .art {
+  border: 1vw solid #fff9e7;
+  box-shadow: 0 18px 50px #0003;
+}
+.atlas.news .b0 .copy {
+  border-block: 5px double;
+  padding: 3vh 0;
+}
+.atlas.studio .b0 .art {
+  border: 2vw solid var(--ink);
+  border-bottom-width: 6vw;
+}
+.atlas.isle {
+  --shape: 80% 24% 55% 27%;
+}
+.atlas .b1 .stage,
+.atlas .act3.b0 .stage {
+  justify-content: flex-end;
+}
+.atlas .b1 .art,
+.atlas .act3.b0 .art {
+  left: 26%;
+  --radius: 0;
+}
+.atlas .b1 h2,
+.atlas .b2 h2 {
+  font-size: min(6.7vw, 12svh);
+}
+.atlas .b2 .stage,
+.atlas .act2.b0 .stage {
+  background: var(--ink);
+  color: var(--bg);
+}
+.atlas .b2 .art {
+  --s: 36vw;
+  --radius: 50%;
+}
+.atlas .b3 .art {
+  left: 34%;
+  --s: 54vw;
+  --radius: 0;
+  --turn: 0deg;
+  transform: translate(-50%, -50%);
+  clip-path: none;
+}
+.atlas .b3 .stage {
+  justify-content: flex-end;
+}
+.atlas .b3 .copy {
+  width: 34%;
+  padding-left: 4vw;
+}
+.atlas .b3 h2 {
+  font-size: min(7.2vw, 12svh);
+}
+@media (min-aspect-ratio: 1/1) {
+  .atlas:is(.tunnel, .sea, .night) .act0.b0 .art,
+  .atlas .b1.route1 .art,
+  .atlas .b2.route5 .art {
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    transform: none;
+    aspect-ratio: auto;
+    border-radius: 0;
+    clip-path: none;
+  }
+  .atlas:is(.tunnel, .sea, .night) .act0.b0 canvas,
+  .atlas .b1.route1 canvas,
+  .atlas .b2.route5 canvas {
+    object-fit: cover;
+    transform: scale(calc(1 + var(--p) * 0.24));
+  }
+  .atlas:is(.tunnel, .sea, .night) .act0.b0 .copy,
+  .atlas .b1.route1 .copy,
+  .atlas .b2.route5 .copy {
+    color: white;
+    text-shadow: 0 2px 18px #000b;
+  }
+  .atlas:is(.tunnel, .sea, .night) .act0.b0 .art:after,
+  .atlas .b1.route1 .art:after,
+  .atlas .b2.route5 .art:after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(30deg, #000a, transparent);
+    pointer-events: none;
+  }
+  .atlas.tunnel .act0.b0 .copy {
+    margin: auto;
+    text-align: center;
+    width: 90%;
+  }
+  .atlas.tunnel h1 {
+    font-size: min(16vw, 27vh);
+  }
+  .atlas.sea .act0.b0 .stage {
+    align-items: end;
+  }
+  .atlas.night .act0.b0 .stage {
+    justify-content: end;
+    text-align: right;
+  }
+  .atlas:is(.orb, .ticket, .studio) .act0.b0 .stage {
+    justify-content: flex-end;
+  }
+  .atlas:is(.orb, .ticket, .studio) .act0.b0 .art {
+    left: 28%;
+  }
+}
+@media (max-aspect-ratio: 1/1) {
+  .atlas header b {
+    display: none;
+  }
+  .atlas .stage {
+    align-items: end;
+    padding: 6svh 7vw;
+  }
+  .atlas .beat .stage .art {
+    top: 34%;
+    left: 50%;
+    width: min(78vw, 46svh);
+  }
+  .atlas .beat .stage .copy {
+    width: 100%;
+    padding: 0;
+    text-align: center;
+  }
+  .atlas .beat .stage h1 {
+    font-size: min(calc(122vw / var(--len)), 11svh);
+  }
+  .atlas .beat .stage h2 {
+    font-size: min(10vw, 7.6svh);
+  }
+  .atlas .beat {
+    --z: 0.035;
+    --tx: 0%;
+    --ty: 0%;
+  }
+  .atlas .b3 label {
+    margin: 0;
+  }
+  .atlas .stage .copy {
+    transform: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .atlas .beat {
+    height: auto;
+  }
+  .atlas .stage {
+    position: relative;
+  }
+  .atlas .beat {
+    --p: 0 !important;
+  }
+}
+
+@media (min-aspect-ratio: 1/1) {
+  .atlas.face3 h1 {
+    font-size: min(calc(55vw / var(--len)), 13svh);
+  }
+  .atlas.news .art {
+    --s: 42vw;
+    left: 73%;
+  }
+  .atlas.news .b1 .art,
+  .atlas.news .act3.b0 .art {
+    left: 25%;
+  }
+  .atlas.news .b3 .art {
+    left: 34%;
+  }
+  .atlas.night .act0.b0 .art:after {
+    background: linear-gradient(270deg, #000a, transparent);
+  }
+  .atlas .b1:not(.route1) .copy,
+  .atlas .b2:not(.route5) .copy {
+    background: inherit;
+    padding: 1.4vw;
+  }
+}
+
+/* The containing section measures the journey. Its stage travels back against
+   page movement so the incoming aperture can open over a held frame. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .atlas .beat {
+      view-timeline-name: --journey;
+      view-timeline-axis: block;
+      --wipe: atlasIris;
+    }
+    .atlas .beat:not(:first-child) .stage {
+      animation:
+        var(--wipe) linear both,
+        atlasHold linear none;
+      animation-timeline: --journey, --journey;
+      animation-range:
+        entry 0% entry 100%,
+        exit 0% exit 100%;
+    }
+    .atlas .beat:first-child:not(:last-child) .stage {
+      animation: atlasHold linear none;
+      animation-timeline: --journey;
+      animation-range: exit 0% exit 100%;
+    }
+    .atlas .route1 {
+      --wipe: atlasRight;
+    }
+    .atlas .route2 {
+      --wipe: atlasSlit;
+    }
+    .atlas .route3 {
+      --wipe: atlasDoor;
+    }
+    .atlas .route4 {
+      --wipe: atlasPaper;
+    }
+    .atlas .route5 {
+      --wipe: atlasLeft;
+    }
+    .atlas .route6 {
+      --wipe: atlasWave;
+    }
+    .atlas .beat:last-child .stage {
+      animation-name: var(--wipe), none;
+    }
+    .atlas main {
+      overflow: clip;
+    }
+  }
+}
+@keyframes atlasHold {
+  from {
+    translate: 0 0;
+  }
+  to {
+    translate: 0 100%;
+  }
+}
+@keyframes atlasIris {
+  from {
+    transform: translateY(-100%);
+    clip-path: circle(0% at 65% 50%);
+  }
+  to {
+    transform: none;
+    clip-path: circle(125% at 50% 50%);
+  }
+}
+@keyframes atlasRight {
+  from {
+    transform: translate(100%, -100%);
+  }
+  to {
+    transform: none;
+  }
+}
+@keyframes atlasLeft {
+  from {
+    transform: translate(-100%, -100%);
+  }
+  to {
+    transform: none;
+  }
+}
+@keyframes atlasSlit {
+  from {
+    transform: translateY(-100%);
+    clip-path: inset(49.99% 0);
+  }
+  to {
+    transform: none;
+    clip-path: inset(0% 0);
+  }
+}
+@keyframes atlasDoor {
+  from {
+    transform: translateY(-100%);
+    clip-path: inset(0 50%);
+  }
+  to {
+    transform: none;
+    clip-path: inset(0 0%);
+  }
+}
+@keyframes atlasPaper {
+  from {
+    transform: translateY(-100%) rotate(-8deg);
+    clip-path: polygon(0 100%, 100% 125%, 100% 130%, 0 130%);
+  }
+  to {
+    transform: none;
+    clip-path: polygon(0 -25%, 100% 0, 100% 125%, 0 125%);
+  }
+}
+@keyframes atlasWave {
+  from {
+    transform: translateY(-100%);
+    clip-path: ellipse(90% 0% at 50% 100%);
+  }
+  to {
+    transform: none;
+    clip-path: ellipse(100% 130% at 50% 100%);
+  }
+}
+.atlas .act1.b1 canvas,
+.atlas .act3.b2 canvas {
+  transform: scale(calc(1.45 + var(--p) * 0.62));
+  transform-origin: 35% 54%;
+}
+.atlas .act2.b1 canvas {
+  transform: scale(1.36) rotate(calc(12deg - var(--p) * 24deg));
+}
+.atlas .act4.b2 canvas {
+  transform: scale(calc(1.78 - var(--p) * 0.78));
+}
+.atlas .act2.b2 .art {
+  --radius: 0;
+  --clip: 9%;
+}
+.atlas .act4.b3 .stage {
+  background: var(--ink);
+  color: var(--bg);
+}
+.atlas .act4.b3 input {
+  accent-color: var(--bg);
+}
+
+.atlas footer {
+  position: relative;
+}

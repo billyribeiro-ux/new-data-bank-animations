@@ -49,4 +49,4 @@ Use one folder per site under `evidence/new-motion/<family>/<site>/` when produc
 - Proposed starting budgets on named test devices are 60 fps on the reference desktop, 30 fps on the lower-power phone, and at most 2 MB compressed initial transfer before optional media. Record p95 frame time during the hardest transition, bytes by asset, first useful frame and memory after five route changes. Reduce simulation resolution and effects before reducing legibility. Explain any exception in the review.
 - Run project checks and production build against the pinned toolchain. Verify the release preview and stash no unresolved browser errors behind a recording. Log every unfinished check as pending.
 
-**Review update, 1 January 2027** — Velodrome and Blackwater Editions are approved. F003 through F012 await [owner review](PRODUCTION-TRACKER.md). Pause expansion here.
+**Review update, 1 January 2027** — STACK-001 through STACK-012 are approved. STACK-013 through STACK-062 await [owner review](PRODUCTION-TRACKER.md). Pause expansion here.
