@@ -44,7 +44,7 @@ async function worker(index) {
       await p.waitForSelector("#s4");
       assert.match(await p.locator(".caption h2").textContent(), /First exchange/);
       await p.locator(".play").click();
-      await p.waitForFunction(() => scrollY > innerHeight * 2.6);
+      await p.waitForFunction(() => scrollY > innerHeight * 2.04);
       await p.locator(".play").click();
     } else {
       await p.waitForFunction(() => document.querySelector("#s4 canvas").width === 720);
@@ -85,7 +85,7 @@ async function worker(index) {
         await document.fonts.ready;
         let el = document.querySelector(".copy"),
           r = el.getBoundingClientRect(),
-          a = document.querySelector("canvas").getBoundingClientRect();
+          a = document.querySelector(".track canvas,section canvas").getBoundingClientRect();
         if (document.querySelector(".relay")) return r.bottom > a.top || r.top < 0;
         return (
           r.bottom > innerHeight + 1 || r.top < a.bottom - 2 || el.scrollWidth > el.clientWidth + 8
@@ -112,7 +112,7 @@ try {
     await p.getByText("Export feedback", { exact: false }).click();
     await download;
     writeFileSync(
-      new URL("result.json", import.meta.url),
+      new URL("recheck.json", import.meta.url),
       JSON.stringify(
         { browser: browser.version(), results: results.sort((a, b) => a.id - b.id), errors },
         null,

@@ -36,7 +36,10 @@ try {
           r(".copy").top >= r("header").bottom,
           r(".copy").bottom <= r(".track").top,
           document.documentElement.scrollWidth <= innerWidth,
-          document.querySelector(".shot img").naturalWidth > 0,
+          i === 0 || i === 19
+            ? document.querySelector(".shot img").naturalWidth > 0
+            : document.querySelector(".race").getContext("2d").getImageData(10, 10, 1, 1)
+                .data[3] === 255,
           Array.from(document.querySelectorAll("h1,h2,p")).every((el) => {
             const range = document.createRange();
             range.selectNodeContents(el);
@@ -47,7 +50,7 @@ try {
       }, i);
       if (!outcome.every(Boolean)) report.errors.push([width, i + 1, outcome]);
     }
-    assert.match(await p.locator(".readout").textContent(), /1000 m/);
+    assert.match(await p.locator(".readout").textContent(), /1000\s+m/);
     await p.locator("footer a").first().click();
     await p.waitForFunction(() => scrollY === 0);
     await p.locator(".speed").click();

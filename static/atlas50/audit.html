@@ -1,0 +1,1633 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Atlas 013–062 · Motion audit</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: auto;
+        padding: 4vw;
+        max-width: 1370px;
+        background: #f4f1e9;
+        color: #17191c;
+        font:
+          17px/1.52 system-ui,
+          sans-serif;
+      }
+      header,
+      nav,
+      footer {
+        display: flex;
+        gap: 1em;
+        align-items: center;
+        flex-wrap: wrap;
+      }
+      header {
+        justify-content: space-between;
+        border-bottom: 2px solid;
+        padding-bottom: 1rem;
+      }
+      h1,
+      h2 {
+        font:
+          normal clamp(54px, 9vw, 132px)/0.96 Georgia,
+          serif;
+        letter-spacing: -0.055em;
+        margin: 0.4em 0;
+      }
+      h2 {
+        font-size: clamp(36px, 4vw, 58px);
+        margin: 0;
+      }
+      p {
+        max-width: 77ch;
+      }
+      a {
+        color: inherit;
+        text-underline-offset: 0.2em;
+      }
+      a:hover {
+        color: #bb3816;
+      }
+      small,
+      header,
+      nav,
+      b,
+      footer {
+        font:
+          600 13px/1.5 ui-monospace,
+          monospace;
+        text-transform: uppercase;
+        letter-spacing: 0.035em;
+      }
+      b {
+        display: block;
+        color: #a63215;
+        margin-top: 1.2rem;
+      }
+      nav {
+        position: sticky;
+        top: 0;
+        background: #f4f1e9;
+        padding: 16px 0;
+        border-bottom: 1px solid;
+        z-index: 1;
+      }
+      button,
+      input {
+        font: inherit;
+        padding: 10px;
+        border: 1px solid;
+        color: inherit;
+        background: transparent;
+        min-width: 0;
+        max-width: 100%;
+      }
+      button {
+        cursor: pointer;
+      }
+      button[aria-pressed="true"] {
+        background: #191b19;
+        color: white;
+      }
+      article {
+        display: grid;
+        grid-template-columns: minmax(260px, 34%) 1fr;
+        gap: 4vw;
+        padding: 4vw 0;
+        border-bottom: 1px solid #999;
+        scroll-margin-top: 105px;
+      }
+      article[hidden] {
+        display: none;
+      }
+      img {
+        width: 100%;
+        height: auto;
+        display: block;
+        margin: 8px 0 16px;
+      }
+      article p {
+        margin: 0.45em 0;
+      }
+      details {
+        margin: 28px 0;
+      }
+      summary {
+        cursor: pointer;
+      }
+      footer {
+        margin: 30px 0;
+      }
+      @media (max-width: 800px) {
+        article {
+          display: block;
+          padding: 24px 0;
+        }
+        h2 {
+          margin: 16px 0;
+        }
+        nav {
+          position: static;
+          gap: 8px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header><a href="./">↖ Review desk</a>Atlas 013–062 / 01 Jan 2027</header>
+    <h1>Motion audit</h1>
+    <p>
+      <strong>Hold the batch for revision.</strong> 49 pilots use one reading structure across 45.23
+      viewport heights each. Of those, 44 load one artwork and five draw entirely in Canvas. In 26
+      pilots, the five chapter drawings matched pixel for pixel when time and input were held
+      constant at each of two test positions.
+    </p>
+    <p>
+      Backstretch now uses a scroll-driven running sequence. Return Address and Dress Circle are
+      first in line for a rebuild. Their central interactions are absent. Each entry below pairs the
+      original brief with the current behavior and a proposed acceptance test.
+    </p>
+    <details>
+      <summary>How to interpret the evidence</summary>
+      <p>
+        Chrome 159.0.8154.113. The initial walk sampled 20 anchors and 19 transition midpoints for
+        every site at 1280 × 800 and 390 × 844. No missing section counter, heading outside the
+        measured bounds, obstructed slider centre or unreachable footer was detected. The transition
+        check samples the centre hit target. It cannot judge continuity. All 1,000 solo URLs were
+        checked again after revising 013.
+      </p>
+      <p>
+        On 014–062, every slider changed RGB pixels between 0 and 37 under reduced motion. On 29 of
+        245 sliders the endpoints matched to three decimal places in percentage changed, including
+        cyclic controls. The old test compared endpoints while time advanced. Each site's index
+        opened scene 14 and kept it after reload. Normal scrolling did not update the URL on any of
+        those 49.
+      </p>
+      <p>
+        The drawing comparison invokes the actual Canvas routine with the same image, empty drag
+        history, y = 0.46, t = 1.25 and x = 0.31 then 0.73. The number counts distinct raw canvases
+        among the five chapter indices at each setting. Both runs gave the same counts. Surrounding
+        text, masks and CSS layouts are excluded. A count of five can come from a word or a random
+        seed alone. It does not establish five distinct scenes.
+      </p>
+      <p>
+        Media listed below come from the proposal register. Current illustrations use Canvas 2D. The
+        observations combine source inspection and sampled browser behavior. Recommendations are
+        editorial judgments. Physical devices, other engines, continuous frame timing and screen
+        reader testing remain open.
+      </p>
+    </details>
+    <nav>
+      <input
+        type="search"
+        aria-label="Filter by name or number"
+        placeholder="Name or number"
+      /><button aria-pressed="true" data-filter="all">All 50</button
+      ><button aria-pressed="false" data-filter="same">Matching drawings · 26</button
+      ><button aria-pressed="false" data-filter="first">013 / 015 / 016</button
+      ><span aria-live="polite"></span>
+    </nav>
+    <article id="s13" data-same="false" data-first="true" data-name="013 backstretch">
+      <div>
+        <small>013 · Film brief</small
+        ><a href="./backstretch/"
+          ><img
+            width="720"
+            height="450"
+            loading="lazy"
+            src="./card-backstretch.webp"
+            alt="Open Backstretch"
+        /></a>
+        <small>76 / 76 sampled frame changes</small>
+        <p>
+          <a href="./backstretch/">Open pilot ↗</a>　<a href="./backstretch/?solo=4">Scene 04 ↗</a>
+        </p>
+      </div>
+      <div>
+        <h2>Backstretch</h2>
+        <b>Original brief</b>
+        <p>Follow a baton between runners through occlusions across five separate locations.</p>
+        <b>Revised · awaiting review</b>
+        <p>
+          Five images held for four captions each. The revision runs through five illustrated
+          settings between opening and finish photos.
+        </p>
+        <b>Review next</b>
+        <p>Review running poses, contact at the four exchanges and reading pace in motion.</p>
+      </div>
+    </article>
+    <article id="s14" data-same="true" data-first="false" data-name="014 switchyard">
+      <div>
+        <small>014 · SVG brief</small
+        ><a href="./switchyard/"
+          ><img
+            width="720"
+            height="450"
+            loading="lazy"
+            src="./card-switchyard.webp"
+            alt="Open Switchyard"
+        /></a>
+        <small>1 / 5 distinct chapter drawings</small>
+        <p>
+          <a href="./switchyard/">Open pilot ↗</a>　<a href="./switchyard/?solo=4">Scene 04 ↗</a>
+        </p>
+      </div>
+      <div>
+        <h2>Switchyard</h2>
+        <b>Original brief</b>
+        <p>Pull a rail switch to route an illustrated travelogue onto another scrolling line.</p>
+        <b>Finding</b>
+        <p>The lever changes a coloured line and dot. The next station never changes.</p>
+        <b>Review next</b>
+        <p>Persist a route choice and take each branch to its own station and ending.</p>
+      </div>
+    </article>
+    <article id="s15" data-same="true" data-first="true" data-name="015 return address">
+      <div>
+        <small>015 · Three.js brief</small
+        ><a href="./return-address/"
+          ><img
+            width="720"
+            height="450"
+            loading="lazy"
+            src="./card-return-address.webp"
+            alt="Open Return Address"
+        /></a>
+        <small>1 / 5 distinct chapter drawings</small>
+        <p>
+          <a href="./return-address/">Open pilot ↗</a>　<a href="./return-address/?solo=4"
+            >Scene 04 ↗</a
+          >
+        </p>
+      </div>
+      <div>
+        <h2>Return Address</h2>
+        <b>Original brief</b>
+        <p>Reverse through a mail slot into progressively larger sorting halls.</p>
+        <b>Finding</b>
+        <p>
+          Eight nested rectangles and one shrinking envelope repeat over a single mail-slot photo.
+          There is no camera or sorting hall.
+        </p>
+        <b>Review next</b>
+        <p>
+          Build a continuous reverse camera move through brass, pigeonholes, conveyors and the
+          airfield. Let the envelope lead the camera through each cut.
+        </p>
+      </div>
+    </article>
+    <article id="s16" data-same="true" data-first="true" data-name="016 dress circle">
+      <div>
+        <small>016 · GSAP brief</small
+        ><a href="./dress-circle/"
+          ><img
+            width="720"
+            height="450"
+            loading="lazy"
+            src="./card-dress-circle.webp"
+            alt="Open Dress Circle"
+        /></a>
+        <small>1 / 5 distinct chapter drawings</small>
+        <p>
+          <a href="./dress-circle/">Open pilot ↗</a>　<a href="./dress-circle/?solo=4"
+            >Scene 04 ↗</a
+          >
+        </p>
+      </div>
+      <div>
+        <h2>Dress Circle</h2>
+        <b>Original brief</b>
+        <p>A cinema seating chart tips toward the stage and expands a selected rehearsal.</p>
+        <b>Finding</b>
+        <p>
+          The 110 seat marks move and a lens follows the pointer. No seat is stored and no rehearsal
+          opens.
+        </p>
+        <b>Review next</b>
+        <p>
+          Make the seats focusable. Tilt the selected row into a stage and open the corresponding
+          rehearsal. Return to the same seat.
+        </p>
+      </div>
+    </article>
+    <article id="s17" data-same="true" data-first="false" data-name="017 snow blind">
+      <div>
+        <small>017 · GLSL brief</small
+        ><a href="./snow-blind/"
+          ><img
+            width="720"
+            height="450"
+            loading="lazy"
+            src="./card-snow-blind.webp"
+            alt="Open Snow Blind"
+        /></a>
+        <small>1 / 5 distinct chapter drawings<br />5 / 5 matching slider endpoints</small>
+        <p>
+          <a href="./snow-blind/">Open pilot ↗</a>　<a href="./snow-blind/?solo=4">Scene 04 ↗</a>
+        </p>
+      </div>
+      <div>
+        <h2>Snow Blind</h2>
+        <b>Original brief</b>
+        <p>Steer by a compass until whiteout parts around an expedition log.</p>
+        <b>Finding</b>
+        <p>
+          The compass revolves with time and a circular image cutout follows it. Bearings unlock
+          nothing.
+        </p>
+        <b>Review next</b>
+        <p>Hold a user-set bearing until the matching expedition entry opens.</p>
+      </div>
+    </article>
+    <article id="s18" data-same="false" data-first="false" data-name="018 jam session">
+      <div>
+        <small>018 · PixiJS brief</small
+        ><a href="./jam-session/"
+          ><img
+            width="720"
+            height="450"
+            loading="lazy"
+            src="./card-jam-session.webp"
+            alt="Open Jam Session"
+        /></a>
+        <small>5 / 5 distinct chapter drawings</small>
+        <p>
+          <a href="./jam-session/">Open pilot ↗</a>　<a href="./jam-session/?solo=4">Scene 04 ↗</a>
+        </p>
+      </div>
+      <div>
+        <h2>Jam Session</h2>
+        <b>Original brief</b>
+        <p>Vertical travel compresses a fruit harvest into labelled jars on a lateral shelf.</p>
+        <b>Finding</b>
+        <p>Fruit dots flatten above five rectangles. The jars stay fixed and have numbers alone.</p>
+        <b>Review next</b>
+        <p>Compress each fruit into a named preserve and slide the shelf to the next jar.</p>
+      </div>
+    </article>
+    <article id="s19" data-same="false" data-first="false" data-name="019 low battery">
+      <div>
+        <small>019 · Canvas brief</small
+        ><a href="./low-battery/"
+          ><img
+            width="720"
+            height="450"
+            loading="lazy"
+            src="./card-low-battery.webp"
+            alt="Open Low Battery"
+        /></a>
+        <small>5 / 5 distinct chapter drawings</small>
+        <p>
+          <a href="./low-battery/">Open pilot ↗</a>　<a href="./low-battery/?solo=4">Scene 04 ↗</a>
+        </p>
+      </div>
+      <div>
+        <h2>Low Battery</h2>
+        <b>Original brief</b>
+        <p>
+          Scrubbing an illustrated blackout erases blocks of city light until only handwritten
+          directions remain.
+        </p>
+        <b>Finding</b>
+        <p>
+          Windows go dark against a static grid. A single printed word replaces handwritten
+          wayfinding.
+        </p>
+        <b>Review next</b>
+        <p>Keep the power state across streets and progressively uncover a drawn route home.</p>
+      </div>
+    </article>
+    <article id="s20" data-same="false" data-first="false" data-name="020 paper parliament">
+      <div>
+        <small>020 · DOM brief</small
+        ><a href="./paper-parliament/"
+          ><img
+            width="720"
+            height="450"
+            loading="lazy"
+            src="./card-paper-parliament.webp"
+            alt="Open Paper Parliament"
+        /></a>
+        <small>5 / 5 distinct chapter drawings</small>
+        <p>
+          <a href="./paper-parliament/">Open pilot ↗</a>　<a href="./paper-parliament/?solo=4"
+            >Scene 04 ↗</a
+          >
+        </p>
+      </div>
+      <div>
+        <h2>Paper Parliament</h2>
+        <b>Original brief</b>
+        <p>Two opposing columns trade space as amendments accumulate between them.</p>
+        <b>Finding</b>
+        <p>
+          Resized bars suggest two columns. The amendment is a stamp with no editable text or vote.
+        </p>
+        <b>Review next</b>
+        <p>
+          Make each amendment redistribute readable copy and save its effect in the final edition.
+        </p>
+      </div>
+    </article>
+    <article id="s21" data-same="false" data-first="false" data-name="021 meniscus">
+      <div>
+        <small>021 · GLSL brief</small
+        ><a href="./meniscus/"
+          ><img
+            width="720"
+            height="450"
+            loading="lazy"
+            src="./card-meniscus.webp"
+            alt="Open Meniscus"
+        /></a>
+        <small>5 / 5 distinct chapter drawings</small>
+        <p><a href="./meniscus/">Open pilot ↗</a>　<a href="./meniscus/?solo=4">Scene 04 ↗</a></p>
+      </div>
+      <div>
+        <h2>Meniscus</h2>
+        <b>Original brief</b>
+        <p>A horizon of water climbs individual glyph stems and pins briefly at their corners.</p>
+        <b>Finding</b>
+        <p>A sine wave rises through whole words without sampling letter edges.</p>
+        <b>Review next</b>
+        <p>Use glyph contours to pin and release water at actual counters and crossbars.</p>
+      </div>
+    </article>
+    <article id="s22" data-same="true" data-first="false" data-name="022 estuary">
+      <div>
+        <small>022 · WGSL brief</small
+        ><a href="./estuary/"
+          ><img
+            width="720"
+            height="450"
+            loading="lazy"
+            src="./card-estuary.webp"
+            alt="Open Estuary"
+        /></a>
+        <small>1 / 5 distinct chapter drawings</small>
+        <p><a href="./estuary/">Open pilot ↗</a>　<a href="./estuary/?solo=4">Scene 04 ↗</a></p>
+      </div>
+      <div>
+        <h2>Estuary</h2>
+        <b>Original brief</b>
+        <p>Salt and fresh currents trace opposing braided paths around draggable islands.</p>
+        <b>Finding</b>
+        <p>
+          One island slides horizontally. Two sets of lines deflect around it with a fixed curve.
+        </p>
+        <b>Review next</b>
+        <p>
+          Support two-dimensional placement and recompute current paths between multiple obstacles.
+        </p>
+      </div>
+    </article>
+    <article id="s23" data-same="false" data-first="false" data-name="023 still life">
+      <div>
+        <small>023 · Three.js brief</small
+        ><a href="./still-life/"
+          ><img
+            width="720"
+            height="450"
+            loading="lazy"
+            src="./card-still-life.webp"
+            alt="Open Still Life"
+        /></a>
+        <small>5 / 5 distinct chapter drawings</small>
+        <p>
+          <a href="./still-life/">Open pilot ↗</a>　<a href="./still-life/?solo=4">Scene 04 ↗</a>
+        </p>
+      </div>
+      <div>
+        <h2>Still Life</h2>
+        <b>Original brief</b>
+        <p>
+          A tilted pitcher pours a ribbon into a shallow bowl whose reflection becomes navigation.
+        </p>
+        <b>Finding</b>
+        <p>The pitcher rotates and a line widens. The bowl is never a navigation target.</p>
+        <b>Review next</b>
+        <p>Map the reflected objects to chapters with keyboard equivalents.</p>
+      </div>
+    </article>
+    <article id="s24" data-same="false" data-first="false" data-name="024 bloom test">
+      <div>
+        <small>024 · Canvas brief</small
+        ><a href="./bloom-test/"
+          ><img
+            width="720"
+            height="450"
+            loading="lazy"
+            src="./card-bloom-test.webp"
+            alt="Open Bloom Test"
+        /></a>
+        <small>5 / 5 distinct chapter drawings</small>
+        <p>
+          <a href="./bloom-test/">Open pilot ↗</a>　<a href="./bloom-test/?solo=4">Scene 04 ↗</a>
+        </p>
+      </div>
+      <div>
+        <h2>Bloom Test</h2>
+        <b>Original brief</b>
+        <p>Watercolor wicks outward faster along visible cotton fibres than across them.</p>
+        <b>Finding</b>
+        <p>
+          The brush scatters translucent marks around the pointer. Individual fibres do not carry
+          wetness.
+        </p>
+        <b>Review next</b>
+        <p>Advance a persistent wet edge along the local paper grain.</p>
+      </div>
+    </article>
+    <article id="s25" data-same="false" data-first="false" data-name="025 mercury garden">
+      <div>
+        <small>025 · WGSL brief</small
+        ><a href="./mercury-garden/"
+          ><img
+            width="720"
+            height="450"
+            loading="lazy"
+            src="./card-mercury-garden.webp"
+            alt="Open Mercury Garden"
+        /></a>
+        <small>5 / 5 distinct chapter drawings</small>
+        <p>
+          <a href="./mercury-garden/">Open pilot ↗</a>　<a href="./mercury-garden/?solo=4"
+            >Scene 04 ↗</a
+          >
+        </p>
+      </div>
+      <div>
+        <h2>Mercury Garden</h2>
+        <b>Original brief</b>
+        <p>Metallic beads coalesce along a moving magnetic stencil and break into satellites.</p>
+        <b>Finding</b>
+        <p>Metallic circles move toward a ring but cannot join or split.</p>
+        <b>Review next</b>
+        <p>Merge adjacent droplets into a continuous surface with conserved volume.</p>
+      </div>
+    </article>
+    <article id="s26" data-same="false" data-first="false" data-name="026 wake reader">
+      <div>
+        <small>026 · GLSL brief</small
+        ><a href="./wake-reader/"
+          ><img
+            width="720"
+            height="450"
+            loading="lazy"
+            src="./card-wake-reader.webp"
+            alt="Open Wake Reader"
+        /></a>
+        <small>5 / 5 distinct chapter drawings</small>
+        <p>
+          <a href="./wake-reader/">Open pilot ↗</a>　<a href="./wake-reader/?solo=4">Scene 04 ↗</a>
+        </p>
+      </div>
+      <div>
+        <h2>Wake Reader</h2>
+        <b>Original brief</b>
+        <p>A skiff parts mirrored headlines into diverging wave fronts.</p>
+        <b>Finding</b>
+        <p>
+          The same word repeats on two fans next to a diamond. No complete headline survives the
+          pass.
+        </p>
+        <b>Review next</b>
+        <p>Split two legible headlines around a moving hull and let the wake settle.</p>
+      </div>
+    </article>
+    <article id="s27" data-same="false" data-first="false" data-name="027 bubble census">
+      <div>
+        <small>027 · PixiJS brief</small
+        ><a href="./bubble-census/"
+          ><img
+            width="720"
+            height="450"
+            loading="lazy"
+            src="./card-bubble-census.webp"
+            alt="Open Bubble Census"
+        /></a>
+        <small>5 / 5 distinct chapter drawings</small>
+        <p>
+          <a href="./bubble-census/">Open pilot ↗</a>　<a href="./bubble-census/?solo=4"
+            >Scene 04 ↗</a
+          >
+        </p>
+      </div>
+      <div>
+        <h2>Bubble Census</h2>
+        <b>Original brief</b>
+        <p>Foam cells rearrange their neighbours as visitors pop them to uncover tiny portraits.</p>
+        <b>Finding</b>
+        <p>
+          Dragging hides bubbles in a fixed grid. Neighbours stay put and erased cells reset by
+          section.
+        </p>
+        <b>Review next</b>
+        <p>Repack cells around the opening and retain uncovered portraits.</p>
+      </div>
+    </article>
+    <article id="s28" data-same="false" data-first="false" data-name="028 deep plume">
+      <div>
+        <small>028 · WGSL brief</small
+        ><a href="./deep-plume/"
+          ><img
+            width="720"
+            height="450"
+            loading="lazy"
+            src="./card-deep-plume.webp"
+            alt="Open Deep Plume"
+        /></a>
+        <small>5 / 5 distinct chapter drawings</small>
+        <p>
+          <a href="./deep-plume/">Open pilot ↗</a>　<a href="./deep-plume/?solo=4">Scene 04 ↗</a>
+        </p>
+      </div>
+      <div>
+        <h2>Deep Plume</h2>
+        <b>Original brief</b>
+        <p>Hot dye mushrooms upward through stratified densities in a tall laboratory column.</p>
+        <b>Finding</b>
+        <p>A particle cap rises along a scripted path. Background layers have no influence.</p>
+        <b>Review next</b>
+        <p>Make the dye change speed and curl at visible density boundaries.</p>
+      </div>
+    </article>
+    <article id="s29" data-same="false" data-first="false" data-name="029 rain ledger">
+      <div>
+        <small>029 · Three.js brief</small
+        ><a href="./rain-ledger/"
+          ><img
+            width="720"
+            height="450"
+            loading="lazy"
+            src="./card-rain-ledger.webp"
+            alt="Open Rain Ledger"
+        /></a>
+        <small>5 / 5 distinct chapter drawings</small>
+        <p>
+          <a href="./rain-ledger/">Open pilot ↗</a>　<a href="./rain-ledger/?solo=4">Scene 04 ↗</a>
+        </p>
+      </div>
+      <div>
+        <h2>Rain Ledger</h2>
+        <b>Original brief</b>
+        <p>Droplets race and merge on the inside of a steamed carriage window.</p>
+        <b>Finding</b>
+        <p>Window drops follow independent loops and never combine.</p>
+        <b>Review next</b>
+        <p>Accumulate mass at contact and preserve the clear path behind larger drops.</p>
+      </div>
+    </article>
+    <article id="s30" data-same="true" data-first="false" data-name="030 tidal lens">
+      <div>
+        <small>030 · GLSL brief</small
+        ><a href="./tidal-lens/"
+          ><img
+            width="720"
+            height="450"
+            loading="lazy"
+            src="./card-tidal-lens.webp"
+            alt="Open Tidal Lens"
+        /></a>
+        <small>1 / 5 distinct chapter drawings</small>
+        <p>
+          <a href="./tidal-lens/">Open pilot ↗</a>　<a href="./tidal-lens/?solo=4">Scene 04 ↗</a>
+        </p>
+      </div>
+      <div>
+        <h2>Tidal Lens</h2>
+        <b>Original brief</b>
+        <p>Drag a circular swell across a reef chart to lift submerged detail.</p>
+        <b>Finding</b>
+        <p>
+          The magnifier reveals underlying detail. There is no reef key or location-specific
+          annotation.
+        </p>
+        <b>Review next</b>
+        <p>Keep the lens and add navigable species hotspots with depth readings.</p>
+      </div>
+    </article>
+    <article id="s31" data-same="false" data-first="false" data-name="031 wax seal">
+      <div>
+        <small>031 · Canvas brief</small
+        ><a href="./wax-seal/"
+          ><img
+            width="720"
+            height="450"
+            loading="lazy"
+            src="./card-wax-seal.webp"
+            alt="Open Wax Seal"
+        /></a>
+        <small>5 / 5 distinct chapter drawings</small>
+        <p><a href="./wax-seal/">Open pilot ↗</a>　<a href="./wax-seal/?solo=4">Scene 04 ↗</a></p>
+      </div>
+      <div>
+        <h2>Wax Seal</h2>
+        <b>Original brief</b>
+        <p>Molten wax slowly floods a crest and cools into a clickable relief.</p>
+        <b>Finding</b>
+        <p>
+          A red disc grows with repeated circles and a printed word. Clicking the seal opens
+          nothing.
+        </p>
+        <b>Review next</b>
+        <p>Separate heating, pressing and cooling and make the crest open the letter.</p>
+      </div>
+    </article>
+    <article id="s32" data-same="false" data-first="false" data-name="032 raft">
+      <div>
+        <small>032 · WGSL brief</small
+        ><a href="./raft/"
+          ><img width="720" height="450" loading="lazy" src="./card-raft.webp" alt="Open Raft"
+        /></a>
+        <small>5 / 5 distinct chapter drawings</small>
+        <p><a href="./raft/">Open pilot ↗</a>　<a href="./raft/?solo=4">Scene 04 ↗</a></p>
+      </div>
+      <div>
+        <h2>Raft</h2>
+        <b>Original brief</b>
+        <p>Floating letterpress scraps collide and collect along the margins of a whirlpool.</p>
+        <b>Finding</b>
+        <p>Letter tiles orbit independently without collision or accumulation.</p>
+        <b>Review next</b>
+        <p>Give each piece a collision boundary and let the margin collect a readable phrase.</p>
+      </div>
+    </article>
+    <article id="s33" data-same="false" data-first="false" data-name="033 perfumer">
+      <div>
+        <small>033 · Three.js brief</small
+        ><a href="./perfumer/"
+          ><img
+            width="720"
+            height="450"
+            loading="lazy"
+            src="./card-perfumer.webp"
+            alt="Open Perfumer"
+        /></a>
+        <small>5 / 5 distinct chapter drawings<br />5 / 5 matching slider endpoints</small>
+        <p><a href="./perfumer/">Open pilot ↗</a>　<a href="./perfumer/?solo=4">Scene 04 ↗</a></p>
+      </div>
+      <div>
+        <h2>Perfumer</h2>
+        <b>Original brief</b>
+        <p>Oil globules suspended in a cut crystal vial magnify ingredient sketches as it rolls.</p>
+        <b>Finding</b>
+        <p>Circular lenses orbit one photo. There is no vial rotation or ingredient drawing.</p>
+        <b>Review next</b>
+        <p>Refract ingredient drawings through rolling glass and drifting oil.</p>
+      </div>
+    </article>
+    <article id="s34" data-same="true" data-first="false" data-name="034 pool floor">
+      <div>
+        <small>034 · GLSL brief</small
+        ><a href="./pool-floor/"
+          ><img
+            width="720"
+            height="450"
+            loading="lazy"
+            src="./card-pool-floor.webp"
+            alt="Open Pool Floor"
+        /></a>
+        <small>1 / 5 distinct chapter drawings</small>
+        <p>
+          <a href="./pool-floor/">Open pilot ↗</a>　<a href="./pool-floor/?solo=4">Scene 04 ↗</a>
+        </p>
+      </div>
+      <div>
+        <h2>Pool Floor</h2>
+        <b>Original brief</b>
+        <p>Moving caustics converge on numbered tiles to reveal a swimmer’s route.</p>
+        <b>Finding</b>
+        <p>
+          Animated lines overlay numbered circles. A threshold changes the selected tile instantly.
+        </p>
+        <b>Review next</b>
+        <p>Make highlights actually converge and leave a visible swim route.</p>
+      </div>
+    </article>
+    <article id="s35" data-same="true" data-first="false" data-name="035 milk marble">
+      <div>
+        <small>035 · Film brief</small
+        ><a href="./milk-marble/"
+          ><img
+            width="720"
+            height="450"
+            loading="lazy"
+            src="./card-milk-marble.webp"
+            alt="Open Milk Marble"
+        /></a>
+        <small>1 / 5 distinct chapter drawings</small>
+        <p>
+          <a href="./milk-marble/">Open pilot ↗</a>　<a href="./milk-marble/?solo=4">Scene 04 ↗</a>
+        </p>
+      </div>
+      <div>
+        <h2>Milk Marble</h2>
+        <b>Original brief</b>
+        <p>Needle strokes comb macro footage of swirling cream into a patterned recipe index.</p>
+        <b>Finding</b>
+        <p>
+          Periodic lines change frequency over a still. No gesture creates a persistent comb stroke
+          or recipe.
+        </p>
+        <b>Review next</b>
+        <p>
+          Store each stroke in a displacement field and use the resulting pattern as the recipe key.
+        </p>
+      </div>
+    </article>
+    <article id="s36" data-same="false" data-first="false" data-name="036 sandbar">
+      <div>
+        <small>036 · WGSL brief</small
+        ><a href="./sandbar/"
+          ><img
+            width="720"
+            height="450"
+            loading="lazy"
+            src="./card-sandbar.webp"
+            alt="Open Sandbar"
+        /></a>
+        <small>5 / 5 distinct chapter drawings</small>
+        <p><a href="./sandbar/">Open pilot ↗</a>　<a href="./sandbar/?solo=4">Scene 04 ↗</a></p>
+      </div>
+      <div>
+        <h2>Sandbar</h2>
+        <b>Original brief</b>
+        <p>
+          Each receding wave deposits grains that permanently redraw a beach map during the visit.
+        </p>
+        <b>Finding</b>
+        <p>
+          Only the latest 48 pointer samples survive per section. Changing sections loses the beach.
+        </p>
+        <b>Review next</b>
+        <p>Store a shared sediment map and deposit grains on retreat.</p>
+      </div>
+    </article>
+    <article id="s37" data-same="true" data-first="false" data-name="037 water clock">
+      <div>
+        <small>037 · Three.js brief</small
+        ><a href="./water-clock/"
+          ><img
+            width="720"
+            height="450"
+            loading="lazy"
+            src="./card-water-clock.webp"
+            alt="Open Water Clock"
+        /></a>
+        <small>1 / 5 distinct chapter drawings<br />5 / 5 matching slider endpoints</small>
+        <p>
+          <a href="./water-clock/">Open pilot ↗</a>　<a href="./water-clock/?solo=4">Scene 04 ↗</a>
+        </p>
+      </div>
+      <div>
+        <h2>Water Clock</h2>
+        <b>Original brief</b>
+        <p>A siphon periodically empties a glass chamber to advance a civic history.</p>
+        <b>Finding</b>
+        <p>
+          The fill level oscillates independently of the story. Emptying the chamber advances
+          nothing.
+        </p>
+        <b>Review next</b>
+        <p>Couple each completed discharge to the next event and expose manual advance.</p>
+      </div>
+    </article>
+    <article id="s38" data-same="false" data-first="false" data-name="038 capillary">
+      <div>
+        <small>038 · GLSL brief</small
+        ><a href="./capillary/"
+          ><img
+            width="720"
+            height="450"
+            loading="lazy"
+            src="./card-capillary.webp"
+            alt="Open Capillary"
+        /></a>
+        <small>5 / 5 distinct chapter drawings</small>
+        <p><a href="./capillary/">Open pilot ↗</a>　<a href="./capillary/?solo=4">Scene 04 ↗</a></p>
+      </div>
+      <div>
+        <h2>Capillary</h2>
+        <b>Original brief</b>
+        <p>Branching veins draw coloured liquid between two facing paper advertisements.</p>
+        <b>Finding</b>
+        <p>
+          Opposing red branches extend over one leaf image. No facing advertisements exchange
+          colour.
+        </p>
+        <b>Review next</b>
+        <p>Use two printed spreads and carry fluid between their ink channels.</p>
+      </div>
+    </article>
+    <article id="s39" data-same="false" data-first="false" data-name="039 lemon fizz">
+      <div>
+        <small>039 · PixiJS brief</small
+        ><a href="./lemon-fizz/"
+          ><img
+            width="720"
+            height="450"
+            loading="lazy"
+            src="./card-lemon-fizz.webp"
+            alt="Open Lemon Fizz"
+        /></a>
+        <small>5 / 5 distinct chapter drawings</small>
+        <p>
+          <a href="./lemon-fizz/">Open pilot ↗</a>　<a href="./lemon-fizz/?solo=4">Scene 04 ↗</a>
+        </p>
+      </div>
+      <div>
+        <h2>Lemon Fizz</h2>
+        <b>Original brief</b>
+        <p>Streams of bubbles lift collectible peel shapes from engraved bottle labels.</p>
+        <b>Finding</b>
+        <p>A spiral rises with the slider. There is no way to collect a peel.</p>
+        <b>Review next</b>
+        <p>Let visitors capture floating curls into a persistent label design.</p>
+      </div>
+    </article>
+    <article id="s40" data-same="true" data-first="false" data-name="040 squall table">
+      <div>
+        <small>040 · WGSL brief</small
+        ><a href="./squall-table/"
+          ><img
+            width="720"
+            height="450"
+            loading="lazy"
+            src="./card-squall-table.webp"
+            alt="Open Squall Table"
+        /></a>
+        <small>1 / 5 distinct chapter drawings</small>
+        <p>
+          <a href="./squall-table/">Open pilot ↗</a>　<a href="./squall-table/?solo=4"
+            >Scene 04 ↗</a
+          >
+        </p>
+      </div>
+      <div>
+        <h2>Squall Table</h2>
+        <b>Original brief</b>
+        <p>Visitors tilt a shallow wave tank and inspect delayed interference at the sea wall.</p>
+        <b>Finding</b>
+        <p>
+          The slider tilts a wave formula immediately. There is no delayed wall response to a recent
+          tilt.
+        </p>
+        <b>Review next</b>
+        <p>Track the input history and display the returning wave against the incident one.</p>
+      </div>
+    </article>
+    <article id="s41" data-same="true" data-first="false" data-name="041 dichroic index">
+      <div>
+        <small>041 · Three.js brief</small
+        ><a href="./dichroic-index/"
+          ><img
+            width="720"
+            height="450"
+            loading="lazy"
+            src="./card-dichroic-index.webp"
+            alt="Open Dichroic Index"
+        /></a>
+        <small>1 / 5 distinct chapter drawings</small>
+        <p>
+          <a href="./dichroic-index/">Open pilot ↗</a>　<a href="./dichroic-index/?solo=4"
+            >Scene 04 ↗</a
+          >
+        </p>
+      </div>
+      <div>
+        <h2>Dichroic Index</h2>
+        <b>Original brief</b>
+        <p>Rotate stacked filters to separate exhibits by the wavelengths they transmit.</p>
+        <b>Finding</b>
+        <p>Three colour rectangles rotate together. They never select an exhibit.</p>
+        <b>Review next</b>
+        <p>
+          Rotate filters independently and show only exhibits in their shared transmission band.
+        </p>
+      </div>
+    </article>
+    <article id="s42" data-same="false" data-first="false" data-name="042 lacquer room">
+      <div>
+        <small>042 · GLSL brief</small
+        ><a href="./lacquer-room/"
+          ><img
+            width="720"
+            height="450"
+            loading="lazy"
+            src="./card-lacquer-room.webp"
+            alt="Open Lacquer Room"
+        /></a>
+        <small>5 / 5 distinct chapter drawings<br />5 / 5 matching slider endpoints</small>
+        <p>
+          <a href="./lacquer-room/">Open pilot ↗</a>　<a href="./lacquer-room/?solo=4"
+            >Scene 04 ↗</a
+          >
+        </p>
+      </div>
+      <div>
+        <h2>Lacquer Room</h2>
+        <b>Original brief</b>
+        <p>Grazing highlights crawl over embossed record sleeves to uncover hidden credits.</p>
+        <b>Finding</b>
+        <p>
+          The highlight uncovers a short cue word. Credits are already visible in surrounding copy.
+        </p>
+        <b>Review next</b>
+        <p>Use embossed lettering that becomes readable only as the highlight crosses a credit.</p>
+      </div>
+    </article>
+    <article id="s43" data-same="true" data-first="false" data-name="043 frost line">
+      <div>
+        <small>043 · WGSL brief</small
+        ><a href="./frost-line/"
+          ><img
+            width="720"
+            height="450"
+            loading="lazy"
+            src="./card-frost-line.webp"
+            alt="Open Frost Line"
+        /></a>
+        <small>1 / 5 distinct chapter drawings</small>
+        <p>
+          <a href="./frost-line/">Open pilot ↗</a>　<a href="./frost-line/?solo=4">Scene 04 ↗</a>
+        </p>
+      </div>
+      <div>
+        <h2>Frost Line</h2>
+        <b>Original brief</b>
+        <p>Dendritic crystals branch across a pane from cold spots brushed by hand.</p>
+        <b>Finding</b>
+        <p>
+          The brush repeats a six-arm motif at the last few points. Growth does not continue from a
+          seed.
+        </p>
+        <b>Review next</b>
+        <p>Advance branching tips through a cold field until they meet a warm boundary.</p>
+      </div>
+    </article>
+    <article id="s44" data-same="false" data-first="false" data-name="044 projector dust">
+      <div>
+        <small>044 · Three.js brief</small
+        ><a href="./projector-dust/"
+          ><img
+            width="720"
+            height="450"
+            loading="lazy"
+            src="./card-projector-dust.webp"
+            alt="Open Projector Dust"
+        /></a>
+        <small>5 / 5 distinct chapter drawings</small>
+        <p>
+          <a href="./projector-dust/">Open pilot ↗</a>　<a href="./projector-dust/?solo=4"
+            >Scene 04 ↗</a
+          >
+        </p>
+      </div>
+      <div>
+        <h2>Projector Dust</h2>
+        <b>Original brief</b>
+        <p>Shape a volumetric cone with barn doors to reveal suspended archival fragments.</p>
+        <b>Finding</b>
+        <p>The cone width changes and points follow it. There are no suspended archival frames.</p>
+        <b>Review next</b>
+        <p>Make both doors adjustable and reveal distinct fragments at different depths.</p>
+      </div>
+    </article>
+    <article id="s45" data-same="true" data-first="false" data-name="045 blind print">
+      <div>
+        <small>045 · GLSL brief</small
+        ><a href="./blind-print/"
+          ><img
+            width="720"
+            height="450"
+            loading="lazy"
+            src="./card-blind-print.webp"
+            alt="Open Blind Print"
+        /></a>
+        <small>1 / 5 distinct chapter drawings</small>
+        <p>
+          <a href="./blind-print/">Open pilot ↗</a>　<a href="./blind-print/?solo=4">Scene 04 ↗</a>
+        </p>
+      </div>
+      <div>
+        <h2>Blind Print</h2>
+        <b>Original brief</b>
+        <p>Sliding a lenticular sheet changes one portrait into four sequential poses.</p>
+        <b>Finding</b>
+        <p>Four interlaced offsets sample one unchanged portrait. No pose sequence exists.</p>
+        <b>Review next</b>
+        <p>Supply four registered poses and slide the grille through the actual sequence.</p>
+      </div>
+    </article>
+    <article id="s46" data-same="true" data-first="false" data-name="046 sun paper">
+      <div>
+        <small>046 · Canvas brief</small
+        ><a href="./sun-paper/"
+          ><img
+            width="720"
+            height="450"
+            loading="lazy"
+            src="./card-sun-paper.webp"
+            alt="Open Sun Paper"
+        /></a>
+        <small>1 / 5 distinct chapter drawings</small>
+        <p><a href="./sun-paper/">Open pilot ↗</a>　<a href="./sun-paper/?solo=4">Scene 04 ↗</a></p>
+      </div>
+      <div>
+        <h2>Sun Paper</h2>
+        <b>Original brief</b>
+        <p>Pin found silhouettes onto cyanotype paper and wash out their shadows.</p>
+        <b>Finding</b>
+        <p>The pointer stamps one repeated leaf shape. Exposure and rinse are captions.</p>
+        <b>Review next</b>
+        <p>Keep pins in place, expose a negative, then wash the paper.</p>
+      </div>
+    </article>
+    <article id="s47" data-same="true" data-first="false" data-name="047 moon cabinet">
+      <div>
+        <small>047 · Three.js brief</small
+        ><a href="./moon-cabinet/"
+          ><img
+            width="720"
+            height="450"
+            loading="lazy"
+            src="./card-moon-cabinet.webp"
+            alt="Open Moon Cabinet"
+        /></a>
+        <small>1 / 5 distinct chapter drawings<br />4 / 5 matching slider endpoints</small>
+        <p>
+          <a href="./moon-cabinet/">Open pilot ↗</a>　<a href="./moon-cabinet/?solo=4"
+            >Scene 04 ↗</a
+          >
+        </p>
+      </div>
+      <div>
+        <h2>Moon Cabinet</h2>
+        <b>Original brief</b>
+        <p>Align tiny mirrors to light the recesses of a specimen case.</p>
+        <b>Finding</b>
+        <p>All mirrors rotate together and rays do not reflect between them.</p>
+        <b>Review next</b>
+        <p>Give each mirror a separate angle and reveal a specimen only on a valid light path.</p>
+      </div>
+    </article>
+    <article id="s48" data-same="false" data-first="false" data-name="048 heat map">
+      <div>
+        <small>048 · GLSL brief</small
+        ><a href="./heat-map/"
+          ><img
+            width="720"
+            height="450"
+            loading="lazy"
+            src="./card-heat-map.webp"
+            alt="Open Heat Map"
+        /></a>
+        <small>2 / 5 distinct chapter drawings</small>
+        <p><a href="./heat-map/">Open pilot ↗</a>　<a href="./heat-map/?solo=4">Scene 04 ↗</a></p>
+      </div>
+      <div>
+        <h2>Heat Map</h2>
+        <b>Original brief</b>
+        <p>Heat shimmer bends the distant edges of roadside lettering above asphalt.</p>
+        <b>Finding</b>
+        <p>
+          Scanline distortion works on the road sign. All locations share the same lettering and
+          image.
+        </p>
+        <b>Review next</b>
+        <p>Keep the shimmer and change sign, light and mirage depth across the drive.</p>
+      </div>
+    </article>
+    <article id="s49" data-same="false" data-first="false" data-name="049 fiber exchange">
+      <div>
+        <small>049 · WGSL brief</small
+        ><a href="./fiber-exchange/"
+          ><img
+            width="720"
+            height="450"
+            loading="lazy"
+            src="./card-fiber-exchange.webp"
+            alt="Open Fiber Exchange"
+        /></a>
+        <small>5 / 5 distinct chapter drawings</small>
+        <p>
+          <a href="./fiber-exchange/">Open pilot ↗</a>　<a href="./fiber-exchange/?solo=4"
+            >Scene 04 ↗</a
+          >
+        </p>
+      </div>
+      <div>
+        <h2>Fiber Exchange</h2>
+        <b>Original brief</b>
+        <p>Thousands of fine light pulses refract around snapped fibre ends.</p>
+        <b>Finding</b>
+        <p>
+          A thousand paths and dots span the gap. Pulses are not constrained to their drawn fibres.
+        </p>
+        <b>Review next</b>
+        <p>Use the same path for fibre and pulse and show measurable signal loss at the break.</p>
+      </div>
+    </article>
+    <article id="s50" data-same="true" data-first="false" data-name="050 pearl diver">
+      <div>
+        <small>050 · Three.js brief</small
+        ><a href="./pearl-diver/"
+          ><img
+            width="720"
+            height="450"
+            loading="lazy"
+            src="./card-pearl-diver.webp"
+            alt="Open Pearl Diver"
+        /></a>
+        <small>1 / 5 distinct chapter drawings</small>
+        <p>
+          <a href="./pearl-diver/">Open pilot ↗</a>　<a href="./pearl-diver/?solo=4">Scene 04 ↗</a>
+        </p>
+      </div>
+      <div>
+        <h2>Pearl Diver</h2>
+        <b>Original brief</b>
+        <p>A nacre shell turns inside out as layers catch differently tinted light.</p>
+        <b>Finding</b>
+        <p>Rings change eccentricity on top of a fixed shell. Its interior never appears.</p>
+        <b>Review next</b>
+        <p>Model hinged valves and expose changing inner layers under one moving light.</p>
+      </div>
+    </article>
+    <article id="s51" data-same="true" data-first="false" data-name="051 anamorph">
+      <div>
+        <small>051 · GLSL brief</small
+        ><a href="./anamorph/"
+          ><img
+            width="720"
+            height="450"
+            loading="lazy"
+            src="./card-anamorph.webp"
+            alt="Open Anamorph"
+        /></a>
+        <small>1 / 5 distinct chapter drawings</small>
+        <p><a href="./anamorph/">Open pilot ↗</a>　<a href="./anamorph/?solo=4">Scene 04 ↗</a></p>
+      </div>
+      <div>
+        <h2>Anamorph</h2>
+        <b>Original brief</b>
+        <p>Slide a virtual cylinder over distorted engravings to read their reflections.</p>
+        <b>Finding</b>
+        <p>
+          A strip remaps the engraving around the cursor. The source has no designed hidden
+          reflection.
+        </p>
+        <b>Review next</b>
+        <p>Author an inverse-warped plate and verify the reflected ship at alignment.</p>
+      </div>
+    </article>
+    <article id="s52" data-same="true" data-first="false" data-name="052 cut foil">
+      <div>
+        <small>052 · PixiJS brief</small
+        ><a href="./cut-foil/"
+          ><img
+            width="720"
+            height="450"
+            loading="lazy"
+            src="./card-cut-foil.webp"
+            alt="Open Cut Foil"
+        /></a>
+        <small>1 / 5 distinct chapter drawings</small>
+        <p><a href="./cut-foil/">Open pilot ↗</a>　<a href="./cut-foil/?solo=4">Scene 04 ↗</a></p>
+      </div>
+      <div>
+        <h2>Cut Foil</h2>
+        <b>Original brief</b>
+        <p>Crumpling a metallic label scatters tight bands of animated halftone glints.</p>
+        <b>Finding</b>
+        <p>The screen changes dot radii and hue. No label bends or retains a crease.</p>
+        <b>Review next</b>
+        <p>Drive dot normals from accumulated folds on a visible label.</p>
+      </div>
+    </article>
+    <article id="s53" data-same="true" data-first="false" data-name="053 dark tent">
+      <div>
+        <small>053 · Three.js brief</small
+        ><a href="./dark-tent/"
+          ><img
+            width="720"
+            height="450"
+            loading="lazy"
+            src="./card-dark-tent.webp"
+            alt="Open Dark Tent"
+        /></a>
+        <small>1 / 5 distinct chapter drawings</small>
+        <p><a href="./dark-tent/">Open pilot ↗</a>　<a href="./dark-tent/?solo=4">Scene 04 ↗</a></p>
+      </div>
+      <div>
+        <h2>Dark Tent</h2>
+        <b>Original brief</b>
+        <p>A sliding pinhole projects an inverted street scene onto fabric.</p>
+        <b>Finding</b>
+        <p>
+          An upside-down cutout follows the cursor. There is no projection between aperture and
+          fabric.
+        </p>
+        <b>Review next</b>
+        <p>Separate the street, pinhole and receiving cloth with a moving projected image.</p>
+      </div>
+    </article>
+    <article id="s54" data-same="true" data-first="false" data-name="054 eclipse bureau">
+      <div>
+        <small>054 · GLSL brief</small
+        ><a href="./eclipse-bureau/"
+          ><img
+            width="720"
+            height="450"
+            loading="lazy"
+            src="./card-eclipse-bureau.webp"
+            alt="Open Eclipse Bureau"
+        /></a>
+        <small>1 / 5 distinct chapter drawings</small>
+        <p>
+          <a href="./eclipse-bureau/">Open pilot ↗</a>　<a href="./eclipse-bureau/?solo=4"
+            >Scene 04 ↗</a
+          >
+        </p>
+      </div>
+      <div>
+        <h2>Eclipse Bureau</h2>
+        <b>Original brief</b>
+        <p>Stacked occulting discs extinguish individual layers of an observatory calendar.</p>
+        <b>Finding</b>
+        <p>
+          One opaque disc covers a sun. Calendar marks remain fixed and there are no separate
+          layers.
+        </p>
+        <b>Review next</b>
+        <p>Link each occultation to a dated layer and expose contact times.</p>
+      </div>
+    </article>
+    <article id="s55" data-same="true" data-first="false" data-name="055 stained margin">
+      <div>
+        <small>055 · Canvas brief</small
+        ><a href="./stained-margin/"
+          ><img
+            width="720"
+            height="450"
+            loading="lazy"
+            src="./card-stained-margin.webp"
+            alt="Open Stained Margin"
+        /></a>
+        <small>1 / 5 distinct chapter drawings</small>
+        <p>
+          <a href="./stained-margin/">Open pilot ↗</a>　<a href="./stained-margin/?solo=4"
+            >Scene 04 ↗</a
+          >
+        </p>
+      </div>
+      <div>
+        <h2>Stained Margin</h2>
+        <b>Original brief</b>
+        <p>Drag loose panes onto a ruled manuscript to recolour its illuminations.</p>
+        <b>Finding</b>
+        <p>
+          The pointer stamps coloured squares on a grid. Loose panes cannot be selected or moved.
+        </p>
+        <b>Review next</b>
+        <p>Let panes snap to real outlines and alter the illumination below.</p>
+      </div>
+    </article>
+    <article id="s56" data-same="false" data-first="false" data-name="056 photon orchard">
+      <div>
+        <small>056 · WGSL brief</small
+        ><a href="./photon-orchard/"
+          ><img
+            width="720"
+            height="450"
+            loading="lazy"
+            src="./card-photon-orchard.webp"
+            alt="Open Photon Orchard"
+        /></a>
+        <small>5 / 5 distinct chapter drawings</small>
+        <p>
+          <a href="./photon-orchard/">Open pilot ↗</a>　<a href="./photon-orchard/?solo=4"
+            >Scene 04 ↗</a
+          >
+        </p>
+      </div>
+      <div>
+        <h2>Photon Orchard</h2>
+        <b>Original brief</b>
+        <p>Leaf shadows trade speckled sunlight as a grove grows denser.</p>
+        <b>Finding</b>
+        <p>
+          Random ellipses cover the same orchard photo. No leaf occludes a particular light shaft.
+        </p>
+        <b>Review next</b>
+        <p>Project a moving canopy onto ground and fruit at distinct depths.</p>
+      </div>
+    </article>
+    <article id="s57" data-same="true" data-first="false" data-name="057 lucite stack">
+      <div>
+        <small>057 · Three.js brief</small
+        ><a href="./lucite-stack/"
+          ><img
+            width="720"
+            height="450"
+            loading="lazy"
+            src="./card-lucite-stack.webp"
+            alt="Open Lucite Stack"
+        /></a>
+        <small>1 / 5 distinct chapter drawings</small>
+        <p>
+          <a href="./lucite-stack/">Open pilot ↗</a>　<a href="./lucite-stack/?solo=4"
+            >Scene 04 ↗</a
+          >
+        </p>
+      </div>
+      <div>
+        <h2>Lucite Stack</h2>
+        <b>Original brief</b>
+        <p>Polished slabs pull apart to separate reflected product elevations.</p>
+        <b>Finding</b>
+        <p>
+          The exploded plates are flat parallelograms with labels. Product elevations are missing.
+        </p>
+        <b>Review next</b>
+        <p>Separate front, edge and reflected views of a single object.</p>
+      </div>
+    </article>
+    <article id="s58" data-same="true" data-first="false" data-name="058 cross polar">
+      <div>
+        <small>058 · GLSL brief</small
+        ><a href="./cross-polar/"
+          ><img
+            width="720"
+            height="450"
+            loading="lazy"
+            src="./card-cross-polar.webp"
+            alt="Open Cross Polar"
+        /></a>
+        <small>1 / 5 distinct chapter drawings</small>
+        <p>
+          <a href="./cross-polar/">Open pilot ↗</a>　<a href="./cross-polar/?solo=4">Scene 04 ↗</a>
+        </p>
+      </div>
+      <div>
+        <h2>Cross Polar</h2>
+        <b>Original brief</b>
+        <p>Stress colours flare around the bends of flexing plastic packaging.</p>
+        <b>Finding</b>
+        <p>Coloured waves change phase without an underlying package or bend point.</p>
+        <b>Review next</b>
+        <p>Tie stress bands to deformation of a visible wrapper between two grips.</p>
+      </div>
+    </article>
+    <article id="s59" data-same="true" data-first="false" data-name="059 silver bathhouse">
+      <div>
+        <small>059 · Film brief</small
+        ><a href="./silver-bathhouse/"
+          ><img
+            width="720"
+            height="450"
+            loading="lazy"
+            src="./card-silver-bathhouse.webp"
+            alt="Open Silver Bathhouse"
+        /></a>
+        <small>1 / 5 distinct chapter drawings</small>
+        <p>
+          <a href="./silver-bathhouse/">Open pilot ↗</a>　<a href="./silver-bathhouse/?solo=4"
+            >Scene 04 ↗</a
+          >
+        </p>
+      </div>
+      <div>
+        <h2>Silver Bathhouse</h2>
+        <b>Original brief</b>
+        <p>A darkroom test strip steps through successive exposure times under a red lamp.</p>
+        <b>Finding</b>
+        <p>
+          Eight dark overlays scale together on one photograph. There is no stepped exposure or
+          saved selection.
+        </p>
+        <b>Review next</b>
+        <p>Advance a masking card one interval at a time and save the chosen print.</p>
+      </div>
+    </article>
+    <article id="s60" data-same="true" data-first="false" data-name="060 beacon choir">
+      <div>
+        <small>060 · Three.js brief</small
+        ><a href="./beacon-choir/"
+          ><img
+            width="720"
+            height="450"
+            loading="lazy"
+            src="./card-beacon-choir.webp"
+            alt="Open Beacon Choir"
+        /></a>
+        <small>1 / 5 distinct chapter drawings<br />5 / 5 matching slider endpoints</small>
+        <p>
+          <a href="./beacon-choir/">Open pilot ↗</a>　<a href="./beacon-choir/?solo=4"
+            >Scene 04 ↗</a
+          >
+        </p>
+      </div>
+      <div>
+        <h2>Beacon Choir</h2>
+        <b>Original brief</b>
+        <p>Rotating lighthouse beams exchange wayfinding duties through coastal fog.</p>
+        <b>Finding</b>
+        <p>Two beams turn with a single angle and no boat receives their guidance.</p>
+        <b>Review next</b>
+        <p>Hand off a moving vessel between lights and let fog obscure the previous bearing.</p>
+      </div>
+    </article>
+    <article id="s61" data-same="false" data-first="false" data-name="061 linocut tide">
+      <div>
+        <small>061 · SVG brief</small
+        ><a href="./linocut-tide/"
+          ><img
+            width="720"
+            height="450"
+            loading="lazy"
+            src="./card-linocut-tide.webp"
+            alt="Open Linocut Tide"
+        /></a>
+        <small>5 / 5 distinct chapter drawings</small>
+        <p>
+          <a href="./linocut-tide/">Open pilot ↗</a>　<a href="./linocut-tide/?solo=4"
+            >Scene 04 ↗</a
+          >
+        </p>
+      </div>
+      <div>
+        <h2>Linocut Tide</h2>
+        <b>Original brief</b>
+        <p>Carve white channels from a black fishing village before rolling the print.</p>
+        <b>Finding</b>
+        <p>Dragging draws white strokes over a print. There is no ink roller or reversed pull.</p>
+        <b>Review next</b>
+        <p>Retain the carved mask through inking and reveal its mirrored impression.</p>
+      </div>
+    </article>
+    <article id="s62" data-same="true" data-first="false" data-name="062 charcoal witness">
+      <div>
+        <small>062 · Canvas brief</small
+        ><a href="./charcoal-witness/"
+          ><img
+            width="720"
+            height="450"
+            loading="lazy"
+            src="./card-charcoal-witness.webp"
+            alt="Open Charcoal Witness"
+        /></a>
+        <small>1 / 5 distinct chapter drawings</small>
+        <p>
+          <a href="./charcoal-witness/">Open pilot ↗</a>　<a href="./charcoal-witness/?solo=4"
+            >Scene 04 ↗</a
+          >
+        </p>
+      </div>
+      <div>
+        <h2>Charcoal Witness</h2>
+        <b>Original brief</b>
+        <p>A kneaded eraser picks faces out of a courtroom drawing.</p>
+        <b>Finding</b>
+        <p>
+          An elliptical brush uncovers a portrait, then loses earlier marks as the short trail
+          fills.
+        </p>
+        <b>Review next</b>
+        <p>Use a permanent erasure mask and allow successive witnesses to emerge.</p>
+      </div>
+    </article>
+    <footer><a href="./">All pilots</a> <a href="#">Back to top ↑</a></footer>
+    <script>
+      let filter = "all";
+      const input = document.querySelector("input");
+      function apply() {
+        let count = 0;
+        for (const row of document.querySelectorAll("article")) {
+          row.hidden =
+            !row.dataset.name.includes(input.value.trim().toLowerCase()) ||
+            (filter !== "all" && row.dataset[filter] !== "true");
+          if (!row.hidden) count++;
+        }
+        document.querySelector("nav span").textContent = count + " shown";
+      }
+      input.oninput = apply;
+      for (const btn of document.querySelectorAll("button"))
+        btn.onclick = () => {
+          filter = btn.dataset.filter;
+          input.value = "";
+          for (const b of document.querySelectorAll("button"))
+            b.setAttribute("aria-pressed", String(b === btn));
+          apply();
+          document.querySelector("nav").scrollIntoView();
+        };
+      apply();
+    </script>
+  </body>
+</html>

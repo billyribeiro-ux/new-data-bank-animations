@@ -1,5 +1,6 @@
 <script lang="ts">
   import { onMount } from "svelte";
+  import { sprint } from "./sprint";
   import Lenis from "lenis";
   import { pad, type Site } from "./book";
   import { course } from "./course";
@@ -29,7 +30,10 @@
     "Nia breaks the tape. Five runners carried the baton a kilometre without a drop.",
   ];
   const pages = $derived(site.acts.flat());
-  let root: HTMLDivElement, dialog: HTMLDialogElement, canvas: HTMLCanvasElement;
+  let root: HTMLDivElement,
+    dialog: HTMLDialogElement,
+    canvas: HTMLCanvasElement,
+    scene: HTMLCanvasElement;
   let solo = $state(0),
     position = $state(0),
     playing = $state(false),
@@ -69,10 +73,8 @@
       solo = query;
       position = solo - 1;
     }
-    for (let i = 2; i <= 5; i++) {
-      const img = new Image();
-      img.src = "/atlas50/relay/" + i + ".webp";
-    }
+    const finish = new Image();
+    finish.src = "/atlas50/relay/5.webp";
     const pref = matchMedia("(prefers-reduced-motion: reduce)");
     calm = pref.matches;
     let smooth: Lenis | undefined;
@@ -107,7 +109,7 @@
       smooth?.raf(now);
       if (!solo && step) {
         if (playing && !document.hidden && !dialog.open) {
-          seek(Math.min(19, position + (Math.min(65, now - last) * speed) / 4250));
+          seek(Math.min(19, position + (Math.min(65, now - last) * speed) / 2800));
           if (position >= 19) playing = false;
         } else if (!playing) {
           const actual = Math.min(19, Math.max(0, scrollY / step));
@@ -121,8 +123,10 @@
       }
       const value = calm ? n : position;
       if (value !== old) {
-        const distance = value < 16 ? value / 4 : 4 + (value - 16) / 3;
+        const distance =
+          value < 3.5 ? value / 3.5 : value < 15.5 ? (value + 0.5) / 4 : 4 + (value - 15.5) / 3.5;
         course(canvas, distance, calm);
+        sprint(scene, value);
         old = value;
       }
     }
@@ -143,12 +147,19 @@
 <svelte:window onwheel={stop} ontouchmove={stop} onkeydown={handleKey} />
 <div class="relay" data-sveltekit-reload bind:this={root}>
   <main>
-    <div class="stage">
+    <div class={["stage", { moving: !calm && n > 0 && !done }]}>
+      <canvas class="race" bind:this={scene} aria-hidden="true"></canvas>
       {#each names as name, i}
         {const amount = $derived(
-          calm ? Number(leg >= i) : Math.max(0, Math.min(1, position - i * 4 + 1)),
+          calm
+            ? Number(leg === i)
+            : i === 0
+              ? Math.max(0, 1 - position / 0.68)
+              : i === 4
+                ? Math.max(0, (position - 18.68) / 0.32)
+                : 0,
         )}
-        {#if amount > 0 && (calm ? leg === i : position < i * 4 + 4)}
+        {#if amount > 0}
           <div
             class="shot"
             data-leg={i}
@@ -212,8 +223,14 @@
         <div class="readout">
           <button aria-label="Previous scene" disabled={!n} onclick={() => jump(n - 1)}>←</button>
           <span>
-            {Math.round(position < 16 ? position * 50 : 800 + ((position - 16) * 200) / 3)} m /
-            1,000 m
+            {Math.round(
+              position < 3.5
+                ? (position * 200) / 3.5
+                : position < 15.5
+                  ? (position + 0.5) * 50
+                  : 800 + ((position - 15.5) * 200) / 3.5,
+            )}
+            m / 1,000 m
           </span>
           <button aria-label="Next scene" disabled={n === 19} onclick={() => jump(n + 1)}>→</button>
         </div>
@@ -315,7 +332,7 @@
     cursor: default;
   }
   section {
-    height: 85svh;
+    height: 66svh;
     pointer-events: none;
   }
   section:first-of-type {
@@ -488,7 +505,7 @@
   .readout button {
     font-size: 24px;
   }
-  canvas {
+  .track canvas {
     width: 100%;
     height: 60px;
     display: block;
@@ -581,7 +598,7 @@
     .copy {
       bottom: 25%;
     }
-    canvas {
+    .track canvas {
       height: 52px;
     }
     .track {
@@ -610,7 +627,7 @@
     .track {
       bottom: 0;
     }
-    canvas {
+    .track canvas {
       display: none;
     }
     header {
@@ -663,6 +680,65 @@
       height: min(76vw, 45svh);
       transform: none;
       mask-image: linear-gradient(black 70%, transparent);
+    }
+  }
+
+  .race {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -3;
+    display: block;
+  }
+  .moving h2 {
+    font-size: min(6.4vw, 11svh);
+  }
+  .moving .shade {
+    background:
+      linear-gradient(90deg, #101010ed, transparent 63%),
+      linear-gradient(#0009, transparent 22%, transparent 64%, #0c0c0cec 87%);
+  }
+  @media (max-aspect-ratio: 1/1) {
+    .moving .shade {
+      background: linear-gradient(
+        #0009,
+        transparent 18%,
+        transparent 44%,
+        #101010ee 55%,
+        #0e0e0e 75%
+      );
+    }
+    .moving .copy {
+      bottom: 19%;
+    }
+    .moving h2 {
+      font-size: min(9vw, 5.5svh);
+      max-width: 100%;
+      margin: 0.15em 0;
+    }
+    .moving p {
+      font-size: clamp(13px, 1.8svh, 16px);
+      margin-bottom: 1svh;
+    }
+  }
+  @media (max-height: 690px) and (max-aspect-ratio: 1/1) {
+    .moving .eyebrow {
+      display: none;
+    }
+    .moving .copy {
+      bottom: 21%;
+    }
+    .moving h2 {
+      font-size: min(7.8vw, 4.5svh);
+    }
+  }
+  @media (max-height: 540px) and (min-aspect-ratio: 1/1) {
+    .moving .copy {
+      width: 46%;
+    }
+    .moving small {
+      display: none;
     }
   }
 </style>
