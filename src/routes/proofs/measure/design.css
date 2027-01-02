@@ -1,0 +1,101 @@
+.folio.measure {
+  font-family: "Roboto Flex Variable", sans-serif;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  & .ruler .stage {
+    padding: 5vw;
+    display: grid;
+    align-content: space-between;
+    background: repeating-linear-gradient(90deg, #161616 0 1px, transparent 1px 1%) bottom/100% 4vh
+      no-repeat;
+  }
+  & h1 {
+    font-size: 18vw;
+    line-height: 0.92;
+    letter-spacing: -0.025em;
+    font-variation-settings:
+      "wdth" calc(93 - 55 * var(--t)),
+      "wght" calc(960 - 710 * var(--t));
+  }
+  & .ruler b {
+    font-size: 4vw;
+    text-align: right;
+  }
+  & .sample,
+  & .set,
+  & .copy,
+  & .manual {
+    padding: 6vw;
+    border-bottom: 2px solid;
+  }
+  & .sample {
+    background: black;
+    color: var(--paper);
+    overflow: hidden;
+  }
+  & .sample b {
+    display: block;
+    font-size: 21vw;
+    font-variation-settings:
+      "wdth" calc(45 + 91 * var(--p)),
+      "wght" calc(110 + 800 * var(--p));
+    translate: calc(var(--shift) * (var(--p) - 0.5) * 35vw);
+  }
+  & .set {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 11vw;
+  }
+  & label,
+  & .manual p,
+  & .copy p {
+    font: 18px var(--mono);
+    letter-spacing: 0;
+  }
+  & .copy {
+    font-size: 6vw;
+    overflow-wrap: anywhere;
+  }
+  & .manual h2 {
+    font-size: 7vw;
+    margin-block: 4vh;
+    font-weight: 740;
+  }
+  & .proof .stage {
+    display: grid;
+    place-items: center;
+    background: #777;
+  }
+  & .proof p {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    font-size: min(6vw, 7vh);
+  }
+  & .proof .stage div {
+    padding: 6vw;
+    width: 70vw;
+    rotate: calc(20deg * (1 - var(--t)));
+    box-shadow: 0 10px 40px #1114;
+  }
+  @media (max-width: 720px) {
+    & .ruler .stage {
+      padding: 12vh 4vw;
+    }
+    & .set div {
+      font-size: 20vw;
+    }
+    & .sample,
+    & .copy,
+    & .manual {
+      padding-block: 13vh;
+    }
+    & .copy {
+      font-size: 10vw;
+    }
+    & .manual h2 {
+      font-size: 12vw;
+    }
+  }
+}

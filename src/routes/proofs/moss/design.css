@@ -1,0 +1,87 @@
+.folio.moss {
+  & h1,
+  & h2,
+  & .preset {
+    font: italic 9vw/0.95 var(--ser);
+    letter-spacing: -0.04em;
+  }
+  & .radio .stage {
+    padding: 6vh 4vw;
+    text-align: center;
+  }
+  & .radio .photo {
+    width: min(90vw, 100vh);
+    margin: -4vh auto;
+    mix-blend-mode: multiply;
+    mask-image: radial-gradient(ellipse, black 52%, transparent 74%);
+    transform: scale(calc(1 + var(--t)));
+  }
+  & h1 {
+    font-size: 15vw;
+    position: relative;
+    z-index: 1;
+  }
+  & .radio button {
+    position: absolute;
+    bottom: 8vh;
+    left: 50%;
+    translate: -50%;
+    background: var(--ink);
+    color: var(--paper);
+    padding: 18px 42px;
+    border-radius: 80px;
+    white-space: nowrap;
+  }
+  & .fader,
+  & .path,
+  & .preset,
+  & .mixer,
+  & .soloist {
+    padding: 6vh 9vw;
+  }
+  & .fader,
+  & .preset {
+    background: #1b3928;
+    color: #f3edb8;
+    border-bottom: 1px solid;
+  }
+  & .path {
+    display: flex;
+    align-items: center;
+    gap: 4vw;
+    font: 4vw var(--ser);
+  }
+  & .path svg {
+    width: 40%;
+  }
+  & path {
+    stroke-width: 5;
+    stroke-dasharray: 1;
+    stroke-dashoffset: calc(1 - var(--in));
+  }
+  & .soloist {
+    text-align: right;
+    border-top: 1px dotted;
+  }
+  & canvas {
+    width: min(100%, 700px);
+  }
+  & .mixer p {
+    margin-top: 14px;
+  }
+  @media (max-width: 700px) {
+    & .radio .stage {
+      padding-top: 15vh;
+    }
+    & h1 {
+      font-size: 20vw;
+      margin: 6vh 0;
+    }
+    & .path {
+      font-size: 7vw;
+    }
+    & h2 {
+      font-size: 14vw;
+    }
+  }
+}

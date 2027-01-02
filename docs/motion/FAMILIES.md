@@ -41,17 +41,17 @@ To advance a row, change its stage and link its site brief, review and evidence 
 | ID | Working title | Medium | Signature action | Stage and evidence |
 | --- | --- | --- | --- | --- |
 | F001 | [Slipstream Press](PILOTS.md#f001) | GSAP | A velodrome wheel contracts into a photographic proof, then pulls a sideways race chronicle. | [Accepted · 1 Jan 2027](../../PRODUCTION-TRACKER.md) |
-| F002 | [Blackwater Editions](PILOTS.md#f002) | WGSL | Copper pigment convects through midnight water and settles into a readable bookplate. | [Ready for review](../../PRODUCTION-TRACKER.md) |
-| F003 | [Borrowed Wings](PILOTS.md#f003) | SVG | An etching draws a migratory bird whose wingbeats turn the pages of a field guide. | Idea |
-| F004 | [Hour House](PILOTS.md#f004) | Three.js | Follow a blade of sunlight through a cutaway hotel to choose a room by time of day. | Idea |
-| F005 | [Clay Weather](PILOTS.md#f005) | PixiJS | Fingerprinted clouds shuffle in stop motion while a tiny forecaster physically changes the set. | Idea |
-| F006 | [Narrow Measure](PILOTS.md#f006) | DOM | Variable letters squeeze into a type specimen ruler that visitors use to set a poem. | Idea |
-| F007 | [Deadweight](PILOTS.md#f007) | Physics | Balance brass counterweights to lift the walls of a theatre and reveal its season. | Idea |
-| F008 | [Last Crossing](PILOTS.md#f008) | Film | Match cuts across ferry windows connect three passengers through one continuous evening. | Idea |
-| F009 | [Moss Radio](PILOTS.md#f009) | Canvas | A listening map grows hand-painted foliage from the rhythms of a chosen soundscape. | Idea |
-| F010 | [Cold Glass](PILOTS.md#f010) | GLSL | Rotate a fluted decanter to focus hidden tasting notes through its ribs. | Idea |
-| F011 | Quarry Cut | GSAP | Each downward drag shears rock sideways to expose the buildings made from it. | Idea |
-| F012 | Errata | DOM | Footnotes overtake the main column until a dissenting narrator controls the page. | Idea |
+| F002 | [Blackwater Editions](PILOTS.md#f002) | WGSL | Copper pigment convects through midnight water and settles into a readable bookplate. | [Accepted · 1 Jan 2027](../../PRODUCTION-TRACKER.md) |
+| F003 | [Borrowed Wings](PILOTS.md#f003) | SVG | An etching draws a migratory bird whose wingbeats turn the pages of a field guide. | [Ready for review](../../PRODUCTION-TRACKER.md) |
+| F004 | [Hour House](PILOTS.md#f004) | Three.js | Follow a blade of sunlight through a cutaway hotel to choose a room by time of day. | [Ready for review](../../PRODUCTION-TRACKER.md) |
+| F005 | [Clay Weather](PILOTS.md#f005) | PixiJS | Fingerprinted clouds shuffle in stop motion while a tiny forecaster physically changes the set. | [Ready for review](../../PRODUCTION-TRACKER.md) |
+| F006 | [Narrow Measure](PILOTS.md#f006) | DOM | Variable letters squeeze into a type specimen ruler that visitors use to set a poem. | [Ready for review](../../PRODUCTION-TRACKER.md) |
+| F007 | [Deadweight](PILOTS.md#f007) | Physics | Balance brass counterweights to lift the walls of a theatre and reveal its season. | [Ready for review](../../PRODUCTION-TRACKER.md) |
+| F008 | [Last Crossing](PILOTS.md#f008) | Film | Match cuts across ferry windows connect three passengers through one continuous evening. | [Ready for review](../../PRODUCTION-TRACKER.md) |
+| F009 | [Moss Radio](PILOTS.md#f009) | Canvas | A listening map grows hand-painted foliage from the rhythms of a chosen soundscape. | [Ready for review](../../PRODUCTION-TRACKER.md) |
+| F010 | [Cold Glass](PILOTS.md#f010) | GLSL | Rotate a fluted decanter to focus hidden tasting notes through its ribs. | [Ready for review](../../PRODUCTION-TRACKER.md) |
+| F011 | Quarry Cut | GSAP | Each downward drag shears rock sideways to expose the buildings made from it. | [Ready for review](../../PRODUCTION-TRACKER.md) |
+| F012 | Errata | DOM | Footnotes overtake the main column until a dissenting narrator controls the page. | [Ready for review](../../PRODUCTION-TRACKER.md) |
 | F013 | Backstretch | Film | Follow a baton between runners through occlusions across five separate locations. | Idea |
 | F014 | Switchyard | SVG | Pull a rail switch to route an illustrated travelogue onto another scrolling line. | Idea |
 | F015 | Return Address | Three.js | Reverse through a mail slot into progressively larger sorting halls. | Idea |

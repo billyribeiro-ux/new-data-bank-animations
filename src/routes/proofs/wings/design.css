@@ -1,0 +1,141 @@
+.folio.wings {
+  font-family: var(--ser);
+  & h1,
+  & h2 {
+    font-size: 7vw;
+    line-height: 0.93;
+    letter-spacing: -0.04em;
+  }
+  & .fly .stage {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 7vh 5vw;
+  }
+  & h1 {
+    font-size: 15.5vw;
+    position: relative;
+    z-index: 1;
+    transform: translateX(calc(-70vw * var(--t)));
+  }
+  & i,
+  & b,
+  & .fly aside {
+    color: #ab412d;
+  }
+  & .photo {
+    mix-blend-mode: multiply;
+    mask-image: radial-gradient(ellipse, #000 55%, transparent 75%);
+  }
+  & .fly .photo {
+    position: absolute;
+    top: 20%;
+    right: -2%;
+    width: 62%;
+    transform: translate(calc(-45vw * var(--t)), calc(-10vh * var(--t)))
+      rotate(calc(-11deg + 23deg * var(--t)));
+  }
+  & aside {
+    position: absolute;
+    bottom: 9%;
+    right: 8%;
+    font-size: 23px;
+  }
+  & p {
+    font-size: clamp(24px, 2.4vw, 54px);
+    max-width: 32ch;
+  }
+  & .note,
+  & .study,
+  & .diagram .stage,
+  & .margin {
+    display: grid;
+    align-items: center;
+    grid-template-columns: 1fr 1fr;
+    gap: 5vw;
+    padding: 10vw 6vw;
+    border-top: 1px solid;
+  }
+  & .note b {
+    position: absolute;
+    font-size: 30vw;
+    opacity: 0.09;
+    transform: translateX(calc(65vw * var(--p)));
+  }
+  & .diagram .photo {
+    transform: rotate(calc(19deg * var(--t)));
+  }
+  & .route .stage,
+  & .test,
+  & .egg .stage {
+    padding: 12vh 9vw;
+    text-align: center;
+  }
+  & .route {
+    background: #1d3e3c;
+    color: #faf3e1;
+  }
+  & svg {
+    width: 100%;
+    max-width: 960px;
+  }
+  & path {
+    stroke: currentColor;
+    fill: none;
+    stroke-dasharray: 1;
+    stroke-dashoffset: calc(1 - var(--in));
+  }
+  & .route path {
+    stroke-dashoffset: calc(0.85 - var(--t) * 0.85);
+    stroke-width: 3;
+  }
+  & circle {
+    fill: #f16e43;
+    transition: all 0.5s;
+  }
+  & .route :is(p, input),
+  & .test p {
+    margin: 22px auto;
+    overflow-wrap: anywhere;
+  }
+  & .egg .photo {
+    width: min(100%, 72vh);
+    margin: auto;
+    transform: scale(calc(1.5 - 0.5 * var(--t)));
+  }
+  & .margin {
+    grid-template-columns: 1fr 2fr 2fr;
+    padding-block: 6vw;
+  }
+  & .margin h2 {
+    font-size: 5vw;
+  }
+  @media (max-width: 760px) {
+    & .fly .stage {
+      padding-top: 12vh;
+    }
+    & h1 {
+      font-size: 24vw;
+      margin-bottom: 44vh;
+    }
+    & .fly .photo {
+      top: 44%;
+      width: 96%;
+    }
+    & aside {
+      font-size: 16px;
+      bottom: 15%;
+    }
+    & .note,
+    & .study,
+    & .margin,
+    & .diagram .stage {
+      grid-template-columns: 1fr;
+      padding: 14vh 7vw;
+    }
+    & h2,
+    & .margin h2 {
+      font-size: 14vw;
+    }
+  }
+}

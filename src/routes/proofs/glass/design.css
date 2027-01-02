@@ -1,0 +1,106 @@
+.folio.glass {
+  & h1,
+  & h2,
+  & summary,
+  & button:not(.folio-index) {
+    font: 6vw/1 var(--ser);
+    letter-spacing: -0.04em;
+  }
+  & .vessel .stage {
+    display: grid;
+    place-items: center;
+    isolation: isolate;
+  }
+  & h1 {
+    font-size: 16vw;
+    color: white;
+    word-spacing: 5vw;
+    transform: scale(calc(1 + var(--t) * 1.6));
+    opacity: calc(1 - var(--t));
+  }
+  & .vessel small {
+    position: absolute;
+    left: 5vw;
+    top: 6vh;
+  }
+  & .full {
+    z-index: -1;
+    scale: calc(1 + var(--t) * 0.65);
+  }
+  & .optic,
+  & .tint {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 10vh 2vw;
+    background: #edf5ff;
+  }
+  & .optic .photo,
+  & .tint .photo {
+    width: min(52vw, 780px);
+  }
+  & canvas {
+    width: 100%;
+    opacity: 0;
+  }
+  & .rib {
+    display: grid;
+    grid-template-columns: 10% 28% 38% 24%;
+    align-items: center;
+    border-top: 1px solid;
+    padding: 5vh 5vw;
+  }
+  & .rib i {
+    height: 16vh;
+    background: repeating-linear-gradient(
+      calc(var(--p) * 120deg),
+      #7fa7d5,
+      white 4px,
+      #86b7ea calc(8px + var(--k) * 2px)
+    );
+  }
+  & .size,
+  & .guide {
+    padding: 8vh 7vw;
+    background: var(--ink);
+    color: white;
+    border-bottom: 1px solid #fff6;
+  }
+  & .tint:nth-child(odd) {
+    flex-direction: row-reverse;
+  }
+  & summary {
+    cursor: pointer;
+  }
+  @media (max-width: 760px) {
+    & h1 {
+      font-size: 24vw;
+      white-space: pre-wrap;
+      max-width: 80%;
+      text-align: center;
+    }
+    & .rib {
+      grid-template-columns: 25% 75%;
+      gap: 12px;
+      font-size: 14px;
+    }
+    & .rib p {
+      grid-column: 2;
+    }
+    & .rib i {
+      grid-row: 2;
+      grid-column: 1;
+    }
+    & .optic .photo,
+    & .tint .photo {
+      width: 94vw;
+      margin-bottom: 8vh;
+    }
+    & h2,
+    & summary,
+    & button:not(.folio-index) {
+      font-size: 12vw;
+    }
+  }
+}

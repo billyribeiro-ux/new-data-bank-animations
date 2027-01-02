@@ -1,0 +1,110 @@
+.folio.quarry {
+  & h1,
+  & h2 {
+    font: 900 9vw/0.86 var(--fat);
+    text-transform: uppercase;
+  }
+  & .mine .stage,
+  & .built .stage {
+    padding: 12vh 5vw;
+    color: white;
+    isolation: isolate;
+  }
+  & .full {
+    z-index: -1;
+    filter: brightness(0.84);
+  }
+  & h1 {
+    font-size: 24vw;
+    line-height: 0.76;
+    letter-spacing: -0.03em;
+    transform: translateX(calc(var(--t) * -98vw));
+  }
+  & .mine small {
+    position: absolute;
+    bottom: 5vh;
+  }
+  & .shear {
+    background: #23211e;
+    color: #fad2b6;
+  }
+  & .shear .photo {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+    background-size: max(202vw, 303svh) max(135vw, 202svh);
+    clip-path: polygon(0 0, 70% 0, 30% 100%, 0 100%);
+    translate: calc(-69vw * var(--t)) 0;
+  }
+  & .shear .photo + .photo {
+    clip-path: polygon(70% 0, 100% 0, 100% 100%, 30% 100%);
+    translate: calc(69vw * var(--t)) 0;
+  }
+  & .shear .stage {
+    display: grid;
+    place-content: center;
+    text-align: center;
+  }
+  & .shear p {
+    max-width: 42ch;
+    margin: 5vh auto;
+    padding: 0 5vw;
+  }
+  & .shear:nth-child(3) .photo {
+    rotate: 180deg;
+  }
+  & .shear:nth-child(3) .photo:first-child {
+    translate: 0 calc(-98vh * var(--t));
+  }
+  & .shear:nth-child(3) .photo + .photo {
+    translate: 0 calc(98vh * var(--t));
+  }
+  & .shear:nth-child(4) .photo {
+    filter: grayscale(1);
+  }
+  & .dim,
+  & .detail,
+  & .finish button {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3vw;
+    flex-wrap: wrap;
+    padding: 7vh 6vw;
+    border-bottom: 2px solid;
+    width: 100%;
+  }
+  & .detail p {
+    max-width: 25ch;
+  }
+  & .yield {
+    background: #151515;
+    color: #fdd5bd;
+    padding: 10vh 5vw;
+  }
+  & .yield div {
+    background: repeating-linear-gradient(11deg, #ce8164, #f8cda0 8px);
+    margin: 6vh auto;
+  }
+  & .finish button[aria-pressed="true"] {
+    background: #fff3cf;
+    color: #231e19;
+  }
+  & .built h2 {
+    transform: translateY(calc(44vh * var(--t)));
+  }
+  & .detail h2 {
+    font-size: 6vw;
+    transform: translateX(calc(var(--in) * 3vw - 3vw));
+  }
+  @media (max-width: 700px) {
+    & h1 {
+      margin-top: 16vh;
+      font-size: 28vw;
+    }
+    & h2,
+    & .detail h2 {
+      font-size: 14vw;
+    }
+  }
+}

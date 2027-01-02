@@ -1,0 +1,89 @@
+.folio.crossing {
+  background: #030d15;
+  & .film .stage,
+  & .frame {
+    height: 100svh;
+    overflow: hidden;
+    isolation: isolate;
+    display: grid;
+    place-content: center;
+    text-align: center;
+  }
+  & .photo {
+    z-index: -1;
+    filter: brightness(0.72);
+  }
+  & .film .photo {
+    scale: calc(1 + var(--t) * 0.6);
+  }
+  & h1 {
+    font: italic 17vw/0.78 var(--ser);
+    letter-spacing: -0.04em;
+    margin: 5vh 0;
+    translate: 0 calc(-90vh * var(--t));
+  }
+  & .frame .photo {
+    clip-path: inset(10% calc(18% * (1 - var(--in))) 10% 0);
+    transform: scale(1.04) translateX(calc((var(--p) - 0.5) * 6vw));
+    filter: brightness(0.58);
+  }
+  & .frame:before {
+    content: "";
+    position: absolute;
+    z-index: 1;
+    inset: 0;
+    background: #030d15;
+    transform: translateX(calc((var(--in) - 0.5) * 225%)) scaleX(0.18);
+    pointer-events: none;
+  }
+  & blockquote {
+    font: italic clamp(40px, 6vw, 120px)/1.03 var(--ser);
+    max-width: 16ch;
+    padding: 0 5vw;
+    text-shadow: 0 3px 14px #000;
+  }
+  & .clock,
+  & .switcher {
+    position: absolute;
+    left: 5vw;
+    font: 14px var(--mono);
+    top: 5vh;
+  }
+  & .switcher {
+    top: auto;
+    bottom: 2%;
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    gap: 4vw;
+  }
+  & button {
+    padding: 10px 0;
+    color: #99abb2;
+  }
+  & button[aria-pressed="true"] {
+    color: #ffbd6c;
+    border-bottom: 1px solid;
+  }
+  & .last {
+    padding: 13vh 8vw;
+  }
+  & .last h2 {
+    font: 10vw var(--ser);
+  }
+  & .last a {
+    display: block;
+    margin-top: 32px;
+  }
+  @media (max-width: 700px) {
+    & h1 {
+      font-size: 26vw;
+    }
+    & .clock {
+      font-size: 10px;
+    }
+    & .switcher {
+      font-size: 12px;
+    }
+  }
+}

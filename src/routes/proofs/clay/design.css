@@ -1,0 +1,141 @@
+.folio.clay {
+  font-weight: bold;
+  text-align: center;
+  & h1,
+  & h2,
+  & .pack {
+    font: 900 8vw/0.95 var(--fat);
+    letter-spacing: -0.03em;
+  }
+  & .hello .stage {
+    background: #0995ae;
+    text-align: left;
+  }
+  & .hello .photo {
+    position: absolute;
+    right: -8%;
+    width: 78%;
+    top: 50%;
+    translate: 0 -50%;
+    mask-image: radial-gradient(ellipse, black 47%, transparent 72%);
+    transform: rotate(calc(var(--t) * 15deg)) translateY(calc(12vh * var(--t)));
+  }
+  & h1 {
+    font-size: 15vw;
+    position: absolute;
+    top: 25%;
+    left: 4%;
+    color: #fff7dc;
+    z-index: 2;
+    rotate: -8deg;
+    text-shadow:
+      0 0.035em #652512,
+      0 0.065em #f46e2a;
+    transform: translateY(calc(-52vh * var(--t)));
+  }
+  & .hello small {
+    position: absolute;
+    top: 6%;
+    left: 6%;
+    color: white;
+  }
+  & strong {
+    position: absolute;
+    font-size: 14vw;
+    bottom: 0;
+    left: 6%;
+    color: #ffe649;
+  }
+  & .town,
+  & .switch {
+    padding: 14vh 7vw;
+  }
+  & .town input {
+    font-size: 6vw;
+    text-align: center;
+    margin: 4vh 0;
+  }
+  & .switch,
+  & .pack {
+    background: #ffeecd;
+  }
+  & .switch button {
+    background: #ff894b;
+    border-radius: 45%;
+    width: 24vw;
+    aspect-ratio: 1;
+    margin: 6vh 1vw;
+    font-size: 3vw;
+    box-shadow: inset 0 -12px #80260042;
+  }
+  & .switch button[aria-pressed="true"] {
+    background: #ffd026;
+    rotate: -10deg;
+  }
+  & .clouds .stage {
+    background: #70c8ec;
+    display: grid;
+    align-content: end;
+    justify-items: center;
+    padding-bottom: 10vh;
+  }
+  & .bubbles i {
+    position: absolute;
+    color: white;
+    text-shadow: 0 10px #2463a055;
+    font: 16vw/1 sans-serif;
+    translate: calc((var(--t) - 0.5) * 65vw);
+  }
+  & .slot {
+    display: flex;
+    align-items: center;
+    padding: 7vh 5vw;
+    text-align: left;
+    gap: 4vw;
+  }
+  & .slot:nth-child(odd) {
+    background: #f9a177;
+  }
+  & .slot b {
+    font-size: 7vw;
+    margin-left: auto;
+    rotate: calc(var(--p) * 70deg);
+  }
+  & .slot h2 {
+    font-size: 6vw;
+  }
+  & .pack {
+    padding: 3vh;
+    font-size: 5vw;
+    border-bottom: 2px dashed;
+  }
+  & .pack input {
+    width: 4vw;
+    height: 4vw;
+    accent-color: #185042;
+  }
+  @media (max-width: 740px) {
+    & .hello .photo {
+      width: 123%;
+      right: -12%;
+      top: 62%;
+    }
+    & h1 {
+      font-size: 23vw;
+      top: 12%;
+    }
+    & h2 {
+      font-size: 14vw;
+    }
+    & .slot h2,
+    & .pack {
+      font-size: 9vw;
+    }
+    & .switch button {
+      font-size: 4vw;
+    }
+    & .bubbles i {
+      font-size: 26vw;
+    }
+  }
+}

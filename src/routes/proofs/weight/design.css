@@ -1,0 +1,116 @@
+.folio.weight {
+  text-align: center;
+  & h1,
+  & h2,
+  & blockquote,
+  & summary {
+    font: clamp(48px, 8vw, 148px)/0.96 var(--ser);
+  }
+  & .velvet .stage,
+  & #s20,
+  & .show .stage {
+    display: grid;
+    place-content: center;
+    gap: 4vh;
+    isolation: isolate;
+  }
+  & #s20 {
+    min-height: 100svh;
+  }
+  & .velvet .full {
+    z-index: -1;
+    transform: scale(calc(1 + 1.8 * var(--t)));
+    filter: brightness(0.72);
+  }
+  & h1 {
+    font-size: 16vw;
+    text-shadow: 0 2px 22px #000;
+  }
+  & .rig {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 10vh 6vw;
+    gap: 5vw;
+  }
+  & .rope {
+    width: min(80vw, 440px);
+    height: 60vh;
+    position: relative;
+    overflow: hidden;
+    border: 4px double;
+    background: #140405;
+    display: grid;
+    place-items: center;
+  }
+  & .rope i,
+  & .rope b {
+    position: absolute;
+    display: grid;
+    place-items: center;
+    background: #a71919;
+    inset: 0 15% 0 0;
+    font-size: 8vw;
+    translate: 0 calc(-100% * var(--lift));
+  }
+  & .rope b {
+    inset: 0 0 auto auto;
+    width: 15%;
+    height: 12%;
+    top: calc(88% * var(--lift));
+    font-size: 20px;
+    background: #534130;
+  }
+  & .show {
+    background: #130c10;
+  }
+  & .show b {
+    font-size: 25vh;
+    line-height: 1;
+    transform: rotate(calc(180deg * var(--t)));
+    color: #ff5541;
+  }
+  & .show h2 {
+    clip-path: inset(0 0 calc(90% * (1 - var(--t))) 0);
+  }
+  & .play,
+  & .plan,
+  & .seats {
+    padding: 8vh 12vw;
+    border-top: 1px solid #ffe1b44a;
+  }
+  & .plan p {
+    max-width: 38ch;
+    margin: 1.5em auto;
+  }
+  & blockquote {
+    font-size: 6vw;
+    font-style: italic;
+    margin-bottom: 6vh;
+  }
+  & summary {
+    cursor: pointer;
+    font-size: 4vw;
+  }
+  & .seats button {
+    height: 9vh;
+    width: 9%;
+    border-radius: 50% 50% 5px 5px;
+    border: 1px solid;
+    margin: 3vh 1%;
+  }
+  & .seats button[aria-pressed="true"] {
+    background: #f4ca91;
+    color: black;
+  }
+  @media (max-width: 700px) {
+    & blockquote,
+    & summary {
+      font-size: 10vw;
+    }
+    & .rig h2 {
+      margin-bottom: 24px;
+    }
+  }
+}

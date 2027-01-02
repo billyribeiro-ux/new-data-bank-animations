@@ -1,15 +1,35 @@
 # Creative Stack production tracker
 
-1 January 2027 · Two websites · 45 sections · One approved website · 1 of 500 Creative Stacks accepted · 499 remaining
+1 January 2027 · 12 pilots · 245 addressable sections · 2 approved stacks · 10 awaiting review · 488 unbuilt candidates
 
 The [register](docs/motion/FAMILIES.md) holds 500 candidates. F001 corresponds to STACK-001. Build one pilot per stack before expanding toward the proposed 20 sites per stack. Legacy work and section previews are excluded from the website count.
 
 | Order | Stack | Site | Sections | Status | Owner decision |
 | --- | --- | --- | ---: | --- | --- |
 | 01 | STACK-001 · Slipstream Press | [SITE-001 · Velodrome](http://127.0.0.1:4524/velodrome/) | 20 | Accepted | Approved 1 January 2027 |
-| 02 | STACK-002 · Blackwater Editions | [SITE-001 · The Tidal Field](http://127.0.0.1:4524/blackwater/) | 25 | Ready for review | Pending |
+| 02 | STACK-002 · Blackwater Editions | [SITE-001 · The Tidal Field](http://127.0.0.1:4524/blackwater/) | 25 | Accepted | Approved 1 January 2027 |
+| 03 | STACK-003 · Borrowed Wings | [SITE-001](http://127.0.0.1:4524/proofs/wings/) | 20 | Ready for review | Pending |
+| 04 | STACK-004 · Hour House | [SITE-001](http://127.0.0.1:4524/proofs/hour/) | 20 | Ready for review | Pending |
+| 05 | STACK-005 · Clay Weather | [SITE-001](http://127.0.0.1:4524/proofs/clay/) | 20 | Ready for review | Pending |
+| 06 | STACK-006 · Narrow Measure | [SITE-001](http://127.0.0.1:4524/proofs/measure/) | 20 | Ready for review | Pending |
+| 07 | STACK-007 · Deadweight | [SITE-001](http://127.0.0.1:4524/proofs/weight/) | 20 | Ready for review | Pending |
+| 08 | STACK-008 · Last Crossing | [SITE-001](http://127.0.0.1:4524/proofs/crossing/) | 20 | Ready for review | Pending |
+| 09 | STACK-009 · Moss Radio | [SITE-001](http://127.0.0.1:4524/proofs/moss/) | 20 | Ready for review | Pending |
+| 10 | STACK-010 · Cold Glass | [SITE-001](http://127.0.0.1:4524/proofs/glass/) | 20 | Ready for review | Pending |
+| 11 | STACK-011 · Quarry Cut | [SITE-001](http://127.0.0.1:4524/proofs/quarry/) | 20 | Ready for review | Pending |
+| 12 | STACK-012 · Errata | [SITE-001](http://127.0.0.1:4524/proofs/errata/) | 20 | Ready for review | Pending |
 
-## Ready for review · Blackwater Editions
+## Batch 01 · Awaiting owner review
+
+[Review desk](http://127.0.0.1:4524/proofs/) · [Source](src/routes/proofs/) · [Checks](evidence/new-motion/batch-01/check.mjs) · [Results and section titles](evidence/new-motion/batch-01/result.json)
+
+The desk saves decisions and notes locally in this browser. Export feedback to keep a copy. It does not change the register automatically. Further batches await owner approval.
+
+These ten prototypes contain 200 addressable sections including short entries, control panels and individual story beats. They share an index, isolated-view handling and a scroll controller. The images are generated illustrations and photographic studies. Clay Weather uses still poses with stepped transitions. Last Crossing is a branching still-photo story. Cold Glass refracts a photograph with GLSL. Deadweight uses a damped spring model. Moss Radio uses user-triggered synthetic noise. All venues, bookings and schedules are illustrative.
+
+The isolated build includes the two earlier pilots and the ten new sites. Checks in 159.0.8154.113 exercised an interaction in each desktop site, persistence and export on the desk, and 200 isolated views with reduced motion at 390 × 844. These checks verify availability and selected behaviour. Review artistic quality, touch response, performance and cross-browser behaviour separately. The lazy Three.js chunk exceeded the 500 kB minified warning threshold.
+
+## Approved pilot · Blackwater Editions
 
 [Live site](http://127.0.0.1:4524/blackwater/) · [Source](src/routes/blackwater/) · [Art](static/blackwater/) · [Desktop](evidence/new-motion/F002/cover.jpg) · [Phone viewport](evidence/new-motion/F002/mobile.jpg) · [WebGL fallback](evidence/new-motion/F002/fallback.jpg) · [Regression test](evidence/new-motion/F002/check.mjs)
 

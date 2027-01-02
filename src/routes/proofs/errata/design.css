@@ -1,0 +1,93 @@
+.folio.errata {
+  font-family: Georgia, serif;
+  & .intro .stage {
+    display: grid;
+    place-content: center;
+  }
+  & .intro small,
+  & .intro b {
+    position: absolute;
+    top: 6vh;
+    left: 5vw;
+  }
+  & .intro b {
+    top: auto;
+    bottom: 5vh;
+  }
+  & h1 {
+    font: normal 32vw/0.85 var(--ser);
+    letter-spacing: -0.07em;
+  }
+  & h1 span {
+    font: 24vw Georgia;
+    color: #ef3526;
+    display: inline-block;
+    transform: rotate(calc(320deg * var(--t))) scale(calc(1 + var(--t) * 2.1));
+  }
+  & .intro i {
+    position: absolute;
+    right: 10%;
+    bottom: 9vh;
+    color: #e73124;
+    font: italic 5vw/0.9 var(--ser);
+    rotate: -12deg;
+  }
+  & .editor {
+    padding: 14vh 12vw;
+    background: var(--ink);
+    color: var(--paper);
+  }
+  & h2 {
+    font: 6vw/0.99 var(--ser);
+  }
+  & p {
+    font: clamp(23px, 2.6vw, 46px)/1.45 Georgia;
+    max-width: 42ch;
+    margin: 2em 0;
+  }
+  & .page {
+    display: grid;
+    grid-template-columns: 60% 35%;
+    gap: 4vw;
+    align-items: center;
+    padding: 15vh 7vw;
+    border-bottom: 1px solid;
+  }
+  & .page small {
+    grid-column: span 2;
+  }
+  & .page button {
+    font: italic 3.5vw/1.05 var(--ser);
+    text-align: left;
+    color: #c3241a;
+    rotate: -6deg;
+    translate: calc(12vw * (1 - var(--in))) 0;
+    transition: transform 0.6s;
+  }
+  & .page button[aria-pressed="true"] {
+    color: #bc150d;
+    transform: scale(1.2) rotate(6deg);
+  }
+  & .strike {
+    text-decoration: line-through #ef3526;
+    opacity: 0.58;
+  }
+  @media (max-width: 700px) {
+    & .intro i {
+      font-size: 11vw;
+    }
+    & h2 {
+      font-size: 13vw;
+    }
+    & .page {
+      display: block;
+    }
+    & .page h2 {
+      margin-block: 5vh;
+    }
+    & .page button {
+      font-size: 8vw;
+      margin-left: 15%;
+    }
+  }
+}
