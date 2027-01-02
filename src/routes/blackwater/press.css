@@ -1,0 +1,772 @@
+body:has(.blackwater) {
+  margin: 0;
+  background: #060605;
+}
+body:has(.blackwater dialog[open]) {
+  overflow: hidden;
+}
+.blackwater {
+  --sand: #f6eee0;
+  --metal: #f0b184;
+  --black: #090907;
+  --type: "Instrument Serif", Georgia, serif;
+  color: var(--sand);
+  font:
+    500 16px/1.5 Manrope,
+    sans-serif;
+  overflow: clip;
+  isolation: isolate;
+  & * {
+    box-sizing: border-box;
+  }
+  & [hidden] {
+    display: none !important;
+  }
+  & :where(button, input, a) {
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+    text-decoration: none;
+    background: none;
+    border: 0;
+    padding: 0;
+  }
+  & :where(h1, h2, p, blockquote) {
+    margin: 0;
+    font-weight: 400;
+  }
+  & :focus-visible {
+    outline: 2px solid #c57c46;
+    outline-offset: 5px;
+  }
+  & section:focus {
+    outline: none;
+  }
+  & small,
+  & header nav,
+  & header button,
+  & .bottom,
+  & .cta,
+  & .actions {
+    font:
+      500 clamp(10px, 0.78vw, 15px)/1.45 Manrope,
+      sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.17em;
+  }
+  & header,
+  & .bottom,
+  & .topline,
+  & .wordmark,
+  & header nav,
+  & header button,
+  & .bottom > *,
+  & .actions {
+    display: flex;
+    align-items: center;
+    gap: 1.4em;
+  }
+  & header,
+  & .bottom,
+  & .topline {
+    justify-content: space-between;
+  }
+  & header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 9;
+    padding: 0 4.4vw;
+    height: 100px;
+    background: linear-gradient(#07060588, transparent);
+    transition:
+      height 0.45s,
+      background-color 0.45s;
+  }
+  & header.compact {
+    height: 62px;
+    background: #0c0b09f5;
+  }
+  & .wordmark {
+    font: clamp(25px, 2.2vw, 42px)/1 var(--type);
+    letter-spacing: -0.02em;
+    gap: 10px;
+  }
+  & .wordmark svg {
+    width: 1.62em;
+    color: var(--metal);
+  }
+  & header nav {
+    gap: 4vw;
+    margin-left: auto;
+    margin-right: 5vw;
+  }
+  & header button {
+    letter-spacing: 0.17em;
+  }
+  & .lines {
+    display: block;
+    width: 32px;
+    height: 8px;
+    border-block: 1px solid;
+    transition: transform 0.4s;
+  }
+  & button:hover .lines {
+    transform: skew(-30deg);
+  }
+  & a:hover,
+  & button:hover {
+    color: #dc935f;
+  }
+  & .water {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background: #070706 url(/blackwater/copper.webp) center/cover;
+    transition: filter 1s;
+  }
+  & canvas {
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+  & .water:after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(90deg, #060605aa, transparent 74%),
+      linear-gradient(#0003, transparent 22%, transparent 74%, #0009);
+  }
+  & section {
+    position: relative;
+    background: var(--black);
+    --p: 0.5;
+    --s: 0;
+  }
+  & .clear {
+    background: transparent;
+  }
+  & .light {
+    background: #e7dfcf;
+    color: #201d16;
+  }
+  & .scene {
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    position: relative;
+    overflow: clip;
+    padding: 16svh 9vw 10svh;
+  }
+  & .hold {
+    height: 225svh;
+  }
+  & .hold .scene {
+    position: sticky;
+    top: 0;
+    height: 100svh;
+  }
+  & #leaf-1 {
+    height: 245svh;
+  }
+  & #leaf-1 .scene {
+    padding: 0 7vw;
+  }
+  & .lead {
+    position: relative;
+    opacity: clamp(0, 1 - var(--s) * 2.4, 1);
+    transform: translateY(calc(-20svh * var(--s)));
+  }
+  & .lead small {
+    display: flex;
+    align-items: center;
+    color: var(--metal);
+    gap: 18px;
+    letter-spacing: 0.22em;
+    margin-bottom: 3.7vh;
+  }
+  & .lead b {
+    width: 44px;
+    height: 1px;
+    background: currentColor;
+  }
+  & h1,
+  & h2,
+  & blockquote {
+    font: normal 10vw/0.92 var(--type);
+    letter-spacing: -0.04em;
+  }
+  & h1 {
+    font-size: min(12.5vw, 21svh);
+    line-height: 0.82;
+    letter-spacing: -0.048em;
+  }
+  & h1 i {
+    color: var(--metal);
+    display: block;
+    padding-left: 0.53em;
+  }
+  & p {
+    max-width: 36ch;
+    font-size: clamp(16px, 1.32vw, 26px);
+    line-height: 1.55;
+    margin-top: 1.8em;
+    text-wrap: pretty;
+  }
+  & .lead p {
+    margin-top: 4.2svh;
+    color: #ede4db;
+    font-size: clamp(15px, 1.24vw, 22px);
+  }
+  & .bottom {
+    position: absolute;
+    bottom: 5svh;
+    left: 4.4vw;
+    right: 4.4vw;
+    opacity: clamp(0, 1 - var(--s) * 3, 1);
+  }
+  & .bottom span {
+    display: grid;
+    place-items: center;
+    width: 50px;
+    aspect-ratio: 1;
+    border: 1px solid #f6eee08c;
+    border-radius: 50%;
+    font: 23px/1 Arial;
+    transition: 0.35s;
+  }
+  & .bottom button span {
+    font-size: 16px;
+    width: 40px;
+  }
+  & .bottom button,
+  & .bottom small {
+    letter-spacing: 0.14em;
+  }
+  & .bottom a:hover span {
+    transform: translateY(5px);
+  }
+  & .arrival {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-content: center;
+    justify-items: center;
+    gap: 6vh;
+    background: #090806e6;
+    pointer-events: none;
+    clip-path: circle(calc(max(0, var(--s) - 0.31) * 112%) at 68% 48%);
+    font: italic 10vw var(--type);
+  }
+  & .arrival svg,
+  #leaf-25 .scene > svg {
+    color: var(--metal);
+    width: 10vw;
+  }
+  & .folio {
+    position: absolute;
+    top: max(88px, 12svh);
+    left: 5vw;
+    z-index: 1;
+  }
+  & .stamp {
+    width: min(80vw, 64vh);
+    aspect-ratio: 1;
+    border: 1px solid;
+    outline: 1px solid;
+    outline-offset: -10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    align-self: center;
+    text-align: center;
+    gap: 4vh;
+    color: #ebbf9b;
+    transform: scale(calc(0.88 + var(--p) * 0.24));
+  }
+  & .stamp h2 {
+    font-size: min(10vw, 8vh);
+    max-width: 90%;
+    overflow-wrap: anywhere;
+  }
+  & .stamp svg {
+    width: 29%;
+  }
+  & blockquote {
+    font-size: 8.2vw;
+    max-width: 19ch;
+  }
+  & .light i {
+    color: #914322;
+  }
+  & .actions {
+    margin-top: 42px;
+    flex-wrap: wrap;
+    gap: 2em;
+  }
+  & .actions button,
+  & .cta {
+    padding: 15px 0;
+    border-bottom: 1px solid currentColor;
+    letter-spacing: 0.12em;
+  }
+  & [aria-pressed="true"] {
+    color: #df966e;
+  }
+  & .light [aria-pressed="true"] {
+    color: #964823;
+  }
+  & .pull {
+    width: min(90%, 56vh);
+    margin: auto;
+    background: #e8dac1;
+    color: #211b14;
+    padding: 2vw;
+    box-shadow: 0 4vh 12vh #0009;
+    transform: translateY(calc(65vh * (1 - var(--s)))) rotate(calc(13deg - 16deg * var(--s)));
+  }
+  & .pull div {
+    aspect-ratio: 4/5;
+    background: url(/blackwater/copper.webp) 96% center/cover;
+    margin-bottom: 12px;
+  }
+  & .duo {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 8vw;
+    width: 100%;
+  }
+  & .duo h2 {
+    font-size: 8vw;
+  }
+  & .duo small {
+    display: block;
+    margin: 2em 0;
+  }
+  & .volume {
+    position: relative;
+    width: min(29vw, 43vh);
+    aspect-ratio: 0.71;
+    margin: auto;
+    box-shadow: 1vw 2vw 4vw #000a;
+    transform-style: preserve-3d;
+  }
+  & .pages,
+  & .cloth {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font: 3vw/1 var(--type);
+  }
+  & .pages {
+    background: #eee3cc;
+    color: #352013;
+    transform: translateZ(-2px);
+    box-shadow: inset 9px 0 12px #0003;
+  }
+  & .cloth {
+    background:
+      linear-gradient(
+        90deg,
+        #0006,
+        transparent 2%,
+        #0004 4%,
+        transparent 6%,
+        #ffffff10 78%,
+        transparent
+      ),
+      repeating-linear-gradient(61deg, transparent 0px 1px, #ffffff09 1px 2px), var(--cloth);
+    color: #ecc69e;
+    transform-origin: left;
+    transition: transform 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+    justify-content: space-between;
+    padding: 9% 4%;
+    border-right: 2px solid #b79767;
+    box-shadow: inset 0 0 3px #ffffff44;
+  }
+  & .cloth span {
+    font-size: min(5vw, 7.4vh);
+    line-height: 0.9;
+  }
+  & .cloth small {
+    font-size: clamp(8px, 0.68vw, 13px);
+    margin: 0;
+  }
+  & .cloth svg {
+    width: 39%;
+  }
+  & .rotate {
+    transform: perspective(1000px) rotateY(calc(78deg * (1 - var(--s))))
+      rotateZ(calc(10deg * var(--s) - 5deg));
+  }
+  & .etch {
+    aspect-ratio: 1.5;
+    background: url(/blackwater/sheets.webp) center/201% 202%;
+    width: 100%;
+    clip-path: inset(0 0 calc(max(0, 1 - var(--p) * 2.5) * 100%) 0);
+  }
+  & #leaf-8 .etch {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+    background-size: max(202vw, 303svh) max(135vw, 202svh);
+    opacity: 0.62;
+    transform: scale(calc(1.42 - var(--s) * 0.42));
+    clip-path: none;
+  }
+  & #leaf-8 h2,
+  & #leaf-8 p {
+    position: relative;
+  }
+  & .ledger {
+    display: grid;
+    grid-template-columns: 1fr 1.6fr auto;
+    gap: 2vw;
+    width: 100%;
+    text-align: left;
+    font: 3vw var(--type);
+    padding: 1em 0;
+    border-bottom: 1px solid #8e877d;
+  }
+  & .stitches {
+    width: min(100%, 900px);
+  }
+  & input[type="range"] {
+    width: min(100%, 390px);
+    accent-color: #b86236;
+    margin-top: 36px;
+  }
+  & #leaf-12 .etch {
+    clip-path: inset(0 calc((1 - var(--s)) * 76%) 0 0);
+  }
+  & #leaf-14 .scene,
+  & #leaf-24 .scene,
+  & #leaf-18 .scene {
+    align-items: center;
+  }
+  & .flip {
+    perspective: 1400px;
+    transform: translateX(calc(8vw * var(--s)));
+  }
+  & .flip .cloth {
+    transform: rotateY(calc(-68deg * var(--s)));
+  }
+  & .flip .open .cloth {
+    transform: rotateY(-148deg);
+  }
+  & article {
+    width: min(100%, 770px);
+    margin: auto;
+  }
+  & article p {
+    font: clamp(32px, 3.6vw, 75px)/1.16 var(--type);
+    margin: 1em 0;
+  }
+  & article h2 {
+    font-size: clamp(42px, 6vw, 90px);
+    font-style: italic;
+    color: #884124;
+  }
+  & #leaf-16 {
+    background: #262c29;
+    color: #e7dfcf;
+  }
+  & #leaf-16 h2 {
+    color: var(--metal);
+  }
+  & .shelf {
+    display: flex;
+    gap: 5vw;
+    text-align: center;
+    margin-top: 7vh;
+  }
+  & .shelf .volume {
+    width: min(19vw, 28vh);
+    margin-bottom: 3vh;
+    transform: perspective(900px) rotateY(calc(80deg * (1 - var(--s))));
+    transition: translate 0.45s;
+  }
+  & .shelf .volume:hover {
+    translate: 0 -14px;
+  }
+  & .shelf .cloth span {
+    font-size: min(3.3vw, 5vh);
+  }
+  & .cta {
+    margin-top: 30px;
+  }
+  & input[type="text"] {
+    border-bottom: 1px solid;
+    width: 100%;
+    font: 5vw var(--type);
+    margin-top: 1em;
+    cursor: text;
+  }
+  & dialog {
+    background: #141310;
+    color: var(--sand);
+    border: 0;
+    width: 100%;
+    max-width: none;
+    height: 100dvh;
+    max-height: none;
+    overscroll-behavior: contain;
+    padding: 4vw 7vw;
+  }
+  & .ix {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 6vw;
+    margin: 3vh 0;
+  }
+  & .ix div {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    border-bottom: 1px solid #eee3;
+    font: clamp(23px, 3.2vh, 48px)/1.55 var(--type);
+  }
+  & .ix .here,
+  & .ix small {
+    color: var(--metal);
+  }
+  & .ix a:first-of-type {
+    flex: 1;
+  }
+  & .topline i {
+    font: italic 54px var(--type);
+  }
+  &.paused .hold,
+  &.single .hold,
+  &.paused #leaf-1,
+  &.single #leaf-1 {
+    height: auto;
+  }
+  &:is(.paused, .single) .hold .scene {
+    height: auto;
+    position: relative;
+  }
+  &:is(.paused, .single) .arrival {
+    display: none;
+  }
+  &:is(.paused, .single) #leaf-1 {
+    --s: 0 !important;
+  }
+  &.paused * {
+    transition: none !important;
+  }
+}
+@media (max-width: 780px) {
+  .blackwater {
+    & header {
+      height: 76px;
+      padding: 0 6vw;
+    }
+    & header nav,
+    & .bottom small {
+      display: none;
+    }
+    & .bottom {
+      left: 6vw;
+      right: 6vw;
+    }
+    & .water:after {
+      background:
+        linear-gradient(90deg, #050403d9, transparent 110%),
+        linear-gradient(#0005, transparent, #0006);
+    }
+    & h1 {
+      font-size: 20vw;
+    }
+    & .lead small {
+      letter-spacing: 0.1em;
+      gap: 10px;
+    }
+    & .lead b {
+      width: 20px;
+    }
+    & .lead p {
+      font-size: 15px;
+    }
+    & .scene {
+      padding: 145px 7vw 70px;
+    }
+    & .duo {
+      grid-template-columns: 1fr;
+      gap: 5vh;
+    }
+    & h2,
+    & .duo h2,
+    & blockquote {
+      font-size: 15vw;
+    }
+    & .volume {
+      width: min(54vw, 32svh);
+    }
+    & .cloth span,
+    & .pages {
+      font-size: min(9vw, 6svh);
+    }
+    & .ledger {
+      font-size: 5vw;
+    }
+    & .shelf {
+      gap: 3vw;
+      font-size: 11px;
+    }
+    & .shelf .volume {
+      width: 27vw;
+    }
+    & .shelf small {
+      font-size: 5px;
+      letter-spacing: 0.05em;
+    }
+    & .shelf .cloth span {
+      font-size: 5vw;
+    }
+    & .pull {
+      padding: 4vw;
+      width: 100%;
+    }
+    & .ix {
+      display: block;
+    }
+    & .ix div {
+      line-height: 2;
+    }
+    & .stamp {
+      aspect-ratio: 0.76;
+    }
+    & .actions {
+      gap: 1em;
+    }
+    & input[type="text"] {
+      font-size: 9vw;
+    }
+    & .flip .open .cloth {
+      transform: rotateY(-105deg);
+    }
+    & #leaf-6 h2 br {
+      display: none;
+    }
+    & #leaf-6 h2 {
+      font-size: 11vw;
+    }
+  }
+}
+@media (max-height: 650px) {
+  .blackwater {
+    & .hold:not(#leaf-1) {
+      height: auto;
+      --s: 1 !important;
+    }
+    & .hold:not(#leaf-1) .scene {
+      height: auto;
+    }
+    & h1 {
+      font-size: min(19vw, 18svh);
+    }
+    & .lead p {
+      margin-top: 2vh;
+    }
+    & .lead small {
+      margin-bottom: 2vh;
+    }
+    & header {
+      height: 55px;
+    }
+    & .bottom {
+      bottom: 2vh;
+    }
+    & .bottom span {
+      width: 36px;
+    }
+  }
+}
+
+.blackwater {
+  & #leaf-13 .cloth:after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(
+      105deg,
+      transparent calc(var(--glint) - 12%),
+      #fff2cf52 var(--glint),
+      transparent calc(var(--glint) + 14%)
+    );
+  }
+  & .cloth {
+    backface-visibility: hidden;
+  }
+  & .flip .cloth {
+    backface-visibility: visible;
+  }
+  & .flip .cloth:after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    background: repeating-radial-gradient(
+      ellipse at 45% 60%,
+      #31271e 0 2px,
+      #a58662 3px,
+      #48321e 4px
+    );
+    transition: opacity 0.3s;
+  }
+  & .flip .open .cloth:after {
+    opacity: 1;
+    transition-delay: 0.5s;
+  }
+  & .light article p {
+    transition: none;
+  }
+  & article p {
+    transform: translateY(calc(9vh * (0.5 - var(--p))));
+    opacity: clamp(0.1, calc(var(--p) * 3), 1);
+  }
+  & #leaf-3 blockquote {
+    clip-path: inset(0 max(0%, calc(100% - var(--p) * 235%)) 0 0);
+  }
+  & #leaf-9 .ledger {
+    transform: translateX(calc((0.5 - var(--p)) * 6vw));
+  }
+  & #leaf-9 .ledger:nth-child(even) {
+    transform: translateX(calc((var(--p) - 0.5) * 6vw));
+  }
+  & :is(#leaf-19, #leaf-20, #leaf-21) .volume {
+    transform: perspective(1050px) rotateY(calc((var(--p) - 0.5) * 100deg));
+  }
+  & .stamp {
+    height: auto;
+  }
+  & #leaf-24 h2 {
+    font-size: min(7vw, 6vh);
+  }
+  & #leaf-4 .scene {
+    background: linear-gradient(90deg, #0008, transparent);
+  }
+}
+@media (max-width: 780px) and (max-height: 850px) {
+  .blackwater #leaf-6 .volume {
+    width: 26svh;
+  }
+  .blackwater #leaf-6 p {
+    margin-top: 1em;
+  }
+  .blackwater #leaf-6 .duo {
+    gap: 3vh;
+  }
+}

@@ -1,0 +1,1365 @@
+html:has(.velo) {
+  background: #fb4526;
+  scroll-behavior: auto;
+}
+body:has(.velo) {
+  margin: 0;
+}
+body:has(.velo dialog[open]) {
+  overflow: hidden;
+}
+.velo {
+  --paper: #f9f2db;
+  --red: #fa4425;
+  --ink: #151511;
+  --base: var(--red);
+  --pad: 3.4vw;
+  --font: "Barlow Condensed", Impact, sans-serif;
+  --script: "Instrument Serif", Georgia, serif;
+  background: var(--red);
+  color: var(--ink);
+  font-family: Arial, Helvetica, sans-serif;
+  overflow: clip;
+  isolation: isolate;
+}
+.velo * {
+  box-sizing: border-box;
+}
+.velo :where(h1, h2, figure, blockquote, p) {
+  margin: 0;
+}
+.velo a,
+.velo button,
+.velo summary {
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.velo button {
+  background: transparent;
+  padding: 0;
+  border: 0;
+  font: inherit;
+}
+.velo [hidden] {
+  display: none !important;
+}
+.velo :focus-visible {
+  outline: 3px solid #2479ff;
+  outline-offset: 5px;
+}
+.velo section:focus {
+  outline: none;
+}
+.velo .mono,
+.velo small,
+.velo label,
+.velo .foot,
+.velo output,
+.velo .contents small {
+  font:
+    bold clamp(11px, 0.88vw, 16px)/1.35 "Space Mono",
+    monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.015em;
+}
+.grain {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  opacity: 0.27;
+  mix-blend-mode: multiply;
+  background: url("data:image/svg+xml,%3Csvg viewBox='0 0 170 170' xmlns='http://www.w3.org/2000/svg' width='170' height='170'%3E%3Cfilter id='t'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.72' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23fff' filter='url(%23t)' d='M0 0h170v170H0z'/%3E%3C/svg%3E");
+}
+.velo .toolbar {
+  position: fixed;
+  z-index: 12;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 0 var(--pad);
+  height: clamp(64px, 9svh, 110px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  pointer-events: none;
+  color: var(--ink);
+}
+.toolbar > * {
+  pointer-events: auto;
+}
+.toolbar.home {
+  position: absolute;
+}
+.velo .brand {
+  display: flex;
+  align-items: center;
+  font: italic 900 clamp(26px, 2.3vw, 48px)/1 var(--font);
+  letter-spacing: -0.015em;
+}
+.brand span {
+  font: 700 0.37em Arial;
+  align-self: flex-start;
+  margin-top: 0.18em;
+}
+.wing {
+  width: 1.88em;
+  margin-right: 0.14em;
+}
+.toolbar .middle {
+  position: absolute;
+  left: 50%;
+  translate: -50%;
+  letter-spacing: 0.06em;
+}
+.velo .index,
+.velo .chip {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 17px;
+  border-radius: 50px;
+  color: var(--paper);
+  background: var(--ink);
+  border: 1px solid #f9f2db70;
+}
+.velo .home .index {
+  background: none;
+  color: inherit;
+  padding: 12px 0 12px 14px;
+  border: 0;
+  font-size: clamp(13px, 1vw, 18px);
+}
+.index span {
+  width: 30px;
+  height: 9px;
+  border-block: 2px solid;
+  transition: transform 0.3s;
+}
+.index:hover span {
+  transform: skew(-30deg) scaleX(0.8);
+}
+.velo .chip svg {
+  width: 16px;
+  height: 16px;
+}
+.front {
+  height: 370svh;
+  position: relative;
+}
+.poster,
+.velo .pin {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  overflow: clip;
+}
+.poster section {
+  position: absolute;
+  inset: 0;
+}
+.hub-scene,
+.proof-scene {
+  pointer-events: none;
+}
+.locator {
+  position: absolute;
+  left: 0;
+  pointer-events: none;
+  height: 1px;
+  width: 1px;
+}
+
+.hub-scene > * {
+  position: absolute;
+  top: 50svh;
+  left: 50%;
+  translate: -50% -50%;
+}
+.hubtype {
+  opacity: 0;
+  text-align: center;
+  text-shadow: 0 0 30px var(--paper);
+  color: var(--ink);
+  background: var(--paper);
+  padding: 2vw 4vw;
+  border-radius: 50%;
+  transform: rotate(-10deg);
+}
+.hub-scene .hubtype {
+  left: 22%;
+}
+.hubtype b {
+  font: 900 14vw/0.8 var(--font);
+}
+.hubtype i {
+  font: italic 6vw var(--script);
+  display: block;
+}
+.velo .seal {
+  width: 8vmin;
+  height: 8vmin;
+  border-radius: 50%;
+  background: var(--paper);
+  color: var(--ink);
+  text-align: center;
+  font: 6vmin/8vmin Arial;
+  transform: scale(0);
+}
+.velo .seal:before,
+.velo .seal:after {
+  content: "";
+  position: absolute;
+  inset: -70% -70%;
+  background: linear-gradient(var(--ink), var(--ink)) center / 1px 100% no-repeat;
+}
+.velo .seal:after {
+  rotate: 90deg;
+}
+.proof {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 100svh;
+  background: var(--paper);
+  display: grid;
+  place-items: center;
+  clip-path: circle(0);
+}
+.proofword {
+  position: absolute;
+  font: 900 34vw/0.8 var(--font);
+  letter-spacing: -0.05em;
+  color: var(--red);
+}
+.proof figure {
+  background: var(--ink);
+  color: var(--paper);
+  padding: 1vw;
+  position: relative;
+  width: min(54vw, 93svh);
+}
+.proof figcaption,
+.roll figcaption {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 12px;
+}
+.proofcredit {
+  position: absolute;
+  bottom: 5%;
+}
+.cover-copy {
+  position: absolute;
+  inset: 0;
+}
+.velo h1 {
+  position: absolute;
+  top: max(9.5svh, 68px);
+  left: 3%;
+  width: 94%;
+  height: clamp(24svh, 20vw, 35svh);
+  color: var(--paper);
+  font: 900 1em/1 var(--font);
+  letter-spacing: -0.015em;
+}
+.velo h1 svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.velo h1 text {
+  letter-spacing: -0.017em;
+}
+.rider {
+  position: absolute;
+  top: 21%;
+  --w: min(68vw, 100svh);
+  width: var(--w);
+  height: auto;
+  left: calc(51% - var(--w) * 0.5);
+  transform-origin: 78.3% 75%;
+  pointer-events: none;
+  filter: contrast(1.12) sepia(0.14);
+}
+.rails {
+  position: absolute;
+  width: 140%;
+  height: 60%;
+  left: -20%;
+  top: 35%;
+  color: var(--paper);
+  transform: rotate(-10deg);
+}
+.edition {
+  position: absolute;
+  top: 46%;
+  left: var(--pad);
+  color: var(--ink);
+  display: flex;
+  flex-direction: column;
+  gap: 0.7em;
+}
+.edition b {
+  font: 900 clamp(28px, 2.7vw, 60px)/1 var(--font);
+  letter-spacing: -0.03em;
+}
+.cover-end {
+  position: absolute;
+  left: var(--pad);
+  bottom: 4.3svh;
+  right: var(--pad);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.subtitle {
+  font: italic clamp(42px, 5vw, 105px)/1 var(--script);
+  letter-spacing: -0.05em;
+}
+.subtitle span {
+  color: var(--paper);
+}
+.scroll,
+.circle,
+.pill,
+.ticket-controls,
+.choices,
+.controls,
+.replay-head,
+.resultrow,
+.foot,
+.menutop {
+  display: flex;
+  align-items: center;
+  gap: 1.2em;
+}
+.scroll i,
+.velo .circle,
+.choices button {
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  width: clamp(44px, 4.3vw, 80px);
+  aspect-ratio: 1;
+  border: 1.6px solid;
+  transition:
+    background 0.25s,
+    color 0.25s;
+}
+.scroll:hover i,
+.velo .circle:hover {
+  background: var(--ink);
+  color: var(--paper);
+  border-color: var(--ink);
+}
+.scroll svg {
+  animation: nod 2.8s ease-in-out infinite;
+}
+@keyframes nod {
+  50% {
+    translate: 0 4px;
+  }
+}
+.velo dialog {
+  background: var(--ink);
+  color: var(--paper);
+  width: 100%;
+  max-width: none;
+  max-height: 100dvh;
+  height: 100dvh;
+  padding: 3vw 6vw;
+  border: 0;
+  overscroll-behavior: contain;
+}
+.velo dialog[open] {
+  animation: openpage 0.4s ease-out;
+}
+@keyframes openpage {
+  from {
+    clip-path: inset(0 0 100%);
+  }
+  to {
+    clip-path: inset(0);
+  }
+}
+.velo dialog::backdrop {
+  background: #101010b0;
+}
+.menutop {
+  justify-content: space-between;
+  margin-bottom: 3vh;
+  font: italic 5vw var(--script);
+}
+.velo dialog .mono {
+  margin-block: 18px;
+}
+.contents {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: repeat(10, auto);
+  grid-auto-flow: column;
+  column-gap: 6vw;
+}
+.contents > div {
+  display: flex;
+  align-items: center;
+  border-top: 1px solid #fff5;
+}
+.contents a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  gap: 1.3em;
+  flex: 1;
+  font: 900 clamp(24px, 4.2svh, 50px)/1.45 var(--font);
+  text-transform: uppercase;
+}
+.contents a.alone {
+  flex: 0 0 46px;
+  justify-content: center;
+}
+.contents small,
+.contents .current,
+.contents a:hover {
+  color: var(--red);
+}
+.velo .paper {
+  background: var(--paper);
+  color: var(--ink);
+  --base: var(--paper);
+}
+.velo .ink {
+  background: var(--ink);
+  color: var(--paper);
+  --base: var(--ink);
+}
+.velo .red {
+  background: var(--red);
+  color: var(--ink);
+}
+.velo .spread,
+.velo .pin {
+  padding: max(78px, 10svh) 7vw;
+  position: relative;
+}
+.velo .spread {
+  min-height: 90svh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.velo .pin {
+  position: sticky;
+  height: 100svh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.velo .tag {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding-bottom: 14px;
+  border-bottom: 1px solid;
+  margin: 0 0 clamp(34px, 6svh, 96px);
+}
+.tag i {
+  width: 10px;
+  height: 10px;
+  background: currentColor;
+  display: block;
+  transform: skew(-24deg);
+}
+.velo h2,
+.velo blockquote,
+.resultrow {
+  font: 900 clamp(62px, 7.8vw, 180px)/0.88 var(--font);
+  letter-spacing: -0.012em;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+.velo em,
+.velo blockquote {
+  font: italic 1em/0.9 var(--script);
+  text-transform: none;
+  letter-spacing: -0.04em;
+}
+.velo .spread p,
+.sprint p {
+  font:
+    clamp(17px, 1.45vw, 32px)/1.47 Arial,
+    sans-serif;
+  letter-spacing: -0.025em;
+  max-width: 39ch;
+  margin-top: 1.3em;
+  text-wrap: pretty;
+}
+.velo .pair,
+.dispatch,
+.faces {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 7vw;
+}
+.dispatch {
+  grid-template-columns: 1fr 3fr;
+  align-items: start;
+}
+.dispatch h2 {
+  font-size: clamp(44px, 6vw, 150px);
+}
+.dispatch p {
+  margin-left: auto;
+}
+.mark {
+  width: 32%;
+  stroke: var(--red);
+  stroke-width: 3;
+  fill: none;
+  stroke-dasharray: 1;
+  stroke-dashoffset: clamp(0, calc(1.7 - var(--p, 1) * 3.4), 1);
+}
+.track,
+.gear,
+.bench,
+.portrait {
+  position: relative;
+}
+.track svg,
+.gear svg {
+  width: 100%;
+  display: block;
+}
+.track circle,
+.gear svg {
+  transition: transform 0.65s cubic-bezier(0.19, 1, 0.22, 1);
+}
+.track strong,
+.gear strong {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  translate: -50% -50%;
+  font: 900 5vw/1 var(--font);
+  white-space: nowrap;
+}
+.track {
+  rotate: -12deg;
+}
+.choices {
+  gap: 10px;
+  margin-bottom: 2.5em;
+}
+.choices button[aria-pressed="true"],
+.choices button:hover {
+  background: var(--red);
+  color: var(--ink);
+}
+#course .pair > div:last-child {
+  min-height: 26em;
+}
+.plate {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1.5;
+  background-image: url("/velodrome/negatives.webp");
+  background-size: 201.4% 202%;
+  filter: sepia(0.17) contrast(1.05);
+}
+.plate.second {
+  background-image: url("/velodrome/final.webp");
+}
+.faces {
+  align-items: start;
+  gap: 4vw;
+}
+.faces > div + div {
+  margin-top: 10vw;
+}
+.portrait b {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  font: italic 900 12vw/0.89 var(--font);
+  color: var(--red);
+  transform: translate(-12%, 11%);
+}
+.faces h2 {
+  font-size: 6vw;
+  margin: 3vw 0 1vw;
+}
+.gear strong {
+  font-size: 11vw;
+  letter-spacing: -0.055em;
+}
+.gear small {
+  font-size: 0.18em;
+}
+.velo label {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.6em;
+  margin: 3em 0 0;
+}
+.velo input[type="range"] {
+  grid-column: span 2;
+  width: 100%;
+  margin: 0;
+  accent-color: var(--ink);
+  cursor: ew-resize;
+  height: 28px;
+}
+.release h2 {
+  font-size: 11vw;
+  transform: translateX(calc((var(--p, 0.5) - 0.5) * -14vw));
+}
+.release em,
+.ink h2 em {
+  color: var(--red);
+}
+.release p {
+  align-self: flex-end;
+}
+.strip {
+  height: 360svh;
+}
+.roll {
+  display: flex;
+  gap: 7vw;
+  align-items: center;
+}
+.roll h2 {
+  font-size: 12vw;
+  flex: none;
+}
+.roll figure {
+  flex: 0 0 min(63vw, 83svh);
+  position: relative;
+}
+.roll figure:nth-child(even) {
+  rotate: -3deg;
+}
+.roll figure:nth-child(odd) {
+  rotate: 3deg;
+}
+.roll figcaption {
+  font: italic 3vw var(--script);
+}
+.trace svg {
+  width: 100%;
+}
+.line {
+  stroke-dasharray: 1;
+  stroke-dashoffset: clamp(0, calc(1.38 - var(--p, 1) * 2.42), 1);
+}
+.trace span {
+  float: right;
+}
+.velo .pill {
+  display: inline-flex;
+  padding: 0.94em 1.4em;
+  border-radius: 50px;
+  background: var(--ink);
+  color: var(--paper);
+  margin-top: 2em;
+  font:
+    700 clamp(14px, 1vw, 22px) Arial,
+    sans-serif;
+}
+.ink .pill {
+  background: var(--paper);
+  color: var(--ink);
+}
+.velo .pill:hover {
+  background: var(--red);
+  color: var(--ink);
+  outline: 2px solid;
+}
+.bellphoto {
+  rotate: calc((var(--p, 0.5) - 0.5) * 22deg);
+}
+.ringing {
+  animation: clang 0.6s ease-out;
+}
+@keyframes clang {
+  25% {
+    transform: rotate(-8deg);
+  }
+  60% {
+    transform: rotate(6deg);
+  }
+}
+.sprint {
+  height: 245svh;
+}
+.sprint .plate {
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 100%;
+  background-size: max(202vw, 302svh) max(136vw, 202svh);
+  opacity: 0.62;
+  transform: scale(calc(1.4 - var(--s, 0.5) * 0.4));
+  transform-origin: 20% 70%;
+}
+.sprint h2,
+.sprint p,
+.sprint .tag {
+  position: relative;
+}
+.sprint h2 {
+  font-size: 16vw;
+  transform: translateX(calc((0.5 - var(--s, 0.5)) * 13vw));
+}
+.sprint em {
+  display: block;
+}
+.replay-head,
+.foot,
+.menutop {
+  justify-content: space-between;
+}
+.replay {
+  position: relative;
+  border-block: 1px solid;
+  margin: 5vh 0 3vh;
+  overflow: hidden;
+}
+.replay > div:not(.wire) {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: clamp(80px, 16vh, 190px);
+  border-bottom: 1px dashed;
+  font: 900 4vw var(--font);
+}
+.replay i {
+  position: absolute;
+  border: 1vw solid;
+  border-radius: 50%;
+  aspect-ratio: 1;
+  height: min(88%, 12vw);
+  translate: -100%;
+  background: repeating-conic-gradient(currentColor 0deg 1deg, transparent 1deg 15deg);
+  rotate: calc(var(--time, 0) * 0.74deg);
+}
+.replay > div:nth-child(2) {
+  color: #c12c18;
+}
+.wire {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 65%;
+  border-left: 2px solid;
+  pointer-events: none;
+}
+.controls .pill,
+.ticket-controls .pill {
+  margin: 0;
+  white-space: nowrap;
+}
+.controls output {
+  min-width: 8ch;
+  text-align: right;
+}
+.snaps {
+  margin-top: 30px;
+}
+.snaps button {
+  padding: 12px;
+  text-decoration: underline;
+}
+#result h2 {
+  font-size: 29vw;
+  text-align: center;
+  margin: 0 0 6vh;
+  color: var(--paper);
+}
+.resultrow {
+  border-top: 2px solid;
+  padding: 0.28em 0;
+  font-size: 4.6vw;
+}
+.resultrow span {
+  margin-left: auto;
+}
+.bench i {
+  position: absolute;
+  top: 22%;
+  left: 20%;
+  padding: 0 0.25em;
+  border-radius: 50%;
+  border: 0.025em solid;
+  rotate: -14deg;
+  color: var(--red);
+  font: italic 16vw/0.92 var(--script);
+}
+.negatives {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2vw;
+  margin-top: 5vh;
+}
+.negatives button {
+  text-align: left;
+}
+.negatives button[aria-pressed="true"],
+.negatives button:hover {
+  color: var(--red);
+}
+.negatives button[aria-pressed="true"] .plate {
+  outline: 4px solid var(--red);
+}
+.negatives span {
+  display: block;
+  padding: 10px 0;
+}
+#roll .pill {
+  align-self: flex-start;
+}
+.velo blockquote {
+  font-size: 5.6vw;
+  margin-bottom: 4vh;
+}
+#notes {
+  border-top: 1px solid;
+}
+#notes h2 {
+  margin-bottom: 6vh;
+}
+.velo details {
+  border-top: 1px solid;
+  padding: 1em 0;
+}
+.velo summary {
+  list-style: none;
+  font-size: clamp(23px, 2.5vw, 56px);
+  letter-spacing: -0.04em;
+}
+.velo summary:after {
+  content: "+";
+  float: right;
+}
+.velo details[open] summary:after {
+  content: "−";
+}
+#ticket {
+  padding-bottom: 17svh;
+}
+.ticket {
+  margin: 7vh auto;
+  display: flex;
+  align-items: center;
+  gap: 2vw;
+  rotate: calc((var(--p, 0.5) - 0.5) * 20deg - 4deg);
+  background: var(--paper);
+  padding: 1.7vw;
+  box-shadow: 0 2vw 3vw #57160035;
+}
+.ticket > div:first-child {
+  width: 23vw;
+}
+.ticket b,
+.ticket em {
+  display: block;
+  font-size: 4vw;
+}
+.ticket b {
+  font: 900 7vw/1 var(--font);
+  letter-spacing: -0.015em;
+}
+.stub {
+  writing-mode: vertical-lr;
+  font: 900 4vw var(--font);
+  padding-left: 1vw;
+  border-left: 2px dashed;
+}
+.ticket-controls {
+  justify-content: center;
+}
+.last {
+  display: flex;
+  align-items: center;
+  color: var(--red);
+  font-size: 14.4vw;
+}
+.last h2 {
+  font-size: inherit;
+  font-style: italic;
+  text-transform: none;
+}
+.last .wing {
+  width: 1.5em;
+  --base: var(--ink);
+}
+.foot {
+  border-top: 1px solid;
+  margin-top: 10vh;
+  padding-top: 3vh;
+}
+
+.velo.still :is(.front, .poster, .strip, .sprint, .pin) {
+  height: auto;
+  position: relative;
+}
+.velo.still .poster section {
+  inset: auto;
+  position: relative;
+  height: 100svh;
+}
+.velo.still .poster {
+  overflow: clip;
+}
+.velo.still .hub-scene,
+.velo.still .proof-scene {
+  inset: auto;
+}
+.velo.still .hub-scene {
+  background: var(--ink);
+}
+.velo.still .hub-scene:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url(/velodrome/sprint.webp) center/contain no-repeat;
+  opacity: 0.38;
+}
+.velo.still .hub-scene .hubtype {
+  text-shadow: none;
+}
+.velo.still .cover-scene {
+  overflow: clip;
+}
+.velo.still .hub-scene .hubtype {
+  top: 50%;
+  left: 50%;
+  opacity: 1;
+}
+.velo.still .proof {
+  top: 0;
+  clip-path: none;
+}
+.velo.still .roll {
+  display: grid;
+  gap: 10vh;
+}
+.velo.still .roll figure {
+  width: 85%;
+  margin: auto;
+}
+.velo.still .spread {
+  min-height: 100svh;
+}
+.velo.still .pin {
+  min-height: 100svh;
+}
+.velo.still .scroll svg {
+  animation: none;
+}
+.velo.solo .scroll {
+  display: none;
+}
+
+.velo.still .mark,
+.velo.still .line {
+  stroke-dashoffset: 0;
+}
+.velo.still .ticket,
+.velo.still .release h2,
+.velo.still .bellphoto {
+  --p: 0.5;
+}
+.velo.still .sprint {
+  --s: 0.5 !important;
+}
+@media (max-aspect-ratio: 11/10) {
+  .rider {
+    --w: min(94vw, 84svh);
+    top: 30%;
+  }
+  .rails {
+    height: 40svh;
+    top: 42%;
+  }
+  .edition {
+    top: 37%;
+    left: 4vw;
+  }
+  .velo h1 {
+    height: 21svh;
+  }
+  .proof figure {
+    width: 84vw;
+  }
+  .hubtype b {
+    font-size: 18vw;
+  }
+  .faces h2 {
+    font-size: 7vw;
+  }
+  .velo .pair {
+    grid-template-columns: 1fr;
+  }
+  .track,
+  .gear,
+  .bellphoto,
+  .bench,
+  .trace,
+  #voices .portrait {
+    width: min(85%, 52vh);
+    margin: auto;
+  }
+  .gear strong {
+    font-size: 18vw;
+  }
+  .track strong {
+    font-size: 10vw;
+  }
+  .velo blockquote {
+    font-size: 10vw;
+  }
+  #course .pair > div:last-child {
+    min-height: 0;
+  }
+  .roll figure {
+    flex-basis: 77vw;
+  }
+  .roll figcaption {
+    font-size: 5vw;
+  }
+  .negatives {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 680px) {
+  .velo {
+    --pad: 5vw;
+  }
+  .toolbar .middle {
+    display: none;
+  }
+  .velo .toolbar {
+    height: 66px;
+  }
+  .velo h1 {
+    top: 10svh;
+    height: 18svh;
+    left: 4%;
+    width: 92%;
+  }
+  .rider {
+    --w: min(101vw, 70svh);
+    top: 37%;
+    left: calc(50% - var(--w) * 0.5);
+  }
+  .rails {
+    height: 40svh;
+    width: 180%;
+    left: -40%;
+    top: 43%;
+    transform: rotate(-19deg);
+  }
+  .edition {
+    top: 30%;
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+  }
+  .edition b {
+    font-size: 25px;
+  }
+  .edition span {
+    font-size: 9px;
+    line-height: 1.1;
+  }
+  .cover-end {
+    align-items: end;
+    bottom: 5svh;
+  }
+  .subtitle {
+    font-size: 11vw;
+  }
+  .scroll {
+    flex-direction: column-reverse;
+    gap: 8px;
+  }
+  .scroll i {
+    width: 44px;
+  }
+  .velo .scroll.mono {
+    font-size: 9px;
+  }
+  .velo .poster {
+    height: 100svh;
+  }
+  .proof figure {
+    padding: 3vw;
+  }
+  .hub-scene .hubtype {
+    left: 25%;
+  }
+  .hubtype p {
+    max-width: 13ch;
+  }
+  .velo dialog {
+    padding: 20px 6vw;
+  }
+  .menutop {
+    font-size: 11vw;
+  }
+  .contents {
+    display: block;
+  }
+  .velo .pin,
+  .velo .spread {
+    padding: 11svh 6vw;
+  }
+  .velo .spread {
+    min-height: 0;
+  }
+  .dispatch,
+  .faces {
+    grid-template-columns: 1fr;
+  }
+  .mark {
+    width: 55%;
+  }
+  .faces h2 {
+    font-size: 13vw;
+    margin: 0.25em 0;
+  }
+  .portrait b {
+    font-size: 23vw;
+  }
+  .pair {
+    gap: 12vw;
+  }
+  .gear strong {
+    font-size: 16vw;
+  }
+  .release h2 {
+    font-size: 13vw;
+  }
+  .strip {
+    height: 300svh;
+  }
+  .roll h2 {
+    font-size: 17vw;
+  }
+  .sprint h2 {
+    font-size: 20vw;
+    transform: translateX(calc((0.5 - var(--s, 0.5)) * 12vw));
+  }
+  .replay-head {
+    align-items: end;
+  }
+  .replay-head span {
+    max-width: 12ch;
+  }
+  .replay > div:not(.wire) {
+    height: 74px;
+    font-size: 6vw;
+  }
+  .controls,
+  .ticket-controls {
+    gap: 10px;
+  }
+  .velo .pill {
+    padding: 13px 15px;
+  }
+  .snaps button {
+    padding: 12px 1px;
+  }
+  .velo .snaps {
+    font-size: 10px;
+  }
+  .resultrow {
+    font-size: 7vw;
+  }
+  .bench i {
+    font-size: 26vw;
+  }
+  .ticket {
+    padding: 4vw;
+    position: relative;
+    display: block;
+    width: 77vw;
+  }
+  .ticket > div:first-child {
+    width: 100%;
+    margin-bottom: 4vw;
+  }
+  .ticket b {
+    font-size: 16vw;
+  }
+  .ticket em {
+    font-size: 10vw;
+  }
+  .stub {
+    position: absolute;
+    right: 3vw;
+    bottom: 4vw;
+    font-size: 7vw;
+  }
+  .foot {
+    flex-wrap: wrap;
+  }
+  .foot span {
+    width: 100%;
+  }
+  #credits {
+    min-height: 75svh;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .velo * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+.velo:not(.still) .portrait {
+  clip-path: inset(calc(max(0, 1 - var(--enter, 1) * 1.6) * 100%) 0 0);
+  transform: translateY(calc((1 - var(--enter, 1)) * 5vw));
+}
+.velo:not(.still) .faces > div + div .portrait {
+  clip-path: inset(0 0 calc(max(0, 1 - var(--enter, 1) * 1.15) * 100%));
+}
+.velo:not(.still) .track {
+  transform: rotate(calc((0.45 - var(--p, 0.45)) * -35deg));
+}
+.velo:not(.still) .gear {
+  transform: rotate(calc((var(--p, 0.5) - 0.5) * 160deg));
+}
+.velo:not(.still) #result h2 {
+  transform: scaleX(calc(0.65 + var(--enter, 1) * 0.35));
+  transform-origin: left;
+}
+.velo:not(.still) .last {
+  transform: translateX(calc((1 - var(--enter, 1)) * -35vw));
+}
+.velo:not(.still) .bench i {
+  transform: scale(calc(0.4 + 0.6 * var(--enter, 1)));
+}
+.velo:not(.still) .dispatch h2 {
+  clip-path: inset(0 calc(100% * max(0, 1 - var(--enter, 1) * 1.45)) 0 0);
+}
+.velo:not(.still) .toolbar.home {
+  position: fixed;
+}
+.velo:not(.still) .cover-copy h1 {
+  animation: mast 0.85s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+@keyframes mast {
+  from {
+    clip-path: inset(0 0 100%);
+  }
+  to {
+    clip-path: inset(0 0 -4%);
+  }
+}
+@media (max-width: 680px) {
+  .replay i {
+    height: 12vw;
+  }
+  .velo .ticket b {
+    font-size: 15vw;
+  }
+  .velo .ticket em {
+    font-size: 9vw;
+  }
+  .velo .stub {
+    font-size: 6vw;
+  }
+  .velo.still .poster .hub-scene {
+    display: grid;
+    place-items: center;
+  }
+  .velo .spread,
+  .velo .pin {
+    padding-top: max(82px, 11svh);
+  }
+  .velo .sprint .pin {
+    padding-top: 16svh;
+  }
+}
+@media (max-height: 530px) and (orientation: landscape) {
+  .velo .toolbar {
+    height: 50px;
+  }
+  .velo h1 {
+    top: 14svh;
+    height: 29svh;
+  }
+  .rider {
+    top: 27%;
+    --w: 88svh;
+  }
+  .velo .subtitle {
+    font-size: 7svh;
+  }
+  .velo .pin {
+    padding: 16svh 7vw 4svh;
+  }
+  .velo .roll figure {
+    flex-basis: 66svh;
+  }
+  .velo .sprint h2 {
+    font-size: 21svh;
+  }
+  .velo .sprint .tag {
+    margin-bottom: 10px;
+  }
+}
+
+.velo.solo #credits {
+  min-height: 100svh;
+}
+.velo .locator:focus {
+  outline: none;
+}
+@media (max-aspect-ratio: 11/10) {
+  .proofword {
+    top: 13%;
+    font-size: min(30vw, 24svh);
+  }
+  .proof figure {
+    width: min(84vw, 67svh);
+    top: 11%;
+  }
+  .sprint .plate {
+    background-position: 28% 99.7% !important;
+  }
+}
+@media (max-height: 530px) and (orientation: landscape) {
+  .velo .toolbar .middle {
+    display: none;
+  }
+}
+.proofword {
+  top: max(78px, 13svh);
+  font-size: min(30vw, 23svh);
+  letter-spacing: -0.012em;
+}
+.proof figure {
+  width: min(84vw, 65svh);
+  top: 11%;
+}
+@media (max-height: 550px) {
+  .proofword {
+    top: 14svh;
+    font-size: 18svh;
+  }
+  .proof figure {
+    width: 53svh;
+    top: 10%;
+  }
+  .proofcredit {
+    bottom: 2%;
+  }
+}
